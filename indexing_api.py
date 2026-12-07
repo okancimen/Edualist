@@ -35,6 +35,25 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 7 Aralık 2026 — meta + OG rewrite: robert-kolej (range 2.488.200–2.619.000 TL, ek giderler dahil değil) + inline consultation link
+    "https://www.edualist.com/blog/robert-kolej-ucreti-2026/",
+    # 7 Aralık 2026 — meta rewrite: international-school-nedir (IB/British/AP farkları hook)
+    "https://www.edualist.com/blog/international-school-nedir/",
+    # 7 Aralık 2026 — meta + OG rewrite: dubai-school-holidays EN (2026-27 & 2027-28 both years)
+    "https://www.edualist.com/en/blog/dubai-school-holidays/",
+    # 7 Aralık 2026 — meta + OG rewrite: ib-diploma-university-requirements EN (description shortened)
+    "https://www.edualist.com/en/blog/ib-diploma-university-requirements/",
+    # 7 Aralık 2026 — CTA strengthened: ai-proof-jobs EN (AI→curriculum bridge)
+    "https://www.edualist.com/en/blog/ai-proof-jobs/",
+    # 7 Aralık 2026 — internal link added: international-education-cost → what-is-an-international-school
+    "https://www.edualist.com/en/blog/international-education-cost/",
+    # 7 Aralık 2026 — internal link added: dubai-international-academy-review → interview questions
+    "https://www.edualist.com/en/blog/dubai-international-academy-review/",
+    # 7 Aralık 2026 — internal link update: what-is-an-international-school → salary hub link added
+    "https://www.edualist.com/en/blog/what-is-an-international-school/",
+    # 7 Aralık 2026 — internal link update: dubai-top-schools → what-is-an-international-school link added
+    "https://www.edualist.com/en/blog/dubai-top-schools/",
+
     # 22 Kasım 2026 — YENİ EN: dubai-special-education-sen-guide (SEN guide: dyslexia, ADHD, autism, gifted)
     "https://www.edualist.com/en/blog/dubai-special-education-sen-guide/",
     # 22 Kasım 2026 — YENİ EN: dubai-school-university-destinations (IB/A-Level/American → university)
