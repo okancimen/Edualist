@@ -35,6 +35,19 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 7 Aralık 2026 — title rewrite: dubai-ib-graduate-success EN ("best IB schools" query match)
+    "https://www.edualist.com/en/blog/dubai-ib-schools-graduate-success/",
+    # 7 Aralık 2026 — title + desc rewrite: almanyada-turk-okulu (Maarif 6 şehir specifics)
+    "https://www.edualist.com/blog/almanyada-turk-okulu-var-mi/",
+    # 7 Aralık 2026 — title rewrite: dubai-salaries EN (AED range added)
+    "https://www.edualist.com/en/blog/dubai-salaries-2026/",
+    # 7 Aralık 2026 — year update 2026-27: repton, jess, jumeirah-college, ASD reviews EN
+    "https://www.edualist.com/en/blog/repton-school-dubai-review/",
+    "https://www.edualist.com/en/blog/jess-dubai-review/",
+    "https://www.edualist.com/en/blog/jumeirah-college-dubai-review/",
+    "https://www.edualist.com/en/blog/american-school-of-dubai-review/",
+    # 7 Aralık 2026 — ai-proof-jobs EN: 2 new FAQ items added (AI-proof careers, which jobs safe from AI)
+    "https://www.edualist.com/en/blog/ai-proof-jobs/",
     # 7 Aralık 2026 — meta rewrite: dubai-okul-tatil-tarihleri (2026-27 & 2027-28 both years added to title)
     "https://www.edualist.com/blog/dubai-okul-tatil-tarihleri/",
     # 7 Aralık 2026 — title fix: yapay-zekaya-direncli-meslekler ("en az etkilenecek" query match)
