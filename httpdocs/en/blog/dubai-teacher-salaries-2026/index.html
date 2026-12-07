@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>
+    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5KG3GY4CNJ';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
+  </script>
+  <meta charset="UTF-8">
+  <!-- Self-hosted fonts (Latin + Turkish subset): no third-party round trip -->
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-secondary{background:0 0;color:var(--primary);border:1.5px solid var(--primary)}.btn-secondary:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight::after{display:none}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex;background-color:rgba(11,33,58,.06);padding:4px;border-radius:50px;border:1px solid rgba(11,33,58,.08)}.lang-btn{background:0 0;border:none;padding:6px 14px;font-size:.85rem;font-weight:600;color:var(--primary);opacity:.6;cursor:pointer;border-radius:50px;transition:var(--transition-fast)}.lang-btn.active{background-color:var(--primary);color:var(--text-light);opacity:1}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media (max-width:768px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%)}.blog-back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);font-size:.875rem;font-weight:600;margin-bottom:2rem}.blog-post-main{padding:3.5rem 0 1.5rem}.blog-post-article{max-width:760px;margin:0 auto}.blog-post-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--text-muted);margin-bottom:1rem}.blog-post-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem, 4vw, 2.8rem);font-weight:700;color:var(--primary);line-height:1.25;margin-bottom:2.5rem}.blog-post-body{font-size:1.05rem;line-height:1.85;color:var(--text-dark)}.blog-summary{background:rgba(11,33,58,.04);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1rem 1.25rem;margin:1.25rem 0 1.75rem;font-size:.95rem;line-height:1.65}.blog-callout{background:hsla(43,60%,95%,.85);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:.95rem;line-height:1.7}.blog-post-body p{margin-bottom:1.25rem}.blog-post-body h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;font-weight:700;color:var(--primary);margin:2.5rem 0 .9rem;padding-bottom:.4rem;border-bottom:2px solid hsla(43,60%,52%,.25)}.blog-post-body h3{font-size:1.15rem;font-weight:600;color:var(--primary);margin:1.75rem 0 .6rem}.blog-post-body ul,.blog-post-body ol{margin:1rem 0 1.25rem 1.5rem;line-height:2}.blog-seo-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.75rem}.blog-seo-tag{background:hsla(43,60%,52%,.1);color:var(--primary);font-size:.78rem;font-weight:500;padding:.25rem .7rem;border-radius:50px;border:1px solid hsla(43,60%,52%,.2)}.blog-post-cta{padding:2rem 2.5rem;border-radius:var(--radius-lg);margin:2.5rem 0}.blog-post-cta h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;font-weight:700;color:var(--primary);margin-bottom:.6rem}.blog-post-cta p{color:var(--text-muted);margin-bottom:1.25rem;font-size:.97rem}.blog-faq{margin:2.5rem 0}.blog-faq h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;margin-bottom:1.5rem}.faq-item{border-bottom:1px solid hsla(212,66%,13%,.08);padding:1.1rem 0}.faq-q{font-size:1rem;font-weight:600;color:var(--primary);margin-bottom:.5rem}.faq-a{font-size:.93rem;color:var(--text-muted);line-height:1.7}.blog-cost-table{width:100%;border-collapse:collapse;font-size:.88rem;margin:1.5rem 0}.blog-cost-table th{background:var(--primary);color:#fff;padding:.65rem 1rem;text-align:left;font-weight:600;font-size:.82rem}.blog-cost-table td{padding:.55rem 1rem;border-bottom:1px solid hsla(212,66%,13%,.07)}.blog-cost-table tr:nth-child(even) td{background:hsla(212,66%,13%,.02)}.blog-cost-table tr:hover td{background:hsla(43,60%,52%,.07)}.blog-cost-table td:first-child{font-weight:600;color:var(--primary)}.blog-related-section{padding:3rem 0 4rem;background:var(--bg-warm-secondary)}.blog-related-section h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:2rem;color:var(--primary);margin-bottom:2rem;text-align:center}.blog-related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}@media (max-width:900px){.blog-related-grid{grid-template-columns:1fr 1fr}}@media (max-width:600px){.blog-related-grid{grid-template-columns:1fr}}.blog-related-card{display:block;border-radius:var(--radius-md);overflow:hidden;background:#fff;box-shadow:var(--shadow-sm);transition:var(--transition-smooth)}.blog-related-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}.blog-related-card img{width:100%;height:160px;object-fit:cover}.blog-related-card-body{padding:1rem}.blog-related-card-title{font-size:.95rem;font-weight:600;color:var(--primary);line-height:1.4;margin-bottom:.4rem}.blog-related-card-meta{font-size:.78rem;color:var(--text-muted)}.footer{background:var(--primary);color:var(--text-light);padding:4rem 0 2rem}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;margin-bottom:3rem}@media (max-width:768px){.footer-grid{grid-template-columns:1fr;gap:2rem}}.footer-bio-col h3{font-family:var(--font-serif);font-size:1.6rem;font-weight:600;margin-bottom:1rem;color:var(--text-light)}.footer-bio-text{font-size:.92rem;color:rgba(255,255,255,.7);line-height:1.7}.footer-links-col h4,.footer-contact-col h4{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;font-weight:600;color:var(--accent);margin-bottom:1rem}.footer-links{list-style:none;display:flex;flex-direction:column;gap:.6rem}.footer-links a{font-size:.9rem;color:rgba(255,255,255,.75);transition:color .2s}.footer-links a:hover{color:var(--accent)}.footer-contact-list{list-style:none;display:flex;flex-direction:column;gap:.75rem}.footer-contact-item{display:flex;align-items:flex-start;gap:.75rem;font-size:.9rem;color:rgba(255,255,255,.75)}.footer-contact-item svg{flex-shrink:0;stroke:var(--accent);margin-top:.1rem}.footer-contact-item a{color:rgba(255,255,255,.75)}.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:rgba(255,255,255,.5);flex-wrap:wrap;gap:.75rem}.whatsapp-sticky{position:fixed;bottom:1.5rem;right:1.5rem;width:56px;height:56px;background:#25d366;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;box-shadow:0 4px 16px rgba(37,211,102,.4);z-index:900;transition:transform .2s}.whatsapp-sticky:hover{transform:scale(1.08)}.whatsapp-sticky-label{position:absolute;right:64px;background:#25d366;color:#fff;font-size:.8rem;font-weight:600;padding:.3rem .75rem;border-radius:50px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}.whatsapp-sticky:hover .whatsapp-sticky-label{opacity:1}.chatbot-btn{position:fixed;bottom:1.75rem;left:1.75rem;z-index:9999;display:flex;align-items:center;gap:.6rem;background:var(--primary);color:#fff;border:none;cursor:pointer;padding:.75rem 1.25rem .75rem 1rem;border-radius:50px;box-shadow:0 4px 20px rgba(11,33,58,.4);font-size:.95rem;font-weight:600;font-family:inherit;transition:transform .2s ease,box-shadow .2s ease}.chatbot-btn:hover{transform:translateY(-3px);box-shadow:0 8px 28px rgba(11,33,58,.55)}.chatbot-btn-label{font-size:.95rem;font-weight:600}.chatbot-popup{position:fixed;bottom:5.5rem;left:1.75rem;z-index:9998;width:418px;height:540px;background:#fff;border-radius:16px;box-shadow:0 12px 48px rgba(11,33,58,.25);display:flex;flex-direction:column;overflow:hidden;animation:chatbot-pop-in .2s ease}.chatbot-popup[hidden]{display:none!important}.chatbot-popup-header{display:flex;align-items:center;justify-content:space-between;padding:.85rem 1rem;background:var(--primary);color:#fff;font-weight:600;font-size:.9rem;flex-shrink:0}.chatbot-popup-close{background:0 0;border:none;color:#fff;cursor:pointer;font-size:1.1rem;padding:.1rem .35rem;line-height:1;border-radius:4px;opacity:.75;transition:opacity .15s,background .15s}.chatbot-popup-close:hover{opacity:1;background:rgba(255,255,255,.15)}.chatbot-iframe{flex:1;width:100%;border:none}@keyframes chatbot-pop-in{from{opacity:0;transform:scale(.93) translateY(10px)}to{opacity:1;transform:scale(1) translateY(0)}}@media (max-width:480px){.whatsapp-sticky{padding:.85rem}.chatbot-btn{padding:.85rem;border-radius:50%}.chatbot-btn-label{display:none}.chatbot-popup{left:.75rem;right:.75rem;width:auto;bottom:5rem;height:72vh}}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dubai Teacher Salaries 2026-27: Complete Guide from Classroom to Principal | Edualist</title>
+  <meta name="description" content="Dubai classroom teacher AED 10,000–18,000/month, principal AED 30,000–55,000/month. Child tuition discount (50–100%), housing allowance, flights — full package analysis vs Turkey.">
+  <meta name="keywords" content="dubai teacher salary 2026, dubai international school teacher pay, dubai teacher benefits, teacher child school discount dubai, GEMS teacher salary, dubai principal salary, dubai HOD salary, teaching in dubai 2026">
+  <meta name="author" content="Ozlem Cimen – Edualist">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/en/blog/dubai-teacher-salaries-2026/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/blog/dubai-maaslar-ogretmen/">
+  <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/blog/dubai-teacher-salaries-2026/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/blog/dubai-teacher-salaries-2026/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="Dubai Teacher Salaries 2026-27: Complete Guide from Classroom to Principal">
+  <meta property="og:description" content="Dubai classroom teacher AED 10,000–18,000/month, principal AED 30,000–55,000/month. Child tuition discount (50–100%), housing allowance, flights — full package analysis vs Turkey.">
+  <meta property="og:url" content="https://www.edualist.com/en/blog/dubai-teacher-salaries-2026/">
+  <meta property="og:image" content="https://www.edualist.com/assets/blog/thumb-dubai-maaslar-ogretmen.webp">
+  <meta property="article:published_time" content="2026-12-07">
+  <meta property="article:modified_time" content="2026-12-07">
+  <meta property="article:author" content="Ozlem Cimen">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dubai Teacher Salaries 2026-27: Complete Guide from Classroom to Principal">
+  <meta name="twitter:description" content="Dubai classroom teacher AED 10,000–18,000/month, principal AED 30,000–55,000/month. Child tuition discount (50–100%), housing allowance, flights — full package analysis vs Turkey.">
+  <meta name="twitter:image" content="https://www.edualist.com/assets/blog/thumb-dubai-maaslar-ogretmen.webp">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Dubai Teacher Salaries 2026-27: Complete Guide from Classroom to Principal",
+  "description": "Dubai classroom teacher AED 10,000–18,000/month, principal AED 30,000–55,000/month. Child tuition discount (50–100%), housing allowance, flights — full package analysis vs Turkey.",
+  "author": {
+    "@type": "Person",
+    "name": "Ozlem Cimen", "jobTitle": "International Education Consultant",
+    "url": "https://www.edualist.com/en/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Edualist",
+    "url": "https://www.edualist.com/en/", "logo": {"@type": "ImageObject", "url": "https://www.edualist.com/assets/favicon.svg"}
+  },
+  "datePublished": "2026-12-07T00:00:00+00:00",
+  "dateModified": "2026-12-07T00:00:00+00:00",
+  "wordCount": 3400,
+  "inLanguage": "en",
+  "url": "https://www.edualist.com/en/blog/dubai-teacher-salaries-2026/",
+  "image": "https://www.edualist.com/assets/blog/thumb-dubai-maaslar-ogretmen.webp",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [".blog-summary", ".blog-post-title"]
+  }
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Are teacher salaries in Dubai tax-free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. There is no income tax in the UAE. Teacher salaries are paid in full as net — there's no gross-to-net deduction like in Turkey. When you receive AED 15,000, AED 15,000 lands in your account."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do Dubai teachers get a school discount for their children?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The vast majority of KHDA Outstanding and Good international schools offer 50–100% tuition discount for teachers' children. This is written into the contract and can be worth AED 15,000–60,000 per child per year — equivalent to AED 2,500–5,000/month extra salary per child."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I teach in Dubai without a PGCE?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Turkish teaching degree is generally accepted. However, most GEMS and premium KHDA Outstanding schools expect QTS or an English PGCE equivalent. It's a strong investment for a Dubai career but not mandatory — many Turkish teachers secure positions with their degree plus experience."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "GEMS or independent school?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "GEMS offers structured career progression, consistent HR processes and intra-chain transfer. Independent KHDA Outstanding schools (JESS, Repton, NLCS) generally pay higher base salaries but have less standardised package structures. The child discount rate varies, so clarify this detail in contract negotiations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a teacher couple both work at the same school?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Possible but not guaranteed. Some schools welcome dual employment, others apply conflict-of-interest policies. Two separate schools is a more common and often better scenario — a teaching couple at two different schools could potentially negotiate child discounts from both schools."
+      }
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.edualist.com/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://www.edualist.com/en/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Dubai Teacher Salaries 2026-27",
+      "item": "https://www.edualist.com/en/blog/dubai-teacher-salaries-2026/"
+    }
+  ]
+}
+  </script>
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
+  </script>
+  <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+</head>
+<body>
+
+  <nav class="header-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="/en/" class="logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/en/dubai/">Dubai Schools</a></li>
+        <li><a href="/en/international-school-consulting/">Consultancy</a></li>
+        <li><a href="/en/academic-coaching/">Coaching</a></li>
+        <li><a href="/en/blog/" class="nav-blog-highlight">Blog</a></li>
+        <li><a href="/en/why-edualist/">About</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="lang-toggle" role="group">
+          <button class="lang-btn" id="langTR" onclick="setLang('tr')">🇹🇷 TR</button>
+          <button class="lang-btn" id="langEN" onclick="setLang('en')">🇬🇧 EN</button>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="blog-post-hero">
+    <div class="container">
+      <a href="/en/blog/" class="blog-back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        <span>Back to Blog</span>
+      </a>
+      <div class="blog-post-meta">
+        <span>7 December 2026</span>
+        <span><a href="/en/about/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Ozlem Cimen</a></span>
+        <span>13 min read</span>
+        <span>Salary · Dubai · Teaching</span>
+      </div>
+      <h1 class="blog-post-title">Dubai Teacher Salaries 2026-27: Complete Guide from Classroom to Principal</h1>
+    </div>
+  </section>
+
+  <main class="blog-post-main">
+    <div class="container">
+      <article class="blog-post-article">
+
+        <div class="blog-seo-tags">
+          <span class="blog-seo-tag">Dubai teacher salary 2026</span>
+          <span class="blog-seo-tag">Dubai international school teacher pay</span>
+          <span class="blog-seo-tag">Dubai teacher benefits</span>
+          <span class="blog-seo-tag">Teacher child school discount Dubai</span>
+          <span class="blog-seo-tag">GEMS teacher salary</span>
+          <span class="blog-seo-tag">Dubai HOD salary</span>
+          <span class="blog-seo-tag">Dubai principal salary</span>
+          <span class="blog-seo-tag">Teaching in Dubai 2026</span>
+        </div>
+
+        <div class="blog-post-body">
+
+          <p>Dubai classroom teachers earn AED 10,000–18,000/month, senior teachers AED 14,000–22,000/month, Heads of Department (HOD) AED 20,000–28,000/month, and school principals AED 30,000–55,000+/month. All salaries are tax-free — there is no gross-to-net deduction as in Turkey. And beyond the numbers, there is an advantage that transforms the entire picture: the vast majority of Dubai's international schools offer 50–100% tuition discount for teachers' children. At a school with AED 60,000/year fees, this discount is worth AED 30,000–60,000/year for one child — equivalent to AED 2,500–5,000/month additional salary.</p>
+
+          <div class="blog-summary">
+            <strong>In this article:</strong> Salary bands by role and experience · School tier differences (GEMS, premium IB, mid-tier) · Housing allowance, child school discount, flights and health insurance — full package analysis · Turkey comparison · Teacher couple scenarios · Application platforms and FAQ
+          </div>
+
+          <div class="blog-callout">
+            <strong>Exchange rate note:</strong> This article uses 1 AED = 13.65 TRY (approx. December 2026 average). Salary figures are based on market research; individual offers vary by experience, school type and negotiating leverage. All Dubai salaries are tax-free.
+          </div>
+
+          <h2>What Are Teacher Salaries in Dubai?</h2>
+
+          <p>Dubai's 209 international schools have wide salary bands by school type and experience. The table below shows 2026-27 market averages.</p>
+
+          <div style="overflow-x:auto">
+          <table class="blog-cost-table">
+            <thead>
+              <tr>
+                <th>Position</th>
+                <th>Experience</th>
+                <th>Salary (AED/month)</th>
+                <th>&#8776; GBP/month (net)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Primary Teacher &#8212; Junior</td><td>0–3 yrs</td><td>8,000–12,000</td><td>£1,780–£2,670</td></tr>
+              <tr><td>Primary Teacher &#8212; Mid</td><td>3–7 yrs</td><td>10,000–15,000</td><td>£2,220–£3,330</td></tr>
+              <tr><td>Primary Teacher &#8212; Senior</td><td>7+ yrs</td><td>14,000–18,000</td><td>£3,110–£4,000</td></tr>
+              <tr><td>Secondary Teacher &#8212; Mid</td><td>3–7 yrs</td><td>12,000–18,000</td><td>£2,670–£4,000</td></tr>
+              <tr><td>Secondary Teacher &#8212; Senior</td><td>7+ yrs</td><td>16,000–22,000</td><td>£3,560–£4,890</td></tr>
+              <tr><td>Senior Teacher / Head of Year</td><td>5+ yrs</td><td>18,000–25,000</td><td>£4,000–£5,560</td></tr>
+              <tr><td>Head of Department (HOD)</td><td>8+ yrs</td><td>20,000–28,000</td><td>£4,450–£6,220</td></tr>
+              <tr><td>Curriculum Coordinator</td><td>7+ yrs</td><td>22,000–30,000</td><td>£4,890–£6,670</td></tr>
+              <tr><td>Deputy / Vice Principal</td><td>10+ yrs</td><td>24,000–35,000</td><td>£5,330–£7,780</td></tr>
+              <tr><td>Principal / Head</td><td>12+ yrs</td><td>30,000–55,000+</td><td>£6,670–£12,220+</td></tr>
+            </tbody>
+          </table>
+          </div>
+
+          <div class="blog-callout">
+            <strong>Private tutoring income:</strong> Individual tutoring rates in Dubai can range from AED 150–400/hour. Some teachers take on regular students outside school hours for an extra AED 3,000–8,000/month. Most school contracts prohibit tutoring their own school's students — but working with outside students is generally permitted.
+          </div>
+
+          <h2>Salary Differences by School Tier</h2>
+
+          <p>Dubai's teacher salaries fall into three distinct tiers. Which school makes you an offer directly impacts your base salary and especially your benefits package.</p>
+
+          <h3>Tier 1 &#8212; Premium KHDA Outstanding (JESS, NLCS, Repton, Nord Anglia, Sunmarke)</h3>
+          <p>These schools typically pay the top of the band: mid-level teacher AED 15,000–22,000/month base, housing allowance, full child school discount and annual flights as standard. Competitive assessment processes — but worth the effort as these schools carry strong brand value on a CV.</p>
+
+          <h3>Tier 2 &#8212; GEMS Group (GEMS Wellington, GEMS World Academy, GEMS Jumeirah)</h3>
+          <p>GEMS schools offer structured career ladders, consistent HR processes and intra-chain school transfer options. Base may be slightly below Tier 1 but career development and job security are strong. GEMS teachers typically receive 50–75% discount for their children within the GEMS network.</p>
+
+          <h3>Tier 3 &#8212; Mid-tier / Community schools</h3>
+          <p>Schools like Brighton College Dubai, Safa, Kings School Dubai sit in the middle band. Less competitive application processes, more flexible positions. Good entry point for first-timers to Dubai; many teachers move up to Tier 1–2 after one or two years.</p>
+
+          <h2>Benefits: The Package Beyond the Salary</h2>
+
+          <p>Evaluating a Dubai teaching position on base salary alone is misleading. Four core benefits should be considered as "invisible salary":</p>
+
+          <h3>1. Housing Allowance</h3>
+          <p>Most international schools pay AED 30,000–60,000/year (AED 2,500–5,000/month) housing allowance. Some schools can assign accommodation near the school campus. If a package has no housing allowance, budget AED 5,000–12,000/month for rent in Dubai — a difference that significantly changes the package value.</p>
+
+          <h3>2. Child School Fees &#8212; The Most Critical Benefit</h3>
+          <p>The strongest financial advantage of working at a Dubai international school is the child school discount. The vast majority of KHDA Outstanding and Good schools offer 50–100% discount for teachers' children. This is written into the contract and renewed annually. The maths:</p>
+
+          <div style="overflow-x:auto">
+          <table class="blog-cost-table">
+            <thead>
+              <tr>
+                <th>Annual School Fee</th>
+                <th>50% Discount Value</th>
+                <th>75% Discount Value</th>
+                <th>100% Discount Value</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>AED 40,000/year</td><td>AED 20,000 (&#8776;AED 1,667/mo)</td><td>AED 30,000 (&#8776;AED 2,500/mo)</td><td>AED 40,000 (&#8776;AED 3,333/mo)</td></tr>
+              <tr><td>AED 55,000/year</td><td>AED 27,500 (&#8776;AED 2,292/mo)</td><td>AED 41,250 (&#8776;AED 3,438/mo)</td><td>AED 55,000 (&#8776;AED 4,583/mo)</td></tr>
+              <tr><td>AED 70,000/year</td><td>AED 35,000 (&#8776;AED 2,917/mo)</td><td>AED 52,500 (&#8776;AED 4,375/mo)</td><td>AED 70,000 (&#8776;AED 5,833/mo)</td></tr>
+            </tbody>
+          </table>
+          </div>
+
+          <div class="blog-callout">
+            <strong>For a family with two children:</strong> At 75% discount for two children (AED 55k school), the annual value is AED 82,500 = AED 6,875/month. This is an invisible additional salary added to your base. When evaluating schools, pay close attention not just to base salary but to the child discount rate and how many children are covered.
+          </div>
+
+          <h3>3. Annual Return Flights</h3>
+          <p>Most school packages cover annual return flights for the teacher and family to their home country. Economy return flights to Europe are typically AED 3,000–8,000 per family. Some premium schools provide this as a cash allowance.</p>
+
+          <h3>4. Health Insurance</h3>
+          <p>UAE law requires employers to provide health insurance. At quality schools this covers spouse and children too. Individual health insurance in Dubai costs AED 5,000–15,000 per person/year — if the employer provides comprehensive family coverage, this is a significant saving.</p>
+
+          <h2>Total Package Value: What Does It Really Add Up To?</h2>
+
+          <p>Example package calculation for a mid-senior secondary teacher:</p>
+
+          <div style="overflow-x:auto">
+          <table class="blog-cost-table">
+            <thead>
+              <tr>
+                <th>Item</th>
+                <th>Monthly Value (AED)</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Base salary</td><td>16,000</td><td>Secondary teacher, 7 years' experience</td></tr>
+              <tr><td>Housing allowance</td><td>3,500</td><td>AED 42,000/year allowance, monthly equivalent</td></tr>
+              <tr><td>Child school discount (1 child, 75%)</td><td>3,438</td><td>75% discount on AED 55k school</td></tr>
+              <tr><td>Annual flights</td><td>500</td><td>Family return flights, monthly equivalent</td></tr>
+              <tr><td>Health insurance</td><td>700</td><td>Family coverage, employer-paid</td></tr>
+              <tr><td><strong>Total package value</strong></td><td><strong>24,138</strong></td><td>51% above base salary</td></tr>
+            </tbody>
+          </table>
+          </div>
+
+          <p>In Turkey, an equivalently experienced teacher earns approximately TRY 40,000–55,000/month net. At 13.65 TRY/AED, this equates to AED 2,930–4,029/month. The same teacher in Dubai earns 4–5&#215; more on base salary alone, and 6–8&#215; more on full package comparison.</p>
+
+          <h2>Turkey vs Dubai: Side-by-Side Comparison</h2>
+
+          <div style="overflow-x:auto">
+          <table class="blog-cost-table">
+            <thead>
+              <tr>
+                <th>Position</th>
+                <th>Turkey Net (TRY/mo)</th>
+                <th>Turkey &#8776; AED/mo</th>
+                <th>Dubai Base (AED/mo)</th>
+                <th>Approx Difference</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Classroom Teacher (Mid)</td><td>30,000–45,000</td><td>2,198–3,297</td><td>10,000–15,000</td><td>4–5&#215;</td></tr>
+              <tr><td>Senior Teacher</td><td>40,000–60,000</td><td>2,930–4,396</td><td>16,000–22,000</td><td>4–5&#215;</td></tr>
+              <tr><td>HOD / Department Head</td><td>55,000–80,000</td><td>4,029–5,861</td><td>20,000–28,000</td><td>4–5&#215;</td></tr>
+              <tr><td>Deputy Principal</td><td>80,000–120,000</td><td>5,861–8,791</td><td>24,000–35,000</td><td>4&#215;</td></tr>
+              <tr><td>Principal</td><td>120,000–200,000</td><td>8,791–14,652</td><td>30,000–55,000+</td><td>3–4&#215;</td></tr>
+            </tbody>
+          </table>
+          </div>
+
+          <p>Note: Turkey figures are net averages across all sectors including state schools. Senior private school pay can be higher, but the child discount and tax advantage still make Dubai significantly more attractive.</p>
+
+          <h2>Family Budget Scenarios for Teaching Families</h2>
+
+          <h3>Scenario A &#8212; Single Teacher, Family of 2 Children</h3>
+          <p>Secondary teacher, 7 years' experience, salary AED 16,000/month + housing AED 3,500/month + child discount 2 children AED 6,875/month value. Spouse not working. 3-bed apartment in JVC AED 11,000/month, two children same school (discounted), daily expenses AED 7,500/month. Monthly outgoings ~AED 18,500. <strong>Monthly AED 1,000 cash saving + AED 6,875 child school benefit covered. Dubai living standard, children in quality international school.</strong></p>
+
+          <h3>Scenario B &#8212; Teacher Couple, 2 Children</h3>
+          <p>Both secondary teachers at different schools. Teacher 1: AED 15,000 + housing AED 3,000. Teacher 2: AED 14,000 + housing AED 2,500. Each school gives 75% discount for their own school's child. Total household: AED 34,500 cash + both children's school costs covered. 3-bed in Business Bay AED 14,000, expenses AED 9,000. <strong>Net monthly saving: ~AED 11,500 — strong saving capacity.</strong></p>
+
+          <h3>Scenario C &#8212; Newly Qualified Teacher, First Dubai Position</h3>
+          <p>Primary teacher, 2 years' experience, mid-tier school, salary AED 10,000/month, housing allowance AED 2,000. Spouse working remotely (AED 5,000/month). No children. 1-bed in JVC AED 6,500, expenses AED 4,500. <strong>Monthly saving ~AED 6,000 — healthy start for settling in and building savings.</strong></p>
+
+          <div class="blog-post-cta glass">
+            <h3>Thinking of moving to Dubai as a teacher?</h3>
+            <p>It's possible to evaluate your salary package and your child's school at the same time. I work frequently with teaching families — let's plan the school selection and application strategy together.</p>
+            <a href="/en/international-school-consulting/" class="btn btn-primary" style="display:inline-flex">Book a Free Consultation</a>
+          </div>
+
+          <h2>Requirements to Teach in Dubai</h2>
+
+          <p>A Turkish teaching degree (education faculty graduation) is recognised by many Dubai schools. However, candidates with the following qualifications can apply to a much wider portfolio of schools:</p>
+
+          <ul>
+            <li><strong>QTS (Qualified Teacher Status) or PGCE:</strong> British teacher qualification certificate. KHDA Outstanding schools mostly expect this as standard.</li>
+            <li><strong>English proficiency:</strong> IELTS 6.5+ (Academic) or equivalent. Certificate may be required if English is not your first language.</li>
+            <li><strong>At least 2 years' experience:</strong> 3–5 years preferred for premium schools.</li>
+            <li><strong>DBS / Police clearance:</strong> Turkish criminal record check and international clearance if applicable.</li>
+            <li><strong>UAE MOE teacher licence:</strong> Obtained via the employer school after starting; not required before applying.</li>
+          </ul>
+
+          <h3>Application Platforms</h3>
+          <ul>
+            <li><strong>TES (tes.com):</strong> Largest platform for international teacher vacancies. Lists Dubai vacancies directly.</li>
+            <li><strong>GEMS Careers (gemseducation.com/careers):</strong> Official portal for all GEMS chain vacancies.</li>
+            <li><strong>LinkedIn:</strong> Direct outreach to school HR directors. Search "Dubai teacher 2026".</li>
+            <li><strong>Bayt.com:</strong> Largest job platform for MENA region; active listings under education category.</li>
+            <li><strong>School careers pages:</strong> JESS, NLCS, Repton, Nord Anglia Group's own career portals.</li>
+          </ul>
+
+          <div class="blog-faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+              <p class="faq-q">Are teacher salaries in Dubai tax-free?</p>
+              <p class="faq-a">Yes. There is no income tax in the UAE. Teacher salaries are paid in full as net — there's no gross-to-net deduction like in Turkey. When you receive AED 15,000, AED 15,000 lands in your account.</p>
+            </div>
+
+            <div class="faq-item">
+              <p class="faq-q">Do Dubai teachers get a school discount for their children?</p>
+              <p class="faq-a">Yes. The vast majority of KHDA Outstanding and Good international schools offer 50–100% tuition discount for teachers' children. This is written into the contract and can be worth AED 15,000–60,000 per child per year — equivalent to AED 2,500–5,000/month extra salary per child.</p>
+            </div>
+
+            <div class="faq-item">
+              <p class="faq-q">Can I teach in Dubai without a PGCE?</p>
+              <p class="faq-a">A Turkish teaching degree is generally accepted. However, most GEMS and premium KHDA Outstanding schools expect QTS or an English PGCE equivalent. It's a strong investment for a Dubai career but not mandatory — many Turkish teachers secure positions with their degree plus experience.</p>
+            </div>
+
+            <div class="faq-item">
+              <p class="faq-q">GEMS or independent school?</p>
+              <p class="faq-a">GEMS offers structured career progression, consistent HR processes and intra-chain transfer. Independent KHDA Outstanding schools (JESS, Repton, NLCS) generally pay higher base salaries but have less standardised package structures. The child discount rate varies, so clarify this detail in contract negotiations.</p>
+            </div>
+
+            <div class="faq-item">
+              <p class="faq-q">Can a teacher couple both work at the same school?</p>
+              <p class="faq-a">Possible but not guaranteed. Some schools welcome dual employment, others apply conflict-of-interest policies. Two separate schools is a more common and often better scenario — a teaching couple at two different schools could potentially negotiate child discounts from both schools.</p>
+            </div>
+          </div>
+
+          <p>If you're thinking of moving to Dubai as a teacher, evaluate the salary package alongside school selection for your child — not separately. You can also read our <a href="/en/blog/dubai-salaries-2026/" style="color:var(--accent)">Dubai salaries 2026 guide for engineers and IT professionals</a>, our <a href="/en/blog/dubai-healthcare-salaries/" style="color:var(--accent)">healthcare salaries guide</a>, and our <a href="/en/blog/dubai-cost-of-living-2026/" style="color:var(--accent)">Dubai cost of living guide</a>.</p>
+
+        </div><!-- .blog-post-body -->
+
+        <aside class="blog-author-box" style="display:flex;gap:1.1rem;align-items:flex-start;margin:2.5rem 0;padding:1.4rem 1.5rem;border:1px solid var(--border-card,rgba(11,33,58,.08));border-left:3px solid var(--accent,#DBAF2E);border-radius:10px;background:var(--bg-card,rgba(11,33,58,.02))">
+          <picture>
+            <source srcset="/assets/founder-avatar-160.webp" type="image/webp">
+            <img src="/assets/founder-avatar-160.webp" alt="Ozlem Cimen" width="72" height="72" loading="lazy" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;flex-shrink:0;border:2px solid var(--accent,#DBAF2E)">
+          </picture>
+          <div>
+            <p style="margin:0;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Author</p>
+            <p style="margin:.15rem 0 .4rem;font-size:1.1rem;font-weight:700"><a href="/en/about/" style="color:var(--primary,#0b213a);text-decoration:none">Ozlem Cimen</a></p>
+            <p style="margin:0;font-size:.95rem;line-height:1.7">International education consultant and founder of Edualist. Over 20 years as a teacher, department head and administrator at TED Istanbul College, ENKA Schools and IICS; raised her own children in international schools across 5 countries.</p>
+            <p style="margin:.5rem 0 0;font-size:.9rem"><a href="/en/about/" style="color:var(--accent-hover,#b8921f);font-weight:600">About Ozlem Cimen &#8594;</a></p>
+          </div>
+        </aside>
+
+        <aside class="blog-cluster-box" style="margin:2rem 0;padding:1.4rem 1.5rem;border-radius:10px;background:var(--bg-warm-secondary,#f3efe8)">
+          <p style="margin:0 0 .8rem;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">All guides on this topic</p>
+          <p style="margin:0 0 .9rem;font-size:1.15rem;font-weight:700;color:var(--primary,#0b213a)">Living and Working in Dubai</p>
+          <ul style="margin:0;padding-left:1.1rem;columns:2 260px;column-gap:2rem;line-height:1.6">
+            <li style="break-inside:avoid"><a href="/en/blog/dubai-salaries-2026/" style="color:var(--primary,#0b213a)">Dubai Salaries 2026: Engineering and IT Guide</a></li>
+            <li style="break-inside:avoid"><a href="/en/blog/dubai-healthcare-salaries/" style="color:var(--primary,#0b213a)">Dubai Healthcare Salaries 2026-27</a></li>
+            <li style="break-inside:avoid"><a href="/en/blog/dubai-cost-of-living-2026/" style="color:var(--primary,#0b213a)">Dubai Cost of Living 2026: Real Numbers</a></li>
+            <li style="break-inside:avoid"><a href="/en/blog/dubai-school-fees-2026/" style="color:var(--primary,#0b213a)">Dubai School Fees 2027-28: Complete Fee Table</a></li>
+            <li style="break-inside:avoid"><a href="/en/blog/before-moving-to-dubai/" style="color:var(--primary,#0b213a)">Before Moving to Dubai: What Families Need to Know</a></li>
+          </ul>
+        </aside>
+
+      </article>
+    </div>
+  </main>
+
+  <section class="blog-related-section">
+    <div class="container">
+      <h2>Related Guides</h2>
+      <div class="blog-related-grid">
+        <a href="/en/blog/dubai-healthcare-salaries/" class="blog-related-card">
+          <img src="/assets/blog/thumb-dubai-maaslar-ogretmen.webp" alt="Dubai Healthcare Salaries 2026-27" width="400" height="160" loading="lazy" decoding="async">
+          <div class="blog-related-card-body">
+            <p class="blog-related-card-title">Dubai Healthcare Salaries 2026-27: Doctors, Nurses, Pharmacists</p>
+            <p class="blog-related-card-meta">Nov 2026 · 12 min</p>
+          </div>
+        </a>
+        <a href="/en/blog/dubai-cost-of-living-2026/" class="blog-related-card">
+          <img src="/assets/blog/thumb-dubai-maaslar-ogretmen.webp" alt="Dubai Cost of Living 2026" width="400" height="160" loading="lazy" decoding="async">
+          <div class="blog-related-card-body">
+            <p class="blog-related-card-title">Dubai Cost of Living 2026: Rent, Schools and Real Numbers</p>
+            <p class="blog-related-card-meta">Jun 2026 · 12 min</p>
+          </div>
+        </a>
+        <a href="/en/blog/dubai-school-fees-2026/" class="blog-related-card">
+          <img src="/assets/blog/thumb-dubai-maaslar-ogretmen.webp" alt="Dubai School Fees 2027-28" width="400" height="160" loading="lazy" decoding="async">
+          <div class="blog-related-card-body">
+            <p class="blog-related-card-title">Dubai School Fees 2027&#8211;28: Complete Fee Table</p>
+            <p class="blog-related-card-meta">Sep 2026 · 10 min</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Ozlem Cimen is an international education consultant with 20+ years of experience guiding families through school selection, curriculum decisions, and academic transitions.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="/en/about/">About</a></li>
+            <li><a href="/en/#services">Services</a></li>
+            <li><a href="/en/blog/">Blog</a></li>
+            <li><a href="/en/international-school-consulting/">Book a Consultation</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div><span>Dubai, United Arab Emirates</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.253 5.622 5.91-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              <div><a href="https://x.com/OzlemGunayCimen" target="_blank" rel="noopener noreferrer">X / Twitter</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. All rights reserved.</div>
+        <div><a href="/gizlilik-politikasi/" style="color:inherit;opacity:0.7">Privacy Policy</a></div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://api.whatsapp.com/send?phone=971502709379" target="_blank" rel="noopener noreferrer"
+     class="whatsapp-sticky" aria-label="WhatsApp"
+     onclick="if(typeof gtag==='function'){gtag('event','whatsapp_click',{event_category:'engagement',event_label:'WhatsApp Sticky'});gtag('event','conversion',{send_to:'AW-18221941570/UASSCN7p18QcEMKG8_BD'});}">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.124 1.526 5.857L.057 23.215a.75.75 0 0 0 .916.916l5.357-1.469A11.946 11.946 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.75 9.75 0 0 1-4.984-1.371l-.355-.213-3.683 1.01 1.01-3.684-.213-.354A9.75 9.75 0 1 1 12 21.75z"/></svg>
+    <span class="whatsapp-sticky-label">WhatsApp</span>
+  </a>
+
+  <script>
+    const toggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      toggle.classList.toggle('active', open);
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+  <script>
+  window.setLang = function (l) {
+    if (l === document.documentElement.lang) return;
+    try { localStorage.setItem('edualist_lang', l); } catch (e) {}
+    document.cookie = 'edualist_lang=' + l + ';path=/;max-age=31536000;samesite=lax';
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    location.href = alt ? new URL(alt.getAttribute('href'), location.href).pathname : '/' + l + '/';
+  };
+  document.querySelectorAll('.lang-btn').forEach(function (b) {
+    var l = b.getAttribute('data-lang') || (b.id === 'langEN' ? 'en' : b.id === 'langTR' ? 'tr' : '');
+    b.classList.toggle('active', l === document.documentElement.lang);
+    if (b.hasAttribute('data-lang')) b.addEventListener('click', function () { setLang(l); });
+  });
+  </script>
+
+  <button class="chatbot-btn" id="chatbot-btn" aria-label="EduBot">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <span class="chatbot-btn-label">EduBot</span>
+  </button>
+  <div class="chatbot-popup" id="chatbot-popup" hidden>
+    <div class="chatbot-popup-header">
+      <span>EduBot</span>
+      <button class="chatbot-popup-close" id="chatbot-close" aria-label="Close">&#x2715;</button>
+    </div>
+    <iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe>
+  </div>
+
+  <script>
+  (function(){
+    var btn = document.getElementById('chatbot-btn');
+    var popup = document.getElementById('chatbot-popup');
+    var close = document.getElementById('chatbot-close');
+    var loaded = false;
+    btn.addEventListener('click', function(){
+      var hidden = popup.hasAttribute('hidden');
+      if(hidden){
+        popup.removeAttribute('hidden');
+        if(!loaded){
+          var iframe = popup.querySelector('iframe[data-src]');
+          if(iframe){ iframe.src = iframe.getAttribute('data-src'); loaded = true; }
+        }
+      } else {
+        popup.setAttribute('hidden','');
+      }
+    });
+    close.addEventListener('click', function(){ popup.setAttribute('hidden',''); });
+  })();
+  </script>
+
+</body>
+</html>

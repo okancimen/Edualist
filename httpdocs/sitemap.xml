@@ -5,7 +5,18 @@
   <url>
     <loc>https://www.edualist.com/blog/dubai-maaslar-ogretmen/</loc>
     <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/blog/dubai-maaslar-ogretmen/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/blog/dubai-maaslar-ogretmen/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/blog/dubai-teacher-salaries-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/blog/dubai-teacher-salaries-2026/"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.edualist.com/en/blog/dubai-teacher-salaries-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/blog/dubai-maaslar-ogretmen/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/blog/dubai-teacher-salaries-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/blog/dubai-teacher-salaries-2026/"/>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -14,7 +25,18 @@
   <url>
     <loc>https://www.edualist.com/blog/cat4-hazirligi-dubai/</loc>
     <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/blog/cat4-hazirligi-dubai/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/blog/cat4-hazirligi-dubai/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/blog/cat4-test-preparation-dubai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/blog/cat4-test-preparation-dubai/"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.edualist.com/en/blog/cat4-test-preparation-dubai/</loc>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/blog/cat4-hazirligi-dubai/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/blog/cat4-test-preparation-dubai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/blog/cat4-test-preparation-dubai/"/>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

@@ -35,7 +35,13 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
-    # 7 Aralık 2026 (SERP improvements) — title rewrite: dubai-en-iyi-uluslararasi-okullar (IB→best-schools title fix, featured snippet box, modified_time)
+    # 7 Aralık 2026 — new EN post: dubai-teacher-salaries-2026 (EN translation of maaslar-ogretmen)
+    "https://www.edualist.com/en/blog/dubai-teacher-salaries-2026/",
+    # 7 Aralık 2026 — new EN post: cat4-test-preparation-dubai (EN translation of cat4-hazirligi-dubai)
+    "https://www.edualist.com/en/blog/cat4-test-preparation-dubai/",
+    # 7 Aralık 2026 — new: /en/llms.txt (EN LLM content index)
+    "https://www.edualist.com/en/llms.txt",
+    # 7 Aralık 2026 — mid-article CTA + Dataset schema: best-schools, fees-2026, fees-comparison; bulk article:modified_time (138 pages)
     "https://www.edualist.com/blog/dubai-en-iyi-uluslararasi-okullar/",
     # 7 Aralık 2026 — content update: okul-ucretleri-karsilastirma (visible summary table added above chart)
     "https://www.edualist.com/okul-ucretleri-karsilastirma/",

@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>
+    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5KG3GY4CNJ';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
+  </script>
+  <meta charset="UTF-8">
+  <!-- Self-hosted fonts (Latin + Turkish subset): no third-party round trip -->
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-secondary{background:0 0;color:var(--primary);border:1.5px solid var(--primary)}.btn-secondary:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight::after{display:none}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex;background-color:rgba(11,33,58,.06);padding:4px;border-radius:50px;border:1px solid rgba(11,33,58,.08)}.lang-btn{background:0 0;border:none;padding:6px 14px;font-size:.85rem;font-weight:600;color:var(--primary);opacity:.6;cursor:pointer;border-radius:50px;transition:var(--transition-fast)}.lang-btn.active{background-color:var(--primary);color:var(--text-light);opacity:1}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media (max-width:768px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%)}.blog-back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);font-size:.875rem;font-weight:600;margin-bottom:2rem}.blog-post-main{padding:3.5rem 0 1.5rem}.blog-post-article{max-width:760px;margin:0 auto}.blog-post-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--text-muted);margin-bottom:1rem}.blog-post-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem, 4vw, 2.8rem);font-weight:700;color:var(--primary);line-height:1.25;margin-bottom:2.5rem}.blog-post-body{font-size:1.05rem;line-height:1.85;color:var(--text-dark)}.blog-summary{background:rgba(11,33,58,.04);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1rem 1.25rem;margin:1.25rem 0 1.75rem;font-size:.95rem;line-height:1.65}.blog-callout{background:hsla(43,60%,95%,.85);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:.95rem;line-height:1.7}.blog-personal-note{background:hsla(212,40%,97%,1);border-left:3px solid var(--primary);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:.95rem;line-height:1.75;color:var(--text-dark);font-style:italic}.blog-post-body p{margin-bottom:1.25rem}.blog-post-body h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;font-weight:700;color:var(--primary);margin:2.5rem 0 .9rem;padding-bottom:.4rem;border-bottom:2px solid hsla(43,60%,52%,.25)}.blog-post-body h3{font-size:1.15rem;font-weight:600;color:var(--primary);margin:1.75rem 0 .6rem}.blog-post-body ul,.blog-post-body ol{margin:1rem 0 1.25rem 1.5rem;line-height:2}.blog-seo-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.75rem}.blog-seo-tag{background:hsla(43,60%,52%,.1);color:var(--primary);font-size:.78rem;font-weight:500;padding:.25rem .7rem;border-radius:50px;border:1px solid hsla(43,60%,52%,.2)}.blog-post-cta{padding:2rem 2.5rem;border-radius:var(--radius-lg);margin:2.5rem 0}.blog-post-cta h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;font-weight:700;color:var(--primary);margin-bottom:.6rem}.blog-post-cta p{color:var(--text-muted);margin-bottom:1.25rem;font-size:.97rem}.blog-post-cta .cta-btn-row{display:flex;gap:1rem;flex-wrap:wrap}.blog-faq{margin:2.5rem 0}.blog-faq h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;margin-bottom:1.5rem}.faq-item{border-bottom:1px solid hsla(212,66%,13%,.08);padding:1.1rem 0}.faq-q{font-size:1rem;font-weight:600;color:var(--primary);margin-bottom:.5rem}.faq-a{font-size:.93rem;color:var(--text-muted);line-height:1.7}.blog-cost-table{width:100%;border-collapse:collapse;font-size:.88rem;margin:1.5rem 0}.blog-cost-table th{background:var(--primary);color:#fff;padding:.65rem 1rem;text-align:left;font-weight:600;font-size:.82rem}.blog-cost-table td{padding:.55rem 1rem;border-bottom:1px solid hsla(212,66%,13%,.07)}.blog-cost-table tr:nth-child(even) td{background:hsla(212,66%,13%,.02)}.blog-cost-table tr:hover td{background:hsla(43,60%,52%,.07)}.blog-cost-table td:first-child{font-weight:600;color:var(--primary)}.blog-related-section{padding:3rem 0 4rem;background:var(--bg-warm-secondary)}.blog-related-section h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:2rem;color:var(--primary);margin-bottom:2rem;text-align:center}.blog-related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}@media (max-width:900px){.blog-related-grid{grid-template-columns:1fr 1fr}}@media (max-width:600px){.blog-related-grid{grid-template-columns:1fr}}.blog-related-card{display:block;border-radius:var(--radius-md);overflow:hidden;background:#fff;box-shadow:var(--shadow-sm);transition:var(--transition-smooth)}.blog-related-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}.blog-related-card img{width:100%;height:160px;object-fit:cover}.blog-related-card-body{padding:1rem}.blog-related-card-title{font-size:.95rem;font-weight:600;color:var(--primary);line-height:1.4;margin-bottom:.4rem}.blog-related-card-meta{font-size:.78rem;color:var(--text-muted)}.footer{background:var(--primary);color:var(--text-light);padding:4rem 0 2rem}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;margin-bottom:3rem}@media (max-width:768px){.footer-grid{grid-template-columns:1fr;gap:2rem}}.footer-bio-col h3{font-family:var(--font-serif);font-size:1.6rem;font-weight:600;margin-bottom:1rem;color:var(--text-light)}.footer-bio-text{font-size:.92rem;color:rgba(255,255,255,.7);line-height:1.7}.footer-links-col h4,.footer-contact-col h4{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;font-weight:600;color:var(--accent);margin-bottom:1rem}.footer-links{list-style:none;display:flex;flex-direction:column;gap:.6rem}.footer-links a{font-size:.9rem;color:rgba(255,255,255,.75);transition:color .2s}.footer-links a:hover{color:var(--accent)}.footer-contact-list{list-style:none;display:flex;flex-direction:column;gap:.75rem}.footer-contact-item{display:flex;align-items:flex-start;gap:.75rem;font-size:.9rem;color:rgba(255,255,255,.75)}.footer-contact-item svg{flex-shrink:0;stroke:var(--accent);margin-top:.1rem}.footer-contact-item a{color:rgba(255,255,255,.75)}.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:rgba(255,255,255,.5);flex-wrap:wrap;gap:.75rem}.whatsapp-sticky{position:fixed;bottom:1.75rem;right:1.75rem;z-index:9999;display:flex;align-items:center;gap:.6rem;background:#25d366;color:#fff;text-decoration:none;padding:.75rem 1.25rem .75rem 1rem;border-radius:50px;box-shadow:0 4px 20px rgba(37,211,102,.45);font-size:.95rem;font-weight:600;transition:transform .2s ease,box-shadow .2s ease}.whatsapp-sticky:hover{transform:translateY(-3px);box-shadow:0 8px 28px rgba(37,211,102,.55)}.whatsapp-sticky svg{flex-shrink:0}.whatsapp-sticky-label{font-size:.85rem}.chatbot-btn{position:fixed;bottom:1.75rem;left:1.75rem;z-index:9999;display:flex;align-items:center;gap:.6rem;background:var(--primary);color:#fff;border:none;cursor:pointer;padding:.75rem 1.25rem .75rem 1rem;border-radius:50px;box-shadow:0 4px 20px rgba(11,33,58,.4);font-size:.95rem;font-weight:600;font-family:inherit;transition:transform .2s ease,box-shadow .2s ease}.chatbot-btn:hover{transform:translateY(-3px);box-shadow:0 8px 28px rgba(11,33,58,.55)}.chatbot-btn svg{flex-shrink:0}.chatbot-popup{position:fixed;bottom:5.5rem;left:1.75rem;z-index:9998;width:418px;height:540px;background:#fff;border-radius:16px;box-shadow:0 12px 48px rgba(11,33,58,.25);display:flex;flex-direction:column;overflow:hidden;animation:chatbot-pop-in .2s ease}.chatbot-popup[hidden]{display:none!important}.chatbot-popup-header{display:flex;align-items:center;justify-content:space-between;padding:.85rem 1rem;background:var(--primary);color:#fff;font-weight:600;font-size:.9rem;flex-shrink:0}.chatbot-popup-close{background:0 0;border:none;color:#fff;cursor:pointer;font-size:1.1rem;padding:.1rem .35rem;line-height:1;border-radius:4px;opacity:.75;transition:opacity .15s,background .15s}.chatbot-popup-close:hover{opacity:1;background:rgba(255,255,255,.15)}.chatbot-iframe{flex:1;width:100%;border:none}@keyframes chatbot-pop-in{from{opacity:0;transform:scale(.93) translateY(10px)}to{opacity:1;transform:scale(1) translateY(0)}}@media (max-width:480px){.whatsapp-sticky{padding:.85rem;border-radius:50%}.whatsapp-sticky-label{display:none}.chatbot-btn{padding:.85rem;border-radius:50%}.chatbot-btn-label{display:none}.chatbot-popup{left:.75rem;right:.75rem;width:auto;bottom:5rem;height:72vh}}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Prepare for the CAT4 Test in Dubai: Step-by-Step Guide 2026 | Edualist</title>
+  <meta name="description" content="CAT4 preparation strategy for Dubai international school admissions: 6-week plan, how to handle the language barrier, SAS score interpretation, and what to do if scores are low.">
+  <meta name="keywords" content="CAT4 test preparation Dubai, CAT4 admission Dubai, CAT4 for Turkish children, CAT4 language barrier, CAT4 score interpretation, CAT4 6-week plan, SAS score CAT4, CAT4 non-verbal preparation">
+  <meta name="author" content="Ozlem Cimen – Edualist">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/en/blog/cat4-test-preparation-dubai/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/blog/cat4-hazirligi-dubai/">
+  <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/blog/cat4-test-preparation-dubai/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/blog/cat4-test-preparation-dubai/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="How to Prepare for the CAT4 Test in Dubai: Step-by-Step Guide 2026">
+  <meta property="og:description" content="CAT4 preparation strategy for Dubai international school admissions: 6-week plan, how to handle the language barrier, SAS score interpretation, and what to do if scores are low.">
+  <meta property="og:url" content="https://www.edualist.com/en/blog/cat4-test-preparation-dubai/">
+  <meta property="og:image" content="https://www.edualist.com/assets/blog/thumb-cat4-sinavi-nedir.webp">
+  <meta property="article:published_time" content="2026-12-07">
+  <meta property="article:modified_time" content="2026-12-07">
+  <meta property="article:author" content="Ozlem Cimen">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Prepare for the CAT4 Test in Dubai: Step-by-Step Guide 2026">
+  <meta name="twitter:description" content="CAT4 preparation strategy for Dubai international school admissions: 6-week plan, how to handle the language barrier, SAS score interpretation, and what to do if scores are low.">
+  <meta name="twitter:image" content="https://www.edualist.com/assets/blog/thumb-cat4-sinavi-nedir.webp">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "How to Prepare for the CAT4 Test in Dubai: Step-by-Step Guide 2026",
+  "description": "CAT4 preparation strategy for Dubai international school admissions: 6-week plan, how to handle the language barrier, SAS score interpretation, and what to do if scores are low.",
+  "author": {
+    "@type": "Person",
+    "name": "Ozlem Cimen",
+    "jobTitle": "International Education Consultant",
+    "url": "https://www.edualist.com/en/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Edualist",
+    "url": "https://www.edualist.com/en/",
+    "logo": {"@type": "ImageObject", "url": "https://www.edualist.com/assets/favicon.svg"}
+  },
+  "datePublished": "2026-12-07T00:00:00+00:00",
+  "dateModified": "2026-12-07T00:00:00+00:00",
+  "wordCount": 3200,
+  "inLanguage": "en",
+  "url": "https://www.edualist.com/en/blog/cat4-test-preparation-dubai/",
+  "image": "https://www.edualist.com/assets/blog/thumb-cat4-sinavi-nedir.webp",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [".blog-summary", ".blog-post-title"]
+  }
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is there a pass or fail mark for CAT4?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There is no \"pass\" or \"fail\" in CAT4. It is not a knowledge test — it is a cognitive profiling tool. Schools use results for support planning and class placement, not for rejection decisions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a child who doesn't speak English take the CAT4?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. 2 of CAT4's 4 batteries (Non-Verbal + Spatial) are entirely language-independent. The test can reveal a child's cognitive strengths even when English is still developing. The Verbal battery may create a disadvantage, but it only represents a quarter of the total weighting."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a child need tutoring for CAT4?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. CAT4 does not test memorisable content knowledge. However, familiarity with test formats and practice that builds cognitive flexibility is beneficial. Structured practice — particularly on figure matrices and number sequences — is more effective than private tuition."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "My child scored 70 SAS — is this very bad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "70 SAS is in the below-average band — but it cannot be evaluated in isolation. Which battery was low? Was it Verbal? That is most likely reflecting the pace of language development. Total score without battery-level analysis is misleading. A Verbal 70 / Non-Verbal 115 profile shows a strong child in a language transition period."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is CAT4 administered every year?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The majority of KHDA Outstanding and Good schools in Dubai administer CAT4 to students annually — usually in September or October. Results are shared with teachers and used in individual support planning."
+      }
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.edualist.com/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://www.edualist.com/en/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "CAT4 Test Preparation Dubai",
+      "item": "https://www.edualist.com/en/blog/cat4-test-preparation-dubai/"
+    }
+  ]
+}
+  </script>
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
+  </script>
+  <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+</head>
+<body>
+
+  <nav class="header-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="/en/" class="logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/en/dubai/">Dubai Schools</a></li>
+        <li><a href="/en/international-school-consulting/">Consultancy</a></li>
+        <li><a href="/en/academic-coaching/">Coaching</a></li>
+        <li><a href="/en/blog/" class="nav-blog-highlight">Blog</a></li>
+        <li><a href="/en/why-edualist/">About</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="lang-toggle" role="group">
+          <button class="lang-btn" id="langTR" onclick="setLang('tr')">&#x1F1F9;&#x1F1F7; TR</button>
+          <button class="lang-btn" id="langEN" onclick="setLang('en')">&#x1F1EC;&#x1F1E7; EN</button>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="blog-post-hero">
+    <div class="container">
+      <a href="/en/blog/" class="blog-back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        <span>Back to Blog</span>
+      </a>
+      <div class="blog-post-meta">
+        <span>7 December 2026</span>
+        <span><a href="/en/about/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Ozlem Cimen</a></span>
+        <span>12 min read</span>
+      </div>
+      <h1 class="blog-post-title">How to Prepare for the CAT4 Test in Dubai: Step-by-Step Guide 2026</h1>
+    </div>
+  </section>
+
+  <main class="blog-post-main">
+    <div class="container">
+      <article class="blog-post-article">
+
+        <div class="blog-seo-tags">
+          <span class="blog-seo-tag">CAT4 test preparation Dubai</span>
+          <span class="blog-seo-tag">CAT4 admission Dubai</span>
+          <span class="blog-seo-tag">CAT4 for Turkish children</span>
+          <span class="blog-seo-tag">CAT4 language barrier</span>
+          <span class="blog-seo-tag">CAT4 score interpretation</span>
+          <span class="blog-seo-tag">SAS score CAT4</span>
+          <span class="blog-seo-tag">CAT4 non-verbal preparation</span>
+          <span class="blog-seo-tag">CAT4 6-week plan</span>
+        </div>
+
+        <div class="blog-post-body">
+
+          <p>CAT4 appears to be one of the most common hurdles in Dubai international school admissions — but it is far less daunting than most Turkish parents think. The test measures cognitive potential, not academic knowledge; once you understand this distinction, both the preparation strategy and the score interpretation become much clearer. This guide answers two questions: How do you prepare before the test? And once you have the results, what do they mean?</p>
+
+          <div class="blog-summary">
+            <strong>In this article:</strong> The 4 cognitive batteries CAT4 measures &middot; Which Dubai schools use it, and at what stage &middot; Is the language barrier real for Turkish children? &middot; A 6-week preparation plan &middot; How to read SAS and stanine scores &middot; What to do when scores come in low
+          </div>
+
+          <div class="blog-personal-note">
+            "What parents tell me most often before CAT4: 'If the English isn't there, the test is lost from the start.' This is wrong. Two of CAT4's four batteries are not language-dependent — the Non-Verbal and Spatial sections measure purely visual-logical thinking. As English develops, the total score rises; but a child who is already strong in Non-Verbal can produce a compelling profile even before English has fully settled. Knowing this advantage changes the preparation strategy completely."
+          </div>
+
+          <h2>What Does CAT4 Measure? The 4 Batteries</h2>
+
+          <p>CAT4 (Cognitive Abilities Test, 4th edition) assesses cognitive potential across four independent batteries. Each battery targets a different thinking capacity and is scored independently. You can also read our <a href="/en/blog/cat4-test-dubai/" style="color:var(--accent)">general guide to CAT4's structure and question types</a>.</p>
+
+          <div style="overflow-x:auto">
+          <table class="blog-cost-table">
+            <thead>
+              <tr>
+                <th>Battery</th>
+                <th>Capacity Measured</th>
+                <th>Language Dependency</th>
+                <th>For Children Learning English</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Verbal Battery</td><td>Vocabulary, verbal analogies, verbal reasoning</td><td>High</td><td>Most challenging — depends on English level</td></tr>
+              <tr><td>Quantitative Battery</td><td>Number sequences, mathematical reasoning, numerical analogies</td><td>Medium-low</td><td>Logic not calculation — an advantageous area</td></tr>
+              <tr><td>Non-Verbal Battery</td><td>Figure matrices, pattern completion, figure classification</td><td>None</td><td>Language-independent — a strong area</td></tr>
+              <tr><td>Spatial Battery</td><td>Shape rotation, spatial visualisation, folding</td><td>None</td><td>Language-independent — a strong area</td></tr>
+            </tbody>
+          </table>
+          </div>
+
+          <div class="blog-callout">
+            <strong>Critical point:</strong> 2 of the 4 batteries are entirely language-independent. Non-Verbal + Spatial scores together make up half the total score. This means a Turkish child who excels in these two language-free batteries can still produce a strong overall profile even while English is developing.
+          </div>
+
+          <h2>When and Why Is CAT4 Used in Dubai?</h2>
+
+          <h3>Scenario 1 — At School Admission</h3>
+          <p>Most KHDA Outstanding and Good international schools run an assessment day as part of their admissions process. CAT4 is a standard component, typically lasting 45–90 minutes, administered on the school campus. Schools do not use CAT4 as the sole admissions criterion; school reports, teacher references and sometimes a brief conversation are also factored in.</p>
+
+          <h3>Scenario 2 — Annual In-School Assessment</h3>
+          <p>The majority of KHDA Outstanding and Good schools in Dubai administer CAT4 to all students annually — usually in September or October. Results are shared with teachers and used to shape individual learning plans, support groups and gifted programmes. If your child is already in a Dubai school and you're reading this, you're likely in this category.</p>
+
+          <h2>Is the Language Barrier Real for Turkish Children?</h2>
+
+          <p>CAT4's Verbal Battery directly tests English language skills. For a Turkish child who has just arrived, this battery is the most challenging — and that's expected. Schools know this. What does this mean in practice?</p>
+
+          <ul>
+            <li><strong>For EAL (English as an Additional Language) children:</strong> GL Assessment's own data shows EAL children perform equal to or above native speakers in the Non-Verbal battery. Turkish children are among the strongest performers in this group.</li>
+            <li><strong>Low Verbal, high Non-Verbal profile:</strong> This is a well-understood "language transition" marker. Many schools use this profile to offer EAL support — not as a sign of weakness, but as an opportunity.</li>
+            <li><strong>Total score may be below average but this does not mean rejection:</strong> Schools do not make decisions based on a single number; the battery profile is far more meaningful.</li>
+          </ul>
+
+          <div class="blog-callout">
+            <strong>Strategy:</strong> The optimal CAT4 preparation strategy for Turkish children is: aim for maximum score in Non-Verbal and Spatial — strong performance in these two batteries is the most powerful way to offset the language gap in Verbal. Develop spoken English over time; don't try to compensate for it within the test preparation window.
+          </div>
+
+          <h2>Before Admission: A 6-Week Preparation Plan</h2>
+
+          <p>Memorising content for CAT4 doesn't work — because the test measures thinking flexibility, not recall. But familiarity with test formats and targeted practice make a real difference. Recommended 6-week plan:</p>
+
+          <div style="overflow-x:auto">
+          <table class="blog-cost-table">
+            <thead>
+              <tr>
+                <th>Week</th>
+                <th>Focus Area</th>
+                <th>Daily Practice</th>
+                <th>Tools / Resources</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Weeks 1–2</td><td>Diagnostic — identify weak batteries</td><td>20 min — free CAT4 practice test</td><td><a href="/en/blog/cat4-practice-test-sample-questions/" style="color:var(--accent)">CAT4 Sample Questions guide</a></td></tr>
+              <tr><td>Week 3</td><td>Non-Verbal — figure matrices</td><td>15 min matrices + 10 min figure classification</td><td>Lumosity, Brilliant.org (visual logic)</td></tr>
+              <tr><td>Week 4</td><td>Spatial — spatial visualisation</td><td>15 min shape rotation + 10 min folding questions</td><td>Khan Academy spatial reasoning</td></tr>
+              <tr><td>Week 5</td><td>Quantitative — number sequences and logic</td><td>20 min number sequences and ratio questions</td><td>Work without a calculator</td></tr>
+              <tr><td>Week 6</td><td>Verbal + Full review</td><td>Full-time practice test + review</td><td>GL Assessment official practice materials</td></tr>
+            </tbody>
+          </table>
+          </div>
+
+          <div class="blog-callout">
+            <strong>Time management practice is essential:</strong> CAT4 is administered under time pressure. Each battery has a fixed time limit. Make sure your child practices 'pace awareness' — consciously making a decision per question on how much time to spend. In versions where wrong answers don't deduct points, a skip-and-return strategy is worth practising.
+          </div>
+
+          <h3>A Different Approach for the Verbal Battery</h3>
+          <p>Trying to 'make up' the Verbal battery in 6 weeks is not realistic. The most useful thing in this window: familiarisation with the test format (verbal analogy structure) + studying 50–100 core CAT4 vocabulary words. If the Verbal battery ends up below average, this is an expected and interpretable outcome.</p>
+
+          <h2>How to Read Results Received from School</h2>
+
+          <p>If your child is already in a Dubai international school and CAT4 results have been shared with you, you'll encounter two main scoring systems:</p>
+
+          <h3>SAS (Standard Age Score)</h3>
+          <p>The average is 100. Standard deviation is 15. This means:</p>
+          <ul>
+            <li><strong>85–115:</strong> Within average — the middle 68% of the age group.</li>
+            <li><strong>115–130:</strong> Above average — top 14%.</li>
+            <li><strong>130+:</strong> Very high — top 2%.</li>
+            <li><strong>70–85:</strong> Below average — normal for EAL children in the Verbal battery.</li>
+            <li><strong>Below 70:</strong> May warrant learning difficulty or language barrier assessment.</li>
+          </ul>
+
+          <h3>Stanine (1–9 Scale)</h3>
+          <p>A ranking system divided into 9 equal groups. 4–6 is within average. 7+ is above average. 1–3 is below average. Stanine is a coarser scale than SAS and is frequently used in the format reported to parents.</p>
+
+          <div class="blog-callout">
+            <strong>Most important rule:</strong> read by battery, not by total score. A child with Verbal 72 / Quantitative 105 / Non-Verbal 118 / Spatial 112 is not struggling — they are a cognitively strong child in a language transition period. Discuss this profile with the class teacher.
+          </div>
+
+          <h2>Scores Came in Low — What to Do?</h2>
+
+          <ul>
+            <li><strong>Request battery-by-battery analysis:</strong> Ask for each battery's separate SAS, not just the total score. The battery profile is far more informative.</li>
+            <li><strong>Accept EAL support:</strong> School-offered EAL support will raise the Verbal score over time. See it as an opportunity rather than refusing it.</li>
+            <li><strong>Request a retest in 6–12 months:</strong> Most schools allow CAT4 to be re-administered. The Verbal score can recover quickly as language develops.</li>
+            <li><strong>Highlight Non-Verbal score for gifted programmes:</strong> If your child's Non-Verbal or Spatial score is high, it makes sense to lead with this battery when applying to enrichment or gifted programmes.</li>
+            <li><strong>Commission an independent assessment:</strong> An <a href="/en/blog/eduentry-international-academic-assessment/" style="color:var(--accent)">Eduentry academic assessment</a> uses similar IRT methodology and offers a second perspective on your child's CAT4 profile.</li>
+          </ul>
+
+          <div class="blog-post-cta glass">
+            <h3>Let's review your CAT4 results together</h3>
+            <p>What does the battery profile mean, which school is right for your child, what support is needed — come with the CAT4 report, and let's evaluate it together.</p>
+            <div class="cta-btn-row">
+              <a href="/en/international-school-consulting/" class="btn btn-primary">Book a Free Consultation</a>
+              <a href="/en/blog/eduentry-international-academic-assessment/" class="btn btn-secondary">About Eduentry Assessment</a>
+            </div>
+          </div>
+
+          <div class="blog-faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+              <div class="faq-q">Is there a pass or fail mark for CAT4?</div>
+              <div class="faq-a">There is no "pass" or "fail" in CAT4. It is not a knowledge test — it is a cognitive profiling tool. Schools use results for support planning and class placement, not for rejection decisions.</div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-q">Can a child who doesn't speak English take the CAT4?</div>
+              <div class="faq-a">Yes. 2 of CAT4's 4 batteries (Non-Verbal + Spatial) are entirely language-independent. The test can reveal a child's cognitive strengths even when English is still developing. The Verbal battery may create a disadvantage, but it only represents a quarter of the total weighting.</div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-q">Does a child need tutoring for CAT4?</div>
+              <div class="faq-a">No. CAT4 does not test memorisable content knowledge. However, familiarity with test formats and practice that builds cognitive flexibility is beneficial. Structured practice — particularly on figure matrices and number sequences — is more effective than private tuition.</div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-q">My child scored 70 SAS — is this very bad?</div>
+              <div class="faq-a">70 SAS is in the below-average band — but it cannot be evaluated in isolation. Which battery was low? Was it Verbal? That is most likely reflecting the pace of language development. Total score without battery-level analysis is misleading. A Verbal 70 / Non-Verbal 115 profile shows a strong child in a language transition period.</div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-q">Is CAT4 administered every year?</div>
+              <div class="faq-a">The majority of KHDA Outstanding and Good schools in Dubai administer CAT4 to students annually — usually in September or October. Results are shared with teachers and used in individual support planning.</div>
+            </div>
+          </div>
+
+          <p>For more on CAT4: <a href="/en/blog/cat4-test-dubai/" style="color:var(--accent)">CAT4 — general structure and question types</a> and <a href="/en/blog/cat4-practice-test-sample-questions/" style="color:var(--accent)">CAT4 practice questions</a>. To understand the Dubai international school admissions process, see our <a href="/en/blog/what-is-an-international-school/" style="color:var(--accent)">guide to international schools</a>.</p>
+
+        </div><!-- .blog-post-body -->
+
+      </article>
+    </div>
+  </main>
+
+  <section class="blog-related-section">
+    <div class="container">
+      <h2>Related Guides</h2>
+      <div class="blog-related-grid">
+        <a href="/en/blog/cat4-test-dubai/" class="blog-related-card">
+          <img src="/assets/blog/thumb-cat4-sinavi-nedir.webp" alt="CAT4 Test in Dubai: Score Bands, What They Mean &amp; How to Prepare" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">CAT4 Test in Dubai: Score Bands, What They Mean &amp; How to Prepare</div>
+            <div class="blog-related-card-meta">Oct 2026 &middot; 10 min</div>
+          </div>
+        </a>
+        <a href="/en/blog/cat4-practice-test-sample-questions/" class="blog-related-card">
+          <img src="/assets/blog/thumb-cat4-sinavi-nedir.webp" alt="CAT4 Practice Test: Sample Questions by Battery" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">CAT4 Practice Test: Sample Questions by Battery</div>
+            <div class="blog-related-card-meta">Oct 2026 &middot; 8 min</div>
+          </div>
+        </a>
+        <a href="/en/blog/eduentry-international-academic-assessment/" class="blog-related-card">
+          <img src="/assets/blog/thumb-cat4-sinavi-nedir.webp" alt="Eduentry International Academic Assessment: What Is It?" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">Eduentry International Academic Assessment: What Is It?</div>
+            <div class="blog-related-card-meta">2026 &middot; 7 min</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Ozlem Cimen is an international education consultant with 20+ years of experience guiding families through school selection, curriculum decisions, and academic transitions.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="/en/about/">About</a></li>
+            <li><a href="/en/#services">Services</a></li>
+            <li><a href="/en/blog/">Blog</a></li>
+            <li><a href="/en/international-school-consulting/">Book a Consultation</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div><span>Dubai, United Arab Emirates</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.253 5.622 5.91-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              <div><a href="https://x.com/OzlemGunayCimen" target="_blank" rel="noopener noreferrer">X / Twitter</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. All rights reserved.</div>
+        <div><a href="/gizlilik-politikasi/" style="color:inherit;opacity:0.7">Privacy Policy</a></div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://api.whatsapp.com/send?phone=971502709379" target="_blank" rel="noopener noreferrer"
+     class="whatsapp-sticky" aria-label="WhatsApp"
+     onclick="if(typeof gtag==='function'){gtag('event','whatsapp_click',{event_category:'engagement',event_label:'WhatsApp Sticky'});gtag('event','conversion',{send_to:'AW-18221941570/UASSCN7p18QcEMKG8_BD'});}">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.124 1.526 5.857L.057 23.215a.75.75 0 0 0 .916.916l5.357-1.469A11.946 11.946 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.75 9.75 0 0 1-4.984-1.371l-.355-.213-3.683 1.01 1.01-3.684-.213-.354A9.75 9.75 0 1 1 12 21.75z"/>
+    </svg>
+    <span class="whatsapp-sticky-label">WhatsApp</span>
+  </a>
+
+  <button class="chatbot-btn" id="chatbot-btn" aria-label="EduBot">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <span class="chatbot-btn-label">EduBot</span>
+  </button>
+  <div class="chatbot-popup" id="chatbot-popup" hidden>
+    <div class="chatbot-popup-header">
+      <span>EduBot</span>
+      <button class="chatbot-popup-close" id="chatbot-close" aria-label="Close">&#x2715;</button>
+    </div>
+    <iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe>
+  </div>
+
+  <script>
+    const toggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      toggle.classList.toggle('active', open);
+      toggle.setAttribute('aria-expanded', open);
+    });
+
+    // Chatbot popup
+    const chatbotBtn = document.getElementById('chatbot-btn');
+    const chatbotPopup = document.getElementById('chatbot-popup');
+    const chatbotClose = document.getElementById('chatbot-close');
+    chatbotBtn.addEventListener('click', () => {
+      const isHidden = chatbotPopup.hidden;
+      chatbotPopup.hidden = !isHidden;
+      if (isHidden) {
+        const iframe = chatbotPopup.querySelector('iframe[data-src]');
+        if (iframe && !iframe.src) { iframe.src = iframe.dataset.src; }
+      }
+    });
+    chatbotClose.addEventListener('click', () => { chatbotPopup.hidden = true; });
+  </script>
+  <script>
+  window.setLang = function (l) {
+    if (l === document.documentElement.lang) return;
+    try { localStorage.setItem('edualist_lang', l); } catch (e) {}
+    document.cookie = 'edualist_lang=' + l + ';path=/;max-age=31536000;samesite=lax';
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    location.href = alt ? new URL(alt.getAttribute('href'), location.href).pathname : '/' + l + '/';
+  };
+  document.querySelectorAll('.lang-btn').forEach(function (b) {
+    var l = b.getAttribute('data-lang') || (b.id === 'langEN' ? 'en' : b.id === 'langTR' ? 'tr' : '');
+    b.classList.toggle('active', l === document.documentElement.lang);
+    if (b.hasAttribute('data-lang')) b.addEventListener('click', function () { setLang(l); });
+  });
+  </script>
+</body>
+</html>
