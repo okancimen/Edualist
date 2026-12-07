@@ -35,6 +35,18 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 7 Aralık 2026 (SERP improvements) — title rewrite: dubai-en-iyi-uluslararasi-okullar (IB→best-schools title fix, featured snippet box, modified_time)
+    "https://www.edualist.com/blog/dubai-en-iyi-uluslararasi-okullar/",
+    # 7 Aralık 2026 — content update: okul-ucretleri-karsilastirma (visible summary table added above chart)
+    "https://www.edualist.com/okul-ucretleri-karsilastirma/",
+    # 7 Aralık 2026 — Dubai bridge CTA added: cocugunuzun-guclu-yonleri
+    "https://www.edualist.com/blog/cocugunuzun-guclu-yonleri/",
+    # 7 Aralık 2026 — Dubai bridge CTA added: yapay-zekaya-direncli-meslekler
+    "https://www.edualist.com/blog/yapay-zekaya-direncli-meslekler/",
+    # 7 Aralık 2026 — article:modified_time added: dubai-okul-ucretleri-2026, dubai-maaslar-2026
+    "https://www.edualist.com/blog/dubai-okul-ucretleri-2026/",
+    "https://www.edualist.com/blog/dubai-maaslar-2026/",
+
     # 7 Aralık 2026 — new post: Dubai öğretmen maaşları (teacher salaries, child school discount)
     "https://www.edualist.com/blog/dubai-maaslar-ogretmen/",
     # 7 Aralık 2026 — new post: CAT4 hazırlık rehberi (how to prepare, 6-week plan, score interpretation)
