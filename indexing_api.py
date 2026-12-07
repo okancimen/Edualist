@@ -35,6 +35,14 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 7 Aralık 2026 — meta rewrite: dubai-okul-tatil-tarihleri (2026-27 & 2027-28 both years added to title)
+    "https://www.edualist.com/blog/dubai-okul-tatil-tarihleri/",
+    # 7 Aralık 2026 — title fix: yapay-zekaya-direncli-meslekler ("en az etkilenecek" query match)
+    "https://www.edualist.com/blog/yapay-zekaya-direncli-meslekler/",
+    # 7 Aralık 2026 — meta rewrite: dubai-top-schools EN (2026-27, KHDA ratings + fees in title)
+    "https://www.edualist.com/en/blog/dubai-top-schools/",
+    # 7 Aralık 2026 — meta rewrite: dubai-cost-of-living EN (2026-27 + AED total in description)
+    "https://www.edualist.com/en/blog/dubai-cost-of-living-2026/",
     # 7 Aralık 2026 — meta + OG rewrite: robert-kolej (range 2.488.200–2.619.000 TL, ek giderler dahil değil) + inline consultation link
     "https://www.edualist.com/blog/robert-kolej-ucreti-2026/",
     # 7 Aralık 2026 — meta rewrite: international-school-nedir (IB/British/AP farkları hook)
