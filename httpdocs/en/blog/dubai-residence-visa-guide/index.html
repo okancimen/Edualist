@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>
+    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5KG3GY4CNJ';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
+  </script>
+  <meta charset="UTF-8">
+  <!-- Self-hosted fonts (Latin + Turkish subset): no third-party round trip -->
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-secondary{background:0 0;color:var(--primary);border:1.5px solid var(--primary)}.btn-secondary:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight::after{display:none}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex;background-color:rgba(11,33,58,.06);padding:4px;border-radius:50px;border:1px solid rgba(11,33,58,.08)}.lang-btn{background:0 0;border:none;padding:6px 14px;font-size:.85rem;font-weight:600;color:var(--primary);opacity:.6;cursor:pointer;border-radius:50px;transition:var(--transition-fast)}.lang-btn.active{background-color:var(--primary);color:var(--text-light);opacity:1}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media (max-width:768px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%)}.blog-back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);font-size:.875rem;font-weight:600;margin-bottom:2rem}.blog-post-main{padding:3.5rem 0 1.5rem}.blog-post-article{max-width:760px;margin:0 auto}.blog-post-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--text-muted);margin-bottom:1rem}.blog-post-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem, 4vw, 2.8rem);font-weight:700;color:var(--primary);line-height:1.25;margin-bottom:2.5rem}.blog-post-body{font-size:1.05rem;line-height:1.85;color:var(--text-dark)}.blog-summary{background:rgba(11,33,58,.04);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1rem 1.25rem;margin:1.25rem 0 1.75rem;font-size:.95rem;line-height:1.65}.blog-callout{background:hsla(43,60%,95%,.85);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:.95rem;line-height:1.7}.blog-post-body p{margin-bottom:1.25rem}.blog-post-body h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;font-weight:700;color:var(--primary);margin:2.5rem 0 .9rem;padding-bottom:.4rem;border-bottom:2px solid hsla(43,60%,52%,.25)}.blog-post-body h3{font-size:1.15rem;font-weight:600;color:var(--primary);margin:1.75rem 0 .6rem}.blog-post-body ul,.blog-post-body ol{margin:1rem 0 1.25rem 1.5rem;line-height:2}.blog-seo-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.75rem}.blog-seo-tag{background:hsla(43,60%,52%,.1);color:var(--primary);font-size:.78rem;font-weight:500;padding:.25rem .7rem;border-radius:50px;border:1px solid hsla(43,60%,52%,.2)}.blog-post-cta{padding:2rem 2.5rem;border-radius:var(--radius-lg);margin:2.5rem 0}.blog-post-cta h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;font-weight:700;color:var(--primary);margin-bottom:.6rem}.blog-post-cta p{color:var(--text-muted);margin-bottom:1.25rem;font-size:.97rem}.blog-faq{margin:2.5rem 0}.blog-faq h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;margin-bottom:1.5rem}.faq-item{border-bottom:1px solid hsla(212,66%,13%,.08);padding:1.1rem 0}.faq-q{font-size:1rem;font-weight:600;color:var(--primary);margin-bottom:.5rem}.faq-a{font-size:.93rem;color:var(--text-muted);line-height:1.7}.blog-cost-table{width:100%;border-collapse:collapse;font-size:.88rem;margin:1.5rem 0}.blog-cost-table th{background:var(--primary);color:#fff;padding:.65rem 1rem;text-align:left;font-weight:600;font-size:.82rem}.blog-cost-table td{padding:.55rem 1rem;border-bottom:1px solid hsla(212,66%,13%,.07)}.blog-cost-table tr:nth-child(even) td{background:hsla(212,66%,13%,.02)}.blog-cost-table tr:hover td{background:hsla(43,60%,52%,.07)}.blog-cost-table td:first-child{font-weight:600;color:var(--primary)}.blog-related-section{padding:3rem 0 4rem;background:var(--bg-warm-secondary)}.blog-related-section h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:2rem;color:var(--primary);margin-bottom:2rem;text-align:center}.blog-related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}@media (max-width:900px){.blog-related-grid{grid-template-columns:1fr 1fr}}@media (max-width:600px){.blog-related-grid{grid-template-columns:1fr}}.blog-related-card{display:block;border-radius:var(--radius-md);overflow:hidden;background:#fff;box-shadow:var(--shadow-sm);transition:var(--transition-smooth)}.blog-related-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}.blog-related-card img{width:100%;height:160px;object-fit:cover}.blog-related-card-body{padding:1rem}.blog-related-card-title{font-size:.95rem;font-weight:600;color:var(--primary);line-height:1.4;margin-bottom:.4rem}.blog-related-card-meta{font-size:.78rem;color:var(--text-muted)}.footer{background:var(--primary);color:var(--text-light);padding:4rem 0 2rem}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;margin-bottom:3rem}@media (max-width:768px){.footer-grid{grid-template-columns:1fr;gap:2rem}}.footer-bio-col h3{font-family:var(--font-serif);font-size:1.6rem;font-weight:600;margin-bottom:1rem;color:var(--text-light)}.footer-bio-text{font-size:.92rem;color:rgba(255,255,255,.7);line-height:1.7}.footer-links-col h4,.footer-contact-col h4{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;font-weight:600;color:var(--accent);margin-bottom:1rem}.footer-links{list-style:none;display:flex;flex-direction:column;gap:.6rem}.footer-links a{font-size:.9rem;color:rgba(255,255,255,.75);transition:color .2s}.footer-links a:hover{color:var(--accent)}.footer-contact-list{list-style:none;display:flex;flex-direction:column;gap:.75rem}.footer-contact-item{display:flex;align-items:flex-start;gap:.75rem;font-size:.9rem;color:rgba(255,255,255,.75)}.footer-contact-item svg{flex-shrink:0;stroke:var(--accent);margin-top:.1rem}.footer-contact-item a{color:rgba(255,255,255,.75)}.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:rgba(255,255,255,.5);flex-wrap:wrap;gap:.75rem}.whatsapp-sticky{position:fixed;bottom:1.5rem;right:1.5rem;width:56px;height:56px;background:#25d366;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;box-shadow:0 4px 16px rgba(37,211,102,.4);z-index:900;transition:transform .2s}.whatsapp-sticky:hover{transform:scale(1.08)}.whatsapp-sticky-label{position:absolute;right:64px;background:#25d366;color:#fff;font-size:.8rem;font-weight:600;padding:.3rem .75rem;border-radius:50px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}.whatsapp-sticky:hover .whatsapp-sticky-label{opacity:1}.chatbot-btn{position:fixed;bottom:1.75rem;left:1.75rem;z-index:9999;display:flex;align-items:center;gap:.6rem;background:var(--primary);color:#fff;border:none;cursor:pointer;padding:.75rem 1.25rem .75rem 1rem;border-radius:50px;box-shadow:0 4px 20px rgba(11,33,58,.4);font-size:.95rem;font-weight:600;font-family:inherit;transition:transform .2s ease,box-shadow .2s ease}.chatbot-btn:hover{transform:translateY(-3px);box-shadow:0 8px 28px rgba(11,33,58,.55)}.chatbot-btn-label{font-size:.95rem;font-weight:600}.chatbot-popup{position:fixed;bottom:5.5rem;left:1.75rem;z-index:9998;width:418px;height:540px;background:#fff;border-radius:16px;box-shadow:0 12px 48px rgba(11,33,58,.25);display:flex;flex-direction:column;overflow:hidden;animation:chatbot-pop-in .2s ease}.chatbot-popup[hidden]{display:none!important}.chatbot-popup-header{display:flex;align-items:center;justify-content:space-between;padding:.85rem 1rem;background:var(--primary);color:#fff;font-weight:600;font-size:.9rem;flex-shrink:0}.chatbot-popup-close{background:0 0;border:none;color:#fff;cursor:pointer;font-size:1.1rem;padding:.1rem .35rem;line-height:1;border-radius:4px;opacity:.75;transition:opacity .15s,background .15s}.chatbot-popup-close:hover{opacity:1;background:rgba(255,255,255,.15)}.chatbot-iframe{flex:1;width:100%;border:none}@keyframes chatbot-pop-in{from{opacity:0;transform:scale(.93) translateY(10px)}to{opacity:1;transform:scale(1) translateY(0)}}@media (max-width:480px){.whatsapp-sticky{padding:.85rem}.chatbot-btn{padding:.85rem;border-radius:50%}.chatbot-btn-label{display:none}.chatbot-popup{left:.75rem;right:.75rem;width:auto;bottom:5rem;height:72vh}}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dubai Residence Visa Guide 2026: Employment, Dependent &amp; Golden Visa for Expat Families | Edualist</title>
+  <meta name="description" content="Complete guide to UAE residence visas for expat families moving to Dubai: employment visa, dependent visa, Golden Visa, Emirates ID process, documents, costs in AED, and school enrollment timeline.">
+  <meta name="keywords" content="dubai residence visa 2026, UAE dependent visa family, dubai golden visa, emirates ID process, dubai school enrollment visa, dubai employment visa, UAE family visa, expat family dubai visa, KHDA school visa requirement">
+  <meta name="author" content="Ozlem Cimen – Edualist">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/en/blog/dubai-residence-visa-guide/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/blog/dubai-ikamet-vize/">
+  <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/blog/dubai-residence-visa-guide/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/blog/dubai-residence-visa-guide/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="Dubai Residence Visa Guide 2026: Employment, Dependent &amp; Golden Visa for Expat Families">
+  <meta property="og:description" content="Complete guide to UAE residence visas for expat families moving to Dubai: employment visa, dependent visa, Golden Visa, Emirates ID process, documents, costs in AED, and school enrollment timeline.">
+  <meta property="og:url" content="https://www.edualist.com/en/blog/dubai-residence-visa-guide/">
+  <meta property="og:image" content="https://www.edualist.com/assets/blog/thumb-dubai-tasima-takvimi.webp">
+  <meta property="article:published_time" content="2026-12-08">
+  <meta property="article:modified_time" content="2026-12-08">
+  <meta property="article:author" content="Ozlem Cimen">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dubai Residence Visa Guide 2026: Employment, Dependent &amp; Golden Visa for Expat Families">
+  <meta name="twitter:description" content="Complete guide to UAE residence visas for expat families moving to Dubai: employment visa, dependent visa, Golden Visa, Emirates ID process, documents, costs in AED, and school enrollment timeline.">
+  <meta name="twitter:image" content="https://www.edualist.com/assets/blog/thumb-dubai-tasima-takvimi.webp">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Dubai Residence Visa Guide 2026: Employment, Dependent &amp; Golden Visa for Expat Families",
+  "description": "Complete guide to UAE residence visas for expat families moving to Dubai: employment visa, dependent visa, Golden Visa, Emirates ID process, documents, costs in AED, and school enrollment timeline.",
+  "author": {
+    "@type": "Person",
+    "name": "Ozlem Cimen", "jobTitle": "International Education Consultant",
+    "url": "https://www.edualist.com/en/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Edualist",
+    "url": "https://www.edualist.com/en/", "logo": {"@type": "ImageObject", "url": "https://www.edualist.com/assets/favicon.svg"}
+  },
+  "datePublished": "2026-12-08T00:00:00+00:00",
+  "dateModified": "2026-12-08T00:00:00+00:00",
+  "wordCount": 2800,
+  "inLanguage": "en",
+  "url": "https://www.edualist.com/en/blog/dubai-residence-visa-guide/",
+  "image": "https://www.edualist.com/assets/blog/thumb-dubai-tasima-takvimi.webp",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [".blog-summary", ".blog-post-title"]
+  }
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do children need a residence visa to enrol in a Dubai school?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. All KHDA-registered schools in Dubai require children to hold a valid UAE residence visa and Emirates ID to complete enrolment. A tourist visa is not accepted. However, you can begin school research and submit applications while the visa is being processed — final enrolment is confirmed once the visa is in hand."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I bring my family to Dubai before my employment visa is approved?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. A dependent visa requires the sponsor (the working parent) to already hold a valid UAE residence visa. The employment visa must be approved first; only then can the sponsor apply for dependent visas for a spouse and children. This is why the employment visa is always step one in family relocation planning."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I wait for the Emirates ID before starting the school search?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Most KHDA schools allow conditional enrolment once the residence visa is approved — the Emirates ID is not required to start the process. The ID is presented to complete final registration. Waiting for the Emirates ID before beginning your school search is one of the most common and costly mistakes families make."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the minimum investment for a Dubai Golden Visa and do children qualify?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The property investment route requires ownership of real estate valued at a minimum of AED 2 million. The Golden Visa grants 10-year residency and allows the holder to sponsor family members — spouse and children. Children sponsored under a Golden Visa can enrol in any KHDA school without additional visa processing when the sponsor changes jobs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do Turkish birth certificates and marriage certificates need Apostille for the UAE visa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Turkish official documents such as birth certificates and marriage certificates are accepted for UAE dependent visa applications provided they carry an Apostille stamp and a certified translation. Get the Apostille done in Turkey before you leave — the process takes much longer and costs considerably more if done from the UAE."
+      }
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.edualist.com/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://www.edualist.com/en/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Dubai Residence Visa Guide 2026",
+      "item": "https://www.edualist.com/en/blog/dubai-residence-visa-guide/"
+    }
+  ]
+}
+  </script>
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
+  </script>
+  <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+</head>
+<body>
+
+  <nav class="header-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="/en/" class="logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/en/dubai/">Dubai Schools</a></li>
+        <li><a href="/en/international-school-consulting/">Consultancy</a></li>
+        <li><a href="/en/academic-coaching/">Coaching</a></li>
+        <li><a href="/en/blog/" class="nav-blog-highlight">Blog</a></li>
+        <li><a href="/en/why-edualist/">About</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="lang-toggle" role="group">
+          <button class="lang-btn" id="langTR" onclick="setLang('tr')">🇹🇷 TR</button>
+          <button class="lang-btn" id="langEN" onclick="setLang('en')">🇬🇧 EN</button>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="blog-post-hero">
+    <div class="container">
+      <a href="/en/blog/" class="blog-back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        <span>Back to Blog</span>
+      </a>
+      <div class="blog-post-meta">
+        <span>8 December 2026</span>
+        <span><a href="/en/about/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Ozlem Cimen</a></span>
+        <span>12 min read</span>
+        <span>Visa · Dubai · Relocation</span>
+      </div>
+      <h1 class="blog-post-title">Dubai Residence Visa Guide 2026: Employment, Dependent &amp; Golden Visa for Expat Families</h1>
+    </div>
+  </section>
+
+  <main class="blog-post-main">
+    <div class="container">
+      <article class="blog-post-article">
+
+        <div class="blog-seo-tags">
+          <span class="blog-seo-tag">Dubai residence visa 2026</span>
+          <span class="blog-seo-tag">UAE dependent visa</span>
+          <span class="blog-seo-tag">Dubai Golden Visa</span>
+          <span class="blog-seo-tag">Emirates ID</span>
+          <span class="blog-seo-tag">Dubai school enrolment visa</span>
+          <span class="blog-seo-tag">UAE family visa</span>
+          <span class="blog-seo-tag">Expat family Dubai</span>
+        </div>
+
+        <div class="blog-post-body">
+
+          <img src="/assets/blog/thumb-dubai-tasima-takvimi.webp" alt="Dubai Residence Visa Guide 2026" width="760" height="400" loading="eager" decoding="async" style="width:100%;height:auto;border-radius:12px;margin-bottom:1.75rem;object-fit:cover">
+
+          <p>For expat families relocating to Dubai for work and schooling, the UAE residence visa is not a formality — it is the gateway to everything. Every KHDA-registered school in Dubai requires children to present a valid UAE residence visa and Emirates ID before completing enrolment. No tourist visa, no school registration. This single rule shapes the entire relocation timeline, and understanding it early saves families months of unnecessary stress.</p>
+
+          <div class="blog-summary">
+            <strong>In this guide:</strong> Types of UAE residence visa (employment, dependent, Golden Visa) · Step-by-step process and what happens when · Document checklist · Costs in AED · Emirates ID timeline · How visa links to KHDA school enrolment · Common mistakes and practical advice
+          </div>
+
+          <div class="blog-callout">
+            <strong>Key rule to remember:</strong> Children cannot complete school enrolment in Dubai without a valid UAE residence visa. However, most KHDA schools allow you to begin the application process and even receive a conditional offer before the visa is finalised. Start both processes — visa and school search — in parallel, never sequentially.
+          </div>
+
+          <h2>Why the Visa Comes Before the School</h2>
+
+          <p>Many families arriving in Dubai naturally focus on finding the right school first. That instinct is understandable but can backfire on the administrative side. The residence visa timeline sets the outer limit for when school enrolment can be completed. The rule of thumb: <strong>begin visa proceedings at least 4–6 months before the intended school start date.</strong></p>
+
+          <p>An employment visa takes 4–6 weeks from application to activation. The dependent visa for a spouse and children follows: another 2–4 weeks. The Emirates ID arrives 1–3 weeks after the biometrics appointment. Add the school application, assessment, and conditional offer period, and you are looking at 3–5 months of parallel processes that must be initiated simultaneously.</p>
+
+          <p>For a fuller picture of the relocation calendar, see our <a href="/en/blog/dubai-school-fees-2026/" style="color:var(--accent)">Dubai School Fees 2026 guide</a> which covers the annual fee cycle and when to book assessments.</p>
+
+          <h2>UAE Residence Visa Types: Comparison Table</h2>
+
+          <div style="overflow-x:auto">
+          <table class="blog-cost-table">
+            <thead>
+              <tr>
+                <th>Visa Type</th>
+                <th>Duration</th>
+                <th>Sponsor</th>
+                <th>Approx. Cost (AED)</th>
+                <th>Processing Time</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Employment Visa</td><td>2 years (renewable)</td><td>Employer</td><td>500–1,500 (employer pays)</td><td>4–6 weeks</td></tr>
+              <tr><td>Dependent Visa (spouse &amp; children)</td><td>2 years (tied to employment visa)</td><td>Working parent</td><td>500–1,000 per person</td><td>2–4 weeks</td></tr>
+              <tr><td>Golden Visa</td><td>10 years (renewable)</td><td>Investor / talent</td><td>2,800–5,000</td><td>4–8 weeks</td></tr>
+              <tr><td>Investor Visa</td><td>3–5 years</td><td>Company / property</td><td>1,500–3,000</td><td>3–6 weeks</td></tr>
+            </tbody>
+          </table>
+          </div>
+
+          <div class="blog-callout">
+            <strong>Cost note:</strong> Figures cover government fees and standard processing charges. Using a PRO (Public Relations Officer) or agency adds AED 500–2,000 in service fees. Most employers cover all costs related to the employment visa; negotiate this point clearly before accepting an offer.
+          </div>
+
+          <h2>Step 1: Employment Visa — The Foundation</h2>
+
+          <p>The employment visa is the first and essential step for every expat family moving to Dubai. Without it, neither a dependent visa nor school enrolment is possible. The process is employer-led and typically runs as follows:</p>
+
+          <h3>How the Employment Visa Works</h3>
+          <ol>
+            <li><strong>Employer approval:</strong> Your Dubai employer applies to MOHRE (Ministry of Human Resources and Emiratisation) for a work permit on your behalf.</li>
+            <li><strong>Entry permit issued:</strong> Once approved, you receive an entry permit allowing you to enter the UAE for the purpose of taking up employment.</li>
+            <li><strong>Medical fitness test:</strong> A medical examination at an approved health centre in Dubai — blood test, chest X-ray. Usually completed in 1–2 business days.</li>
+            <li><strong>Emirates ID registration:</strong> Biometric data (fingerprints, photograph) collected at an ICA (Federal Authority for Identity, Citizenship, Customs and Ports Security) centre.</li>
+            <li><strong>Visa stamping and activation:</strong> The residence visa is stamped in the passport and activated. You are now a legal UAE resident.</li>
+          </ol>
+
+          <h3>Employment Visa Cost</h3>
+          <p>The total cost for an employment visa runs <strong>AED 500–1,500</strong>, covering government fees. In the vast majority of cases, the employer bears this cost. If yours does not, make sure this is stated clearly in your offer letter. It is a reasonable item to negotiate — employers routinely cover it.</p>
+
+          <h2>Step 2: Dependent Visa — The Key to School Enrolment</h2>
+
+          <p>Once the employment visa is active, the working parent (sponsor) can apply for dependent visas covering a spouse and children. This visa is what legally allows the family to reside in the UAE and — critically — what KHDA schools require for school registration.</p>
+
+          <h3>Eligibility Requirements for Dependent Visa</h3>
+          <ul>
+            <li>Sponsor must hold a valid UAE employment or residence visa</li>
+            <li>Minimum monthly income of approximately AED 4,000 (varies by emirate and visa type)</li>
+            <li>For spouse: marriage certificate (Apostilled and certified translation)</li>
+            <li>For children: birth certificate for each child (Apostilled and certified translation)</li>
+            <li>All passports must have at least 6 months' validity remaining</li>
+          </ul>
+
+          <h3>Dependent Visa Cost</h3>
+          <p>Each family member (spouse or child) incurs a dependent visa fee of approximately <strong>AED 500–1,000</strong>. For a family with two children, the total for three dependants — spouse plus two children — is roughly <strong>AED 1,500–3,000</strong>. Some employers extend partial or full coverage of dependent visa costs; check your package carefully.</p>
+
+          <div class="blog-callout">
+            <strong>Critical point:</strong> Children cannot finalise KHDA school enrolment without a dependent visa. However, most schools in Dubai allow families to begin the application, attend assessments, and receive a conditional place before the visa is in hand. The final registration is then confirmed once the visa arrives. Use this window — do not wait.
+          </div>
+
+          <h2>Step 3: Document Checklist</h2>
+
+          <p>Document requirements vary slightly by visa type and nationality. The table below summarises the standard requirements for most expat families.</p>
+
+          <div style="overflow-x:auto">
+          <table class="blog-cost-table">
+            <thead>
+              <tr>
+                <th>Document</th>
+                <th>Employment Visa</th>
+                <th>Dependent Visa</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Passport (6+ months valid)</td><td>✓</td><td>✓</td><td>All family members</td></tr>
+              <tr><td>Passport photo (white background)</td><td>✓</td><td>✓</td><td>Taken within last 6 months</td></tr>
+              <tr><td>Medical fitness certificate</td><td>✓</td><td>✓ (age 12+)</td><td>From approved Dubai health centres</td></tr>
+              <tr><td>Employer letter (NOC)</td><td>✓</td><td>For sponsor ✓</td><td>On company letterhead</td></tr>
+              <tr><td>Employment contract / salary certificate</td><td>✓</td><td>For sponsor ✓</td><td>Proof of minimum income</td></tr>
+              <tr><td>Marriage certificate</td><td>—</td><td>✓ (for spouse)</td><td>Apostille + certified translation required</td></tr>
+              <tr><td>Birth certificate (each child)</td><td>—</td><td>✓ (per child)</td><td>Apostille + certified translation required</td></tr>
+              <tr><td>Copy of sponsor's residence visa</td><td>—</td><td>✓</td><td>Sponsor's visa photocopy</td></tr>
+              <tr><td>Emirates ID application</td><td>✓</td><td>✓</td><td>Submitted after visa approval</td></tr>
+            </tbody>
+          </table>
+          </div>
+
+          <div class="blog-post-cta glass">
+            <h3>Planning your family's move to Dubai?</h3>
+            <p>I help expat families manage the visa timeline, school search, and KHDA enrolment as one integrated process — not three separate stressful tasks. Book a free consultation to map out your family's roadmap.</p>
+            <a href="/en/international-school-consulting/" class="btn btn-primary" style="display:inline-flex">Book a Free Consultation</a>
+          </div>
+
+          <h2>Step 4: Emirates ID — Process and Timeline</h2>
+
+          <p>The Emirates ID is the national identity card that every UAE resident must carry at all times. It is initiated concurrently with or immediately after the residence visa application.</p>
+
+          <h3>Emirates ID Process</h3>
+          <ol>
+            <li>Book a biometrics appointment at an ICA centre (fingerprints and photograph). Walk-in is possible at some centres but booking is faster.</li>
+            <li>Attend the appointment with your passport, visa approval documentation, and passport photos.</li>
+            <li>Pay the application fee: <strong>AED 370</strong> for a standard issue.</li>
+            <li>The physical card is delivered by post or collected from the centre within <strong>1–3 weeks</strong>.</li>
+          </ol>
+
+          <div class="blog-callout">
+            <strong>Should you wait for the Emirates ID before searching for schools?</strong> No. Most KHDA schools accept conditional enrolment once the residence visa is approved. You submit the Emirates ID when it arrives to complete the final paperwork. Waiting for the Emirates ID before beginning the school search can cost you a place at your preferred school if admission numbers are limited.
+          </div>
+
+          <h2>Costs Summary (AED)</h2>
+
+          <div style="overflow-x:auto">
+          <table class="blog-cost-table">
+            <thead>
+              <tr>
+                <th>Item</th>
+                <th>Approx. Cost (AED)</th>
+                <th>Paid By</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Employment visa (all fees)</td><td>500–1,500</td><td>Employer (usually)</td></tr>
+              <tr><td>Medical test – working parent</td><td>300–500</td><td>Employer or employee</td></tr>
+              <tr><td>Dependent visa – spouse</td><td>500–1,000</td><td>Sponsor (employee)</td></tr>
+              <tr><td>Dependent visa – per child</td><td>500–1,000</td><td>Sponsor (employee)</td></tr>
+              <tr><td>Medical test – spouse</td><td>300–500</td><td>Sponsor (employee)</td></tr>
+              <tr><td>Emirates ID – per person</td><td>370</td><td>Applicant</td></tr>
+              <tr><td>Apostille + translation (home country)</td><td>Varies by country</td><td>Applicant</td></tr>
+              <tr><td><strong>Total estimate (family of 4)</strong></td><td><strong>4,000–8,000 AED</strong></td><td>Sponsor + employer support</td></tr>
+            </tbody>
+          </table>
+          </div>
+
+          <h2>Relocation Timeline: Planning Around the School Year</h2>
+
+          <p>Dubai schools start in September. KHDA school registration windows typically open in March–May. Working backwards from a September school start, the latest safe point to begin the employment visa process is <strong>March–April of the same year</strong> — ideally earlier.</p>
+
+          <div style="overflow-x:auto">
+          <table class="blog-cost-table">
+            <thead>
+              <tr>
+                <th>Time Before School Start</th>
+                <th>Action Steps</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>6–8 months (Jan–Feb)</td><td>Confirm job offer, begin school research, obtain Apostille documents in home country</td></tr>
+              <tr><td>5–6 months (Mar–Apr)</td><td>Start employment visa application, visit or virtually tour shortlisted schools</td></tr>
+              <tr><td>4–5 months (Apr–May)</td><td>Employment visa approval, submit school pre-registration forms</td></tr>
+              <tr><td>3–4 months (May–Jun)</td><td>Apply for dependent visas, complete medical fitness tests</td></tr>
+              <tr><td>2–3 months (Jun–Jul)</td><td>Emirates ID biometrics appointment, start conditional school enrolment</td></tr>
+              <tr><td>1–2 months (Jul–Aug)</td><td>Emirates ID received, complete school registration, uniform and supplies</td></tr>
+              <tr><td>September</td><td>First day of school</td></tr>
+            </tbody>
+          </table>
+          </div>
+
+          <p>For a detailed look at what schools assess during the enrolment process, read our guide on <a href="/en/blog/how-to-apply-dubai-school/" style="color:var(--accent)">how to apply to a Dubai school</a>. For a full cost picture, our <a href="/en/blog/dubai-cost-of-living-2026/" style="color:var(--accent)">Dubai cost of living guide</a> breaks down housing, schooling, and everyday expenses.</p>
+
+          <h2>Golden Visa: 10-Year Residency for Families</h2>
+
+          <p>Introduced in 2019, the UAE Golden Visa offers long-term residency without the two-year renewal cycle of a standard employment visa. For families committed to living in Dubai for a decade or more, it removes administrative uncertainty and strengthens stability for children's schooling.</p>
+
+          <h3>Golden Visa Eligibility</h3>
+          <ul>
+            <li><strong>Property investment:</strong> Ownership of UAE real estate valued at minimum AED 2 million</li>
+            <li><strong>Entrepreneur:</strong> Investor in an approved project with a minimum AED 500,000 stake</li>
+            <li><strong>Outstanding talent:</strong> Documented excellence in science, arts, sport, medicine, or technology</li>
+            <li><strong>Senior executive:</strong> C-level professionals meeting minimum salary thresholds</li>
+            <li><strong>Student:</strong> High-achieving graduates from UAE universities</li>
+          </ul>
+
+          <h3>Golden Visa Benefits for Families with School-Age Children</h3>
+          <ul>
+            <li>Spouse and all children receive 10-year dependent residency</li>
+            <li>Visa remains valid even if the sponsor changes employer — no six-month grace period pressure</li>
+            <li>Children can enrol in any KHDA school without additional visa processing when the sponsor changes jobs</li>
+            <li>Longer permitted absence from the UAE (up to 6 months continuously vs. 6 months for standard visa)</li>
+          </ul>
+
+          <div class="blog-callout">
+            <strong>Property investors:</strong> The AED 2 million threshold is calculated on the assessed market value of the property, not the mortgage balance paid. If the property's market value falls below AED 2 million, the Golden Visa renewal may be affected. Verify current valuation before each renewal cycle.
+          </div>
+
+          <h2>Common Mistakes Families Make</h2>
+
+          <h3>Mistake 1: Waiting for Emirates ID Before Starting the School Search</h3>
+          <p>The Emirates ID arrives 1–3 weeks after biometrics. During that window — and during the visa processing period itself — school research, tours, assessments, and applications can all proceed. Families who wait for the Emirates ID before contacting schools frequently find that their preferred schools have filled available year-group places.</p>
+
+          <h3>Mistake 2: Leaving Apostille Documents Until Arrival in Dubai</h3>
+          <p>Marriage and birth certificates require an Apostille stamp and certified translation. Obtaining this from the UAE takes significantly longer and costs more than arranging it in your home country. Complete all Apostille work before leaving — it is one of the highest-leverage things you can do to protect your timeline.</p>
+
+          <h3>Mistake 3: Bringing the Family Before the Dependent Visa Is Approved</h3>
+          <p>Arriving on a tourist visa and converting to a dependent visa in-country is possible but adds complexity, cost, and time. Wherever possible, the entire family should travel after the dependent visa is approved, or the working parent should complete the dependent visa process before the family travels.</p>
+
+          <h3>Mistake 4: Not Confirming Employer Coverage of Visa Fees</h3>
+          <p>Employment visa costs are almost universally employer-paid, but dependent visa costs sometimes are not. This distinction should be clarified in writing before you sign an offer. Knowing the out-of-pocket cost allows you to plan your relocation budget accurately.</p>
+
+          <div class="blog-faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+              <p class="faq-q">Do children need a residence visa to enrol in a Dubai school?</p>
+              <p class="faq-a">Yes. All KHDA-registered schools in Dubai require children to hold a valid UAE residence visa and Emirates ID to complete enrolment. A tourist visa is not accepted. However, you can begin school research and submit applications while the visa is being processed — final enrolment is confirmed once the visa is in hand.</p>
+            </div>
+
+            <div class="faq-item">
+              <p class="faq-q">Can I bring my family to Dubai before my employment visa is approved?</p>
+              <p class="faq-a">No. A dependent visa requires the sponsor (the working parent) to already hold a valid UAE residence visa. The employment visa must be approved first; only then can the sponsor apply for dependent visas for a spouse and children. This is why the employment visa is always step one in family relocation planning.</p>
+            </div>
+
+            <div class="faq-item">
+              <p class="faq-q">Should I wait for the Emirates ID before starting the school search?</p>
+              <p class="faq-a">No. Most KHDA schools allow conditional enrolment once the residence visa is approved — the Emirates ID is not required to start the process. The ID is presented to complete final registration. Waiting for the Emirates ID before beginning your school search is one of the most common and costly mistakes families make.</p>
+            </div>
+
+            <div class="faq-item">
+              <p class="faq-q">What is the minimum investment for a Dubai Golden Visa and do children qualify?</p>
+              <p class="faq-a">The property investment route requires ownership of real estate valued at a minimum of AED 2 million. The Golden Visa grants 10-year residency and allows the holder to sponsor family members — spouse and children. Children sponsored under a Golden Visa can enrol in any KHDA school without additional visa processing when the sponsor changes jobs.</p>
+            </div>
+
+            <div class="faq-item">
+              <p class="faq-q">Do Turkish birth certificates and marriage certificates need Apostille for the UAE visa?</p>
+              <p class="faq-a">Yes. Turkish official documents such as birth certificates and marriage certificates are accepted for UAE dependent visa applications provided they carry an Apostille stamp and a certified translation. Get the Apostille done in Turkey before you leave — the process takes much longer and costs considerably more if done from the UAE.</p>
+            </div>
+          </div>
+
+          <p>Once your visa is in place, the next priority is finding the right school. Read our <a href="/en/blog/dubai-school-fees-2026/" style="color:var(--accent)">Dubai School Fees 2026–27 guide</a> for a full breakdown of annual fees by school and curriculum, or our <a href="/en/blog/dubai-cost-of-living-2026/" style="color:var(--accent)">Dubai Cost of Living 2026 guide</a> to plan the full family budget before you move.</p>
+
+          <div class="blog-post-cta glass">
+            <h3>Ready to plan your family's Dubai move?</h3>
+            <p>I specialise in helping expat families coordinate the visa timeline, school selection, and KHDA enrolment as one seamless process. Book a free consultation to get a personalised roadmap for your family.</p>
+            <a href="/en/international-school-consulting/" class="btn btn-primary" style="display:inline-flex">Book a Free Consultation</a>
+          </div>
+
+        </div><!-- .blog-post-body -->
+
+        <aside class="blog-author-box" style="display:flex;gap:1.1rem;align-items:flex-start;margin:2.5rem 0;padding:1.4rem 1.5rem;border:1px solid var(--border-card,rgba(11,33,58,.08));border-left:3px solid var(--accent,#DBAF2E);border-radius:10px;background:var(--bg-card,rgba(11,33,58,.02))">
+          <picture>
+            <source srcset="/assets/founder-avatar-160.webp" type="image/webp">
+            <img src="/assets/founder-avatar-160.webp" alt="Ozlem Cimen" width="72" height="72" loading="lazy" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;flex-shrink:0;border:2px solid var(--accent,#DBAF2E)">
+          </picture>
+          <div>
+            <p style="margin:0;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Author</p>
+            <p style="margin:.15rem 0 .4rem;font-size:1.1rem;font-weight:700"><a href="/en/about/" style="color:var(--primary,#0b213a);text-decoration:none">Ozlem Cimen</a></p>
+            <p style="margin:0;font-size:.95rem;line-height:1.7">International education consultant and founder of Edualist. Over 20 years as a teacher, department head and administrator at TED Istanbul College, ENKA Schools and IICS; raised her own children in international schools across 5 countries.</p>
+            <p style="margin:.5rem 0 0;font-size:.9rem"><a href="/en/about/" style="color:var(--accent-hover,#b8921f);font-weight:600">About Ozlem Cimen &#8594;</a></p>
+          </div>
+        </aside>
+
+        <aside class="blog-cluster-box" style="margin:2rem 0;padding:1.4rem 1.5rem;border-radius:10px;background:var(--bg-warm-secondary,#f3efe8)">
+          <p style="margin:0 0 .8rem;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">All guides on this topic</p>
+          <p style="margin:0 0 .9rem;font-size:1.15rem;font-weight:700;color:var(--primary,#0b213a)">Moving to Dubai with Family</p>
+          <ul style="margin:0;padding-left:1.1rem;columns:2 260px;column-gap:2rem;line-height:1.6">
+            <li style="break-inside:avoid"><a href="/en/blog/dubai-school-fees-2026/" style="color:var(--primary,#0b213a)">Dubai School Fees 2026–27: Complete Fee Table</a></li>
+            <li style="break-inside:avoid"><a href="/en/blog/dubai-cost-of-living-2026/" style="color:var(--primary,#0b213a)">Dubai Cost of Living 2026: Real Numbers</a></li>
+            <li style="break-inside:avoid"><a href="/en/blog/how-to-apply-dubai-school/" style="color:var(--primary,#0b213a)">How to Apply to a Dubai School</a></li>
+            <li style="break-inside:avoid"><a href="/en/blog/before-moving-to-dubai/" style="color:var(--primary,#0b213a)">Before Moving to Dubai: What Families Need to Know</a></li>
+            <li style="break-inside:avoid"><a href="/en/blog/dubai-teacher-salaries-2026/" style="color:var(--primary,#0b213a)">Dubai Teacher Salaries 2026-27</a></li>
+          </ul>
+        </aside>
+
+      </article>
+    </div>
+  </main>
+
+  <section class="blog-related-section">
+    <div class="container">
+      <h2>Related Guides</h2>
+      <div class="blog-related-grid">
+        <a href="/en/blog/dubai-school-fees-2026/" class="blog-related-card">
+          <img src="/assets/blog/thumb-dubai-tasima-takvimi.webp" alt="Dubai School Fees 2026-27" width="400" height="160" loading="lazy" decoding="async">
+          <div class="blog-related-card-body">
+            <p class="blog-related-card-title">Dubai School Fees 2026&#8211;27: Complete Fee Table by Curriculum</p>
+            <p class="blog-related-card-meta">Sep 2026 · 10 min</p>
+          </div>
+        </a>
+        <a href="/en/blog/dubai-cost-of-living-2026/" class="blog-related-card">
+          <img src="/assets/blog/thumb-dubai-tasima-takvimi.webp" alt="Dubai Cost of Living 2026" width="400" height="160" loading="lazy" decoding="async">
+          <div class="blog-related-card-body">
+            <p class="blog-related-card-title">Dubai Cost of Living 2026: Rent, Schools and Real Numbers</p>
+            <p class="blog-related-card-meta">Jun 2026 · 12 min</p>
+          </div>
+        </a>
+        <a href="/en/blog/how-to-apply-dubai-school/" class="blog-related-card">
+          <img src="/assets/blog/thumb-dubai-tasima-takvimi.webp" alt="How to Apply to a Dubai School" width="400" height="160" loading="lazy" decoding="async">
+          <div class="blog-related-card-body">
+            <p class="blog-related-card-title">How to Apply to a Dubai International School: Step-by-Step Guide</p>
+            <p class="blog-related-card-meta">Oct 2026 · 9 min</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Ozlem Cimen is an international education consultant with 20+ years of experience guiding families through school selection, curriculum decisions, and academic transitions.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="/en/about/">About</a></li>
+            <li><a href="/en/#services">Services</a></li>
+            <li><a href="/en/blog/">Blog</a></li>
+            <li><a href="/en/international-school-consulting/">Book a Consultation</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div><span>Dubai, United Arab Emirates</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.253 5.622 5.91-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              <div><a href="https://x.com/OzlemGunayCimen" target="_blank" rel="noopener noreferrer">X / Twitter</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. All rights reserved.</div>
+        <div><a href="/gizlilik-politikasi/" style="color:inherit;opacity:0.7">Privacy Policy</a></div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://api.whatsapp.com/send?phone=971502709379" target="_blank" rel="noopener noreferrer"
+     class="whatsapp-sticky" aria-label="WhatsApp"
+     onclick="if(typeof gtag==='function'){gtag('event','whatsapp_click',{event_category:'engagement',event_label:'WhatsApp Sticky'});gtag('event','conversion',{send_to:'AW-18221941570/UASSCN7p18QcEMKG8_BD'});}">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.124 1.526 5.857L.057 23.215a.75.75 0 0 0 .916.916l5.357-1.469A11.946 11.946 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.75 9.75 0 0 1-4.984-1.371l-.355-.213-3.683 1.01 1.01-3.684-.213-.354A9.75 9.75 0 1 1 12 21.75z"/></svg>
+    <span class="whatsapp-sticky-label">WhatsApp</span>
+  </a>
+
+  <script>
+    const toggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      toggle.classList.toggle('active', open);
+      toggle.setAttribute('aria-expanded', open);
+    });
+    window.addEventListener('scroll', () => {
+      document.getElementById('mainNav').classList.toggle('header-scrolled', window.scrollY > 30);
+    });
+  </script>
+  <script>
+  window.setLang = function (l) {
+    if (l === document.documentElement.lang) return;
+    try { localStorage.setItem('edualist_lang', l); } catch (e) {}
+    document.cookie = 'edualist_lang=' + l + ';path=/;max-age=31536000;samesite=lax';
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    location.href = alt ? new URL(alt.getAttribute('href'), location.href).pathname : '/' + l + '/';
+  };
+  document.querySelectorAll('.lang-btn').forEach(function (b) {
+    var l = b.getAttribute('data-lang') || (b.id === 'langEN' ? 'en' : b.id === 'langTR' ? 'tr' : '');
+    b.classList.toggle('active', l === document.documentElement.lang);
+    if (b.hasAttribute('data-lang')) b.addEventListener('click', function () { setLang(l); });
+  });
+  </script>
+
+  <button class="chatbot-btn" id="chatbot-btn" aria-label="EduBot">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <span class="chatbot-btn-label">EduBot</span>
+  </button>
+  <div class="chatbot-popup" id="chatbot-popup" hidden>
+    <div class="chatbot-popup-header">
+      <span>EduBot</span>
+      <button class="chatbot-popup-close" id="chatbot-close" aria-label="Close">&#x2715;</button>
+    </div>
+    <iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe>
+  </div>
+
+  <script>
+  (function(){
+    var btn = document.getElementById('chatbot-btn');
+    var popup = document.getElementById('chatbot-popup');
+    var close = document.getElementById('chatbot-close');
+    var loaded = false;
+    btn.addEventListener('click', function(){
+      var hidden = popup.hasAttribute('hidden');
+      if(hidden){
+        popup.removeAttribute('hidden');
+        if(!loaded){
+          var iframe = popup.querySelector('iframe[data-src]');
+          if(iframe){ iframe.src = iframe.getAttribute('data-src'); loaded = true; }
+        }
+      } else {
+        popup.setAttribute('hidden','');
+      }
+    });
+    close.addEventListener('click', function(){ popup.setAttribute('hidden',''); });
+  })();
+  </script>
+
+</body>
+</html>

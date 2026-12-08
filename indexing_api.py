@@ -35,6 +35,9 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 8 Aralık 2026 — new TR+EN post: dubai-ikamet-vize / dubai-residence-visa-guide
+    "https://www.edualist.com/blog/dubai-ikamet-vize/",
+    "https://www.edualist.com/en/blog/dubai-residence-visa-guide/",
     # 7 Aralık 2026 — new EN post: dubai-teacher-salaries-2026 (EN translation of maaslar-ogretmen)
     "https://www.edualist.com/en/blog/dubai-teacher-salaries-2026/",
     # 7 Aralık 2026 — new EN post: cat4-test-preparation-dubai (EN translation of cat4-hazirligi-dubai)

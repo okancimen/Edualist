@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Google Analytics -->
+  <script>
+    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5KG3GY4CNJ';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
+  </script>
+  <meta charset="UTF-8">
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a.active,.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a.active::after,.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight:hover{background:rgba(219,175,46,.2)}.nav-links a.nav-blog-highlight::after{display:none}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07);border-color:rgba(11,33,58,.3)}html[lang=tr] .lang-btn[data-lang=tr]{display:none!important}html[lang=en] .lang-btn[data-lang=en]{display:none!important}.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('../../assets/hero-bg.webp') no-repeat center center/cover}.blog-back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);font-size:.875rem;font-weight:600;text-decoration:none;margin-bottom:2rem}.blog-post-main{padding:3.5rem 0 1.5rem}.blog-post-article{max-width:760px;margin:0 auto}.blog-post-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--text-muted);margin-bottom:1rem}.blog-post-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem, 4vw, 2.8rem);font-weight:700;color:var(--primary);line-height:1.25;margin-bottom:2.5rem}.blog-post-body{font-size:1.05rem;line-height:1.85;color:var(--text-dark)}.blog-summary{background:rgba(11,33,58,.04);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1rem 1.25rem;margin:1.25rem 0 1.75rem;font-size:.95rem;line-height:1.65;color:var(--text-dark)}.blog-callout{background:hsla(43,60%,95%,.85);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:.95rem;line-height:1.7;color:var(--text-dark)}.blog-post-body p{margin-bottom:1.25rem}.blog-post-body h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;font-weight:700;color:var(--primary);margin:2.5rem 0 .9rem;padding-bottom:.4rem;border-bottom:2px solid hsla(43,60%,52%,.25)}.blog-post-body h3{font-size:1.15rem;font-weight:600;color:var(--primary);margin:1.75rem 0 .6rem}.blog-post-body ul,.blog-post-body ol{margin:1rem 0 1.25rem 1.5rem;line-height:2}.blog-seo-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.75rem}.blog-seo-tag{background:hsla(43,60%,52%,.1);color:var(--primary);font-size:.78rem;font-weight:500;padding:.25rem .7rem;border-radius:50px;border:1px solid hsla(43,60%,52%,.2)}.blog-post-cta{padding:2rem 2.5rem;border-radius:var(--radius-lg);margin:2.5rem 0}.blog-post-cta h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;font-weight:700;color:var(--primary);margin-bottom:.6rem}.blog-post-cta p{color:var(--text-muted);margin-bottom:1.25rem;font-size:.97rem}.blog-faq{margin:2.5rem 0}.blog-faq h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;margin-bottom:1.5rem}.faq-item{border-bottom:1px solid hsla(212,66%,13%,.08);padding:1.1rem 0}.faq-q{font-size:1rem;font-weight:600;color:var(--primary);margin-bottom:.5rem}.faq-a{font-size:.93rem;color:var(--text-muted);line-height:1.7}.blog-related-section{padding:3rem 0 4rem;background:var(--bg-warm-secondary)}.blog-related-section h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:2rem;color:var(--primary);margin-bottom:2rem;text-align:center}.blog-related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}@media (max-width:900px){.blog-related-grid{grid-template-columns:1fr 1fr}}@media (max-width:600px){.blog-related-grid{grid-template-columns:1fr}}.blog-related-card{display:block;border-radius:var(--radius-md);overflow:hidden;background:#fff;box-shadow:var(--shadow-sm);transition:var(--transition-smooth)}.blog-related-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}.blog-related-card img{width:100%;height:160px;object-fit:cover}.blog-related-card-body{padding:1rem}.blog-related-card-title{font-size:.95rem;font-weight:600;color:var(--primary);line-height:1.4;margin-bottom:.4rem}.blog-related-card-meta{font-size:.78rem;color:var(--text-muted)}.footer{background:var(--primary);color:var(--text-light);padding:4rem 0 2rem}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;margin-bottom:3rem}@media (max-width:768px){.footer-grid{grid-template-columns:1fr;gap:2rem}}.footer-bio-col h3{font-family:var(--font-serif);font-size:1.6rem;font-weight:600;margin-bottom:1rem;color:var(--text-light)}.footer-bio-text{font-size:.92rem;color:rgba(255,255,255,.7);line-height:1.7}.footer-links-col h4,.footer-contact-col h4{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;font-weight:600;color:var(--accent);margin-bottom:1rem}.footer-links{list-style:none;display:flex;flex-direction:column;gap:.6rem}.footer-links a{font-size:.9rem;color:rgba(255,255,255,.75);transition:color .2s}.footer-links a:hover{color:var(--accent)}.footer-contact-list{list-style:none;display:flex;flex-direction:column;gap:.75rem}.footer-contact-item{display:flex;align-items:flex-start;gap:.75rem;font-size:.9rem;color:rgba(255,255,255,.75)}.footer-contact-item svg{flex-shrink:0;stroke:var(--accent);margin-top:.1rem}.footer-contact-item a{color:rgba(255,255,255,.75)}.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:rgba(255,255,255,.5);flex-wrap:wrap;gap:.75rem}.whatsapp-sticky{position:fixed;bottom:1.75rem;right:1.75rem;z-index:9999;display:flex;align-items:center;gap:.6rem;background:#25d366;color:#fff;text-decoration:none;padding:.75rem 1.25rem .75rem 1rem;border-radius:50px;box-shadow:0 4px 20px rgba(37,211,102,.45);font-size:.95rem;font-weight:600;transition:transform .2s ease,box-shadow .2s ease}.whatsapp-sticky:hover{transform:translateY(-3px);box-shadow:0 8px 28px rgba(37,211,102,.55)}.whatsapp-sticky svg{flex-shrink:0}.chatbot-btn{position:fixed;bottom:1.75rem;left:1.75rem;z-index:9999;display:flex;align-items:center;gap:.6rem;background:var(--primary);color:#fff;border:none;cursor:pointer;padding:.75rem 1.25rem .75rem 1rem;border-radius:50px;box-shadow:0 4px 20px rgba(11,33,58,.4);font-size:.95rem;font-weight:600;font-family:inherit;transition:transform .2s ease,box-shadow .2s ease}.chatbot-btn:hover{transform:translateY(-3px);box-shadow:0 8px 28px rgba(11,33,58,.55)}.chatbot-btn svg{flex-shrink:0}.chatbot-popup{position:fixed;bottom:5.5rem;left:1.75rem;z-index:9998;width:418px;height:540px;background:#fff;border-radius:16px;box-shadow:0 12px 48px rgba(11,33,58,.25);display:flex;flex-direction:column;overflow:hidden;animation:chatbot-pop-in .2s ease}.chatbot-popup[hidden]{display:none!important}.chatbot-popup-header{display:flex;align-items:center;justify-content:space-between;padding:.85rem 1rem;background:var(--primary);color:#fff;font-weight:600;font-size:.9rem;flex-shrink:0}.chatbot-popup-close{background:0 0;border:none;color:#fff;cursor:pointer;font-size:1.1rem;padding:.1rem .35rem;line-height:1;border-radius:4px;opacity:.75;transition:opacity .15s,background .15s}.chatbot-popup-close:hover{opacity:1;background:rgba(255,255,255,.15)}.chatbot-iframe{flex:1;width:100%;border:none}@keyframes chatbot-pop-in{from{opacity:0;transform:scale(.93) translateY(10px)}to{opacity:1;transform:scale(1) translateY(0)}}@media (max-width:768px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}@media (max-width:480px){.whatsapp-sticky{padding:.85rem;border-radius:50%}.whatsapp-sticky-label{display:none}.chatbot-btn{padding:.85rem;border-radius:50%}.chatbot-popup{left:.75rem;right:.75rem;width:auto;bottom:5rem;height:72vh}}.blog-cost-table{width:100%;border-collapse:collapse;font-size:.88rem;margin:1.5rem 0}.blog-cost-table th{background:var(--primary);color:#fff;padding:.65rem 1rem;text-align:left;font-weight:600;font-size:.82rem}.blog-cost-table td{padding:.55rem 1rem;border-bottom:1px solid hsla(212,66%,13%,.07)}.blog-cost-table tr:nth-child(even) td{background:hsla(212,66%,13%,.02)}.blog-cost-table tr:hover td{background:hsla(43,60%,52%,.07)}.blog-cost-table td:first-child{font-weight:600;color:var(--primary)}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dubai ve BAE İkamet Vizesi Rehberi 2026: Çalışma, Bağımlı ve Golden Visa | Edualist</title>
+  <meta name="description" content="Dubai'ye taşınan Türk aileler için kapsamlı ikamet vizesi rehberi: çalışma vizesi, bağımlı vize, Golden Visa, Emirates ID ve okul kaydı için gereken belgeler. Maliyetler ve zaman çizelgesi.">
+  <meta name="keywords" content="dubai ikamet vizesi 2026, bae ikamet vizesi türk, dubai bağımlı vize, dubai golden visa, emirates id, dubai okul kaydı vize, dubai çalışma vizesi, dubai ikamet izni, bae vize gereksinimleri, dubai taşınma vize">
+  <meta name="author" content="Özlem Çimen – Edualist">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/blog/dubai-ikamet-vize/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/blog/dubai-ikamet-vize/">
+  <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/blog/dubai-residence-visa-guide/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/blog/dubai-residence-visa-guide/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type"        content="article">
+  <meta property="og:locale"      content="tr_TR">
+  <meta property="og:title"       content="Dubai ve BAE İkamet Vizesi Rehberi 2026: Çalışma, Bağımlı ve Golden Visa">
+  <meta property="og:description" content="Dubai'ye taşınan Türk aileler için kapsamlı ikamet vizesi rehberi: çalışma vizesi, bağımlı vize, Golden Visa, Emirates ID ve okul kaydı için gereken belgeler.">
+  <meta property="og:url"         content="https://www.edualist.com/blog/dubai-ikamet-vize/">
+  <meta property="og:image"       content="https://www.edualist.com/assets/blog/thumb-dubai-tasima-takvimi.webp">
+  <meta property="article:published_time" content="2026-12-08">
+  <meta property="article:modified_time" content="2026-12-08">
+  <meta property="article:author" content="Özlem Çimen">
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Dubai ve BAE İkamet Vizesi Rehberi 2026: Çalışma, Bağımlı ve Golden Visa">
+  <meta name="twitter:description" content="Dubai'ye taşınan Türk aileler için kapsamlı ikamet vizesi rehberi: çalışma vizesi, bağımlı vize, Golden Visa, Emirates ID ve okul kaydı için gereken belgeler.">
+  <meta name="twitter:image"       content="https://www.edualist.com/assets/blog/thumb-dubai-tasima-takvimi.webp">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Dubai ve BAE İkamet Vizesi Rehberi 2026: Çalışma, Bağımlı ve Golden Visa",
+    "description": "Dubai'ye taşınan Türk aileler için kapsamlı ikamet vizesi rehberi: çalışma vizesi, bağımlı vize, Golden Visa, Emirates ID ve KHDA okul kaydı için gereken belgeler, maliyetler ve zaman çizelgesi.",
+    "author": {
+      "@type": "Person",
+      "name": "Özlem Çimen", "jobTitle": "Uluslararası Eğitim Danışmanı",
+      "url": "https://www.edualist.com/hakkimda/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Edualist",
+      "url": "https://www.edualist.com", "logo": {"@type": "ImageObject", "url": "https://www.edualist.com/assets/favicon.svg"}
+    },
+    "datePublished": "2026-12-08T00:00:00+00:00",
+    "dateModified": "2026-12-08T00:00:00+00:00",
+    "wordCount": 2800,
+    "inLanguage": "tr",
+    "url": "https://www.edualist.com/blog/dubai-ikamet-vize/",
+    "image": "https://www.edualist.com/assets/blog/thumb-dubai-tasima-takvimi.webp",
+    "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": [".blog-summary", ".blog-post-title"]
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Dubai'de çocuk okula kaydolmak için mutlaka ikamet vizesi gerekiyor mu?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Evet. KHDA'ya kayıtlı tüm Dubai okulları, çocukların kayıt işlemini tamamlayabilmesi için geçerli bir BAE ikamet vizesi ve Emirates ID zorunlu tutar. Turist vizesiyle okula kayıt yapılamaz. Ancak vize işlemleri sürerken okul araştırmasına ve ön başvurulara hemen başlayabilirsiniz; nihai kayıt için vize beklenir."}
+      },
+      {
+        "@type": "Question",
+        "name": "Çalışma vizesi olmadan eşimi ve çocuklarımı Dubai'ye getirebilir miyim?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Bağımlı vize (dependent visa) alabilmek için önce çalışma vizesi sahibi olmanız şarttır. Çalışma vizesi onaylandıktan sonra işvereninizin desteğiyle eş ve çocuklar için bağımlı vize başvurusu yapılır. Bu nedenle aile ile Dubai'ye taşınma planında çalışma vizesi her zaman ilk adımdır."}
+      },
+      {
+        "@type": "Question",
+        "name": "Emirates ID ne zaman alınmalı, okul kaydı için Emirates ID beklenmeli mi?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Emirates ID, biyometrik randevu sonrasında 1–3 haftada hazır olur. Çoğu KHDA okulu, ikamet vizesi onaylandıktan sonra Emirates ID beklenmeksizin koşullu kayıt başlatılmasına izin verir; nihai kaydı Emirates ID ile tamamlarsınız. Bu nedenle Emirates ID'yi beklemek yerine ikamet vizesi çıktığında hemen okul araştırmasına başlamalısınız."}
+      },
+      {
+        "@type": "Question",
+        "name": "Golden Visa için minimum yatırım tutarı nedir ve çocuklar bu vizeden yararlanabilir mi?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Golden Visa için gayrimenkul yolu ile başvuruda minimum 2 milyon AED değerinde mülk sahibi olunması gerekir. Golden Visa, 10 yıllık ikamet hakkı tanır ve aile üyelerine (eş ve çocuklar) da sponsor olunabilir. Çocuklar bu vize kapsamında herhangi bir KHDA okuluna kayıt yaptırabilir; vize sponsoru değiştiğinde ayrıca işlem gerekmez."}
+      },
+      {
+        "@type": "Question",
+        "name": "Türk nüfus cüzdanı ve doğum belgesi Dubai vize işlemlerinde kabul ediliyor mu?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Türkiye'de alınan doğum belgesi, evlilik cüzdanı ve buna benzer resmi belgeler Dubai ikamet vizesi başvurularında Apostille onaylı ve yeminli tercümeli olarak kabul edilir. Belgeleri Türkiye'de Apostille yaptırmadan Dubai'ye gitmeyin; bu süreç BAE'den oldukça uzun sürer ve okul kaydını geciktirebilir."}
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.edualist.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.edualist.com/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "Dubai İkamet Vizesi Rehberi 2026", "item": "https://www.edualist.com/blog/dubai-ikamet-vize/" }
+    ]
+  }
+  </script>
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
+  </script>
+
+  <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+
+  <link rel="preload" as="image" href="../../assets/hero-bg.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="style" href="../../styles.css?v=16">
+  <link rel="stylesheet" href="../../styles.css?v=16" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../../styles.css?v=16"></noscript>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="header-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="/" class="logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/dubai/">Dubai'de Okul</a></li>
+        <li><a href="/uluslararasi-okul-danismanligi/">Danışmanlık</a></li>
+        <li><a href="/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+        <li><a href="/blog/" class="nav-blog-highlight">Blog</a></li>
+        <li><a href="/neden-biz/">Hakkımızda</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="lang-toggle" role="group">
+          <button class="lang-btn active" data-lang="tr" id="langTR" onclick="setLang('tr')">🇹🇷 TR</button>
+          <button class="lang-btn" data-lang="en" id="langEN" onclick="setLang('en')">🇬🇧 EN</button>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Menüyü aç">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- POST HERO -->
+  <section class="blog-post-hero">
+    <div class="container">
+      <a href="/blog/" class="blog-back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        <span>Blog'a Dön</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- POST CONTENT -->
+  <main class="blog-post-main">
+    <div class="container">
+      <article class="blog-post-article">
+
+        <div class="blog-post-meta">
+          <span>8 Aralık 2026</span>
+          <span><a href="/hakkimda/" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(219,175,46,0.4)">Özlem Çimen</a></span>
+          <span>12 dakika okuma</span>
+          <span>Vize · Dubai · Taşınma</span>
+        </div>
+
+        <div class="blog-post-body">
+
+          <h1 class="blog-post-title">Dubai ve BAE İkamet Vizesi Rehberi 2026: Çalışma, Bağımlı ve Golden Visa</h1>
+
+          <div class="blog-seo-tags">
+            <span class="blog-seo-tag">Dubai ikamet vizesi 2026</span>
+            <span class="blog-seo-tag">BAE bağımlı vize</span>
+            <span class="blog-seo-tag">Dubai Golden Visa</span>
+            <span class="blog-seo-tag">Emirates ID</span>
+            <span class="blog-seo-tag">Dubai okul kaydı vize</span>
+            <span class="blog-seo-tag">Dubai çalışma vizesi</span>
+            <span class="blog-seo-tag">Dubai'ye taşınma vize</span>
+          </div>
+
+          <img src="../../assets/blog/thumb-dubai-tasima-takvimi.webp" alt="Dubai İkamet Vizesi Rehberi 2026" width="760" height="400" loading="eager" decoding="async" style="width:100%;height:auto;border-radius:12px;margin-bottom:1.75rem;object-fit:cover">
+
+          <p>Dubai'ye iş ve okul amacıyla taşınan Türk aileler için en kritik ön adım, ikamet vizesidir. KHDA'ya (Dubai Bilgi ve İnsani Gelişim Otoritesi) kayıtlı hiçbir Dubai okulu, geçerli BAE ikamet vizesi ve Emirates ID olmaksızın bir çocuğun kaydını tamamlayamaz. Bu demek oluyor ki: vize süreci ne kadar erken başlarsa, okul araştırması ve kayıt süreçleri o kadar rahat ilerler.</p>
+
+          <div class="blog-summary">
+            <strong>Bu yazıda:</strong> Dubai'deki ikamet vizesi türleri (çalışma, bağımlı, Golden Visa) · Adım adım başvuru süreci · Gerekli belgeler listesi · Maliyet tablosu (AED) · Emirates ID süreci · KHDA okul kaydı ile ilişkisi · Sık yapılan hatalar ve pratik tavsiyeler
+          </div>
+
+          <div class="blog-callout">
+            <strong>Önemli not:</strong> Vize ücretleri AED cinsindendir ve işveren ya da başvuru sahibi tarafından doğrudan BAE makamlarına ödenir. Bu ücretler Türkiye'den TL ile değil, Dubai'de AED ile ödeneceğinden döviz kuruna göre değişmez.
+          </div>
+
+          <h2>Neden Önce Vize, Sonra Okul?</h2>
+
+          <p>Çoğu aile Dubai'ye taşınma planını yaparken önce okul araştırmasını, ardından vize işlemlerini düşünür. Ancak bu sıralama geri tepebilir. KHDA okulları, okul kaydı için çocukların ikamet vizesini zorunlu tutar; turist vizesiyle başvuru kabul edilmez. Ancak bu durum, okul araştırmasını ertelemeniz gerektiği anlamına gelmez — tam tersine, vize sürecinizi başlatırken okul araştırmasını da paralel yürütmelisiniz.</p>
+
+          <p>Pratik kural şudur: <strong>vize başvurusunu okul başlangıcından en az 4–6 ay önce başlatın.</strong> Çalışma vizesi ortalama 4–6 hafta sürer; ardından bağımlı vize için ek 2–4 hafta gerekir. Emirates ID ise biyometrik randevudan sonra 1–3 haftada hazır olur. Okulların kayıt takvimlerini göz önünde bulundurduğunuzda bu süreleri oldukça erken planlamak gerekir.</p>
+
+          <p>Dubai'ye taşınma sürecini bütünüyle planlamak istiyorsanız <a href="/blog/dubai-tasima-takvimi-2027/" style="color:var(--accent)">Dubai Taşınma Takvimi 2027 rehberimizi</a> de incelemenizi öneririm.</p>
+
+          <h2>Dubai İkamet Vizesi Türleri: Karşılaştırma Tablosu</h2>
+
+          <div style="overflow-x:auto">
+          <table class="blog-cost-table">
+            <thead>
+              <tr>
+                <th>Vize Türü</th>
+                <th>Süre</th>
+                <th>Sponsor</th>
+                <th>Yaklaşık Maliyet (AED)</th>
+                <th>İşlem Süresi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Çalışma Vizesi (Employment Visa)</td><td>2 yıl (yenilenebilir)</td><td>İşveren</td><td>500–1.500 AED (işveren öder)</td><td>4–6 hafta</td></tr>
+              <tr><td>Bağımlı Vize (Dependent Visa)</td><td>2 yıl (çalışma vizesiyle eş)</td><td>Çalışan ebeveyn</td><td>500–1.000 AED/kişi</td><td>2–4 hafta</td></tr>
+              <tr><td>Golden Visa</td><td>10 yıl (yenilenebilir)</td><td>Sahip / kurum</td><td>2.800–5.000 AED</td><td>4–8 hafta</td></tr>
+              <tr><td>Yatırımcı Vizesi</td><td>3–5 yıl</td><td>Şirket / mülk</td><td>1.500–3.000 AED</td><td>3–6 hafta</td></tr>
+            </tbody>
+          </table>
+          </div>
+
+          <div class="blog-callout">
+            <strong>Not:</strong> Maliyet aralıkları hükümet harçlarını ve temel işlem ücretlerini kapsar. Aracı firma veya PRO (Public Relations Officer) kullanılması ek ücret doğurabilir. İşveren desteğiyle yapılan çalışma vizesinde genellikle tüm masraflar işveren tarafından karşılanır.
+          </div>
+
+          <h2>1. Çalışma Vizesi (Employment Visa)</h2>
+
+          <p>Dubai'ye iş teklifiyle gelen expatların büyük çoğunluğu çalışma vizesiyle gelir. Bu vize, işverenin Dubai'deki yetkili kurumlar aracılığıyla sponsorluğunu üstlenmesiyle başlar.</p>
+
+          <h3>Süreç Nasıl İşler?</h3>
+          <ol>
+            <li><strong>İşveren onayı:</strong> Dubai'deki işveren MOHRE (İnsan Kaynakları ve Emiratlaştırma Bakanlığı) üzerinden çalışma izni talebinde bulunur.</li>
+            <li><strong>Giriş vizesi:</strong> Onay geldiğinde çalışana UAE'ye giriş izni (entry permit) verilir. Bu belge ile Dubai'ye girilir.</li>
+            <li><strong>Tıbbi muayene:</strong> Dubai'deki sağlık merkezlerinde gerçekleştirilen tıbbi testler (kan tahlili, akciğer röntgeni). Genellikle 1–2 iş günü sürer.</li>
+            <li><strong>Emirates ID başvurusu:</strong> Biyometrik bilgilerin (parmak izi, fotoğraf) alındığı ICA (Federal Kimlik ve Vatandaşlık Otoritesi) merkezine başvuru.</li>
+            <li><strong>Vize damgası / etkinleştirme:</strong> Pasaporta vize damgası vurulur ve ikamet hakkı aktive edilir.</li>
+          </ol>
+
+          <h3>Çalışma Vizesi Maliyeti</h3>
+          <p>Çalışma vizesi ücretleri genellikle <strong>500–1.500 AED</strong> arasında değişir ve bu ücretler neredeyse her zaman işveren tarafından ödenir. Türk çalışanların bu konuda işverenle sözleşme görüşmelerinde netleştirmesi gereken bir maddedir. Vize ücreti işveren tarafından ödenmiyorsa bu durum sözleşmede mutlaka belirtilmelidir.</p>
+
+          <h2>2. Bağımlı Vize (Dependent Visa): Okul Kaydının Anahtarı</h2>
+
+          <p>Çalışma vizesi alan kişi, eşini ve çocuklarını bağımlı vize (dependent/family visa) ile sponsor olarak Dubai'ye getirebilir. Bu vize, aile birleşimi ve çocukların okul kaydı için vazgeçilmezdir.</p>
+
+          <h3>Bağımlı Vize İçin Temel Şartlar</h3>
+          <ul>
+            <li>Sponsorun (çalışanın) geçerli BAE çalışma vizesi ve ikamet iznine sahip olması</li>
+            <li>Yeterli gelir düzeyinin belgelenmesi (genellikle asgari 4.000 AED/ay beklenir)</li>
+            <li>Eş için: evlilik cüzdanı (Apostille'li ve yeminli tercümeli)</li>
+            <li>Çocuklar için: doğum belgesi (Apostille'li ve yeminli tercümeli)</li>
+            <li>Pasaportların geçerliliğinin en az 6 ay olması</li>
+          </ul>
+
+          <h3>Bağımlı Vize Maliyeti</h3>
+          <p>Her bir aile üyesi için (eş veya çocuk) bağımlı vize ücreti <strong>500–1.000 AED</strong> arasındadır. İki çocuklu bir aile için eş dahil toplam 3 kişinin bağımlı vize ücreti yaklaşık <strong>1.500–3.000 AED</strong> tutabilir. Bu masraf, işverenin katkısına göre değişir; bazı şirketler aile vizelerini de karşılar.</p>
+
+          <div class="blog-callout">
+            <strong>Kritik kural:</strong> Çocuklar bağımlı vize olmaksızın KHDA okuluna kayıt yaptıramaz. Vize onaylandıktan sonra Emirates ID beklenmeksizin okulun koşullu kaydını başlatmasını talep edebilirsiniz; bu Dubai'de yaygın bir uygulamadır.
+          </div>
+
+          <h2>3. Gerekli Belgeler Listesi</h2>
+
+          <p>Vize başvurularında istenen belgeler vize türüne ve başvurucunun milliyetine göre küçük farklılıklar gösterebilir. Türk vatandaşları için standart gereksinimler aşağıdaki tabloda özetlenmiştir.</p>
+
+          <div style="overflow-x:auto">
+          <table class="blog-cost-table">
+            <thead>
+              <tr>
+                <th>Belge</th>
+                <th>Çalışma Vizesi</th>
+                <th>Bağımlı Vize</th>
+                <th>Notlar</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Pasaport (6+ ay geçerli)</td><td>✓</td><td>✓</td><td>Tüm aile üyeleri için</td></tr>
+              <tr><td>Pasaport fotoğrafı (beyaz fon)</td><td>✓</td><td>✓</td><td>Son 6 ay içinde çekilmiş</td></tr>
+              <tr><td>Tıbbi uygunluk belgesi</td><td>✓</td><td>✓ (12 yaş üstü)</td><td>Dubai'deki sağlık merkezlerinden</td></tr>
+              <tr><td>İşveren mektubu (NOC)</td><td>✓</td><td>Sponsor için ✓</td><td>İşverenin resmi antetli kağıdında</td></tr>
+              <tr><td>İş sözleşmesi / maaş belgesi</td><td>✓</td><td>Sponsor için ✓</td><td>Yeterli gelirin kanıtı</td></tr>
+              <tr><td>Evlilik cüzdanı</td><td>—</td><td>✓ (eş için)</td><td>Apostille + yeminli tercüme gerekli</td></tr>
+              <tr><td>Doğum belgesi</td><td>—</td><td>✓ (çocuklar için)</td><td>Apostille + yeminli tercüme gerekli</td></tr>
+              <tr><td>Sponsor ikamet vizesi kopyası</td><td>—</td><td>✓</td><td>Çalışanın vize fotokopisi</td></tr>
+              <tr><td>Emirates ID başvurusu</td><td>✓</td><td>✓</td><td>Vize onayı sonrasında</td></tr>
+            </tbody>
+          </table>
+          </div>
+
+          <div class="blog-post-cta glass">
+            <h3>Dubai'ye taşınma sürecinizi birlikte planlayalım</h3>
+            <p>Vize takviminizi, okul araştırmanızı ve çocuğunuzun KHDA okul kaydını tek bir çerçevede yönetmek için danışmanlık görüşmesi alabilirsiniz. 20 yılı aşkın uluslararası eğitim deneyimiyle ailenize özel yol haritası sunuyorum.</p>
+            <a href="/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="display:inline-flex">Ücretsiz Görüşme Talep Et</a>
+          </div>
+
+          <h2>4. Emirates ID: Süreci ve Zaman Çizelgesi</h2>
+
+          <p>Emirates ID, BAE'de yaşayan tüm bireylerin taşımak zorunda olduğu ulusal kimlik kartıdır. İkamet vizesi başvurusuyla eş zamanlı veya hemen ardından başlatılır.</p>
+
+          <h3>Emirates ID Başvuru Süreci</h3>
+          <ol>
+            <li>ICA (Federal Kimlik ve Vatandaşlık Otoritesi) merkezine biyometrik randevu alınır (parmak izi + fotoğraf).</li>
+            <li>Randevu günü kimlik belgeleri, pasaport ve vize onay belgeleri ibraz edilir.</li>
+            <li>Başvuru ücreti ödenir: <strong>370 AED</strong> (standart işlem).</li>
+            <li>Fiziksel kart 1–3 hafta içinde posta veya merkez aracılığıyla teslim edilir.</li>
+          </ol>
+
+          <div class="blog-callout">
+            <strong>Okul kaydı için Emirates ID beklenmeli mi?</strong> Hayır. Dubai'deki okulların büyük çoğunluğu, ikamet vizesi onayı olan ailelerin koşullu kayıt başlatmasına izin verir. Emirates ID hazır olduğunda kayıt tamamlanır. Bu nedenle Emirates ID'yi bekleyerek okul araştırmasını geciktirmek hata olur.
+          </div>
+
+          <h2>5. Maliyet Özeti (AED)</h2>
+
+          <div style="overflow-x:auto">
+          <table class="blog-cost-table">
+            <thead>
+              <tr>
+                <th>İşlem</th>
+                <th>Yaklaşık Maliyet (AED)</th>
+                <th>Kim Öder?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Çalışma vizesi (tüm harçlar)</td><td>500–1.500</td><td>Genellikle işveren</td></tr>
+              <tr><td>Tıbbi muayene (çalışan)</td><td>300–500</td><td>İşveren veya çalışan</td></tr>
+              <tr><td>Bağımlı vize – eş</td><td>500–1.000</td><td>Çalışan (sponsor)</td></tr>
+              <tr><td>Bağımlı vize – her çocuk</td><td>500–1.000</td><td>Çalışan (sponsor)</td></tr>
+              <tr><td>Tıbbi muayene – eş</td><td>300–500</td><td>Çalışan (sponsor)</td></tr>
+              <tr><td>Emirates ID – her kişi</td><td>370</td><td>Başvuru sahibi</td></tr>
+              <tr><td>Apostille ve tercüme (Türkiye'de)</td><td>500–1.500 TL/belge</td><td>Başvuru sahibi</td></tr>
+              <tr><td><strong>Toplam (2 çocuklu aile, tahmini)</strong></td><td><strong>4.000–8.000 AED</strong></td><td>Sponsor + işveren desteği</td></tr>
+            </tbody>
+          </table>
+          </div>
+
+          <h2>6. Zaman Çizelgesi: Okul Başlangıcına Göre Planlama</h2>
+
+          <p>Dubai'de okullar Eylül ayında başlar ve KHDA kayıt süreçleri genellikle Mart–Mayıs döneminde yoğunlaşır. Bu takvim göz önüne alındığında vize süreçlerini en geç <strong>Mart–Nisan başında</strong> başlatmanız gerekir.</p>
+
+          <div style="overflow-x:auto">
+          <table class="blog-cost-table">
+            <thead>
+              <tr>
+                <th>Zaman (Eylül başlangıcına göre)</th>
+                <th>Yapılması Gerekenler</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>6–8 ay önce (Ocak–Şubat)</td><td>İş teklifini kesinleştir, okul araştırmasına başla, Türkiye'de Apostille belgelerini hazırla</td></tr>
+              <tr><td>5–6 ay önce (Mart–Nisan)</td><td>Çalışma vizesi başvurusunu başlat, okulları ziyaret et veya sanal tur planla</td></tr>
+              <tr><td>4–5 ay önce (Nisan–Mayıs)</td><td>Çalışma vizesi onayını bekle, okula ön kayıt formu doldur</td></tr>
+              <tr><td>3–4 ay önce (Mayıs–Haziran)</td><td>Bağımlı vize başvurusunu başlat, tıbbi muayeneleri tamamla</td></tr>
+              <tr><td>2–3 ay önce (Haziran–Temmuz)</td><td>Emirates ID biyometrik randevusunu al, koşullu okul kaydını başlat</td></tr>
+              <tr><td>1–2 ay önce (Temmuz–Ağustos)</td><td>Emirates ID teslimi, okul kaydını tamamla, kıyafet ve malzeme alımı</td></tr>
+              <tr><td>Eylül</td><td>Okul başlangıcı</td></tr>
+            </tbody>
+          </table>
+          </div>
+
+          <p>Dubai'deki okul ücretleri hakkında bilgi almak için <a href="/blog/dubai-okul-ucretleri-2026/" style="color:var(--accent)">Dubai Okul Ücretleri 2026 rehberimizi</a> inceleyebilirsiniz. Okul kayıt süreci hakkında ise <a href="/blog/dubai-okul-kayit-rehberi/" style="color:var(--accent)">Dubai Okul Kayıt Rehberi</a> yazımız kapsamlı bilgi sunmaktadır.</p>
+
+          <h2>7. Golden Visa: 10 Yıllık İkamet Hakkı</h2>
+
+          <p>Golden Visa, 2019'da tanıtılan ve uzun vadeli Dubai ikamet hakkı arayan aileler için güçlü bir alternatiftir. 10 yıl geçerli olan bu vize, her 2 yılda bir yenileme zorunluluğunu ortadan kaldırır ve aile üyelerine kapsamlı ikamet güvencesi sağlar.</p>
+
+          <h3>Golden Visa İçin Uygunluk Kriterleri</h3>
+          <ul>
+            <li><strong>Gayrimenkul yatırımı:</strong> Minimum 2 milyon AED değerinde Dubai mülkü sahibi olmak</li>
+            <li><strong>Girişimci:</strong> Onaylı projesine en az 500.000 AED yatırım yapan girişimci</li>
+            <li><strong>Olağanüstü yetenek:</strong> Bilim, sanat, spor, tıp veya teknoloji alanında belgelenmiş başarı</li>
+            <li><strong>Üst düzey yönetici:</strong> Belirlenen maaş eşiğini karşılayan C-level yöneticiler</li>
+            <li><strong>Öğrenci:</strong> BAE üniversitelerinde lisans veya lisansüstü okuyup yüksek not ortalaması yakalamış öğrenciler</li>
+          </ul>
+
+          <h3>Golden Visa'nın Ailelere Faydaları</h3>
+          <ul>
+            <li>Eş ve tüm çocuklar için 10 yıllık bağımlı ikamet hakkı</li>
+            <li>Sponsor (çalışan ebeveyn) işini değiştirse bile vize geçerliliğini korur</li>
+            <li>KHDA okullarına herhangi bir ek işlem gerekmeksizin kayıt yaptırılabilir</li>
+            <li>Daha uzun süre Dubai dışında kalma imkânı (standart vizede 6 ay sınırı vardır)</li>
+          </ul>
+
+          <div class="blog-callout">
+            <strong>Mülk yatırımcıları için hatırlatma:</strong> 2 milyon AED eşiği brüt mülk değeri üzerinden hesaplanır; ipotek (mortgage) durumunda ödenen taksitler değil, mülkün toplam değeri dikkate alınır. Piyasa değeri 2 milyon AED'in altına düştüğünde Golden Visa yenileme hakkı etkilenebilir.
+          </div>
+
+          <h2>8. Sık Yapılan Hatalar</h2>
+
+          <h3>Hata 1: Emirates ID'yi Bekleyerek Okul Araştırmasını Geciktirmek</h3>
+          <p>Emirates ID başvurusu yapıldıktan sonra 1–3 hafta bekleme süresi vardır. Bu süre zarfında okul araştırması, ziyaret ve ön başvuru yapılabilir. Birçok aile Emirates ID'nin ellerine geçmesini bekleyerek değerli zaman kaybeder ve hedefledikleri okulda kontenjan dolabilir.</p>
+
+          <h3>Hata 2: Apostille Belgelerini Türkiye'de Hazırlamamak</h3>
+          <p>Evlilik cüzdanı ve doğum belgeleri BAE'de de apostille yaptırılabilir ancak bu süreç Türkiye'ye kıyasla çok daha uzun ve pahalıdır. Türkiye'den ayrılmadan önce tüm resmî belgeleri noterce onaylatıp apostille işlemini tamamlayın.</p>
+
+          <h3>Hata 3: Bağımlı Vizeden Önce Ailenin Dubai'ye Gelmesi</h3>
+          <p>Bağımlı vize henüz onaylanmamışken aileyi turist vizesiyle Dubai'ye getirip ardından vizeye geçiş yapmak hem daha pahalı hem de daha uzun sürebilir. Mümkün olduğunda tüm aile, bağımlı vize onaylandıktan sonra birlikte seyahat etmeli veya ebeveyn bağımlı vizeyi tamamladıktan sonra aileyi getirmelidir.</p>
+
+          <h3>Hata 4: Minimum Gelir Şartını Hesaba Katmamak</h3>
+          <p>Bağımlı vize için işverenin maaş belgesi istenir ve genellikle minimum 4.000 AED/ay gelir şartı aranır. Maaş bu eşiğin altındaysa ek belge veya garanti gerekebilir. Çalışma koşullarını müzakere ederken bu eşiği göz önünde bulundurun.</p>
+
+          <div class="blog-faq">
+            <h2>Sık Sorulan Sorular</h2>
+
+            <div class="faq-item">
+              <p class="faq-q">Dubai'de çocuk okula kaydolmak için mutlaka ikamet vizesi gerekiyor mu?</p>
+              <p class="faq-a">Evet. KHDA'ya kayıtlı tüm Dubai okulları, çocukların kayıt işlemini tamamlayabilmesi için geçerli bir BAE ikamet vizesi ve Emirates ID zorunlu tutar. Turist vizesiyle okula kayıt yapılamaz. Ancak vize işlemleri sürerken okul araştırmasına ve ön başvurulara hemen başlayabilirsiniz; nihai kayıt için vize beklenir.</p>
+            </div>
+
+            <div class="faq-item">
+              <p class="faq-q">Çalışma vizesi olmadan eşimi ve çocuklarımı Dubai'ye getirebilir miyim?</p>
+              <p class="faq-a">Hayır. Bağımlı vize (dependent visa) alabilmek için önce çalışma vizesi sahibi olmanız şarttır. Çalışma vizesi onaylandıktan sonra işverenin desteğiyle eş ve çocuklar için bağımlı vize başvurusu yapılır. Bu nedenle aile ile Dubai'ye taşınma planında çalışma vizesi her zaman ilk adımdır.</p>
+            </div>
+
+            <div class="faq-item">
+              <p class="faq-q">Emirates ID ne zaman alınmalı, okul kaydı için Emirates ID beklenmeli mi?</p>
+              <p class="faq-a">Emirates ID, biyometrik randevu sonrasında 1–3 haftada hazır olur. Çoğu KHDA okulu, ikamet vizesi onaylandıktan sonra Emirates ID beklenmeksizin koşullu kayıt başlatılmasına izin verir; nihai kaydı Emirates ID ile tamamlarsınız. Bu nedenle Emirates ID'yi beklemek yerine ikamet vizesi çıktığında hemen okul araştırmasına başlamalısınız.</p>
+            </div>
+
+            <div class="faq-item">
+              <p class="faq-q">Golden Visa için minimum yatırım tutarı nedir ve çocuklar bu vizeden yararlanabilir mi?</p>
+              <p class="faq-a">Golden Visa için gayrimenkul yolu ile başvuruda minimum 2 milyon AED değerinde mülk sahibi olunması gerekir. Golden Visa, 10 yıllık ikamet hakkı tanır ve aile üyelerine (eş ve çocuklar) da sponsor olunabilir. Çocuklar bu vize kapsamında herhangi bir KHDA okuluna kayıt yaptırabilir; vize sponsoru değiştiğinde ayrıca işlem gerekmez.</p>
+            </div>
+
+            <div class="faq-item">
+              <p class="faq-q">Türk nüfus cüzdanı ve doğum belgesi Dubai vize işlemlerinde kabul ediliyor mu?</p>
+              <p class="faq-a">Türkiye'de alınan doğum belgesi, evlilik cüzdanı ve buna benzer resmi belgeler Dubai ikamet vizesi başvurularında Apostille onaylı ve yeminli tercümeli olarak kabul edilir. Belgeleri Türkiye'de Apostille yaptırmadan Dubai'ye gitmeyin; bu süreç BAE'den oldukça uzun sürer ve okul kaydını geciktirebilir.</p>
+            </div>
+          </div>
+
+          <div class="blog-post-cta glass">
+            <h3>Vize sürecinizi planlamaya hazır mısınız?</h3>
+            <p>Dubai ikamet vizesi, bağımlı vize ve çocuğunuzun okul kaydını birlikte değerlendirmek için ücretsiz bir görüşme planlayabiliriz. 20 yılı aşkın uluslararası eğitim deneyimiyle ailenize özel bir yol haritası sunuyorum.</p>
+            <a href="/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="display:inline-flex">Ücretsiz Görüşme Talep Et</a>
+          </div>
+
+        </div><!-- .blog-post-body -->
+
+        <aside class="blog-author-box" style="display:flex;gap:1.1rem;align-items:flex-start;margin:2.5rem 0;padding:1.4rem 1.5rem;border:1px solid var(--border-card,rgba(11,33,58,.08));border-left:3px solid var(--accent,#DBAF2E);border-radius:10px;background:var(--bg-card,rgba(11,33,58,.02))">
+          <picture>
+            <source srcset="/assets/founder-avatar-160.webp" type="image/webp">
+            <img src="/assets/founder-avatar-160.webp" alt="Özlem Çimen" width="72" height="72" loading="lazy" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;flex-shrink:0;border:2px solid var(--accent,#DBAF2E)">
+          </picture>
+          <div>
+            <p style="margin:0;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Yazar</p>
+            <p style="margin:.15rem 0 .4rem;font-size:1.1rem;font-weight:700"><a href="/hakkimda/" style="color:var(--primary,#0b213a);text-decoration:none">Özlem Çimen</a></p>
+            <p style="margin:0;font-size:.95rem;line-height:1.7">Uluslararası eğitim danışmanı ve Edualist'in kurucusu. TED İstanbul Koleji, ENKA Okulları ve IICS'de 20 yılı aşkın öğretmenlik, bölüm başkanlığı ve yöneticilik deneyimi; kendi çocuklarını 5 ülkede uluslararası okullarda okuturken geliştirdiği bakış açısını ailelere aktarıyor.</p>
+            <p style="margin:.5rem 0 0;font-size:.9rem"><a href="/hakkimda/" style="color:var(--accent-hover,#b8921f);font-weight:600">Özlem Çimen Hakkında &#8594;</a></p>
+          </div>
+        </aside>
+
+        <aside class="blog-cluster-box" style="margin:2rem 0;padding:1.4rem 1.5rem;border-radius:10px;background:var(--bg-warm-secondary,#f3efe8)">
+          <p style="margin:0 0 .8rem;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Bu konudaki tüm rehberler</p>
+          <p style="margin:0 0 .9rem;font-size:1.15rem;font-weight:700;color:var(--primary,#0b213a)">Dubai'ye Taşınma ve Okul Süreci</p>
+          <ul style="margin:0;padding-left:1.1rem;columns:2 260px;column-gap:2rem;line-height:1.6">
+            <li style="break-inside:avoid"><a href="/blog/dubai-tasima-takvimi-2027/" style="color:var(--primary,#0b213a)">Dubai Taşınma Takvimi 2027</a></li>
+            <li style="break-inside:avoid"><a href="/blog/dubai-okul-ucretleri-2026/" style="color:var(--primary,#0b213a)">Dubai Okul Ücretleri 2026</a></li>
+            <li style="break-inside:avoid"><a href="/blog/dubai-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">Dubai Okul Kayıt Rehberi</a></li>
+            <li style="break-inside:avoid"><a href="/blog/dubai-maaslar-ogretmen/" style="color:var(--primary,#0b213a)">Dubai'de Öğretmen Maaşları 2026</a></li>
+            <li style="break-inside:avoid"><a href="/blog/dubai-sen-rehberi/" style="color:var(--primary,#0b213a)">Dubai'de Özel Eğitime İhtiyaç (SEN)</a></li>
+          </ul>
+        </aside>
+
+      </article>
+    </div>
+  </main>
+
+  <section class="blog-related-section">
+    <div class="container">
+      <h2>İlgili Rehberler</h2>
+      <div class="blog-related-grid">
+        <a href="/blog/dubai-tasima-takvimi-2027/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-dubai-tasima-takvimi.webp" alt="Dubai Taşınma Takvimi 2027" width="400" height="160" loading="lazy" decoding="async">
+          <div class="blog-related-card-body">
+            <p class="blog-related-card-title">Dubai Taşınma Takvimi 2027: Ailesini Dubai'ye Götürmek İsteyenler İçin Adım Adım Plan</p>
+            <p class="blog-related-card-meta">Ara 2026 · 11 dk</p>
+          </div>
+        </a>
+        <a href="/blog/dubai-okul-ucretleri-2026/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-dubai-tasima-takvimi.webp" alt="Dubai Okul Ücretleri 2026" width="400" height="160" loading="lazy" decoding="async">
+          <div class="blog-related-card-body">
+            <p class="blog-related-card-title">Dubai Okul Ücretleri 2026–27: KHDA'ya Göre Tam Ücret Tablosu</p>
+            <p class="blog-related-card-meta">Eyl 2026 · 10 dk</p>
+          </div>
+        </a>
+        <a href="/blog/dubai-okul-kayit-rehberi/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-dubai-tasima-takvimi.webp" alt="Dubai Okul Kayıt Rehberi" width="400" height="160" loading="lazy" decoding="async">
+          <div class="blog-related-card-body">
+            <p class="blog-related-card-title">Dubai'de Okul Kaydı: Başvuru Süreci ve Dikkat Edilmesi Gerekenler</p>
+            <p class="blog-related-card-meta">Eki 2026 · 9 dk</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Özlem Çimen, 20 yılı aşkın deneyimiyle ailelere okul seçimi, müfredat kararları ve akademik geçişlerde rehberlik eden uluslararası eğitim danışmanıdır.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Hızlı Bağlantılar</h4>
+          <ul class="footer-links">
+            <li><a href="/hakkimda/">Hakkımızda</a></li>
+            <li><a href="/#hizmetler">Hizmetler</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/uluslararasi-okul-danismanligi/">Görüşme Rezervasyonu</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>İletişim</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div><span>Dubai, Birleşik Arap Emirlikleri</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.253 5.622 5.91-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              <div><a href="https://x.com/OzlemGunayCimen" target="_blank" rel="noopener noreferrer">X / Twitter</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. Tüm hakları saklıdır.</div>
+        <div><a href="/gizlilik-politikasi/" style="color:inherit;opacity:0.7">Gizlilik Politikası</a></div>
+        <div>Mükemmellik İçin Tasarlandı.</div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://api.whatsapp.com/send?phone=971502709379" target="_blank" rel="noopener noreferrer"
+     class="whatsapp-sticky" aria-label="WhatsApp"
+     onclick="if(typeof gtag==='function'){gtag('event','whatsapp_click',{event_category:'engagement',event_label:'WhatsApp Sticky'});gtag('event','conversion',{send_to:'AW-18221941570/UASSCN7p18QcEMKG8_BD'});}">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.124 1.526 5.857L.057 23.215a.75.75 0 0 0 .916.916l5.357-1.469A11.946 11.946 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.75 9.75 0 0 1-4.984-1.371l-.355-.213-3.683 1.01 1.01-3.684-.213-.354A9.75 9.75 0 1 1 12 21.75z"/></svg>
+    <span class="whatsapp-sticky-label">WhatsApp</span>
+  </a>
+
+  <script>
+    const toggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      toggle.classList.toggle('active', open);
+      toggle.setAttribute('aria-expanded', open);
+    });
+    window.addEventListener('scroll', () => {
+      document.getElementById('mainNav').classList.toggle('header-scrolled', window.scrollY > 30);
+    });
+  </script>
+  <script>
+  window.setLang = function (l) {
+    if (l === document.documentElement.lang) return;
+    try { localStorage.setItem('edualist_lang', l); } catch (e) {}
+    document.cookie = 'edualist_lang=' + l + ';path=/;max-age=31536000;samesite=lax';
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    location.href = alt ? new URL(alt.getAttribute('href'), location.href).pathname : '/' + l + '/';
+  };
+  document.querySelectorAll('.lang-btn').forEach(function (b) {
+    var l = b.getAttribute('data-lang') || (b.id === 'langEN' ? 'en' : b.id === 'langTR' ? 'tr' : '');
+    b.classList.toggle('active', l === document.documentElement.lang);
+  });
+  </script>
+
+  <button class="chatbot-btn" id="chatbot-btn" aria-label="EduBot">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <span class="chatbot-btn-label">EduBot</span>
+  </button>
+  <div class="chatbot-popup" id="chatbot-popup" hidden>
+    <div class="chatbot-popup-header">
+      <span>EduBot</span>
+      <button class="chatbot-popup-close" id="chatbot-close" aria-label="Kapat">&#x2715;</button>
+    </div>
+    <iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe>
+  </div>
+
+  <script>
+  (function(){
+    var btn = document.getElementById('chatbot-btn');
+    var popup = document.getElementById('chatbot-popup');
+    var close = document.getElementById('chatbot-close');
+    var loaded = false;
+    btn.addEventListener('click', function(){
+      var hidden = popup.hasAttribute('hidden');
+      if(hidden){
+        popup.removeAttribute('hidden');
+        if(!loaded){
+          var iframe = popup.querySelector('iframe[data-src]');
+          if(iframe){ iframe.src = iframe.getAttribute('data-src'); loaded = true; }
+        }
+      } else {
+        popup.setAttribute('hidden','');
+      }
+    });
+    close.addEventListener('click', function(){ popup.setAttribute('hidden',''); });
+  })();
+  </script>
+
+</body>
+</html>
