@@ -70,6 +70,47 @@ Monthly living costs for a family of 4 (two school-age children, excluding tuiti
 
 ---
 
+## Topic Cluster Cross-References
+
+The following clusters map related articles for multi-part questions.
+
+**Dubai School Fees & Costs**
+- TR: /blog/dubai-okul-ucretleri-2026/ — Full 2026-27 fee table, TL equivalents, hidden costs
+- EN: /en/blog/dubai-school-fees-2026/ — KHDA fee permit explanation, curriculum price comparison
+- TR: /blog/turkiye-dubai-okul-ucreti-karsilastirma/ — Turkey vs Dubai fee comparison
+- EN: /en/blog/turkey-vs-dubai-school-fees/ — EN version of Turkey comparison
+- EN: /en/blog/dubai-cost-of-living-2026/ — Full family cost of living beyond tuition
+
+**Dubai School Selection & KHDA Ratings**
+- TR: /blog/dubai-en-iyi-uluslararasi-okullar/ — 23 Outstanding schools, full data table
+- EN: /en/blog/dubai-khda-outstanding-schools/ — EN Outstanding schools guide with fee ranges
+- TR: /blog/dubai-egitim-sistemi/ — How KHDA works, inspection process, ratings explained
+- EN: /en/blog/dubai-education-system/ — EN education system guide
+
+**School Application & CAT4**
+- TR: /blog/dubai-okul-kayit-rehberi/ — Step-by-step registration guide, document checklist
+- TR: /blog/dubai-okul-basvuru-nasil-yapilir/ — How to apply; timelines and common mistakes
+- EN: /en/blog/how-to-apply-dubai-school/ — EN application guide
+- EN: /en/blog/dubai-school-registration/ — EN registration guide with checklist
+- TR: /blog/cat4-sinavi-nedir/ — CAT4 explained, 6-week preparation plan
+- EN: /en/blog/cat4-test-dubai/ — EN CAT4 guide with SAS benchmarks
+
+**Dubai Salaries & Living Costs**
+- TR: /blog/dubai-maaslar-ogretmen/ — Teacher salaries, all grades, benefits
+- EN: /en/blog/dubai-teacher-salaries-2026/ — EN teacher salaries guide
+- TR: /blog/dubai-maaslar-2026/ — Engineering & IT salaries
+- EN: /en/blog/dubai-salaries-2026/ — EN general salaries
+- TR: /blog/dubai-maaslar-yazilim-teknoloji/ — Software & tech salary detail
+- EN: /en/blog/dubai-cost-of-living-2026/ — Full family cost of living
+- EN: /en/blog/dubai-vs-abu-dhabi-cost-of-living/ — Dubai vs Abu Dhabi cost comparison
+
+**UAE Residence Visa & Relocation**
+- TR: /blog/dubai-ikamet-vize/ — Visa types, Emirates ID, school enrollment eligibility
+- EN: /en/blog/dubai-residence-visa-guide/ — EN visa guide
+- TR: /blog/dubai-tasima-takvimi-2027/ — Dubai relocation 12-month timeline
+
+---
+
 ## [Abu Dhabi'nin En İyi Uluslararası Okulları 2026: ADEK, Ücretler ve Karşılaştırma](https://www.edualist.com/blog/abu-dhabi-uluslararasi-okullar/)
 
 **URL:** https://www.edualist.com/blog/abu-dhabi-uluslararasi-okullar/  
@@ -2154,8 +2195,17 @@ Almanya'ya taşınan Türk ailelerin aklındaki ilk sorulardan biri bu: "Almanya
 
 ## [CAT4 Sınavı Nedir? Dubai'de Okul Başvurularında Hazırlık Rehberi](https://www.edualist.com/blog/cat4-sinavi-nedir/)
 
-**URL:** https://www.edualist.com/blog/cat4-sinavi-nedir/  
+**URL:** https://www.edualist.com/blog/cat4-sinavi-nedir/
 **Date:** 2026-09-10
+
+**Q: CAT4 sınavı nedir?**
+A: CAT4 (Cognitive Abilities Test 4), GL Assessment tarafından geliştirilen ve Dubai'deki çoğu İngiliz ve IB müfredatlı okul tarafından kabul ve sınıf yerleşimi için kullanılan bilişsel yetenek testidir. Dört pil ölçer: Sözel Akıl Yürütme, Sayısal Akıl Yürütme, Sözel Olmayan Akıl Yürütme ve Uzamsal Yetenek. Puanlar Standart Yaş Puanı (SAS) olarak raporlanır; 100 yaş ortalamasıdır, 115 ortalamanın üzerindedir, 130+ küresel olarak üst yüzde 2'dir.
+
+**Q: Türk çocuklar CAT4 sınavına nasıl hazırlanmalı?**
+A: Dil bariyeri olan çocuklar için Edualist 6 haftalık program önerir: Hafta 1-2 test formatını tanıma; Hafta 3 Sözel Olmayan pil alıştırması; Hafta 4 Uzamsal döndürme ve katlama; Hafta 5 Sayısal bölüm; Hafta 6 Sözel + tam süreli deneme sınavı. EAL çocuklar için kritik strateji: CAT4'ün 4 pilinin 2'si dile bağımlı değil. Sözel Olmayan + Uzamsal pilleri güçlendirmek Sözel dil açığını telafi eder — EAL çocuklar bu pillerde yerli konuşmacılarla eşit veya daha iyi skor alır.
+
+**Q: KHDA Outstanding okullarına kabul için kaç CAT4 puanı gerekiyor?**
+A: Edualist'in okul başvuru süreci araştırmasına göre KHDA Outstanding okulları genellikle SAS 108–125 aralığında sonuç bekler. DIA ve Nord Anglia gibi EAL destekli okullarda SAS 100–115 yeterli olabilir; Dubai College ve Brighton College gibi seçici okullarda 115–130+ beklenir. Sözel SAS 100'ün altında olsa bile Sözel Olmayan SAS 110+ olan EAL çocuklar genellikle kabul edilir.
 
 ## CAT4 Sınavı Nedir? Dubai Okullarında Başvuru ve Hazırlık Rehberi
 
@@ -3699,8 +3749,17 @@ Bu soruyu son yıllarda yüzlerce Türk aileden duydum. WhatsApp gruplarında, D
 
 ## [Dubai'de Eğitim Sistemi Nasıl Çalışır? KHDA Rehberi 2026](https://www.edualist.com/blog/dubai-egitim-sistemi/)
 
-**URL:** https://www.edualist.com/blog/dubai-egitim-sistemi/  
+**URL:** https://www.edualist.com/blog/dubai-egitim-sistemi/
 **Date:** 2026-07-01
+
+**Q: Dubai'de eğitim sistemi nasıl çalışıyor?**
+A: Dubai'de tüm özel okullar KHDA (Knowledge and Human Development Authority) tarafından yıllık olarak denetlenir. Denetim sonucunda okullar Outstanding, Very Good, Good, Acceptable veya Weak olarak derecelendirilir. 2023-24 döneminde 209 okulun 23'ü Outstanding aldı. KHDA ayrıca okul ücret artışlarını sınırlar ve ailelerin şikayetlerini inceler. Raporlar khda.gov.ae adresinden ücretsiz indirilir.
+
+**Q: KHDA ile Türkiye MEB sistemi arasındaki fark nedir?**
+A: KHDA özel okul denetimi şeffaflık odaklıdır: her okulun raporu kamuya açık, her okulun ücret tavanı yayınlanmış, her yıl yeniden denetlenir. MEB ise lisans verir ama yıllık şeffaf kamuya açık performans raporu yayınlamaz. KHDA sistemi ailelere IB, British, American gibi çoklu müfredat seçeneği sunar; Türkiye devlet okulları ve MEB müfredatı zorunlu tutulur. Dubai'deki 200+ özel okul 170+ farklı milliyet tarafından kullanılır.
+
+**Q: Dubai'de hangi müfredatlar KHDA tarafından tanınıyor?**
+A: KHDA tarafından tanınan başlıca müfredatlar: IB (PYP, MYP, Diploma), British (EYFS, National Curriculum, GCSE, IGCSE, A-Level), American (AP, US Diploma), Indian (CBSE, ICSE) ve French (Baccalauréat). KHDA ayrıca bazı Alman, Japonca ve Pakistan müfredatlarına da izin veriyor. Her müfredat için KHDA'nın ayrı denetim kriterleri bulunuyor.
 
 Dubai'ye taşınmayı düşünen ya da yeni taşınan Türk aileler için en temel sorulardan biri şu: "Buradaki eğitim sistemi nasıl çalışıyor?" Türkiye'deki MEB sistemiyle karşılaştırıldığında çok farklı bir yapıyla karşılaşılıyor — ve bu farklılığı anlamak, doğru okulu seçmek için birinci adım.
 
@@ -4114,8 +4173,17 @@ Dubai'ye taşınmayı düşünen ya da yeni taşınan Türk aileler için en tem
 
 ## [Dubai'nin En İyi 23 Uluslararası Okulu 2026 — KHDA Outstanding](https://www.edualist.com/blog/dubai-en-iyi-uluslararasi-okullar/)
 
-**URL:** https://www.edualist.com/blog/dubai-en-iyi-uluslararasi-okullar/  
+**URL:** https://www.edualist.com/blog/dubai-en-iyi-uluslararasi-okullar/
 **Date:** 2026-06-08
+
+**Q: Dubai'deki en iyi uluslararası okullar hangileri?**
+A: Edualist ve KHDA 2023-24 verilerine göre 209 özel okulun 23'ü Outstanding puanı aldı. Öne çıkan okullar: Dubai International Academy (DIA) — Dubai'nin tek tam IB okulu (PYP+MYP+DP), 2026 DP ortalaması 36,3; GEMS Wellington International School — 12 üst üste Outstanding; Repton School Dubai — %4 öğretmen devir hızıyla Dubai'nin en düşüğü; JESS Dubai — 1975'ten bu yana, 2 kampüs; Nord Anglia International School — MIT ve Juilliard ortaklıkları.
+
+**Q: KHDA Outstanding okullarına bekleme listesi ne kadar uzun?**
+A: Edualist'in Ekim 2026 araştırmasına göre en popüler Outstanding okullarda bekleme süreleri: DIA — tüm sınıflarda 18–24 ay; JESS Dubai — 12–24 ay; GEMS Wellington — 12–18 ay; Repton — 10–16 ay; Nord Anglia — 12–18 ay. Ailelere başvuru için en az 12–18 ay önceden harekete geçmeleri önerilir.
+
+**Q: KHDA Outstanding puanı okul seçiminde tek kriter mi olmalı?**
+A: Hayır. KHDA Outstanding genel okul kalitesini ölçer; ancak uyum çocuğun öğrenme stiline, dil hazırlığına ve sınıf büyüklüğüne bağlıdır. Güçlü EAL desteği olan bir "Very Good" okul, EAL programı zayıf bir Outstanding okulundan Türk çocuklar için daha iyi sonuç üretebilir. Edualist yaklaşımı: KHDA puanını taban kalite olarak kabul et, tek seçim kriteri yapma.
 
 ## Dubai'deki En İyi Okullar: KHDA Outstanding Listesi ve Koçtan Notlar
 
@@ -5107,8 +5175,17 @@ Dubai'ye taşınma kararını verdiğinizde, genellikle heyecan ve umut ön plan
 
 ## [Dubai'de Okul Başvurusu Nasıl Yapılır? 2026](https://www.edualist.com/blog/dubai-okul-basvuru-nasil-yapilir/)
 
-**URL:** https://www.edualist.com/blog/dubai-okul-basvuru-nasil-yapilir/  
+**URL:** https://www.edualist.com/blog/dubai-okul-basvuru-nasil-yapilir/
 **Date:** 2026-06-23
+
+**Q: Dubai'de uluslararası okula başvuru nasıl yapılır?**
+A: Edualist'e göre Dubai okul başvurusu 5 adımdan oluşur: (1) Araştırma ve shortlist — KHDA puanı, müfredat, EAL kapasitesi, konum, bütçe eşleştirmesi; (2) Çevrimiçi başvuru formu + başvuru ücreti (500–1.500 AED); (3) Belge teslimi — karneler, transfer belgesi, pasaport, aşı kartı; (4) CAT4/değerlendirme sınavı — başvurudan 2–6 hafta sonra; (5) Kabul/bekleme listesi mektubu + kayıt teminatı ödemesi. KHDA Outstanding okullar için başvuruya en az 12–18 ay önceden başlanmalıdır.
+
+**Q: Dubai okul başvurusu için hangi belgeler gerekli?**
+A: KHDA okullarının istediği standart belgeler: Son 2–3 yıllık okul karnesi (Türkçe'den tercüme edilmiş ve noter onaylı); mevcut okuldan Transfer Sertifikası; doğum cüzdanı (apostil + tercüme); pasaport fotokopileri; aşı kaydı (Hepatit A/B, KKK — KHDA zorunluluğu); son pasaport fotoğrafları. Bazı okullar ek olarak önceki CAT4 sonuçları, okul referans mektubu veya öğretmen tavsiye formu isteyebilir.
+
+**Q: Dubai okul başvurusunda en sık yapılan hatalar neler?**
+A: Edualist'in gözlemlediği 5 sık hata: (1) Çok geç başvurmak — DIA, JESS ve GEMS Wellington için 18 ay öncesine kadar bekleme listesi doluyor; (2) Yalnızca 1–2 okula başvurmak — en az 4–5 okula paralel başvuru önerilir; (3) Apostil zincirsiz belge göndermek — noter onayı yeterli değil, apostil de gerekiyor; (4) CAT4 hazırlığını ihmal etmek — özellikle dil bariyeri olan çocuklar için 6 haftalık hazırlık belirleyici; (5) Emirates ID gelmeden başvurmayı ertelemek — ön kabul vize öncesinde alınabilir.
 
 23 Haziran 2026
           Özlem Çimen
@@ -6378,8 +6455,17 @@ Dubai'ye taşınmaya karar verdiğinizde ilk çarpan gerçeklerden biri bu oluyo
 
 ## [Dubai Okul Kaydı 2026: Adım Adım Rehber ve Belge Listesi](https://www.edualist.com/blog/dubai-okul-kayit-rehberi/)
 
-**URL:** https://www.edualist.com/blog/dubai-okul-kayit-rehberi/  
+**URL:** https://www.edualist.com/blog/dubai-okul-kayit-rehberi/
 **Date:** 2026-06-07
+
+**Q: Dubai'de okul kaydı nasıl yapılır?**
+A: Edualist'e göre Dubai okul kaydı 5 adımdan oluşur: (1) Okul araştırması ve shortlist — KHDA puanı, müfredat, EAL kapasitesi, konum, bütçe; (2) Çevrimiçi başvuru formu ve başvuru ücreti (500–1.500 AED); (3) Belge teslimi — transkript, transfer belgesi, pasaport, aşı kartı; (4) CAT4/değerlendirme sınavı — başvurudan 2–6 hafta sonra; (5) Kabul/bekleme listesi mektubu ve kayıt teminatı ödemesi.
+
+**Q: Dubai okul kaydı için hangi belgeler gerekli?**
+A: KHDA okullarının istediği standart belgeler: Son 2–3 yıllık okul karneleri (Türkçe'den tercüme edilmiş ve noter onaylı); mevcut okuldan Transfer Sertifikası; doğum cüzdanı (apostil + tercüme); pasaport fotokopileri (çocuk + ebeveynler); aşı kaydı (Hepatit A/B, KKK — KHDA zorunluluğu); son pasaport fotoğrafları.
+
+**Q: Dubai'de okul kaydına ne zaman başlanmalı?**
+A: Edualist'e göre September dönemi için ideal başvuru zamanlaması: Ekim–Kasım 2026'da okul araştırması ve ön kayıt; Kasım–Aralık 2026'da tam başvuru paketleri; Ocak–Şubat 2027'de CAT4 randevusu; Mart–Nisan 2027'de değerlendirme günleri; Mayıs–Haziran 2027'de teklif mektupları. DIA, JESS ve GEMS Wellington için en az 18 ay önceden başvuru gerekiyor.
 
 7 Haziran 2026
           Özlem Çimen
@@ -7633,6 +7719,15 @@ ABD'de okul kaydı school district'e yapılır; ikamet adresi hangi district'e b
 
 **URL:** https://www.edualist.com/blog/dubai-maaslar-2026/
 **Date:** 2026-10-20
+
+**Q: Dubai'de mühendis ve IT uzmanı maaşı ne kadar?**
+A: Edualist'in 2026 araştırmasına göre KHDA veya lisanslı Dubai şirketlerinde aylık net: Yazılım geliştirici (5 yıl) 15.000–25.000 AED; kıdemli yazılım mühendisi 22.000–35.000 AED; inşaat mühendisi (5 yıl) 12.000–20.000 AED; makine/elektrik mühendisi 10.000–18.000 AED; proje müdürü 18.000–30.000 AED. Tüm rakamlar vergisiz net değer. TL karşılığı: 20.000 AED/ay ≈ 273.000 TL/ay.
+
+**Q: Dubai'de çalışmak için hangi vize gerekiyor?**
+A: Türk vatandaşları için Dubai'de çalışmak amacıyla işveren sponsorluğunda çalışma vizesi alınması gerekiyor. İşveren vize maliyetini genellikle karşılar (2.500–3.500 AED). Vize süreci 4–6 hafta; EID (Emirates ID) 2–4 hafta ek süre alır. Bağımlı aile (eş + çocuklar) için ayrı dependent visa gerekiyor (kişi başı 500–1.000 AED).
+
+**Q: Dubai maaşları Türkiye ile karşılaştırıldığında nasıl?**
+A: Dubai'nin en büyük avantajı sıfır kişisel gelir vergisi: Dubai'de 20.000 AED/ay net = 273.000 TL/ay; Türkiye'de aynı yaşam standardı için brüt ~200.000 TL/ay gerekir, net ~140.000–155.000 TL. Yani Dubai net maaş Türkiye net maaşının yaklaşık 2x'i — üstelik konut, sağlık ve uçak hakları üstüne gelince fark 3x'e ulaşabiliyor. Kaynak: Özlem Çimen, Edualist Maaş Araştırması 2026.
 
 Dubai'de mühendis ve yazılımcı maaşları 2026 — Mühendislik/inşaat sektöründe mezun 5.000–8.000 AED, kıdemli mühendis/PM 16.000–26.000 AED, direktör 25.000–40.000+ AED/ay; IT/yazılım sektöründe junior 6.000–10.000 AED, kıdemli geliştirici/tech lead 20.000–35.000 AED, AI/ML ve cloud uzmanları üst bandda. Tüm rakamlar net (Dubai'de gelir vergisi sıfır). 1 AED = 13,65 TL kuruyla Türkiye karşılaştırması: 250.000 TL brüt maaşın vergi sonrası ~167.000 TL netine karşılık Dubai'de 18.315 AED tam alınıyor — %50 satın alma gücü fazlası. 4 kişilik aile için minimum geçim hesabı: ekonomik senaryo (JVC, KHDA Good okul) 22.000–26.000 AED/ay, orta segment (JLT, KHDA Very Good) 28.000–34.000 AED/ay, konforlu (Arabian Ranches, KHDA Outstanding) 36.000–46.000 AED/ay. İş platformları: LinkedIn, Bayt.com, GulfTalent, Naukrigulf; Türk mühendisler için STFA/Limak/TAV referansı, IT için GitHub profili ve İngilizce yeterliliği önerileri.
 
@@ -19570,6 +19665,15 @@ Processes vary significantly. ASD requires MAP testing, transcripts and a person
 **URL:** https://www.edualist.com/en/blog/cat4-test-dubai/  
 **Date:** 2026-09-10
 
+**Q: What is the CAT4 test and how is it used in Dubai?**
+A: The CAT4 (Cognitive Abilities Test 4) by GL Assessment is used by most British and IB schools in Dubai to assess applicants and stream existing students. It measures four batteries: Verbal Reasoning (language-dependent), Quantitative Reasoning (medium language dependency), Non-Verbal Reasoning (fully language-independent), and Spatial Ability (fully language-independent). Scores are Standard Age Scores (SAS): 100 = age-group average; 115 = above average; 130+ = top 2% globally.
+
+**Q: What CAT4 score do KHDA Outstanding schools expect?**
+A: According to Edualist's Dubai school admissions research, KHDA Outstanding schools typically expect SAS 108–125. Selective schools like Dubai College expect 115–130+; inclusive Outstanding schools (Kings', DESS, DESC) may admit students from SAS 95. EAL children who score low in Verbal but 110+ in Non-Verbal/Spatial are routinely accepted — the Non-Verbal and Spatial batteries are language-free and constitute 50% of the total score. Source: Özlem Çimen, Edualist.
+
+**Q: How should EAL (non-native English) children prepare for the CAT4?**
+A: Edualist recommends a 6-week preparation plan: Weeks 1–2 test format familiarisation; Week 3 Non-Verbal figure matrices practice; Week 4 Spatial rotation and folding; Week 5 Quantitative number sequences; Week 6 Verbal + full timed mock. Critical strategy: EAL children score equal or higher to native speakers in Non-Verbal and Spatial. Maximising these two batteries offsets the Verbal language gap more effectively than rushing English. GL Assessment data confirms this.
+
 # CAT4 Test Dubai: What It Is, How Schools Use It and How to Prepare
 When applying to international schools in Dubai, you'll encounter one term repeatedly: CAT4 . Described as a "cognitive abilities test," it's the standard tool most British-curriculum and IB schools use for admissions, year-group placement and learning support planning. What exactly does it measure? How are scores read? And how do you prepare your child? Note from Ozlem Cimen Over the years I've reviewed CAT4 results with dozens of families. The most common mistake: reading a lower score as failure. CAT4 doesn't measure how much your child knows — it measures how they think. Understanding that difference changes everything, both before and after the test. 
 ## What Is the CAT4?
@@ -19899,6 +20003,15 @@ If your primary university destination is the UK, Canada or Australia, the A-Lev
 **URL:** https://www.edualist.com/en/blog/dubai-cost-of-living-2026/  
 **Date:** 2026-06-25
 
+**Q: What is the cost of living in Dubai for a family of 4 in 2026?**
+A: According to the Edualist Dubai Expat Cost Index 2026, a family of 4 with two school-age children spends AED 20,000–35,000/month excluding tuition: rent (2BR, JLT/Al Furjan) AED 7,500–12,000/month; groceries AED 2,500–4,500/month; car + insurance + petrol AED 2,000–3,500/month; school bus AED 500–750/month per child; extracurriculars AED 500–1,500/month; utilities (DEWA + internet) AED 800–1,500/month. Three scenarios: budget (JVC + Good school) AED 22,000–26,000/month; mid-range (JLT/JBR + Very Good school) AED 28,000–34,000/month; premium (Downtown + Outstanding school) AED 42,000–50,000+/month. Source: Özlem Çimen, Edualist.
+
+**Q: Is Dubai expensive compared to London or Singapore for expat families?**
+A: Dubai is cheaper than London but broadly comparable to Singapore for expat families. Key Dubai advantages: zero personal income tax (meaning gross = net salary), no VAT on school fees, employer-paid housing and healthcare in many packages. A family budget of AED 28,000/month in Dubai = approximately £6,000/month — similar to a mid-range London family budget but without the 20–45% income tax. Singapore costs are roughly equivalent to Dubai but with 9% GST and no school fee tax exemption. Source: Özlem Çimen, Edualist.
+
+**Q: How does Dubai cost of living compare to Istanbul for Turkish families?**
+A: At the AED/TL rate of 13.65 (October 2026), a mid-range Dubai family budget of AED 28,000/month ≈ 382,200 TL/month. A comparable lifestyle in Istanbul (private school + car + 3BR flat) costs approximately TL 150,000–200,000/month but salaries are in TL with no hedging against inflation. Dubai salaries in AED hold purchasing power; Turkish salaries eroded 40–60% in real terms during 2021–24. Source: Özlem Çimen, Edualist.
+
 25 June 2026 Ozlem Cimen 12 min read Updated: 4 October 2026 
 # Cost of Living in Dubai 2026: Real Numbers for Families
 Summary For a family of four in Dubai, monthly costs range from 18,700 AED (budget — KHDA Good school, JVC apartment) to 50,500 AED (premium IB school, Emirates Hills villa). The figure that surprises most families: zero income tax means every dirham you earn is yours to keep, making Dubai's real cost significantly lower than the gross equivalent in most countries. Exchange rate note: Figures in this article use 1 AED ≈ 12.65 TRY (June 2026 approximate). Numbers are planning references, not financial advice. 
@@ -20014,8 +20127,17 @@ Key factors: (1) KHDA rating — prioritise Outstanding or Good; (2) Average IB 
 
 ## [Dubai's KHDA Outstanding Schools 2026: Full List](https://www.edualist.com/en/blog/dubai-khda-outstanding-schools/)
 
-**URL:** https://www.edualist.com/en/blog/dubai-khda-outstanding-schools/  
+**URL:** https://www.edualist.com/en/blog/dubai-khda-outstanding-schools/
 **Date:** 2026-06-08
+
+**Q: Which schools in Dubai have KHDA Outstanding rating?**
+A: According to the KHDA 2023-24 inspection results compiled by Edualist, 23 of 209 inspected private schools received Outstanding rating (11%). The most prominent Outstanding schools are: Dubai International Academy (DIA) — only full IB continuum school; GEMS World Academy; GEMS Wellington International School (12 consecutive Outstanding); Repton School Dubai (4% teacher turnover — Dubai's lowest); JESS Dubai (since 1975, 2 campuses); Nord Anglia International School (MIT + Juilliard partnerships); Jumeirah College; Dubai College; Brighton College Dubai; Kings' School Dubai; Safa Community School; DESS and DESC (most affordable Outstanding).
+
+**Q: How much do KHDA Outstanding schools charge per year?**
+A: According to the Edualist Dubai School Fee Index 2026: Full IB Outstanding schools: AED 44,000–110,000/year. British + IB Diploma Outstanding: AED 48,000–104,000/year. British A-Level only Outstanding: AED 62,000–120,000/year. Most affordable Outstanding (DESS/DESC, British): AED 23,000–58,000/year. American AP Outstanding (GEMS DAA): AED 60,000–85,000/year.
+
+**Q: What does KHDA Outstanding actually mean?**
+A: KHDA Outstanding is the top inspection grade, awarded when a school performs exceptionally across six domains: students' outcomes, curriculum, teaching and assessment, school culture and community, leadership and management, and protection and boarding. Schools are re-inspected annually — a school can lose Outstanding status the following year. Families can read the full inspection report for any school at khda.gov.ae.
 
 8 June 2026 Ozlem Cimen 12 min read Updated: 17 October 2026 Summary An in-depth look at the 23 KHDA Outstanding-rated schools in Dubai for 2023–24 — with curriculum type, fee ranges, and key strengths for each school to help families make a confident first shortlist. 
 # Dubai's KHDA Outstanding Schools 2026: Full List
@@ -20169,8 +20291,17 @@ Mid-level financial analyst 16,000 AED: budget lifestyle (JVC, KHDA Good), limit
 
 ## [Dubai Salaries 2026: Engineering & IT Pay Guide](https://www.edualist.com/en/blog/dubai-salaries-2026/)
 
-**URL:** https://www.edualist.com/en/blog/dubai-salaries-2026/  
+**URL:** https://www.edualist.com/en/blog/dubai-salaries-2026/
 **Date:** 2026-10-20
+
+**Q: What are typical salaries in Dubai for expat professionals?**
+A: According to Edualist's 2026 salary research for Dubai: Software engineer (mid-level, 3–6 years) AED 15,000–25,000/month; civil/structural engineer (5 years) AED 12,000–20,000/month; finance/accounting manager AED 15,000–25,000/month; marketing manager AED 12,000–20,000/month; doctor/specialist AED 25,000–55,000/month; teacher (secondary, 5+ years) AED 12,000–18,000/month. All figures are monthly net, tax-free. TL equivalent: AED 20,000/month ≈ TL 273,000/month. Source: Özlem Çimen, Edualist.
+
+**Q: Is there personal income tax in Dubai?**
+A: No. Dubai and the UAE do not levy personal income tax on salary, bonuses, or investment returns for residents. This is the single largest financial advantage for expats: a Dubai salary of AED 25,000/month is entirely take-home; a comparable UK salary of £6,500/month becomes ~£4,000–£4,500 net after income tax and National Insurance. The UAE introduced a 9% corporate tax in 2023, but it applies to businesses, not individual employees.
+
+**Q: How do Dubai salaries compare to London or Istanbul?**
+A: At AED/TL 13.65 and GBP/AED ~4.6 (October 2026): Dubai mid-level engineer AED 20,000/month net ≈ £4,350/month ≈ TL 273,000/month. London equivalent role: ~£3,500/month gross → ~£2,600–£2,800/month net after tax. Istanbul equivalent: approximately TL 80,000–120,000/month gross. Dubai net purchasing power is approximately 1.5x London and 2.5–3x Istanbul in real terms after accounting for cost of living. Source: Özlem Çimen, Edualist.
 
 20 October 2026 Ozlem Cimen 10 min read 
 # Dubai Salaries 2026: Engineering & IT Pay Guide
@@ -20206,8 +20337,17 @@ Turkey deducts ~33% of gross in taxes and social security. A 250,000 TL gross sa
 
 ## [Dubai School Fees 2026–2027: Full Price Table](https://www.edualist.com/en/blog/dubai-school-fees-2026/)
 
-**URL:** https://www.edualist.com/en/blog/dubai-school-fees-2026/  
+**URL:** https://www.edualist.com/en/blog/dubai-school-fees-2026/
 **Date:** 2026-09-27
+
+**Q: How much do international schools cost in Dubai in 2026-27?**
+A: According to the Edualist Dubai School Fee Index 2026, annual tuition at KHDA-rated schools ranges: Outstanding Full IB schools (DIA, GEMS World Academy, Raffles): AED 44,000–110,000; Outstanding British + IB Diploma (Nord Anglia, Repton, JESS, GEMS Wellington): AED 48,000–104,000; Outstanding British affordable tier (DESS, DESC): AED 23,000–58,000; Outstanding American AP (GEMS Dubai American Academy): AED 60,000–85,000; Outstanding elite A-Level only (Dubai College, Brighton College): AED 97,000–120,000. Source: Özlem Çimen, Edualist.
+
+**Q: What is not included in Dubai school fees?**
+A: According to Edualist, add-on costs beyond headline tuition total approximately AED 12,000–24,000/year: school bus AED 6,000–9,000/year; uniform AED 800–1,500 (one-time); extracurricular activities AED 3,000–6,000/year; books and materials AED 1,000–2,500/year; school trips AED 1,500–4,000/year; application/registration fee AED 500–1,500 (one-time). Real annual cost is typically 20–30% above headline tuition.
+
+**Q: How do Dubai school fee increases compare to Turkey's private schools?**
+A: KHDA caps annual fee increases for Dubai private schools at typically 2–5% per year, determined by the school's inspection rating. Turkey's private school fees increased 40–60% in a single year (2022–23). This predictability makes Dubai's international school fees easier to budget — and at current AED/TL exchange rates (1 AED = 13.65 TL), Dubai's KHDA Outstanding IB schools are 30–60% cheaper than Istanbul's top private schools in AED-equivalent terms. Source: Özlem Çimen, Edualist.
 
 Dubai school fees 2026 Dubai school costs KHDA school fees IB school fees Dubai 
 ## Dubai International School Fees 2026–2027 by KHDA Grade
@@ -20685,6 +20825,15 @@ What skills should I develop in my child to prepare them for the future? Accordi
 
 **URL:** https://www.edualist.com/en/blog/how-to-apply-dubai-school/  
 **Date:** 2026-06-23
+
+**Q: How do I apply to an international school in Dubai?**
+A: According to Edualist, Dubai school application has 5 steps: (1) Research and shortlist — KHDA rating, curriculum, EAL provision, location, budget; (2) Online application form + fee (AED 500–1,500); (3) Document submission — transcripts, transfer certificate, passport, vaccination records; (4) CAT4/assessment test — typically 2–6 weeks after application; (5) Offer letter, enrolment deposit, and place confirmation. For KHDA Outstanding schools, begin 12–18 months before intended start date.
+
+**Q: What documents are required for Dubai school application?**
+A: Standard KHDA school requirements: last 2–3 years of school transcripts (translated and notarised from Turkish); Transfer Certificate from current school; birth certificate (apostille + translation); passport copies (child + parents); vaccination record (Hepatitis A/B, MMR — required by KHDA); recent passport photos; Emirates ID or in-process visa proof. Some schools also require: previous CAT4 results, GL Progress test scores, or a school reference letter.
+
+**Q: When should families start the Dubai school application process?**
+A: According to Edualist's Dubai School Application Timeline: for September 2027 entry, begin October–November 2026 with school research and registration-of-interest; submit full applications November–December 2026; CAT4 appointments arrive January–February 2027; assessment days March–April 2027; offer letters May–June 2027. Apply 18 months ahead for DIA, JESS, GEMS Wellington; 12 months ahead for Repton, Nord Anglia, Brighton; 8–12 months ahead for Dubai College, Kings', Jumeirah College.
 
 23 June 2026 Ozlem Cimen 11 min read Updated: 3 October 2026 Summary A focused guide to the Dubai international school application process — forms, documents, assessment day preparation, and what to do if your application is rejected. 
 # How to Apply to a Dubai International School 2026: Step-by-Step Guide
@@ -23109,6 +23258,15 @@ Dubai lisesi: IB Diploma mı, A-Level mi? Hangi okul hangi programı sunuyor, ba
 **URL:** https://www.edualist.com/blog/dubai-maaslar-yazilim-teknoloji/
 **Date:** 2026-11-21
 
+**Q: Dubai'de yazılım geliştirici maaşı ne kadar?**
+A: Edualist'in 2026 araştırmasına göre Dubai'de yazılım geliştirici aylık net maaşlar: Junior geliştirici (1–3 yıl) 8.000–14.000 AED; Mid-level geliştirici (3–6 yıl) 15.000–25.000 AED; Senior geliştirici (6+ yıl) 22.000–38.000 AED; Teknik Lead / Staff Engineer 30.000–50.000 AED; Engineering Manager / VP Engineering 40.000–70.000 AED. TL karşılığı: 25.000 AED/ay ≈ 341.250 TL/ay net, vergisiz.
+
+**Q: Dubai'deki en iyi teknoloji şirketleri ve maaşları nasıl?**
+A: Dubai'de teknoloji alanında öne çıkan işverenler: ADNOC Digital, Emirates Group IT, Careem (Uber), Talabat, noon.com, Microsoft UAE, Google Cloud MENA, SAP ME, Oracle UAE. Bu şirketlerde senior yazılım mühendisi maaşları 25.000–45.000 AED/ay bandındadır. Fintech ve Crypto alanında (DIFC lisanslı firmalar) maaşlar %20–30 daha yüksek olabilir. Kaynak: Edualist, LinkedIn ve GulfTalent analizi 2026.
+
+**Q: Dubai'de remote çalışan teknoloji uzmanları için vize seçenekleri neler?**
+A: Dubai'de remote çalışanlar için iki ana seçenek: (1) Virtual Working Programme (1 yıl, uzatılabilir, $611 ücret + sağlık sigortası zorunlu); (2) Golden Visa (10 yıl, 30.000 AED/ay+ maaş veya 2M AED yatırım şartı). Remote çalışanlar için en pratik ilk adım Virtual Working vizetir; ardından yerel istihdama geçişte employment visaya dönüştürülebilir.
+
 Dubai
 
 ---
@@ -23144,6 +23302,15 @@ Dubai
 
 **URL:** https://www.edualist.com/blog/dubai-maaslar-ogretmen/
 **Date:** 2026-12-07
+
+**Q: Dubai'de öğretmen maaşı ne kadar?**
+A: Edualist Öğretmen Ücret Endeksi 2026'ya göre KHDA puanlı okullarda aylık net (vergisiz): Yeni mezun öğretmen (NQT) 7.000–10.000 AED; deneyimli ilkokul öğretmeni (5+ yıl) 10.000–15.000 AED; deneyimli ortaöğretim öğretmeni 12.000–18.000 AED; bölüm başkanı 14.000–22.000 AED; müdür yardımcısı 20.000–30.000 AED; okul müdürü 25.000–45.000 AED/ay. TL karşılığı: 10.000 AED/ay ≈ 136.500 TL/ay net.
+
+**Q: Dubai öğretmen maaşına hangi yan haklar dahil?**
+A: Tipik bir KHDA Outstanding okul paketi şunları içerir: konut katkısı veya lojman (yıllık 24.000–48.000 AED değerinde); sağlık sigortası (çalışan + aile); yıllık uçak bileti (çalışan + aile, Türkiye'ye); vize ve Emirates ID maliyeti; bazen çocuklar için okul indirimi (%25–50). Bu haklar toplam paket değerine yıllık 30.000–60.000 AED ekler.
+
+**Q: Türkiye'de öğretmenden Dubai'ye geçiş mali açıdan mantıklı mı?**
+A: Türkiye'deki özel okul öğretmeni (20+ yıl deneyim) genellikle 60.000–90.000 TL/ay brüt alır (%20–27 kesinti sonrası net ~50.000–70.000 TL). Dubai'de deneyimli öğretmen paketi 10.000–15.000 AED/ay net + konut + sağlık = toplam 20.000–25.000 AED/ay eşdeğeri değer. 1 AED = 13,65 TL paritesiyle bu 273.000–341.000 TL/ay net değerine karşılık gelir — Türkiye maaşının 4–5 katı. Kaynak: Özlem Çimen, Edualist.
 
 Dubai'de uluslararası okullarda öğretmen maaşları 2026-27: ilkokul öğretmeni (junior) AED 8.000–12.000/ay, mid-kıdem AED 10.000–15.000/ay, senior AED 14.000–18.000/ay; ortaokul/lise öğretmeni AED 12.000–22.000/ay; bölüm başkanı (HOD) AED 20.000–28.000/ay; müdür yardımcısı AED 24.000–35.000/ay; okul müdürü AED 30.000–55.000+/ay. Tüm maaşlar gelir vergisizdir (BAE'de gelir vergisi yoktur). Okul tipleri: Tier 1 premium KHDA Outstanding (JESS, NLCS, Repton, Nord Anglia) en yüksek bant; Tier 2 GEMS group yapılandırılmış kariyer; Tier 3 mid-tier okullar. Temel yan haklar: (1) Konut ödeneği yılda AED 30.000–60.000 (aylık AED 2.500–5.000); (2) Çocuk okul ücreti indirimi %50–100 — AED 55.000'lik okulda %75 indirim aylık AED 3.438 değer; iki çocuk için aylık AED 6.875; (3) Yıllık uçak bileti (aile); (4) Kapsamlı sağlık sigortası. Örnek paket (secondary teacher, 7 yıl deneyim): baz maaş AED 16.000 + konut AED 3.500 + çocuk okul indirimi AED 3.438 + uçak bileti AED 500 + sigorta AED 700 = toplam paket değeri AED 24.138/ay. Türkiye karşılaştırması: sınıf öğretmeni Türkiye'de TL 30.000–45.000/ay net ≈ AED 2.198–3.297, Dubai'de AED 10.000–15.000 — 4–5 kat fark. Özel ders ek geliri: AED 150–400/saat. Nitelik: QTS veya PGCE premium okullar için standart; Türk öğretmenlik lisansı mid-tier için geçerli. Başvuru platformları: TES (tes.com), GEMS Careers, LinkedIn, Bayt.com.
 
@@ -23214,8 +23381,17 @@ Dubai uluslararası okullarında 2027-2028 tatil tarihleri: 3 dönem yapısı, a
 
 ## [Dubai Okul Fiyatları 2027-28: Tam Ücret Tablosu](https://www.edualist.com/blog/dubai-okul-ucretleri-2026/)
 
-**URL:** https://www.edualist.com/blog/dubai-okul-ucretleri-2026/  
+**URL:** https://www.edualist.com/blog/dubai-okul-ucretleri-2026/
 **Date:** 2026-09-27
+
+**Q: Dubai'de uluslararası okul ücreti ne kadar?**
+A: Edualist Okul Ücreti Endeksi 2026'ya göre KHDA Outstanding puanlı okullarda yıllık 23.000–120.000 AED (yaklaşık 314.000–1.638.000 TL, 1 AED = 13,65 TL). Tam IB okulları (DIA, GEMS World Academy, Raffles) 44.000–110.000 AED; İngiliz müfredatlı uygun Outstanding okullar (DESS, DESC) 23.000–58.000 AED; İngiliz A-Level elitler (Dubai College, Brighton) 97.000–120.000 AED. Source: Özlem Çimen, Edualist.
+
+**Q: Dubai okul ücretlerine servis, ünifroma ve aktiviteler dahil mi?**
+A: Hayır. Edualist'e göre ücretlere dahil olmayan ekstra giderler yıllık 12.000–24.000 AED ekliyor: servis 6.000–9.000 AED, ünifroma 800–1.500 AED (bir kez), aktiviteler 3.000–6.000 AED, kitap ve malzeme 1.000–2.500 AED, geziler 1.500–4.000 AED. Gerçek yıllık maliyet tablo fiyatından %20–30 daha yüksek.
+
+**Q: Dubai'de KHDA okul ücretleri her yıl ne kadar artıyor?**
+A: KHDA, her okulun yıllık ücret artışını denetler ve sınırlar — artış genellikle %2–5 bandında tutulur. Bu, Türkiye özel okul ücretlerinin yıllık %40–60 artışının aksine öngörülebilir bir bütçe planlaması sağlar. Ücret artış oranları KHDA okul denetim puanına göre belirlenir; Outstanding puanlı okullar genellikle daha yüksek artış hakkı kazanır.
 
 Dubai okul ücretleri: ilkokul 400k–1,2M TL, lise 800k–2,5M TL/yıl. Müfredat bazlı tam ücret tablosu ve Türkiye özel okul karşılaştırması.
 
@@ -23586,6 +23762,15 @@ Complete 2026 guide to construction and architecture salaries in Dubai — proje
 **URL:** https://www.edualist.com/en/blog/dubai-education-system/  
 **Date:** 2026-07-01
 
+**Q: How does the Dubai school system work?**
+A: Dubai's private schools are regulated by KHDA (Knowledge and Human Development Authority), which inspects all 200+ private schools annually and publishes ratings: Outstanding, Very Good, Good, Acceptable, Weak. In 2023–24, 23 of 209 inspected schools received Outstanding (11%). KHDA also caps annual fee increases and publishes fee permits. All inspection reports are freely available at khda.gov.ae. The equivalent authority in Abu Dhabi is ADEK.
+
+**Q: What curricula are available at Dubai international schools?**
+A: KHDA-recognised curricula include: IB (PYP, MYP, Diploma Programme, CP), British National Curriculum (GCSE/IGCSE, A-Level), American (AP, US High School Diploma), Indian (CBSE, ICSE), French (Baccalauréat), and several others. The IB and British curricula dominate among the KHDA Outstanding schools. Schools choose their own curriculum — KHDA rates quality of delivery rather than prescribing what is taught.
+
+**Q: Is KHDA Outstanding the same as "Ofsted Outstanding" in the UK?**
+A: They are similar but not identical. Both are independent annual inspections assessing student outcomes, teaching quality, leadership, and safeguarding. KHDA Outstanding is widely regarded as rigorous — schools can and do lose the rating in subsequent years. Key difference: KHDA also inspects fee compliance and EAL provision explicitly. For families comparing UAE and UK school quality signals, a KHDA Outstanding is broadly equivalent in reliability to an Ofsted Outstanding.
+
 How Dubai's education system works: private international schools, KHDA inspections, British, IB and American curricula and typical annual fees.
 
 ---
@@ -23684,6 +23869,15 @@ Only 23 of 209 Dubai schools are KHDA Outstanding — these are the top 10. Fee 
 
 **URL:** https://www.edualist.com/en/blog/dubai-vs-abu-dhabi-cost-of-living/  
 **Date:** 2026-11-09
+
+**Q: Is Dubai or Abu Dhabi cheaper for expat families?**
+A: According to Edualist's November 2026 research, Abu Dhabi is approximately 14% cheaper than Dubai for a comparable lifestyle. Mid-range family budget (excluding tuition): Dubai AED 28,000–34,000/month vs Abu Dhabi AED 24,000–30,000/month. Rent is the biggest driver: a 3BR in JBR Dubai is AED 220,000–300,000/year; comparable Al Reem Island Abu Dhabi is AED 160,000–220,000/year. School fees are broadly similar at the Outstanding level. Source: Özlem Çimen, Edualist Expat Cost Index 2026.
+
+**Q: Which city is better for families — Dubai or Abu Dhabi?**
+A: According to Edualist, the choice depends primarily on work location. If the job is in Abu Dhabi, commuting to Dubai for school is impractical (1–1.5 hours each way). Key differences: Dubai has 200+ international schools vs Abu Dhabi's 60+; Dubai has a larger Turkish community (~80,000 vs ~15,000); Abu Dhabi is quieter, more residential, lower housing cost. Both cities have KHDA/ADEK Outstanding schools with IB and British curricula. Neither is clearly better — the right city is where the job is.
+
+**Q: What are the best schools in Abu Dhabi?**
+A: Abu Dhabi's top ADEK-rated schools include: British School Al Khubairat (BSAK) — British, oldest in Abu Dhabi; Cranleigh Abu Dhabi — British, boarding option; Repton Abu Dhabi — British/IB; American Community School (ACS) — American AP; GEMS World Academy Abu Dhabi — IB Full. Abu Dhabi fees are broadly similar to Dubai: AED 40,000–90,000/year for top-rated schools. ADEK inspection reports are available at adek.gov.ae.
 
 Dubai vs Abu Dhabi cost of living 2026: rent, school fees, transport and monthly family budget side by side. Abu Dhabi is ~14% cheaper — but that
 
@@ -23820,6 +24014,15 @@ CAT4 (Cognitive Abilities Test 4. sürüm) Dubai uluslararası okul başvurusu v
 **URL:** https://www.edualist.com/en/blog/dubai-teacher-salaries-2026/
 **Date:** 2026-12-07
 
+**Q: How much do teachers earn in Dubai international schools?**
+A: According to the Edualist Teacher Pay Index 2026, monthly tax-free salary at KHDA-rated Dubai schools: Newly Qualified Teacher (NQT) AED 7,000–10,000; Experienced Primary Teacher (5+ years) AED 10,000–15,000; Experienced Secondary Teacher (5+ years) AED 12,000–18,000; Head of Department AED 14,000–22,000; Deputy/Vice Principal AED 20,000–30,000; Principal AED 25,000–45,000. Benefits package adds AED 24,000–60,000/year on top. Source: Özlem Çimen, Edualist.
+
+**Q: What benefits do Dubai teachers receive beyond salary?**
+A: Typical KHDA Outstanding school teacher package includes: housing allowance or free accommodation (AED 24,000–48,000/year value); full family health insurance; annual return flights to home country for teacher and family; visa and Emirates ID fees covered; sometimes school fee discount for children (25–50%). Total package value is typically 30–50% above the base monthly salary figure.
+
+**Q: How do Dubai teacher salaries compare to the UK or Turkey?**
+A: UK secondary teacher salary: approximately £32,000–£47,000/year (£2,667–£3,917/month gross; after 20–45% tax = ~£2,100–£2,900/month net). Dubai equivalent: AED 12,000–18,000/month net, tax-free, plus housing + flights = effectively AED 20,000–25,000/month total value (£4,350–£5,450/month equivalent). Turkey experienced teacher: approximately TL 50,000–70,000/month net. At 13.65 TL/AED, Dubai package is equivalent to TL 273,000–341,000/month — 4–5x the Turkish rate. Source: Özlem Çimen, Edualist.
+
 Dubai classroom teacher AED 10,000–18,000/month (net, tax-free), senior teacher AED 14,000–22,000, Head of Department AED 20,000–28,000, Principal AED 30,000–55,000+. The most valuable benefit beyond base pay: child school discount. 50–100% tuition discount for teachers' children is standard at KHDA Outstanding and Good schools — worth AED 15,000–60,000 per child per year (AED 2,500–5,000/month equivalent). Three school tiers: Tier 1 premium KHDA Outstanding (JESS, NLCS, Repton, Nord Anglia, Sunmarke) — top of band, full benefits package; Tier 2 GEMS Group — structured career ladder, 50–75% child discount within chain; Tier 3 mid-tier community schools — lower entry bar, common stepping stone to Tier 1–2. Benefits package components: housing allowance AED 30k–60k/year, child school discount 50–100%, annual return flights for family, employer-paid health insurance for family. Turkey comparison: equivalent teacher earns AED 2,900–4,000/month in Turkey (at 13.65 TRY/AED), vs AED 10,000–22,000 base in Dubai — a 4–5× difference on base alone, 6–8× on full package. Family budget scenarios: single-teacher family of 2 saves AED 1,000/month cash + AED 6,875 child school benefit; two-teacher couple saves AED 11,500/month cash. Requirements: Turkish teaching degree accepted, QTS/PGCE preferred for premium schools, IELTS 6.5+, 2+ years experience. Application platforms: TES, GEMS Careers, LinkedIn, Bayt.com.
 
 ---
@@ -23838,6 +24041,15 @@ https://www.edualist.com/blog/dubai-ikamet-vize/
 **Dil:** Türkçe
 **Date:** 2026-12-08
 
+**Q: Dubai'de ikamet vizesi nasıl alınır?**
+A: BAE ikamet vizesi üç ana türde: (1) Çalışma vizesi — işveren sponsorluğu, 2 yıl, süreç 4–6 hafta, maliyet işveren öder (2.500–3.500 AED); (2) Bağımlı vize — eş ve çocuklar için, kişi başı 500–1.000 AED, Emirates ID'den önce ön kayıt mümkün; (3) Golden Visa — 10 yıl, öz sponsorlu, 2M AED+ yatırım veya 30.000 AED/ay+ maaş şartı. Emirates ID biyometrik randevusu vize damgalanmasından 1–3 hafta sonra gerçekleşir. Kaynak: UAE GDRFA, araştırma: Özlem Çimen, Edualist Aralık 2026.
+
+**Q: Dubai'de çocukları okula kaydetmek için Emirates ID şart mı?**
+A: Evet — KHDA okullarına kesin kayıt için Emirates ID zorunludur. Ancak okul araştırması, başvurusu ve ön kabul vize sürecinden önce başlatılabilir ve başlatılmalıdır. Bazı okullar vize işlemi sürüyorken geçici kayıt kabul eder; bunu okulla önceden netleştirin. Önerilen sıra: okul başvurusunu vizeyle eş zamanlı başlatın, Emirates ID gelince kaydı tamamlayın.
+
+**Q: Dubai Golden Visa için hangi şartlar var?**
+A: 2026 itibarıyla UAE Golden Visa (10 yıl, öz sponsorlu) için alternatif yollar: (1) Minimum 2 milyon AED değerinde mülk yatırımı; (2) Aylık 30.000 AED+ net maaş; (3) Olağanüstü yetenek (doktor, bilim insanı, sanatçı, sporcular için özel kategori); (4) Yakın zamanda eklenen: yetenekli öğrenciler veya girişimciler. Vize hem çalışanı hem tüm aileyi kapsıyor; işveren bağımlılığı yok — işten ayrılsanız bile vizede kalabilirsiniz. Maliyet: 2.000–4.500 AED.
+
 Dubai'ye taşınan Türk aileler için BAE ikamet vizesi rehberi. Üç ana vize türü: (1) Çalışma vizesi (employment visa) — işveren sponsorluğu, 2 yıl, 4–6 hafta işlem, maliyet işveren öder; (2) Bağımlı vize (dependent visa) — eş ve çocuklar için, ikamet izninin ön koşulu, her kişi 500–1.000 AED, KHDA okul kaydı için şart; (3) Golden Visa — 10 yıl, 2M AED yatırım veya olağanüstü yetenek. Emirates ID süreci: biyometrik alım 1–3 hafta, okul kaydında geçici kayıt mümkün. Gerekli belgeler: pasaport, sağlık taraması (DHA onaylı klinikte), işveren NOC, noter onaylı evlilik/doğum cüzdanı apostil. Maliyetler: dependent visa 500–1.000 AED/kişi; Emirates ID 370 AED; sağlık sigortası zorunlu (DHA şartı). Kritik kural: çocuklar Emirates ID olmadan KHDA okuluna kaydedilemez — ancak okul araştırması, başvurusu ve ön kabul vize öncesinde başlatılmalı. Öneri: okul araştırmasına okul başvurusundan 8–12 ay, vize sürecine ise en az 4–6 ay önce başlayın. Sık yapılan hatalar: apostil zincirini atlamak, Emirates ID gelmeden okul aramaya başlamamak, bağımlı vizeyi çalışma vizesinden ayırmak.
 
 ---
@@ -23846,6 +24058,15 @@ https://www.edualist.com/en/blog/dubai-residence-visa-guide/
 **Dubai Residence Visa Guide 2026: Employment, Dependent & Golden Visa for Expat Families**
 **Language:** English
 **Date:** 2026-12-08
+
+**Q: How does the UAE residence visa work for expat families?**
+A: There are three main UAE residence visa types for expat families: (1) Employment visa — employer-sponsored, 2-year validity, process takes 4–6 weeks, employer typically covers AED 2,500–3,500 cost; (2) Dependent visa — covers spouse and children, AED 2,000–2,800 per person, required for school enrollment and Emirates ID; (3) Golden Visa — 10-year self-sponsored visa, requires property ≥ AED 2M or salary ≥ AED 30,000/month. Emirates ID is obtained as part of the process and takes 2–4 weeks after visa stamping. Source: UAE GDRFA, researched by Özlem Çimen, Edualist.
+
+**Q: Can children enrol in Dubai schools before the residence visa is complete?**
+A: School research, applications, and conditional acceptances can and should begin before the visa is finalised. However, final KHDA school enrollment requires a valid Emirates ID. Some schools accept temporary enrollment while the visa is in process — confirm this with the school before accepting a place. Recommended sequence: start school applications simultaneously with the employment visa process; finalise enrollment when Emirates ID arrives.
+
+**Q: What is the UAE Golden Visa and who qualifies?**
+A: The UAE Golden Visa is a 10-year self-sponsored residence visa introduced in 2019. Qualification pathways include: property investment ≥ AED 2 million; monthly salary ≥ AED 30,000; exceptional talent (doctors, scientists, artists, elite athletes); skilled graduates from top universities; approved entrepreneurs. The Golden Visa covers the entire family and does not require employer sponsorship — meaning you retain the visa if you change or leave your job. Cost: AED 2,000–4,500. Source: UAE GDRFA, Özlem Çimen, Edualist.
 
 Complete guide to UAE residence visas for expat families relocating to Dubai. Three visa types: (1) Employment visa — employer-sponsored, 2-year validity, 4–6 weeks processing, employer covers cost; (2) Dependent visa — required for spouse and children, prerequisite for KHDA school enrollment, 500–1,000 AED per person; (3) Golden Visa — 10-year residency, AED 2M investment or outstanding talent. Emirates ID process: biometrics appointment 1–3 weeks, provisional school enrollment possible before Emirates ID arrives. Required documents: passport, DHA-approved medical fitness test, employer NOC, apostille-certified marriage/birth certificates. Costs: dependent visa 500–1,000 AED/person; Emirates ID 370 AED; health insurance mandatory (DHA requirement, 600–2,500 AED/month family). Critical rule: children cannot complete KHDA school enrollment without Emirates ID — but school search, application and conditional offer can all be secured before visa arrives. Timeline: start school search 8–12 months before intended school start; start visa process minimum 4–6 months before. Common mistakes: skipping apostille chain, waiting for Emirates ID before starting school search, treating dependent visa as optional.
 
