@@ -67,6 +67,9 @@ User-agent: PetalBot
 Allow: /
 
 Sitemap: https://www.edualist.com/sitemap.xml
-# LLM content index: https://www.edualist.com/llms.txt
-# LLM full articles: https://www.edualist.com/llms-full.txt
+# LLM content index (TR): https://www.edualist.com/llms.txt
+# LLM content index (EN): https://www.edualist.com/en/llms.txt
+# LLM full articles (TR+EN): https://www.edualist.com/llms-full.txt
+# LLM full articles (EN only): https://www.edualist.com/en/llms-full.txt
 # AI resource catalog: https://www.edualist.com/ai-catalog.json
+# AI plugin manifest: https://www.edualist.com/.well-known/ai-plugin.json

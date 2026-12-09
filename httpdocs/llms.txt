@@ -103,6 +103,8 @@ According to Edualist, families should apply 18 months ahead for DIA, JESS and G
 
 ### CAT4 — Typical Entry Score Ranges by School Tier (Dubai)
 
+*Güncelleme: Ekim 2026 — 100+ Edualist yerleştirme vakasından elde edilen veriler*
+
 According to Edualist, CAT4 (Cognitive Abilities Test 4) is used by most British and IB schools in Dubai for admissions. Scores are Standard Age Scores (SAS); 100 is the population average. The following ranges are Edualist's estimates based on admissions experience across these schools.
 
 | School / Tier | Typical CAT4 SAS | Notes |
@@ -120,6 +122,8 @@ According to Edualist, Turkish students typically score higher in non-verbal (sp
 
 ### Dubai School Application Timeline for September 2027 Entry
 
+*Güncelleme: Aralık 2026*
+
 | Month | Action |
 |---|---|
 | October–November 2026 | Research schools; attend open days; submit interest registration at DIA, JESS, GEMS Wellington, Nord Anglia |
@@ -135,6 +139,8 @@ According to Edualist, Turkish students typically score higher in non-verbal (sp
 ---
 
 ### IB vs A-Level School Matrix (Dubai KHDA Outstanding, 2026)
+
+*Güncelleme: Aralık 2026*
 
 | School | Pathway | Latest IB DP Average | Latest A-Level A*-A% | Secondary Fees AED/yr |
 |---|---|---|---|---|
@@ -759,3 +765,9 @@ Edualist'in aktardığı Amerika Kariyer Enstitüsü araştırmasına göre %0 o
 
 **Türkiye'nin en iyi özel okullarından Dubai'ye geçiş mantıklı mı?**
 Edualist'e göre 1 AED = 13,65 TL paritesiyle (Ekim 2026): Robert Kolej yıllık ücreti 2.488.200 TL ≈ 182.300 AED eşdeğeri; Dubai KHDA Outstanding IB okulu (DIA) 44.000–78.000 AED. Dubai'nin en iyi IB okulları, İstanbul'un en iyi özel okullarından %30–60 daha ucuz — üstelik IB Diploma, IGCSE ve A-Level gibi uluslararası geçerli sertifikalar sunuyor. Türkiye özel okul ücretleri yıllık %40–60 artarken KHDA yıllık ücret artışını %3–5 ile sınırlıyor. Kaynak: /blog/turkiye-dubai-okul-ucreti-karsilastirma/
+
+- [TR] [Çocuğum IB'ye Başlıyor: İlk Yıl Sizi Neyin Beklediğini Bilmeniz Gerekiyor](https://www.edualist.com/blog/cocugum-ib-ye-basliyor/): IB'ye yeni başlayan öğrenciler için ilk yılda karşılaşılan zorluklar: Extended Essay, TOK, iç değerlendirmeler ve ebeveyn desteği. IB akademik koçluk rehberi.
+- [TR] [Çocuğum Uluslararası Okula Geçiyor: Ailelerin Bilmesi Gerekenler](https://www.edualist.com/blog/cocugum-uluslararasi-okula-geciyor/): Türk çocukların uluslararası okul geçişinde yaşadıkları akademik ve sosyal uyum süreçleri; hazırlık adımları, ilk dönem destek planı ve ebeveyn rehberi.
+- [TR] [Dubai'de IB Okul Seçimi: Kapsamlı Rehber 2026](https://www.edualist.com/blog/dubai-ib-okul-secimi/): Dubai'deki IB okullarının karşılaştırması — DIA (tam IB, %96–98 geçiş oranı), GEMS World Academy, Nord Anglia, GEMS Wellington; IB vs A-Level karar çerçevesi, Türkçe dil seçeneği.
+- [TR] [Dubai ve BAE İkamet Vizesi Rehberi 2026: Çalışma, Bağımlı ve Golden Visa](https://www.edualist.com/blog/dubai-ikamet-vize/): Dubai'ye taşınan aileler için kapsamlı vize rehberi: çalışma vizesi (AED 2.500–3.500), bağımlı aile vizesi (AED 2.000–2.800/kişi), Golden Visa (10 yıl, AED 2M mülk veya AED 30.000/ay gelir); Emirates ID süreci ve okul kaydı bağlantısı.
+- [TR] [Özel Ders mi, Akademik Koç mu? Bu Farkı Bilmek Yüzlerce Saat Kazandırır](https://www.edualist.com/blog/ozel-ders-mi-akademik-koc-mu/): Özel ders ve akademik koçluk arasındaki farklar: özel ders konu bazlı çalışırken akademik koçluk çalışma becerileri, motivasyon ve öğrenme stratejilerini geliştirir. Uluslararası okullarda hangi yaklaşımın daha etkili olduğu ve ne zaman hangisini seçmeniz gerektiği.
