@@ -35,6 +35,10 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 9 Aralık 2026 — new standalone TR pages
+    "https://www.edualist.com/ozel-okul-ucretleri-karsilastirma-2026/",
+    "https://www.edualist.com/dubai-okul-bulucu-edubot/",
+
     # 9 Aralık 2026 — Eduentry baseline CTA added to 4 EN reviews (missed in prior pass)
     "https://www.edualist.com/en/blog/american-school-of-dubai-review/",
     "https://www.edualist.com/en/blog/dubai-college-review/",

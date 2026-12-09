@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <script>(function(){document.documentElement.setAttribute('lang','tr');})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Analytics -->
+  <script>(function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=AW-18221941570';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();</script>
+
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+
+  <style>:root{--primary:hsl(212,66%,13%);--primary-light:hsl(212,66%,22%);--accent:hsl(43,60%,52%);--accent-hover:hsl(43,60%,44%);--bg-warm:hsl(35,40%,98%);--bg-warm-secondary:hsl(35,30%,94%);--bg-card:hsla(212,66%,13%,0.02);--border-card:hsla(212,66%,13%,0.08);--text-dark:hsl(215,25%,15%);--text-muted:hsl(215,15%,20%);--text-light:hsl(35,40%,98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212,66%,13%,0.03);--shadow-md:0 12px 32px hsla(212,66%,13%,0.06);--shadow-lg:0 20px 48px hsla(212,66%,13%,0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:all .3s ease;gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-accent{background-color:var(--accent);color:var(--primary);font-weight:600}.btn-accent:hover{background-color:var(--accent-hover);color:var(--text-light);transform:translateY(-2px)}.btn-outline{background-color:transparent;color:var(--primary);border-color:var(--primary)}.btn-outline:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.btn-outline-white{background-color:transparent;color:#fff;border-color:rgba(255,255,255,.5)}.btn-outline-white:hover{background-color:#fff;color:var(--primary);transform:translateY(-2px)}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:all .4s ease}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight::after{display:none}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast)}.lang-btn:hover{background:rgba(11,33,58,.07)}html[lang=tr] .lang-btn[data-lang=tr]{display:none!important}.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}.footer{background-color:var(--primary);color:var(--text-light);padding:4rem 0 2rem}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;margin-bottom:3rem}.footer-bio-col h3{font-family:var(--font-serif);font-size:1.6rem;font-weight:700;color:var(--text-light);margin-bottom:1rem}.footer-bio-text{font-size:.95rem;color:hsla(35,40%,98%,.7);line-height:1.75}.footer-links-col h4,.footer-contact-col h4{font-family:var(--font-serif);font-size:1.1rem;color:var(--accent);margin-bottom:1.25rem}.footer-links{list-style:none;display:flex;flex-direction:column;gap:.75rem}.footer-links a{color:hsla(35,40%,98%,.75);font-size:.95rem;transition:color .2s}.footer-links a:hover{color:var(--accent)}.footer-contact-list{list-style:none;display:flex;flex-direction:column;gap:.85rem}.footer-contact-item{display:flex;align-items:flex-start;gap:.75rem;color:hsla(35,40%,98%,.75);font-size:.9rem}.footer-contact-item a{color:hsla(35,40%,98%,.75);transition:color .2s}.footer-contact-item a:hover{color:var(--accent)}.footer-bottom{border-top:1px solid hsla(35,40%,98%,.1);padding-top:2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-size:.85rem;color:hsla(35,40%,98%,.5)}.footer-bottom a{color:hsla(35,40%,98%,.5)}.footer-bottom a:hover{color:var(--accent)}.whatsapp-float{position:fixed;bottom:1.5rem;right:1.5rem;width:52px;height:52px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;color:#fff;box-shadow:0 4px 20px rgba(37,211,102,.4);z-index:999;transition:transform .2s}.whatsapp-float:hover{transform:scale(1.1)}@media(max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:all .4s ease;z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}@media(max-width:768px){.footer-grid{grid-template-columns:1fr;gap:2rem}.footer-bottom{flex-direction:column;gap:.75rem;text-align:center}}</style>
+
+  <title>Dubai Okul Bulucu — EduBot ile Çocuğunuz İçin Doğru Okul | Edualist</title>
+  <meta name="description" content="Dubai'de hangi okul çocuğunuza uygun? EduBot, KHDA verilerine göre anında cevap veriyor. MEB'den geçiş yapan Türk öğrenciler için IB, İngiliz ve Amerikan müfredat karşılaştırması.">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/dubai-okul-bulucu-edubot/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/dubai-okul-bulucu-edubot/">
+  <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/ai-school-finder-dubai/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/ai-school-finder-dubai/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Dubai Okul Bulucu — EduBot ile Çocuğunuz İçin Doğru Okul | Edualist">
+  <meta property="og:description" content="Dubai'de hangi okul çocuğunuza uygun? EduBot, KHDA verilerine göre anında cevap veriyor. MEB'den geçiş yapan Türk öğrenciler için IB, İngiliz ve Amerikan müfredat karşılaştırması.">
+  <meta property="og:url" content="https://www.edualist.com/dubai-okul-bulucu-edubot/">
+  <meta property="og:image" content="https://www.edualist.com/assets/blog/thumb-dubai.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dubai Okul Bulucu — EduBot | Edualist">
+  <meta name="twitter:image" content="https://www.edualist.com/assets/blog/thumb-dubai.webp">
+
+  <link rel="preload" as="style" href="../styles.css?v=16">
+  <link rel="stylesheet" href="../styles.css?v=16" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../styles.css?v=16"></noscript>
+  <style>body{background:hsl(35,40%,98%);margin:0}</style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://www.edualist.com/dubai-okul-bulucu-edubot/#webpage",
+    "url": "https://www.edualist.com/dubai-okul-bulucu-edubot/",
+    "name": "Dubai Okul Bulucu — EduBot ile Çocuğunuz İçin Doğru Okul | Edualist",
+    "description": "Dubai'de hangi okul çocuğunuza uygun? EduBot, KHDA verilerine göre anında cevap veriyor. MEB'den geçiş için IB, İngiliz ve Amerikan müfredat karşılaştırması.",
+    "datePublished": "2026-12-09T00:00:00+00:00",
+    "dateModified": "2026-12-09T00:00:00+00:00",
+    "inLanguage": "tr",
+    "publisher": {"@type": "Organization", "@id": "https://www.edualist.com/#organization", "name": "Edualist", "url": "https://www.edualist.com"}
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "EduBot — Dubai Okul Bulucu",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web",
+    "description": "KHDA verilerine dayalı AI destekli Dubai okul danışmanı. Müfredat karşılaştırması, ücret bilgisi, bekleme listesi ve başvuru süreçleri hakkında anında cevap veriyor.",
+    "url": "https://www.edualist.com/dubai-okul-bulucu-edubot/",
+    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "AED"},
+    "creator": {"@type": "Organization", "@id": "https://www.edualist.com/#organization", "name": "Edualist", "url": "https://www.edualist.com"},
+    "inLanguage": "tr"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.edualist.com/tr/"},
+      {"@type": "ListItem", "position": 2, "name": "Dubai Okul Danışmanlığı", "item": "https://www.edualist.com/dubai/"},
+      {"@type": "ListItem", "position": 3, "name": "Dubai Okul Bulucu EduBot", "item": "https://www.edualist.com/dubai-okul-bulucu-edubot/"}
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "EduBot nedir?",
+        "acceptedAnswer": {"@type": "Answer", "text": "EduBot, Edualist'in KHDA verilerine dayandırdığı AI destekli Dubai okul danışmanıdır. KHDA denetim raporları, müfredat karşılaştırmaları, ücret yapıları, başvuru takvimleri ve EAL desteği hakkında anlık, ayrıntılı cevaplar veriyor. Kayıt gerektirmiyor, 7/24 erişilebilir."}
+      },
+      {
+        "@type": "Question",
+        "name": "MEB'den Dubai'ye geçişte hangi müfredat önerilir?",
+        "acceptedAnswer": {"@type": "Answer", "text": "MEB'den geçiş yapan Türk öğrenciler için genellikle İngiliz Müfredatı (National Curriculum → IGCSE → A-Level) en kolay geçiş seçeneğidir. Yapılandırılmış ders programı MEB ortamına daha yakın, EAL desteği güçlü okullar yaygın, ve IGCSE dünyaca tanınan bir diplomadır. İngilizce seviyesi yüksek, akademik açıdan güçlü öğrenciler için IB programı da değerlendirilebilir."}
+      },
+      {
+        "@type": "Question",
+        "name": "Dubai'de CAT4 testi nedir ve nasıl hazırlanılır?",
+        "acceptedAnswer": {"@type": "Answer", "text": "CAT4 (Cognitive Abilities Test 4), Dubai'deki pek çok KHDA onaylı okulun başvuru sürecinde uyguladığı bir bilişsel yetenekler değerlendirmesidir. Sözel muhakeme, kantitatif muhakeme, uzamsal muhakeme ve çalışma belleği gibi alanları ölçer. Türkçe eğitimden gelen öğrenciler için en büyük zorluk zaman yönetimi ve İngilizce yönerge anlayışıdır. Hazırlık için Eduentry ile çalışabilirsiniz: www.eduentry.com"}
+      },
+      {
+        "@type": "Question",
+        "name": "EduBot insan danışmanın yerini alır mı?",
+        "acceptedAnswer": {"@type": "Answer", "text": "EduBot başlangıç araştırması için mükemmel: müfredat karşılaştırması, KHDA derecelendirme açıklamaları, ücret genel görünümü ve başvuru soruları için. Kişiselleştirilmiş okul kısa listesi, doğrudan okul iletişimi, mülakat koçluğu ve bekleme listesi takibi için Özlem Çimen'in uygulamalı danışmanlığı daha ileri gider. İkisi birlikte en iyi şekilde çalışır: EduBot ile başlayın, ardından danışmanlık seansı planlayın."}
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    .finder-hero {
+      position: relative;
+      min-height: 480px;
+      display: flex;
+      align-items: center;
+      background: url('/assets/hero-bg.webp') center/cover no-repeat;
+      padding: 7rem 0 5rem;
+    }
+    .finder-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, hsla(212,66%,8%,0.88) 0%, hsla(212,50%,18%,0.70) 100%);
+    }
+    .finder-hero .container { position: relative; z-index: 1; max-width: 760px; }
+    .finder-hero-label {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      background: hsla(43,80%,55%,0.15);
+      border: 1px solid hsla(43,80%,55%,0.4);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.9rem;
+      border-radius: 99px;
+      margin-bottom: 1.25rem;
+    }
+    .finder-hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem,5vw,3.2rem);
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.15;
+      margin-bottom: 1.1rem;
+    }
+    .finder-hero p {
+      font-size: 1.15rem;
+      color: hsla(0,0%,100%,0.82);
+      margin-bottom: 2rem;
+      max-width: 600px;
+      line-height: 1.7;
+    }
+    .finder-hero-btns { display: flex; gap: 0.85rem; flex-wrap: wrap; }
+    .chat-section {
+      background: var(--primary);
+      padding: 4rem 0;
+    }
+    .chat-section-header { text-align: center; margin-bottom: 2rem; }
+    .chat-section-header h2 { color: #fff; font-size: clamp(1.6rem,3vw,2.2rem); margin-bottom: .75rem; }
+    .chat-section-header p { color: hsla(0,0%,100%,.75); max-width: 560px; margin: 0 auto; font-size: 1rem; line-height: 1.7; }
+    .chat-embed-wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0,0,0,.35);
+      border: 1px solid hsla(0,0%,100%,.12);
+    }
+    .chat-embed-wrap iframe {
+      display: block;
+      width: 100%;
+      height: 580px;
+      border: none;
+      background: #fff;
+    }
+    .chat-starters {
+      display: flex;
+      gap: .6rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 1.75rem;
+    }
+    .chat-starter-btn {
+      background: hsla(0,0%,100%,.1);
+      border: 1px solid hsla(0,0%,100%,.2);
+      color: hsla(0,0%,100%,.9);
+      border-radius: 99px;
+      padding: .45rem 1rem;
+      font-size: .85rem;
+      cursor: pointer;
+      transition: background .2s;
+      font-family: var(--font-sans);
+    }
+    .chat-starter-btn:hover { background: hsla(0,0%,100%,.2); }
+    .guide-section {
+      padding: 5rem 0;
+      background: var(--bg-warm);
+    }
+    .guide-inner {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    .guide-eyebrow {
+      display: block;
+      font-size: .88rem;
+      text-transform: uppercase;
+      letter-spacing: .15em;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: .6rem;
+    }
+    .guide-inner h2 {
+      font-size: clamp(1.8rem,3.5vw,2.6rem);
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.2;
+      margin-bottom: 1.1rem;
+    }
+    .guide-lead {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      line-height: 1.8;
+      margin-bottom: 2.5rem;
+      border-bottom: 1px solid var(--border-card);
+      padding-bottom: 2rem;
+    }
+    .curriculum-block {
+      margin-bottom: 2.5rem;
+      padding-bottom: 2.5rem;
+      border-bottom: 1px solid var(--border-card);
+    }
+    .curriculum-block:last-of-type { border-bottom: none; }
+    .curriculum-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .curriculum-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      font-size: 1rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .badge-ib { background: hsla(212,66%,13%,.1); color: var(--primary); }
+    .badge-uk { background: hsla(220,80%,55%,.1); color: hsl(220,80%,40%); }
+    .badge-us { background: hsla(0,70%,45%,.1); color: hsl(0,70%,40%); }
+    .curriculum-block h3 {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .curriculum-block p {
+      font-size: 1rem;
+      line-height: 1.85;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+    }
+    .curriculum-block strong { color: var(--text-dark); }
+    .pro-con {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin: 1rem 0 1.25rem;
+    }
+    .pro-box, .con-box {
+      border-radius: var(--radius-sm);
+      padding: .9rem 1.1rem;
+    }
+    .pro-box { background: hsla(140,50%,50%,.07); border-left: 3px solid hsl(140,50%,42%); }
+    .con-box { background: hsla(0,60%,50%,.07); border-left: 3px solid hsl(0,60%,45%); }
+    .pro-box h4, .con-box h4 { font-size: .82rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; margin-bottom: .5rem; }
+    .pro-box h4 { color: hsl(140,50%,30%); }
+    .con-box h4 { color: hsl(0,60%,38%); }
+    .pro-box ul, .con-box ul { list-style: none; padding: 0; margin: 0; }
+    .pro-box li, .con-box li { font-size: .88rem; line-height: 1.6; color: var(--text-dark); margin-bottom: .25rem; }
+    .pro-box li::before { content: '✓ '; color: hsl(140,50%,42%); font-weight: 700; }
+    .con-box li::before { content: '✗ '; color: hsl(0,60%,45%); font-weight: 700; }
+    .school-links { display: flex; flex-direction: column; gap: .3rem; margin-top: .6rem; }
+    .school-link { font-size: .9rem; color: var(--primary); font-weight: 500; border-bottom: 1px solid hsla(43,60%,52%,.35); display: inline; }
+    .school-link:hover { color: var(--accent); }
+    .advice-section {
+      background: var(--bg-warm-secondary);
+      padding: 3rem 0;
+    }
+    .advice-inner {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    .advice-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+      margin-top: 2rem;
+    }
+    .advice-step {
+      display: flex;
+      gap: 1.25rem;
+      align-items: flex-start;
+      background: #fff;
+      border: 1px solid var(--border-card);
+      border-radius: var(--radius-md);
+      padding: 1.4rem 1.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .step-num {
+      font-family: var(--font-serif);
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--accent);
+      flex-shrink: 0;
+      line-height: 1;
+      margin-top: .1rem;
+      min-width: 30px;
+    }
+    .step-content h3 { font-size: 1.05rem; font-weight: 600; color: var(--primary); margin-bottom: .35rem; }
+    .step-content p { font-size: .92rem; color: var(--text-muted); line-height: 1.65; margin: 0; }
+    .faq-section {
+      padding: 3.5rem 0;
+    }
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: .85rem;
+      margin-top: 2.5rem;
+      max-width: 780px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .faq-item {
+      background: #fff;
+      border: 1px solid var(--border-card);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .faq-q { font-family: var(--font-serif); font-size: 1.1rem; font-weight: 600; color: var(--primary); margin-bottom: .6rem; }
+    .faq-a { font-size: .95rem; color: var(--text-muted); line-height: 1.75; }
+    .final-cta {
+      background: var(--accent);
+      padding: 4rem 0;
+      text-align: center;
+    }
+    .final-cta h2 { font-family: var(--font-serif); font-size: clamp(1.5rem,3vw,2.1rem); color: var(--primary); margin-bottom: .75rem; }
+    .final-cta p { color: var(--primary); opacity: .85; max-width: 540px; margin: 0 auto 2rem; font-size: 1rem; line-height: 1.7; }
+    .final-cta-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    @media(max-width:640px){
+      .pro-con { grid-template-columns: 1fr; }
+      .chat-embed-wrap iframe { height: 480px; }
+    }
+  </style>
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","yf8tc516c9");},5000);});</script>
+
+  <style id="nav-breakpoint">@media(max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:all .4s ease;z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="header-nav glass" id="navbar">
+    <div class="container nav-container">
+      <a href="/tr/" class="logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <nav>
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="/tr/">Ana Sayfa</a></li>
+          <li><a href="/neden-biz/">Neden Biz?</a></li>
+          <li><a href="/dubai/">Dubai</a></li>
+          <li><a href="/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+          <li><a href="/blog/" class="nav-blog-highlight">Blog <span class="nav-count-badge">92</span></a></li>
+          <li><a href="/tr/#contact">İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="nav-controls">
+        <div class="lang-toggle" id="lang-switcher">
+          <button class="lang-btn" data-lang="tr" aria-label="Türkçe">🇹🇷 TR</button>
+          <button class="lang-btn" data-lang="en" aria-label="English">🇬🇧 EN</button>
+        </div>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <a href="/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="padding:.6rem 1.2rem;font-size:.9rem;">Görüşme Planla</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="finder-hero">
+      <div class="container">
+        <span class="finder-hero-label">🤖 AI Okul Danışmanı · Dubai</span>
+        <h1>Çocuğunuz İçin<br>Doğru Dubai Okulu — Anında</h1>
+        <p>Hangi müfredat uygun? Hangi KHDA okulu boş yer var? MEB'den geçiş nasıl yapılır? EduBot'a sorun — KHDA verilerine dayalı, 7/24 ücretsiz.</p>
+        <div class="finder-hero-btns">
+          <a href="#chat" class="btn btn-accent">EduBot'a Sor →</a>
+          <a href="/dubai/" class="btn btn-outline-white">Dubai Danışmanlığı</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMBEDDED CHATBOT -->
+    <section class="chat-section" id="chat">
+      <div class="container">
+        <div class="chat-section-header">
+          <h2>EduBot'a Dubai Okulları Hakkında Her Şeyi Sorun</h2>
+          <p>Sorunuzu yazın — EduBot KHDA notları, müfredatlar, ücretler, başvuru takvimleri ve daha fazlasını biliyor. Kayıt yok, ücretsiz.</p>
+        </div>
+        <div class="chat-embed-wrap">
+          <iframe src="https://ai-edualist-com.vercel.app/" title="EduBot — Dubai Okul Bulucu" loading="lazy" allow="clipboard-write"></iframe>
+        </div>
+        <div class="chat-starters" aria-label="EduBot'a örnek sorular">
+          <button class="chat-starter-btn" onclick="document.querySelector('.chat-embed-wrap iframe').focus()">5. sınıf öğrencisi için hangi okul?</button>
+          <button class="chat-starter-btn" onclick="document.querySelector('.chat-embed-wrap iframe').focus()">IB mi, İngiliz müfredatı mı?</button>
+          <button class="chat-starter-btn" onclick="document.querySelector('.chat-embed-wrap iframe').focus()">Dubai okul ücretleri ne kadar?</button>
+          <button class="chat-starter-btn" onclick="document.querySelector('.chat-embed-wrap iframe').focus()">Çocuğumun İngilizcesi zayıf, kabul alır mı?</button>
+          <button class="chat-starter-btn" onclick="document.querySelector('.chat-embed-wrap iframe').focus()">KHDA Outstanding ne anlama gelir?</button>
+          <button class="chat-starter-btn" onclick="document.querySelector('.chat-embed-wrap iframe').focus()">CAT4 testi nedir, nasıl hazırlanılır?</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURRICULUM GUIDE -->
+    <section class="guide-section" id="muffedat-rehberi">
+      <div class="guide-inner">
+        <span class="guide-eyebrow">MEB'den Dubai'ye Geçiş Rehberi</span>
+        <h2>Hangi Müfredat Çocuğunuza Uygun?<br>IB, İngiliz mi, Amerikan mı?</h2>
+        <p class="guide-lead">
+          Türkiye MEB müfredatından Dubai'deki bir uluslararası okula geçiş, akademik, dil ve sosyal açıdan önemli bir dönüşüm demek. Dubai'de üç ana müfredat türü öne çıkmaktadır. Her biri farklı öğrenci profilleri ve kariyer hedefleri için uygun. Özellikle <strong>MEB'den geçiş yapan Türk öğrenciler</strong> için bu karar, ilk yılın başarısını doğrudan şekillendiriyor.
+        </p>
+
+        <!-- IB -->
+        <div class="curriculum-block">
+          <div class="curriculum-header">
+            <div class="curriculum-badge badge-ib">IB</div>
+            <h3>IB — Uluslararası Bakalorya Programı</h3>
+          </div>
+          <p>
+            IB, dünyanın en prestijli müfredat sistemlerinden biri. Dubai'deki seçkin okulların büyük bölümü tarafından uygulanıyor. Üç aşamadan oluşuyor: 3–12 yaş için <strong>Birincil Yıllar Programı (PYP)</strong>, 11–16 yaş için <strong>Orta Yıllar Programı (MYP)</strong> ve 16–19 yaş için <strong>Diploma Programı (DP)</strong>. IB Diploması hem Türk üniversitelerinde YÖK denkliği için başvurulabilir hem de dünya genelinde kabul görür.
+          </p>
+          <p>
+            IB, <strong>sorgulama temelli, öğrenci merkezli</strong> bir yaklaşım benimser. MEB sistemi daha yapılandırılmış ve sınav odaklı olduğundan bu farka alışmak 6–12 ay sürebilir. MYP ve DP'de tüm dersler İngilizce yürütülüyor; İngilizce hazırlık sürecine yatırım yapmak gerekebilir.
+          </p>
+          <div class="pro-con">
+            <div class="pro-box">
+              <h4>Avantajlar</h4>
+              <ul>
+                <li>Dünyaca tanınan prestijli diploma</li>
+                <li>Eleştirel düşünce, proje bazlı öğrenme</li>
+                <li>Top dünya üniversitelerine güçlü kabul</li>
+                <li>YÖK denkliği mümkün</li>
+              </ul>
+            </div>
+            <div class="con-box">
+              <h4>Dikkat Edilecekler</h4>
+              <ul>
+                <li>MEB'den geçiş uyum süreci uzun</li>
+                <li>Güçlü İngilizce seviyesi gerekiyor</li>
+                <li>Yüksek taban ücret</li>
+                <li>Uzun bekleme listeleri</li>
+              </ul>
+            </div>
+          </div>
+          <p><strong>Önerilen okullar (KHDA Outstanding):</strong></p>
+          <div class="school-links">
+            <a href="/blog/gems-world-academy-dubai-incelemesi/" class="school-link">→ GEMS World Academy Dubai</a>
+            <a href="/blog/raffles-world-academy-dubai-incelemesi/" class="school-link">→ Raffles World Academy Dubai</a>
+            <a href="/blog/sunmarke-school-dubai-incelemesi/" class="school-link">→ Sunmarke School Dubai</a>
+          </div>
+        </div>
+
+        <!-- British -->
+        <div class="curriculum-block">
+          <div class="curriculum-header">
+            <div class="curriculum-badge badge-uk">UK</div>
+            <h3>İngiliz Müfredatı — National Curriculum → IGCSE → A-Level</h3>
+          </div>
+          <p>
+            Dubai'deki en yaygın müfredat sistemi İngiliz Ulusal Müfredatı. KS1'den (Year 1) Year 11'e kadar yapılandırılmış bir ilerleme, ardından <strong>GCSE / IGCSE sınavları</strong> ve <strong>A-Level</strong> ile devam ediyor. Türk üniversitelerine başvurularda YÖK denkliği için en uygun seçeneklerden biri. IGCSE, dünyaca tanınan, iş piyasasında da geçerli bir diplomadır.
+          </p>
+          <p>
+            <strong>MEB'den geçiş açısından en kolay seçenek budur.</strong> Yapılandırılmış ders programı, belirli sınav hedefleri ve branş bazlı öğretmenler — MEB'e en yakın öğrenme ortamı. Çoğu İngiliz müfredatlı okulda güçlü EAL programı bulunuyor; dil desteği ilk yılda kritik.
+          </p>
+          <div class="pro-con">
+            <div class="pro-box">
+              <h4>Avantajlar</h4>
+              <ul>
+                <li>MEB'e en yakın öğrenme yapısı</li>
+                <li>Güçlü EAL desteği yaygın</li>
+                <li>IGCSE / A-Level dünyaca geçerli</li>
+                <li>UK, Avustralya, BAE üniversitelerine doğrudan</li>
+              </ul>
+            </div>
+            <div class="con-box">
+              <h4>Dikkat Edilecekler</h4>
+              <ul>
+                <li>ABD üniversitelerine ek işlem gerekebilir</li>
+                <li>Outstanding okullar çok rekabetçi</li>
+                <li>Okul kalitesi çok farklı</li>
+              </ul>
+            </div>
+          </div>
+          <p><strong>Önerilen okullar:</strong></p>
+          <div class="school-links">
+            <a href="/blog/repton-school-dubai-incelemesi/" class="school-link">→ Repton School Dubai</a>
+            <a href="/blog/dubai-british-school-incelemesi/" class="school-link">→ Dubai British School</a>
+            <a href="/blog/kings-school-dubai-incelemesi/" class="school-link">→ Kings' School Dubai</a>
+            <a href="/blog/jumeirah-college-dubai-incelemesi/" class="school-link">→ Jumeirah College Dubai</a>
+          </div>
+        </div>
+
+        <!-- American -->
+        <div class="curriculum-block">
+          <div class="curriculum-header">
+            <div class="curriculum-badge badge-us">US</div>
+            <h3>Amerikan Müfredatı — US Common Core → AP / SAT</h3>
+          </div>
+          <p>
+            Dubai'de daha az yaygın ama güçlü seçenekler mevcut. <strong>Advanced Placement (AP)</strong> dersleri ile ABD üniversitelerine hazırlanmak isteyenler için uygun. SAT / ACT sınavları çerçevesinde değerlendirme yapılıyor. Ders seçme esnekliği IB veya İngiliz müfredatından yüksek — öğrenci kariyer hedefine göre derslerini şekillendirebiliyor.
+          </p>
+          <p>
+            MEB'den geçiş açısından en büyük zorluk yabancı dil yoğunluğu ve ders seçme serbestisinin yüksekliği. Türk aileler için başlangıçta kafa karıştırıcı olabilir; rehberlik danışmanı ile birlikte ders planlaması önerilen bir iş.
+          </p>
+          <div class="pro-con">
+            <div class="pro-box">
+              <h4>Avantajlar</h4>
+              <ul>
+                <li>ABD üniversiteleri için ideal yol</li>
+                <li>AP dersleri üniversite kredisi sayılabilir</li>
+                <li>Esneklik yüksek</li>
+              </ul>
+            </div>
+            <div class="con-box">
+              <h4>Dikkat Edilecekler</h4>
+              <ul>
+                <li>Dubai'de seçenek sayısı sınırlı</li>
+                <li>MEB'den geçiş uyumu zor</li>
+                <li>EAL desteği İngiliz okulları kadar güçlü değil</li>
+              </ul>
+            </div>
+          </div>
+          <p><strong>Önerilen okul:</strong></p>
+          <div class="school-links">
+            <a href="/blog/gems-dubai-american-academy-incelemesi/" class="school-link">→ GEMS Dubai American Academy</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PRACTICAL ADVICE -->
+    <section class="advice-section">
+      <div class="advice-inner">
+        <span class="guide-eyebrow">Pratik Adımlar</span>
+        <h2 style="font-family:var(--font-serif);font-size:clamp(1.6rem,3vw,2.2rem);font-weight:700;color:var(--primary);margin-bottom:1rem;">MEB'den Dubai'ye Geçiş: 4 Kritik Adım</h2>
+
+        <div class="advice-steps">
+          <div class="advice-step">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <h3>EAL Desteğini Önceliklendirin</h3>
+              <p>Okulun EAL (English as an Additional Language) programı detaylarını sorun. KHDA raporlarında EAL desteği ayrıca değerlendiriliyor. İngilizce seviyesi gelişmekte olan öğrenciler için güçlü EAL, ilk yılın en kritik faktörüdür.</p>
+            </div>
+          </div>
+          <div class="advice-step">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <h3>Sınıf Seviyesini Netleştirin</h3>
+              <p>MEB 5. sınıf, İngiliz sisteminde Year 5 veya Year 6'ya karşılık gelebilir; tam eşleştirme okula göre değişir. Okulun yerleştirme sınavı sonuçlarına göre hareket edin, önceden müzakere etmeye çalışmayın.</p>
+            </div>
+          </div>
+          <div class="advice-step">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <h3>CAT4 Testine Hazırlık Yapın</h3>
+              <p>Pek çok Dubai okulu başvuru sürecinde CAT4 (Bilişsel Yetenekler Testi 4) uyguluyor. MEB'den gelen öğrenciler için en büyük zorluk zaman yönetimi ve İngilizce yönerge anlayışı. Önceden hazırlık, kabul şansını artırıyor. <a href="https://www.eduentry.com" target="_blank" rel="noopener noreferrer" style="color:var(--primary);font-weight:600;border-bottom:1px solid hsla(43,60%,52%,.5)">Eduentry ile CAT4 hazırlığı →</a></p>
+            </div>
+          </div>
+          <div class="advice-step">
+            <div class="step-num">4</div>
+            <div class="step-content">
+              <h3>Mülakat Stratejisi Belirleyin</h3>
+              <p>Bazı okullar hem çocuk hem ebeveyn için mülakat yapıyor. Beklentileri önceden araştırın. Kabul mülakat koçluğu için Edualist danışmanlık hattına başvurabilirsiniz.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section" style="background:var(--bg-warm-secondary);">
+      <div class="container">
+        <p style="text-align:center;font-size:.88rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-weight:700;margin-bottom:.5rem;">Sıkça Sorulan Sorular</p>
+        <h2 style="font-family:var(--font-serif);text-align:center;font-size:clamp(1.6rem,3vw,2.1rem);font-weight:700;color:var(--primary);margin-bottom:0;">Dubai Okul Bulucu SSS</h2>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <p class="faq-q">EduBot nedir ve nasıl çalışır?</p>
+            <p class="faq-a">EduBot, Edualist'in KHDA verilerine dayandırdığı AI destekli Dubai okul danışmanıdır. KHDA denetim raporları, müfredat karşılaştırmaları, ücret yapıları, başvuru takvimleri ve EAL desteği hakkında anlık, ayrıntılı cevaplar veriyor. Kayıt gerektirmiyor, 7/24 erişilebilir.</p>
+          </div>
+          <div class="faq-item">
+            <p class="faq-q">MEB'den Dubai'ye geçişte hangi müfredat önerilir?</p>
+            <p class="faq-a">MEB'den geçiş yapan Türk öğrenciler için genellikle İngiliz Müfredatı (National Curriculum → IGCSE → A-Level) en kolay geçiş seçeneğidir. Yapılandırılmış ders programı MEB ortamına daha yakın, EAL desteği güçlü okullar yaygın, ve IGCSE dünyaca tanınan bir diplomadır. İngilizce seviyesi yüksek, akademik açıdan güçlü öğrenciler için IB programı da değerlendirilebilir.</p>
+          </div>
+          <div class="faq-item">
+            <p class="faq-q">Dubai'de CAT4 testi nedir ve nasıl hazırlanılır?</p>
+            <p class="faq-a">CAT4, Dubai'deki pek çok KHDA onaylı okulun başvuru sürecinde uyguladığı bilişsel yetenekler değerlendirmesidir. Sözel muhakeme, kantitatif muhakeme, uzamsal muhakeme ve çalışma belleği alanlarını ölçer. Türkçe eğitimden gelen öğrenciler için en büyük zorluk zaman yönetimi ve İngilizce yönerge anlayışıdır. Hazırlık için Eduentry ile çalışabilirsiniz.</p>
+          </div>
+          <div class="faq-item">
+            <p class="faq-q">EduBot insan danışmanın yerini alır mı?</p>
+            <p class="faq-a">EduBot başlangıç araştırması için mükemmeldir: müfredat karşılaştırması, KHDA derecelendirme açıklamaları, ücret genel görünümü ve başvuru soruları için. Kişiselleştirilmiş okul kısa listesi, doğrudan okul iletişimi, mülakat koçluğu ve bekleme listesi takibi için Özlem Çimen'in uygulamalı danışmanlığı daha ileri gider. İkisi birlikte en iyi şekilde çalışır.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+      <div class="container">
+        <h2>Birlikte Doğru Okulu Bulalım</h2>
+        <p>EduBot ile başlayın, ardından 20 dakikalık ücretsiz ön görüşmede çocuğunuzun profili ve önceliklerinize göre size özel kısa liste oluşturalım.</p>
+        <div class="final-cta-btns">
+          <a href="/uluslararasi-okul-danismanligi/" class="btn btn-primary">Ücretsiz Görüşme Planla →</a>
+          <a href="/ozel-okul-ucretleri-karsilastirma-2026/" class="btn btn-outline">Okul Ücreti Karşılaştır</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Özlem Çimen, 20 yılı aşkın eğitim deneyimiyle uluslararası okul seçimi, müfredat değerlendirme ve adaptasyon süreçlerinde ailelere rehberlik etmektedir.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Hızlı Linkler</h4>
+          <ul class="footer-links">
+            <li><a href="/neden-biz/">Neden Biz?</a></li>
+            <li><a href="/tr/#services">Hizmetler</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/uluslararasi-okul-danismanligi/">Görüşme Planla</a></li>
+            <li><a href="/okul-ucretleri-karsilastirma/">Okul Ücretleri</a></li>
+            <li><a href="/ozel-okul-ucretleri-karsilastirma-2026/">Ücret Karşılaştırması 2026</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>İletişim</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div><span>Dubai, Birleşik Arap Emirlikleri</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <div><a href="https://www.linkedin.com/company/myedualist/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. Tüm hakları saklıdır.</div>
+        <div><a href="/gizlilik-politikasi/">Gizlilik Politikası</a></div>
+        <div>Türkiye'den BAE'ye Taşınan Aileler İçin Bağımsız Okul Danışmanlığı</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://api.whatsapp.com/send?phone=971502709379&text=Merhaba,%20Daha%20fazla%20bilgi%20almak%20istiyorum" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="WhatsApp ile iletişime geç">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.966C16.588 1.974 14.116.95 11.487.95 6.056.95 1.632 5.32 1.628 10.753c-.001 1.77.475 3.497 1.38 5.04L2.01 21.547l5.811-1.516c1.51.825 3.09 1.245 4.67 1.245z"/>
+    </svg>
+  </a>
+
+  <script src="../app.js?v=20261010" defer></script>
+</body>
+</html>
