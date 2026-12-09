@@ -35,6 +35,12 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 9 Aralık 2026 — Eduentry baseline CTA added to 4 EN reviews (missed in prior pass)
+    "https://www.edualist.com/en/blog/american-school-of-dubai-review/",
+    "https://www.edualist.com/en/blog/dubai-college-review/",
+    "https://www.edualist.com/en/blog/dubai-international-academy-review/",
+    "https://www.edualist.com/en/blog/gems-wellington-dubai-review/",
+
     # 9 Aralık 2026 — new: 4 relocation-corridor landing pages
     "https://www.edualist.com/en/blog/relocating-to-dubai-from-uk-schools/",
     "https://www.edualist.com/en/blog/relocating-to-dubai-from-us-schools/",
