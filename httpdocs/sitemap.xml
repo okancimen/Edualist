@@ -2755,4 +2755,33 @@
     <priority>0.8</priority>
   </url>
 
+  <url>
+    <loc>https://www.edualist.com/en/ai-school-finder-dubai/</loc>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/ai-school-finder-dubai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/ai-school-finder-dubai/"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.edualist.com/en/international-school-fees-comparison/</loc>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/international-school-fees-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/okul-ucretleri-karsilastirma/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/international-school-fees-comparison/"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.edualist.com/okul-ucretleri-karsilastirma/</loc>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/okul-ucretleri-karsilastirma/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/international-school-fees-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/international-school-fees-comparison/"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
 </urlset>

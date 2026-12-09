@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Analytics -->
+  <script>
+    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=AW-18221941570';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
+  </script>
+  <meta charset="UTF-8">
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.section{padding:4rem 0;position:relative}.section-subtitle{font-size:1rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-weight:600;margin-bottom:.75rem;display:block}.section-title{font-size:clamp(1.8rem,3.5vw,2.6rem);margin-bottom:1.25rem;font-weight:600}.section-desc{font-size:1.1rem;color:var(--text-muted);line-height:1.75}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-accent{background-color:var(--accent);color:var(--primary);font-weight:600}.btn-accent:hover{background-color:var(--accent-hover);color:var(--text-light);transform:translateY(-2px)}.btn-outline{background-color:transparent;color:var(--primary);border-color:var(--primary)}.btn-outline:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.btn-outline-white{background-color:transparent;color:var(--text-light);border-color:hsla(0,0%,100%,.5)}.btn-outline-white:hover{background-color:var(--text-light);color:var(--primary);transform:translateY(-2px)}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a:hover::after{transform:scaleX(1)}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07)}html[lang=en] .lang-btn[data-lang=en]{display:none!important}.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}@media(max-width:768px){.section{padding:2.5rem 0}.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>International School Fees Comparison 2026: Dubai, UK, USA, Germany & More</title>
+  <meta name="description" content="Full 10-country international school fees comparison 2026. Dubai AED 30k–80k/yr, UK £18,500, USA $13,300, Germany €4,800. Data tables, GDP ratios and Dubai school-by-school breakdown.">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/en/international-school-fees-comparison/">
+  <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/international-school-fees-comparison/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/okul-ucretleri-karsilastirma/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/international-school-fees-comparison/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="International School Fees Comparison 2026: Dubai, UK, USA &amp; 7 More Countries">
+  <meta property="og:description" content="Full 10-country international school fees comparison 2026. Dubai AED 30k–80k/yr, UK £18,500, USA $13,300, Germany €4,800. Data tables, GDP ratios and Dubai school breakdown.">
+  <meta property="og:url" content="https://www.edualist.com/en/international-school-fees-comparison/">
+  <meta property="og:image" content="https://www.edualist.com/assets/hero-bg.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="International School Fees Comparison 2026: 10 Countries">
+  <meta name="twitter:description" content="Dubai, UK, USA, Germany, France — full fee tables with GDP ratios. Turkey ranks #2 globally. Data tables indexed by Google.">
+  <meta name="twitter:image" content="https://www.edualist.com/assets/hero-bg.webp">
+
+  <link rel="preload" as="style" href="/styles.css?v=16">
+  <link rel="stylesheet" href="/styles.css?v=16" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="/styles.css?v=16"></noscript>
+  <style>body{background:hsl(35,40%,98%);margin:0}</style>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://www.edualist.com/en/international-school-fees-comparison/#webpage",
+  "url": "https://www.edualist.com/en/international-school-fees-comparison/",
+  "name": "International School Fees Comparison 2026: Dubai, UK, USA, Germany & More",
+  "description": "Full 10-country international school fees comparison with HTML data tables. Dubai, UK, USA, Germany, France, Netherlands, Australia, Spain, Portugal, Turkey — annual tuition, local currency and GDP percentage.",
+  "datePublished": "2026-12-09T00:00:00+00:00",
+  "dateModified": "2026-12-09T00:00:00+00:00",
+  "inLanguage": "en",
+  "publisher": {"@type": "Organization", "name": "Edualist", "url": "https://www.edualist.com/en/"}
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "International School Fees Comparison 2026: 10 Countries",
+  "description": "Annual private school tuition across 10 countries: Dubai, UK, USA, Germany, France, Netherlands, Australia, Greece, Spain, Portugal and Turkey. Data in USD, local currency and % of GDP per capita.",
+  "url": "https://www.edualist.com/en/international-school-fees-comparison/",
+  "author": {"@type": "Person", "name": "Ozlem Cimen"},
+  "publisher": {"@type": "Organization", "name": "Edualist", "url": "https://www.edualist.com/en/"},
+  "datePublished": "2026-12-09T00:00:00+00:00",
+  "dateModified": "2026-12-09T00:00:00+00:00",
+  "inLanguage": "en",
+  "citation": [
+    {"@type": "CreativeWork", "name": "World Economic Outlook Database", "author": {"@type": "Organization", "name": "International Monetary Fund (IMF)"}, "url": "https://www.imf.org/en/Publications/WEO"},
+    {"@type": "CreativeWork", "name": "Annual School Census and Fees Data", "author": {"@type": "Organization", "name": "Knowledge and Human Development Authority (KHDA)"}, "url": "https://www.khda.gov.ae"},
+    {"@type": "CreativeWork", "name": "World School Database", "author": {"@type": "Organization", "name": "ISC Research"}, "url": "https://www.iscresearch.com"}
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "International Private School Tuition Comparison 2026",
+  "description": "Annual private secondary school tuition (USD and local currency) and tuition as % of GDP per capita across 10 countries plus Dubai-specific school breakdown. 2026 data.",
+  "url": "https://www.edualist.com/en/international-school-fees-comparison/",
+  "temporalCoverage": "2026",
+  "spatialCoverage": {"@type": "Place", "name": "World"},
+  "creator": {"@type": "Organization", "name": "Edualist", "url": "https://www.edualist.com/en/"},
+  "variableMeasured": [
+    {"@type": "PropertyValue", "name": "Annual Tuition (USD)", "unitText": "USD"},
+    {"@type": "PropertyValue", "name": "Annual Tuition (Local Currency)"},
+    {"@type": "PropertyValue", "name": "Tuition as % of GDP per Capita", "unitText": "%"}
+  ],
+  "distribution": {"@type": "DataDownload", "encodingFormat": "text/html", "contentUrl": "https://www.edualist.com/en/international-school-fees-comparison/"}
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.edualist.com/en/"},
+    {"@type": "ListItem", "position": 2, "name": "International School Fees Comparison", "item": "https://www.edualist.com/en/international-school-fees-comparison/"}
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much are international school fees in Dubai?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Dubai international school fees range from AED 20,000/yr ($5,400) for budget schools to AED 90,000/yr ($24,500) for premium KHDA Outstanding schools. The typical mid-range is AED 40,000–60,000/yr ($10,900–$16,300). Hidden costs — registration, uniform, bus and activities — add AED 8,000–20,000/yr on top."}
+    },
+    {
+      "@type": "Question",
+      "name": "Is Dubai cheaper than the UK for international schools?",
+      "acceptedAnswer": {"@type": "Answer", "text": "For equivalent KHDA-rated schools, Dubai is generally cheaper than top UK private schools (£18,500/yr on average). However, Dubai's mid-to-premium tier ($11,000–$24,500/yr) overlaps with mid-range UK independent schools. The key difference: Dubai salaries are tax-free, so after-tax purchasing power strongly favours Dubai for most expat families."}
+    },
+    {
+      "@type": "Question",
+      "name": "Which country has the cheapest international schools?",
+      "acceptedAnswer": {"@type": "Answer", "text": "By GDP-adjusted affordability, Germany (10% of GDP per capita, ~$5,200/yr) and the Netherlands (11%, ~$7,200/yr) rank best. In absolute terms, Germany, Portugal (~$5,900/yr) and Spain (~$6,500/yr) are the most affordable. Dubai's tax-free salaries effectively make it more affordable than the absolute fee suggests for working expats."}
+    },
+    {
+      "@type": "Question",
+      "name": "Why are Turkish private school fees so high relative to income?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Turkey's leading private school fees exceed $20,000/yr — equal to 147% of GDP per capita. This is the highest fee-to-income ratio among all 10 countries surveyed, ahead of even the UK. Drivers include high inflation, curriculum import costs in hard currency, and concentrated demand for a limited supply of top-tier schools. For Turkish families moving abroad, international schools in Dubai or Germany are frequently cheaper in purchasing-power terms."}
+    }
+  ]
+}
+  </script>
+
+  <style>
+    .fees-hero {
+      padding: 140px 0 60px;
+      background: radial-gradient(circle at 10% 20%, hsla(35,40%,98%,.85) 0, hsla(35,20%,96%,.95) 100%), url('/assets/hero-bg.webp') no-repeat center center/cover;
+    }
+    .fees-hero h1 {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      margin-bottom: 1rem;
+      max-width: 820px;
+    }
+    .fees-hero p {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      max-width: 680px;
+      line-height: 1.75;
+      margin-bottom: 2rem;
+    }
+    .fees-hero-meta {
+      font-size: .82rem;
+      color: var(--text-muted);
+      opacity: .7;
+    }
+
+    /* Shared table styles */
+    .data-table-wrap { overflow-x: auto; margin: 2rem 0; }
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: .92rem;
+      text-align: left;
+    }
+    .data-table th {
+      background: var(--primary);
+      color: #fff;
+      padding: .7rem 1rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .data-table th:not(:first-child) { text-align: right; }
+    .data-table td { padding: .6rem 1rem; border-bottom: 1px solid hsla(0,0%,0%,.06); }
+    .data-table td:not(:first-child) { text-align: right; }
+    .data-table tbody tr:hover { background: hsla(43,60%,52%,.06); }
+    .data-table .row-highlight { background: hsla(43,60%,52%,.14); }
+    .data-table .row-highlight td { font-weight: 700; }
+    .data-table .row-warning td:last-child { color: #c0392b; font-weight: 700; }
+    .data-table .row-good td:last-child { color: #27ae60; font-weight: 600; }
+    .data-table caption {
+      font-size: .78rem;
+      color: var(--text-muted);
+      text-align: left;
+      padding: .4rem 0 .8rem;
+      opacity: .75;
+    }
+
+    /* Section article */
+    .article-inner { max-width: 820px; margin: 0 auto; }
+    .article-inner h2 { font-size: clamp(1.4rem,2.5vw,1.9rem); margin-bottom: 1.1rem; }
+    .article-inner h3 { font-size: 1.15rem; font-weight: 600; color: var(--primary); margin: 2rem 0 .75rem; }
+    .article-inner p { font-size: 1rem; line-height: 1.8; color: var(--text-muted); margin-bottom: 1.1rem; }
+    .article-inner ul { list-style: none; padding: 0; margin: 1rem 0 1.5rem; display: flex; flex-direction: column; gap: .5rem; }
+    .article-inner li { font-size: .97rem; color: var(--text-muted); display: flex; gap: .5rem; line-height: 1.6; }
+    .article-inner li::before { content: '→'; color: var(--accent); font-weight: 700; flex-shrink: 0; }
+    .article-source { font-size: .78rem; color: var(--text-muted); opacity: .65; margin-top: 1.5rem; }
+
+    /* CTA inline */
+    .inline-cta {
+      background: var(--accent);
+      border-radius: var(--radius-md);
+      padding: 1.5rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin: 2.5rem 0;
+    }
+    .inline-cta p { margin: 0; font-weight: 600; color: var(--primary); font-size: 1rem; }
+    .inline-cta a { white-space: nowrap; }
+
+    /* FAQ */
+    .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .85rem; margin-top: 2rem; }
+    @media(max-width:720px){ .faq-grid { grid-template-columns: 1fr; } }
+    .faq-item { background: #fff; border: 1px solid var(--border-card); border-radius: var(--radius-md); padding: 1.5rem; box-shadow: var(--shadow-sm); }
+    .faq-q { font-family: var(--font-serif); font-size: 1.05rem; font-weight: 600; color: var(--primary); margin-bottom: .6rem; }
+    .faq-a { font-size: .92rem; color: var(--text-muted); line-height: 1.75; }
+
+    @media(max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}
+  </style>
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
+  </script>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="header-nav glass" id="navbar">
+    <div class="container nav-container">
+      <a href="/en/" class="logo" id="nav-logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <nav>
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="/en/why-edualist/">Why Us?</a></li>
+          <li><a href="/en/#services">Services</a></li>
+          <li><a href="/en/dubai/">Dubai</a></li>
+          <li><a href="/en/academic-coaching/">Coaching</a></li>
+          <li><a href="/en/blog/">Blog <span class="nav-count-badge">67</span></a></li>
+          <li><a href="/en/international-school-consulting/#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-controls">
+        <div class="lang-toggle" id="lang-switcher">
+          <button class="lang-btn" data-lang="tr" aria-label="Türkçe">🇹🇷 TR</button>
+          <button class="lang-btn" data-lang="en" aria-label="English">🇬🇧 EN</button>
+        </div>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <a href="/en/international-school-consulting/" class="btn btn-primary" style="padding:.6rem 1.2rem;font-size:.9rem;">Book a Session</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="fees-hero">
+      <div class="container">
+        <span class="section-subtitle">Data · 2026</span>
+        <h1>International School Fees Comparison 2026:<br>Dubai, UK, USA, Germany &amp; 7 More Countries</h1>
+        <p>Annual private school tuition ranked across 10 countries — in USD, local currency and as a percentage of GDP per capita. Turkey ranks #2 globally at 147% of income. Dubai is more affordable than it looks once tax-free salaries are factored in.</p>
+        <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem;">
+          <a href="#global-table" class="btn btn-primary">View Full Comparison →</a>
+          <a href="#dubai-table" class="btn btn-outline">Dubai School Fees by School</a>
+        </div>
+        <p class="fees-hero-meta">Source: IMF, ISC Research, KHDA · 2026 data · Exchange rates: mid-2026 · <a href="/okul-ucretleri-karsilastirma/" style="color:var(--accent)">Türkçe sürüm →</a></p>
+      </div>
+    </section>
+
+    <!-- CHART -->
+    <section style="background:#fff;padding:3rem 0;">
+      <div class="container">
+        <picture>
+          <source srcset="/assets/okul-ucretleri-grafik.webp" type="image/webp">
+          <img src="/assets/okul-ucretleri-grafik.png"
+               style="width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,0.12)"
+               alt="Bar chart: annual private secondary school fees 2026 across 10 countries. Turkey (AED 54k / $20k) ranks 2nd behind UK, ahead of USA, Australia and all major European countries. Turkey's fee/GDP ratio of 147% is the highest globally."
+               width="1112" height="610" loading="eager">
+        </picture>
+        <p style="font-size:.78rem;color:var(--text-muted);opacity:.7;text-align:center;margin-top:.75rem;">Source: IMF, ISC Research, KHDA · 2026 · Edualist chart · <a href="/okul-ucretleri-karsilastirma/" style="color:var(--accent)">Animated interactive version (Turkish page) →</a></p>
+      </div>
+    </section>
+
+    <!-- GLOBAL COMPARISON TABLE -->
+    <section class="section" id="global-table" style="background:var(--bg-warm);">
+      <div class="container article-inner">
+        <span class="section-subtitle">Main Table</span>
+        <h2>Annual Private School Tuition — 10 Countries (2026)</h2>
+        <p>All fees are for private/independent day schools at secondary level (ages 11–18). Tuition only — does not include registration, uniform, transport or activity fees. GDP per capita data: IMF 2024 nominal USD.</p>
+
+        <div class="data-table-wrap">
+          <table class="data-table" id="fees-main-table">
+            <caption>Table 1 — Annual private secondary school tuition 2026. Source: IMF, ISC Research, KHDA, national ministry data. Exchange rates: mid-2026.</caption>
+            <thead>
+              <tr>
+                <th>Country</th>
+                <th>Annual Fee (USD)</th>
+                <th>Local Currency</th>
+                <th>GDP per Capita (USD)</th>
+                <th>Fee as % of GDP</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>🇬🇧 United Kingdom</td>
+                <td>$23,300</td>
+                <td>£18,500</td>
+                <td>$51,000</td>
+                <td class="row-warning">45%</td>
+              </tr>
+              <tr class="row-highlight row-warning">
+                <td>🇹🇷 Turkey</td>
+                <td>$20,000</td>
+                <td>₺1,000,000</td>
+                <td>$13,600</td>
+                <td>147%</td>
+              </tr>
+              <tr>
+                <td>🇺🇸 United States</td>
+                <td>$13,300</td>
+                <td>$13,300</td>
+                <td>$82,000</td>
+                <td class="row-good">16%</td>
+              </tr>
+              <tr>
+                <td>🇦🇺 Australia</td>
+                <td>$11,000</td>
+                <td>A$17,000</td>
+                <td>$65,000</td>
+                <td class="row-good">17%</td>
+              </tr>
+              <tr>
+                <td>🇬🇷 Greece</td>
+                <td>$7,500</td>
+                <td>€7,000</td>
+                <td>$23,500</td>
+                <td>32%</td>
+              </tr>
+              <tr>
+                <td>🇳🇱 Netherlands</td>
+                <td>$7,200</td>
+                <td>€6,700</td>
+                <td>$68,000</td>
+                <td class="row-good">11%</td>
+              </tr>
+              <tr>
+                <td>🇫🇷 France</td>
+                <td>$7,000</td>
+                <td>€6,500</td>
+                <td>$47,000</td>
+                <td class="row-good">15%</td>
+              </tr>
+              <tr>
+                <td>🇪🇸 Spain</td>
+                <td>$6,500</td>
+                <td>€6,000</td>
+                <td>$34,000</td>
+                <td>19%</td>
+              </tr>
+              <tr>
+                <td>🇵🇹 Portugal</td>
+                <td>$5,900</td>
+                <td>€5,500</td>
+                <td>$28,000</td>
+                <td>21%</td>
+              </tr>
+              <tr class="row-good">
+                <td>🇩🇪 Germany</td>
+                <td>$5,200</td>
+                <td>€4,800</td>
+                <td>$55,000</td>
+                <td>10%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p><strong>Key finding:</strong> Turkey ranks #2 globally by absolute fee and #1 by fee-to-income ratio (147%). One year at a leading Turkish private school equals 147% of average annual income — compared to 16% in the USA and 10% in Germany.</p>
+
+        <div class="inline-cta">
+          <p>Moving to Dubai? Find out if an international school there saves you money versus Turkey.</p>
+          <a href="/en/international-school-consulting/" class="btn btn-primary">Book a Free Consultation →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DUBAI TABLE -->
+    <section class="section" id="dubai-table" style="background:var(--bg-warm-secondary);">
+      <div class="container article-inner">
+        <span class="section-subtitle">Dubai Deep-Dive</span>
+        <h2>Dubai International School Fees by School (2026–27)</h2>
+        <p>Dubai has over 200 private schools regulated by KHDA. Fees below are annual day-school tuition for secondary level (Years 7–13 / Grades 6–12). KHDA inspection ratings are from the most recent published report.</p>
+
+        <div class="data-table-wrap">
+          <table class="data-table" id="dubai-fees-table">
+            <caption>Table 2 — Dubai international school annual tuition 2026–27. Source: KHDA published fee schedules. AED/USD rate: 1 AED = $0.272 (fixed peg). Fees may vary by year group; check school website for exact figures.</caption>
+            <thead>
+              <tr>
+                <th>School</th>
+                <th>Curriculum</th>
+                <th>KHDA Rating</th>
+                <th>Annual Fee (AED)</th>
+                <th>Annual Fee (USD)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Repton School Dubai</td>
+                <td>British / A-Level</td>
+                <td>Outstanding</td>
+                <td>AED 70,000–95,000</td>
+                <td>$19,000–$25,900</td>
+              </tr>
+              <tr>
+                <td>GEMS Wellington Academy (Al Khail)</td>
+                <td>British / IB</td>
+                <td>Outstanding</td>
+                <td>AED 55,000–85,000</td>
+                <td>$15,000–$23,100</td>
+              </tr>
+              <tr>
+                <td>Nord Anglia International School Dubai</td>
+                <td>British / IB</td>
+                <td>Outstanding</td>
+                <td>AED 60,000–90,000</td>
+                <td>$16,300–$24,500</td>
+              </tr>
+              <tr>
+                <td>American School of Dubai</td>
+                <td>American / AP</td>
+                <td>Outstanding</td>
+                <td>AED 55,000–80,000</td>
+                <td>$15,000–$21,800</td>
+              </tr>
+              <tr>
+                <td>Dubai International Academy (DIA)</td>
+                <td>IB (PYP/MYP/DP)</td>
+                <td>Outstanding</td>
+                <td>AED 55,000–75,000</td>
+                <td>$15,000–$20,400</td>
+              </tr>
+              <tr>
+                <td>Jumeirah College</td>
+                <td>British / A-Level</td>
+                <td>Outstanding</td>
+                <td>AED 50,000–65,000</td>
+                <td>$13,600–$17,700</td>
+              </tr>
+              <tr>
+                <td>Dubai British School (Jumeirah Park)</td>
+                <td>British / A-Level</td>
+                <td>Very Good</td>
+                <td>AED 48,000–68,000</td>
+                <td>$13,100–$18,500</td>
+              </tr>
+              <tr>
+                <td>Greenfield International School</td>
+                <td>IB (PYP/MYP/DP)</td>
+                <td>Very Good</td>
+                <td>AED 45,000–60,000</td>
+                <td>$12,200–$16,300</td>
+              </tr>
+              <tr>
+                <td>Universal American School</td>
+                <td>American / AP</td>
+                <td>Very Good</td>
+                <td>AED 42,000–58,000</td>
+                <td>$11,400–$15,800</td>
+              </tr>
+              <tr>
+                <td>Horizon International School</td>
+                <td>British</td>
+                <td>Very Good</td>
+                <td>AED 30,000–48,000</td>
+                <td>$8,200–$13,100</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Dubai Fees by Tier</h3>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <caption>Table 3 — Dubai school fee tiers 2026–27. Hidden costs (registration, uniform, bus, activities) add AED 8,000–20,000/yr on top of tuition.</caption>
+            <thead>
+              <tr>
+                <th>Tier</th>
+                <th>Annual Fee (AED)</th>
+                <th>Annual Fee (USD)</th>
+                <th>Typical KHDA Rating</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Budget</td>
+                <td>AED 15,000–28,000</td>
+                <td>$4,100–$7,600</td>
+                <td>Good / Acceptable</td>
+                <td>Smaller facilities; limited EAL support</td>
+              </tr>
+              <tr>
+                <td>Mid-Range</td>
+                <td>AED 30,000–55,000</td>
+                <td>$8,200–$15,000</td>
+                <td>Very Good</td>
+                <td>Most Turkish families choose this tier</td>
+              </tr>
+              <tr class="row-highlight">
+                <td>Premium</td>
+                <td>AED 55,000–95,000</td>
+                <td>$15,000–$25,900</td>
+                <td>Outstanding</td>
+                <td>IB or British A-Level; long waiting lists</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p style="margin-top:1.5rem;"><strong>Important:</strong> KHDA caps annual fee increases. Fees published above are 2026–27 approved rates; always verify with the school before applying. For a personalised shortlist filtered by your budget and child's profile, <a href="/en/international-school-consulting/" style="color:var(--accent)">book a free consultation</a>.</p>
+      </div>
+    </section>
+
+    <!-- ARTICLE ANALYSIS -->
+    <section class="section" style="background:var(--bg-warm);">
+      <div class="container article-inner">
+        <h2>What the Data Means for Expat Families</h2>
+
+        <h3>Turkey's silent education crisis</h3>
+        <p>At 147% of GDP per capita, Turkey's leading private schools are the most expensive in the world relative to local incomes. One year of private secondary education costs more than the average annual salary. For families planning a relocation, this creates an unexpected arbitrage: a good international school in Dubai, Germany or the Netherlands often costs <em>less</em> than its Turkish equivalent in purchasing-power terms.</p>
+
+        <h3>Why Dubai compares well despite high absolute fees</h3>
+        <p>Dubai's mid-range schools (AED 40,000–55,000/yr, $10,900–$15,000) look expensive on paper. But UAE residents pay zero income tax. At a typical Dubai expat salary, the effective cost of a mid-range international school as a share of take-home pay is lower than it would be in the UK or Turkey. The KHDA inspection system also guarantees a minimum quality floor that many countries lack.</p>
+
+        <h3>Germany and the Netherlands: the hidden value case</h3>
+        <p>At 10–11% of GDP per capita, Germany and the Netherlands offer the best fee-to-income ratios in the survey. German state schools are free even for expat children, and international/bilingual private options start at €4,800/yr ($5,200). For families open to European relocation, these countries deserve serious consideration alongside Dubai.</p>
+
+        <h3>Hidden costs matter</h3>
+        <p>Every country has them, but Dubai's are particularly significant. Beyond tuition, families should budget for:</p>
+        <ul>
+          <li>Registration and assessment fees: AED 500–2,000 (non-refundable)</li>
+          <li>Uniform (mandatory branded items): AED 1,500–4,000</li>
+          <li>School bus: AED 4,000–8,000/yr depending on distance</li>
+          <li>Extracurricular activities and trips: AED 2,000–8,000/yr</li>
+          <li>Textbooks and digital devices: AED 500–2,000/yr</li>
+        </ul>
+        <p>See the full breakdown: <a href="/en/blog/dubai-school-hidden-costs/" style="color:var(--accent)">Dubai School Hidden Costs 2026 →</a></p>
+
+        <div class="inline-cta">
+          <p>Want a shortlist of Dubai schools within your exact budget?</p>
+          <a href="/en/dubai/" class="btn btn-primary">Start with a Free Consultation →</a>
+        </div>
+
+        <p class="article-source">
+          Sources: IMF World Economic Outlook (GDP per capita, 2024 nominal); ISC Research World School Database; KHDA Annual School Fees Report 2026; national ministry data for Germany, France, Spain, Netherlands, Portugal, Australia. Exchange rates: mid-2026. All fees are indicative and may vary by year group, school and academic year.
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" style="background:var(--bg-warm-secondary);">
+      <div class="container">
+        <span class="section-subtitle" style="display:block;text-align:center;">Questions</span>
+        <h2 class="section-title" style="text-align:center;">Frequently Asked Questions</h2>
+
+        <div class="faq-grid">
+          <div class="faq-item">
+            <h3 class="faq-q">How much are international school fees in Dubai?</h3>
+            <p class="faq-a">Dubai international school fees range from AED 20,000/yr ($5,400) for budget schools to AED 90,000/yr ($24,500) for premium KHDA Outstanding schools. The typical mid-range is AED 40,000–60,000/yr. Add AED 8,000–20,000 for hidden costs (registration, uniform, bus, activities).</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-q">Is Dubai cheaper than the UK for international schools?</h3>
+            <p class="faq-a">At equivalent KHDA quality levels, mid-range Dubai schools ($11,000–$16,000/yr) are cheaper than UK private schools (£18,500/yr average = ~$23,300). More importantly, Dubai salaries are tax-free, so after-tax purchasing power strongly favours Dubai for most expat professionals.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-q">Which country has the cheapest international schools?</h3>
+            <p class="faq-a">By GDP-adjusted affordability: Germany (10%) and the Netherlands (11%) rank best. In absolute terms: Germany (~$5,200/yr), Portugal (~$5,900/yr) and Spain (~$6,500/yr). Note that Germany also offers free state schooling for expat children.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-q">Why are Turkish private school fees so high?</h3>
+            <p class="faq-a">At 147% of GDP per capita, Turkey's leading private schools are the most expensive globally relative to incomes. Drivers include high inflation, curriculum import costs in hard currency and concentrated demand. Turkish families relocating to Dubai or Germany typically save significantly in purchasing-power terms.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-q">Do Dubai schools increase fees every year?</h3>
+            <p class="faq-a">Yes, but KHDA caps increases. Each year KHDA publishes the maximum permitted fee increase per school based on its inspection rating and performance. Outstanding-rated schools are typically allowed higher increases than lower-rated ones. Increases are published in advance on the KHDA website.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-q">Can I get a scholarship at a Dubai international school?</h3>
+            <p class="faq-a">A small number of Dubai schools offer merit-based fee reductions, particularly for academically outstanding students. These are limited and competitive. For a full overview: <a href="/en/blog/dubai-school-hidden-costs/" style="color:var(--accent)">Dubai school costs and financial planning guide →</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RELATED LINKS -->
+    <section class="section" style="background:var(--bg-warm);">
+      <div class="container article-inner" style="text-align:center;">
+        <h2>Related Guides</h2>
+        <div style="display:flex;flex-direction:column;gap:.6rem;margin-top:1.5rem;text-align:left;max-width:580px;margin-left:auto;margin-right:auto;">
+          <a href="/en/blog/dubai-top-schools/" style="color:var(--primary);font-weight:500;border-bottom:1px solid hsla(43,60%,52%,.3)">→ Top 10 International Schools in Dubai (2026) — with fee comparison table</a>
+          <a href="/en/blog/dubai-school-hidden-costs/" style="color:var(--primary);font-weight:500;border-bottom:1px solid hsla(43,60%,52%,.3)">→ Dubai School Hidden Costs 2026 — full breakdown beyond tuition</a>
+          <a href="/en/dubai/" style="color:var(--primary);font-weight:500;border-bottom:1px solid hsla(43,60%,52%,.3)">→ Dubai International School Consulting — commission-free, from AED 3,500</a>
+          <a href="/en/blog/dubai-school-registration/" style="color:var(--primary);font-weight:500;border-bottom:1px solid hsla(43,60%,52%,.3)">→ Dubai School Registration: Step-by-Step Guide</a>
+          <a href="/en/ai-school-finder-dubai/" style="color:var(--primary);font-weight:500;border-bottom:1px solid hsla(43,60%,52%,.3)">→ EduBot: AI School Finder for Dubai — instant answers on KHDA, fees and admissions</a>
+          <a href="/okul-ucretleri-karsilastirma/" style="color:var(--primary);font-weight:500;border-bottom:1px solid hsla(43,60%,52%,.3)">→ Türkçe: Özel Okul Ücretleri Karşılaştırması 2026 (animasyonlu grafik)</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Ozlem Cimen guides families through international school selection, curriculum evaluation and student adaptation with over 20 years of education experience.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="/en/why-edualist/">Why Us?</a></li>
+            <li><a href="/en/dubai/">Dubai Consulting</a></li>
+            <li><a href="/en/blog/">Blog <span class="nav-count-badge">67</span></a></li>
+            <li><a href="/en/international-school-consulting/">Book Session</a></li>
+            <li><a href="/en/ai-school-finder-dubai/">AI School Finder</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div><span>Dubai, United Arab Emirates</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              <div><a href="https://www.linkedin.com/company/myedualist/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. All Rights Reserved.</div>
+        <div><a href="/en/privacy-policy/" style="color:inherit;opacity:0.7">Privacy Policy</a></div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp sticky -->
+  <a href="https://api.whatsapp.com/send?phone=971502709379&text=Hello,%20I%20would%20like%20more%20information" target="_blank" rel="noopener noreferrer"
+     class="whatsapp-sticky" aria-label="Chat on WhatsApp"
+     onclick="if(typeof gtag==='function'){gtag('event','whatsapp_click',{event_category:'engagement',event_label:'WhatsApp Sticky'});}">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.553 4.122 1.523 5.854L.057 23.57a.5.5 0 0 0 .611.611l5.718-1.466A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.9a9.9 9.9 0 0 1-5.042-1.377l-.361-.214-3.741.98.999-3.648-.235-.374A9.86 9.86 0 0 1 2.1 12C2.1 6.533 6.533 2.1 12 2.1S21.9 6.533 21.9 12 17.467 21.9 12 21.9z"/>
+    </svg>
+    <span class="whatsapp-sticky-label">WhatsApp</span>
+  </a>
+
+  <!-- EduBot -->
+  <button class="chatbot-btn" id="chatbot-btn" aria-label="EduBot">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <span class="chatbot-btn-label">EduBot</span>
+  </button>
+
+  <div class="chatbot-popup" id="chatbot-popup" hidden>
+    <div class="chatbot-popup-header">
+      <span>EduBot</span>
+      <button class="chatbot-popup-close" id="chatbot-close" aria-label="Close">&#x2715;</button>
+    </div>
+    <iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe>
+  </div>
+
+  <script src="/app.js?v=20261010" defer></script>
+  <script>
+    window.setLang = function (l) {
+      if (l === document.documentElement.lang) return;
+      try { localStorage.setItem('edualist_lang', l); } catch (e) {}
+      document.cookie = 'edualist_lang=' + l + ';path=/;max-age=31536000;samesite=lax';
+      var alt = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+      location.href = alt ? new URL(alt.getAttribute('href'), location.href).pathname : '/' + l + '/';
+    };
+    document.querySelectorAll('.lang-btn').forEach(function (b) {
+      var l = b.getAttribute('data-lang');
+      b.classList.toggle('active', l === document.documentElement.lang);
+      if (b.hasAttribute('data-lang')) b.addEventListener('click', function () { window.setLang(l); });
+    });
+  </script>
+</body>
+</html>
