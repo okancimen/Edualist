@@ -35,6 +35,11 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 9 Aralık 2026 — new: 4 relocation-corridor landing pages
+    "https://www.edualist.com/en/blog/relocating-to-dubai-from-uk-schools/",
+    "https://www.edualist.com/en/blog/relocating-to-dubai-from-us-schools/",
+    "https://www.edualist.com/en/blog/dubai-schools-with-strong-eal-support/",
+    "https://www.edualist.com/en/blog/dubai-schools-mid-year-admissions/",
     # 9 Aralık 2026 — new: /en/international-school-fees-comparison/ + hreflang on TR fees page
     "https://www.edualist.com/en/international-school-fees-comparison/",
     "https://www.edualist.com/okul-ucretleri-karsilastirma/",
