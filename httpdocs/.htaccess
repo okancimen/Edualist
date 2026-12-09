@@ -42,6 +42,10 @@ ErrorDocument 404 /404.html
   <FilesMatch "\.(txt|xml|php|json)$">
     Header always set X-Robots-Tag "noindex, nofollow"
   </FilesMatch>
+  # Exceptions: sitemap must be freely crawlable; llms files are intended for AI crawlers
+  <FilesMatch "^(sitemap.*\.xml|llms.*\.txt)$">
+    Header always unset X-Robots-Tag
+  </FilesMatch>
 
   # Security headers
   Header always set X-Content-Type-Options "nosniff"
