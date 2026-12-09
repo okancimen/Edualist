@@ -35,6 +35,15 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 9 Aralık 2026 — new: /en/international-school-fees-comparison/ + hreflang on TR fees page
+    "https://www.edualist.com/en/international-school-fees-comparison/",
+    "https://www.edualist.com/okul-ucretleri-karsilastirma/",
+    # 9 Aralık 2026 — new: /en/ai-school-finder-dubai/ (EduBot landing page)
+    "https://www.edualist.com/en/ai-school-finder-dubai/",
+    # 9 Aralık 2026 — fix: /en/dubai/ + /dubai/ commission-free messaging + pricing
+    "https://www.edualist.com/en/dubai/",
+    "https://www.edualist.com/dubai/",
+
     # 8 Aralık 2026 — new TR+EN post: dubai-ikamet-vize / dubai-residence-visa-guide
     "https://www.edualist.com/blog/dubai-ikamet-vize/",
     "https://www.edualist.com/en/blog/dubai-residence-visa-guide/",
