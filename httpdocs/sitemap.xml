@@ -390,14 +390,6 @@
     <priority>0.8</priority>
   </url>
 
-  <url>
-    <loc>https://www.edualist.com/blog/dubai-okul-karsilastirma/</loc>
-    <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/blog/dubai-okul-karsilastirma/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/blog/dubai-okul-karsilastirma/"/>
-    <lastmod>2026-10-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
 
   <url>
     <loc>https://www.edualist.com/blog/dubai-british-school-incelemesi/</loc>
@@ -1124,15 +1116,6 @@
     <priority>0.8</priority>
   </url>
 
-  <url>
-    <loc>https://www.edualist.com/blog/cocugum-ingilizce-ogrenemiyor/</loc>
-    <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/blog/cocugum-ingilizce-ogrenemiyor/"/>
-    <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/blog/my-child-cant-learn-english/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/blog/cocugum-ingilizce-ogrenemiyor/"/>
-    <lastmod>2026-10-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
 
   <url>
     <loc>https://www.edualist.com/blog/cocugum-motivasyonunu-kaybetti/</loc>
@@ -1193,15 +1176,6 @@
     <priority>0.7</priority>
   </url>
 
-  <url>
-    <loc>https://www.edualist.com/blog/cocugunuz-yurt-disinda-okumaya-hazir-mi/</loc>
-    <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/blog/cocugunuz-yurt-disinda-okumaya-hazir-mi/"/>
-    <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/blog/is-your-child-ready-for-international-school/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/blog/cocugunuz-yurt-disinda-okumaya-hazir-mi/"/>
-    <lastmod>2026-10-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
 
   <url>
     <loc>https://www.edualist.com/blog/cocugunuzun-guclu-yonleri/</loc>
@@ -2548,8 +2522,7 @@
   <url>
     <loc>https://www.edualist.com/en/blog/dubai-school-comparison/</loc>
     <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/blog/dubai-school-comparison/"/>
-    <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/blog/dubai-okul-karsilastirma/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/blog/dubai-okul-karsilastirma/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/blog/dubai-school-comparison/"/>
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -2588,8 +2561,7 @@
   <url>
     <loc>https://www.edualist.com/en/blog/my-child-cant-learn-english/</loc>
     <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/blog/my-child-cant-learn-english/"/>
-    <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/blog/cocugum-ingilizce-ogrenemiyor/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/blog/cocugum-ingilizce-ogrenemiyor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/blog/my-child-cant-learn-english/"/>
     <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -2608,8 +2580,7 @@
   <url>
     <loc>https://www.edualist.com/en/blog/is-your-child-ready-for-international-school/</loc>
     <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/blog/is-your-child-ready-for-international-school/"/>
-    <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/blog/cocugunuz-yurt-disinda-okumaya-hazir-mi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/blog/cocugunuz-yurt-disinda-okumaya-hazir-mi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/blog/is-your-child-ready-for-international-school/"/>
     <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
