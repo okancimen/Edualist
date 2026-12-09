@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Analytics -->
+  <script>
+    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=AW-18221941570';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
+  </script>
+  <meta charset="UTF-8">
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.section{padding:4rem 0;position:relative}.section-subtitle{font-size:1rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-weight:600;margin-bottom:.75rem;display:block}.section-title{font-size:clamp(1.8rem,3.5vw,2.6rem);margin-bottom:1.25rem;font-weight:600}.section-desc{font-size:1.1rem;color:var(--text-muted);line-height:1.75}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-accent{background-color:var(--accent);color:var(--primary);font-weight:600}.btn-accent:hover{background-color:var(--accent-hover);color:var(--text-light);transform:translateY(-2px)}.btn-outline{background-color:transparent;color:var(--primary);border-color:var(--primary)}.btn-outline:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.btn-outline-white{background-color:transparent;color:var(--text-light);border-color:hsla(0,0%,100%,.5)}.btn-outline-white:hover{background-color:var(--text-light);color:var(--primary);transform:translateY(-2px)}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a:hover::after{transform:scaleX(1)}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07)}html[lang=en] .lang-btn[data-lang=en]{display:none!important}.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}@media(max-width:768px){.section{padding:2.5rem 0}.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dubai International School Finder — AI-Powered | EduBot by Edualist</title>
+  <meta name="description" content="Not sure which Dubai school is right for your child? Ask EduBot — Edualist's AI school advisor. Instant answers on KHDA ratings, curricula, fees and admissions. Free.">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/en/ai-school-finder-dubai/">
+  <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/ai-school-finder-dubai/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/ai-school-finder-dubai/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Dubai International School Finder — AI-Powered | EduBot by Edualist">
+  <meta property="og:description" content="Not sure which Dubai school is right for your child? Ask EduBot — Edualist's AI school advisor. Instant answers on KHDA ratings, curricula, fees and admissions. Free.">
+  <meta property="og:url" content="https://www.edualist.com/en/ai-school-finder-dubai/">
+  <meta property="og:image" content="https://www.edualist.com/assets/blog/thumb-dubai.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dubai International School Finder — AI-Powered | EduBot by Edualist">
+  <meta name="twitter:description" content="Not sure which Dubai school is right for your child? Ask EduBot — instant AI answers on KHDA ratings, curricula and admissions.">
+  <meta name="twitter:image" content="https://www.edualist.com/assets/blog/thumb-dubai.webp">
+
+  <link rel="preload" as="style" href="/styles.css?v=16">
+  <link rel="stylesheet" href="/styles.css?v=16" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="/styles.css?v=16"></noscript>
+  <style>body{background:hsl(35,40%,98%);margin:0}</style>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://www.edualist.com/en/ai-school-finder-dubai/#webpage",
+  "url": "https://www.edualist.com/en/ai-school-finder-dubai/",
+  "name": "Dubai International School Finder — AI-Powered | EduBot by Edualist",
+  "description": "EduBot is Edualist's AI-powered Dubai school finder. Ask any question about KHDA ratings, curricula, fees, admissions or waiting lists — get an instant, expert answer.",
+  "datePublished": "2026-12-09T00:00:00+00:00",
+  "dateModified": "2026-12-09T00:00:00+00:00",
+  "publisher": {"@type": "Organization", "name": "Edualist", "url": "https://www.edualist.com/en/"}
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.edualist.com/en/"},
+    {"@type": "ListItem", "position": 2, "name": "Dubai School Consulting", "item": "https://www.edualist.com/en/dubai/"},
+    {"@type": "ListItem", "position": 3, "name": "AI School Finder Dubai", "item": "https://www.edualist.com/en/ai-school-finder-dubai/"}
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "EduBot — Dubai International School Finder",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Web",
+  "description": "AI-powered chatbot that helps expat families find the right international school in Dubai. Covers KHDA ratings, curriculum types (IB, British, American), tuition fees, waiting lists, EAL support, and school interview preparation.",
+  "url": "https://www.edualist.com/en/ai-school-finder-dubai/",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "AED"},
+  "creator": {"@type": "Organization", "name": "Edualist", "url": "https://www.edualist.com/en/"}
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is EduBot?",
+      "acceptedAnswer": {"@type": "Answer", "text": "EduBot is Edualist's AI-powered school advisor, trained on Dubai school data: KHDA inspection reports, curriculum comparisons, fee structures, admissions timelines and EAL support. Ask it any question about finding the right Dubai school for your child and get an instant, detailed answer."}
+    },
+    {
+      "@type": "Question",
+      "name": "Which Dubai school is right for my child?",
+      "acceptedAnswer": {"@type": "Answer", "text": "The right school depends on your child's age, current curriculum, English level, learning style, and your family's long-term plans. EduBot helps you narrow the options by asking about these factors. For a fully personalised 3–5 school shortlist with application support, book a free consultation with Ozlem Cimen."}
+    },
+    {
+      "@type": "Question",
+      "name": "Is EduBot a replacement for a human consultant?",
+      "acceptedAnswer": {"@type": "Answer", "text": "EduBot is excellent for initial research — curriculum comparisons, KHDA rating explanations, fee overviews and general admissions questions. For a personalised shortlist, direct school communication, interview coaching and waiting-list follow-up, Ozlem Cimen's hands-on service goes further. The two work best together: start with EduBot, then book a session for the specifics."}
+    },
+    {
+      "@type": "Question",
+      "name": "What can I ask EduBot about Dubai schools?",
+      "acceptedAnswer": {"@type": "Answer", "text": "EduBot can answer questions about: KHDA Outstanding and Very Good rated schools; IB vs British vs American curriculum differences; typical fees by school tier; admissions timelines and registration windows; EAL (English as an Additional Language) support; CAT4 test preparation; school interview expectations; and which schools have space for mid-year entry."}
+    },
+    {
+      "@type": "Question",
+      "name": "Is EduBot free to use?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Yes, EduBot is completely free. It is available 24/7 on this page and as a floating assistant on every page of Edualist."}
+    }
+  ]
+}
+  </script>
+
+  <style>
+    .finder-hero {
+      position: relative;
+      min-height: 500px;
+      display: flex;
+      align-items: center;
+      background: url('/assets/hero-bg.webp') center/cover no-repeat;
+      padding: 7rem 0 5rem;
+    }
+    .finder-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, hsla(212,66%,8%,0.88) 0%, hsla(212,50%,18%,0.70) 100%);
+    }
+    .finder-hero .container { position: relative; z-index: 1; max-width: 760px; }
+    .finder-hero-label {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      background: hsla(43,80%,55%,0.15);
+      border: 1px solid hsla(43,80%,55%,0.4);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.9rem;
+      border-radius: 99px;
+      margin-bottom: 1.25rem;
+    }
+    .finder-hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.15;
+      margin-bottom: 1.1rem;
+    }
+    .finder-hero p {
+      font-size: 1.15rem;
+      color: hsla(0,0%,100%,0.82);
+      margin-bottom: 2rem;
+      max-width: 600px;
+      line-height: 1.7;
+    }
+    .finder-hero-btns { display: flex; gap: 0.85rem; flex-wrap: wrap; }
+
+    /* Chat embed section */
+    .chat-section {
+      background: var(--primary);
+      padding: 4rem 0;
+    }
+    .chat-section-header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .chat-section-header h2 {
+      color: #fff;
+      font-size: clamp(1.6rem,3vw,2.2rem);
+      margin-bottom: 0.75rem;
+    }
+    .chat-section-header p {
+      color: hsla(0,0%,100%,0.75);
+      max-width: 560px;
+      margin: 0 auto;
+      font-size: 1rem;
+      line-height: 1.7;
+    }
+    .chat-embed-wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+      border: 1px solid hsla(0,0%,100%,0.12);
+    }
+    .chat-embed-wrap iframe {
+      display: block;
+      width: 100%;
+      height: 580px;
+      border: none;
+      background: #fff;
+    }
+    .chat-starters {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 1.75rem;
+    }
+    .chat-starter-btn {
+      background: hsla(0,0%,100%,0.1);
+      border: 1px solid hsla(0,0%,100%,0.2);
+      color: hsla(0,0%,100%,0.9);
+      border-radius: 99px;
+      padding: 0.45rem 1rem;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: background .2s;
+    }
+    .chat-starter-btn:hover { background: hsla(0,0%,100%,0.2); }
+
+    /* Capabilities */
+    .cap-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+      margin-top: 2.5rem;
+    }
+    .cap-card {
+      background: #fff;
+      border: 1px solid var(--border-card);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      box-shadow: var(--shadow-sm);
+    }
+    .cap-icon {
+      font-size: 1.5rem;
+      flex-shrink: 0;
+      margin-top: .1rem;
+    }
+    .cap-card h3 { font-size: 1rem; font-weight: 600; color: var(--primary); margin-bottom: 0.3rem; }
+    .cap-card p { font-size: 0.88rem; color: var(--text-muted); line-height: 1.6; }
+
+    /* Comparison */
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin-top: 2.5rem;
+    }
+    .compare-card {
+      border-radius: var(--radius-md);
+      padding: 2rem;
+    }
+    .compare-card.bot { background: var(--bg-warm-secondary); border: 1px solid var(--border-card); }
+    .compare-card.human { background: var(--primary); color: var(--text-light); }
+    .compare-card h3 { font-size: 1.1rem; margin-bottom: 1rem; }
+    .compare-card.human h3 { color: var(--accent); }
+    .compare-card ul { list-style: none; padding: 0; display: flex; flex-direction: column; gap: .6rem; }
+    .compare-card li { font-size: .92rem; line-height: 1.5; display: flex; gap: .5rem; }
+    .compare-card.bot li { color: var(--text-muted); }
+    .compare-card.human li { color: hsla(0,0%,100%,.85); }
+    .compare-card li::before { content: '✓'; font-weight: 700; flex-shrink: 0; }
+    .compare-card.bot li::before { color: var(--accent); }
+    .compare-card.human li::before { color: var(--accent); }
+    @media(max-width:640px){ .compare-grid { grid-template-columns: 1fr; } }
+
+    /* FAQ */
+    .faq-list { display: flex; flex-direction: column; gap: .85rem; margin-top: 2.5rem; max-width: 780px; margin-left: auto; margin-right: auto; }
+    .faq-item { background: #fff; border: 1px solid var(--border-card); border-radius: var(--radius-md); padding: 1.5rem; box-shadow: var(--shadow-sm); }
+    .faq-q { font-family: var(--font-serif); font-size: 1.1rem; font-weight: 600; color: var(--primary); margin-bottom: .6rem; }
+    .faq-a { font-size: .95rem; color: var(--text-muted); line-height: 1.75; }
+
+    /* CTA strip */
+    .cta-strip {
+      background: var(--accent);
+      padding: 3.5rem 0;
+      text-align: center;
+    }
+    .cta-strip h2 { font-family: var(--font-serif); font-size: clamp(1.5rem,3vw,2rem); color: var(--primary); margin-bottom: .75rem; }
+    .cta-strip p { color: var(--primary); opacity: .85; max-width: 540px; margin: 0 auto 2rem; font-size: 1rem; line-height: 1.7; }
+    .cta-strip-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+
+    @media(max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}
+  </style>
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
+  </script>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="header-nav glass" id="navbar">
+    <div class="container nav-container">
+      <a href="/en/" class="logo" id="nav-logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <nav>
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="/en/why-edualist/">Why Us?</a></li>
+          <li><a href="/en/#services">Services</a></li>
+          <li><a href="/en/dubai/">Dubai</a></li>
+          <li><a href="/en/academic-coaching/">Coaching</a></li>
+          <li><a href="/en/blog/">Blog <span class="nav-count-badge">67</span></a></li>
+          <li><a href="/en/international-school-consulting/#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-controls">
+        <div class="lang-toggle" id="lang-switcher">
+          <button class="lang-btn" data-lang="tr" aria-label="Türkçe">🇹🇷 TR</button>
+          <button class="lang-btn" data-lang="en" aria-label="English">🇬🇧 EN</button>
+        </div>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <a href="/en/international-school-consulting/" class="btn btn-primary" style="padding:.6rem 1.2rem;font-size:.9rem;">Book a Session</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="finder-hero">
+      <div class="container">
+        <span class="finder-hero-label">🤖 AI School Advisor · Dubai</span>
+        <h1>Find the Right Dubai School<br>for Your Child — Instantly</h1>
+        <p>Not sure which curriculum fits, which KHDA-rated school has space, or how to prepare for interviews? Ask EduBot — Edualist's AI school finder trained on Dubai school data. Free, available 24/7.</p>
+        <div class="finder-hero-btns">
+          <a href="#chat" class="btn btn-accent">Ask EduBot Now →</a>
+          <a href="/en/dubai/" class="btn btn-outline-white">About Our Consulting</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMBEDDED CHATBOT -->
+    <section class="chat-section" id="chat">
+      <div class="container">
+        <div class="chat-section-header">
+          <h2>Ask EduBot Anything About Dubai Schools</h2>
+          <p>Type your question below — EduBot knows KHDA ratings, curricula, fees, admissions timelines and more. No login required.</p>
+        </div>
+        <div class="chat-embed-wrap">
+          <iframe src="https://ai-edualist-com.vercel.app/" title="EduBot — Dubai International School Finder" loading="lazy" allow="clipboard-write"></iframe>
+        </div>
+        <div class="chat-starters" aria-label="Example questions to ask EduBot">
+          <button class="chat-starter-btn" onclick="document.querySelector('.chat-embed-wrap iframe').focus()">Which school is right for a Year 5 child?</button>
+          <button class="chat-starter-btn" onclick="document.querySelector('.chat-embed-wrap iframe').focus()">IB vs British curriculum — which is better?</button>
+          <button class="chat-starter-btn" onclick="document.querySelector('.chat-embed-wrap iframe').focus()">How much are Dubai school fees?</button>
+          <button class="chat-starter-btn" onclick="document.querySelector('.chat-embed-wrap iframe').focus()">My child has limited English — will they be accepted?</button>
+          <button class="chat-starter-btn" onclick="document.querySelector('.chat-embed-wrap iframe').focus()">What is a KHDA Outstanding rating?</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT EDUBOT KNOWS -->
+    <section class="section" style="background:var(--bg-warm);">
+      <div class="container">
+        <span class="section-subtitle">Capabilities</span>
+        <h2 class="section-title">What EduBot Can Help You With</h2>
+        <p class="section-desc">EduBot is trained on the same data Ozlem Cimen uses in consultations — Dubai school inspection reports, curriculum guides and admissions data.</p>
+
+        <div class="cap-grid">
+          <div class="cap-card">
+            <div class="cap-icon">🏫</div>
+            <div>
+              <h3>KHDA Ratings Explained</h3>
+              <p>Understand what Outstanding, Very Good and Good mean for your child's day-to-day experience, waiting lists and application strategy.</p>
+            </div>
+          </div>
+          <div class="cap-card">
+            <div class="cap-icon">📚</div>
+            <div>
+              <h3>Curriculum Comparison</h3>
+              <p>IB vs British vs American vs Cambridge — EduBot explains the differences, university pathways and which fits your child's age and profile.</p>
+            </div>
+          </div>
+          <div class="cap-card">
+            <div class="cap-icon">💰</div>
+            <div>
+              <h3>Fee Estimates by Tier</h3>
+              <p>Get a realistic fee range for budget, mid-range and premium Dubai schools, plus hidden costs like registration, uniform and buses.</p>
+            </div>
+          </div>
+          <div class="cap-card">
+            <div class="cap-icon">🗣️</div>
+            <div>
+              <h3>EAL & Limited English</h3>
+              <p>Which Dubai schools genuinely support students with limited English? EduBot knows which schools have strong EAL programmes based on inspection data.</p>
+            </div>
+          </div>
+          <div class="cap-card">
+            <div class="cap-icon">📅</div>
+            <div>
+              <h3>Admissions Timelines</h3>
+              <p>When do registration windows open? How far in advance should you apply? EduBot covers September entry, mid-year placement and waiting-list strategy.</p>
+            </div>
+          </div>
+          <div class="cap-card">
+            <div class="cap-icon">🎯</div>
+            <div>
+              <h3>Interview & CAT4 Prep</h3>
+              <p>What do Dubai school interviews involve? What is the CAT4 test and how should your child prepare? Get a clear picture before the first application.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUBOT vs HUMAN CONSULTANT -->
+    <section class="section" style="background:var(--bg-warm-secondary);">
+      <div class="container">
+        <span class="section-subtitle">Which Is Right for You?</span>
+        <h2 class="section-title">EduBot vs a Human Consultant</h2>
+        <p class="section-desc">EduBot and Ozlem Cimen's consulting service are designed to work together, not compete.</p>
+
+        <div class="compare-grid">
+          <div class="compare-card bot">
+            <h3>EduBot — Start Here</h3>
+            <ul>
+              <li>Instant answers, available 24/7</li>
+              <li>General curriculum and KHDA guidance</li>
+              <li>Fee ranges and admissions timelines</li>
+              <li>EAL support and interview overviews</li>
+              <li>Great for initial research and comparison</li>
+              <li>Always free, no booking required</li>
+            </ul>
+          </div>
+          <div class="compare-card human">
+            <h3>Ozlem Cimen — Go Deeper</h3>
+            <ul>
+              <li>Personalised 3–6 school shortlist (written report)</li>
+              <li>Direct communication with school admissions</li>
+              <li>Waiting-list follow-up and advocacy</li>
+              <li>1-to-1 interview and CAT4 preparation</li>
+              <li>Post-placement adaptation support</li>
+              <li>Packages from AED 3,500 — <a href="/en/international-school-consulting/" style="color:var(--accent)">see details</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" style="background:var(--bg-warm);">
+      <div class="container" style="text-align:center;">
+        <span class="section-subtitle">About EduBot</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3 class="faq-q">What is EduBot?</h3>
+            <p class="faq-a">EduBot is Edualist's AI school advisor, trained on Dubai-specific data: KHDA inspection reports, curriculum comparisons, fee structures, admissions timelines and EAL support. Ask any question about finding the right Dubai school and get an instant, detailed answer.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-q">Which Dubai school is right for my child?</h3>
+            <p class="faq-a">It depends on your child's age, current curriculum, English level, learning style and your family's long-term plans. EduBot helps you explore the options and narrow them down. For a fully personalised 3–5 school shortlist with application support, <a href="/en/international-school-consulting/" style="color:var(--accent)">book a free consultation with Ozlem Cimen</a>.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-q">Is EduBot a replacement for a human consultant?</h3>
+            <p class="faq-a">EduBot is excellent for initial research. For a personalised shortlist, direct school communication, interview coaching and waiting-list follow-up, Ozlem Cimen's hands-on service goes further. The two work best together: start with EduBot, then book a session for the specifics.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-q">Is EduBot free to use?</h3>
+            <p class="faq-a">Yes, EduBot is completely free. It is available 24/7 on this page and as a floating assistant on every page of Edualist.com.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-q">Can EduBot help with school selection outside Dubai?</h3>
+            <p class="faq-a">EduBot's primary focus is Dubai international schools. It can answer general questions about UK, German, Dutch and other international school systems, but its deepest knowledge is KHDA-rated Dubai schools. For non-Dubai destinations, the <a href="/en/blog/" style="color:var(--accent)">Edualist blog</a> has country-specific guides.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RELATED GUIDES -->
+    <section class="section" style="background:var(--bg-warm-secondary);">
+      <div class="container">
+        <span class="section-subtitle" style="display:block;text-align:center;">Go Deeper</span>
+        <h2 class="section-title" style="text-align:center;">Dubai School Guides to Read Before You Apply</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.25rem;margin-top:2.5rem;">
+          <a href="/en/blog/dubai-top-schools/" style="display:block;background:#fff;border-radius:var(--radius-md);padding:1.5rem;box-shadow:var(--shadow-sm);border:1px solid var(--border-card);transition:var(--transition-smooth);">
+            <span style="font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);">School Selection</span>
+            <h3 style="font-family:var(--font-serif);font-size:1.1rem;color:var(--primary);margin:.5rem 0;">Top 10 International Schools in Dubai (2026)</h3>
+            <p style="font-size:.88rem;color:var(--text-muted);line-height:1.6;">KHDA Outstanding rankings, fee comparison and expert notes from Ozlem Cimen.</p>
+          </a>
+          <a href="/en/blog/dubai-education-system/" style="display:block;background:#fff;border-radius:var(--radius-md);padding:1.5rem;box-shadow:var(--shadow-sm);border:1px solid var(--border-card);transition:var(--transition-smooth);">
+            <span style="font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);">Foundation</span>
+            <h3 style="font-family:var(--font-serif);font-size:1.1rem;color:var(--primary);margin:.5rem 0;">How Dubai's Education System Works</h3>
+            <p style="font-size:.88rem;color:var(--text-muted);line-height:1.6;">The KHDA inspection system, curriculum types and what expat families need to know.</p>
+          </a>
+          <a href="/en/blog/ib-vs-a-level-vs-ap/" style="display:block;background:#fff;border-radius:var(--radius-md);padding:1.5rem;box-shadow:var(--shadow-sm);border:1px solid var(--border-card);transition:var(--transition-smooth);">
+            <span style="font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);">Curriculum</span>
+            <h3 style="font-family:var(--font-serif);font-size:1.1rem;color:var(--primary);margin:.5rem 0;">IB vs A-Level vs AP: Which Curriculum Fits?</h3>
+            <p style="font-size:.88rem;color:var(--text-muted);line-height:1.6;">University pathways, structure and which suits your child's learning style.</p>
+          </a>
+          <a href="/en/international-school-fees-comparison/" style="display:block;background:#fff;border-radius:var(--radius-md);padding:1.5rem;box-shadow:var(--shadow-sm);border:1px solid var(--border-card);transition:var(--transition-smooth);">
+            <span style="font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);">Fees</span>
+            <h3 style="font-family:var(--font-serif);font-size:1.1rem;color:var(--primary);margin:.5rem 0;">International School Fees: 10-Country Comparison</h3>
+            <p style="font-size:.88rem;color:var(--text-muted);line-height:1.6;">Dubai, UK, USA, Germany and more — full fee tables indexed by Google.</p>
+          </a>
+          <a href="/en/blog/dubai-school-hidden-costs/" style="display:block;background:#fff;border-radius:var(--radius-md);padding:1.5rem;box-shadow:var(--shadow-sm);border:1px solid var(--border-card);transition:var(--transition-smooth);">
+            <span style="font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);">Budget</span>
+            <h3 style="font-family:var(--font-serif);font-size:1.1rem;color:var(--primary);margin:.5rem 0;">Dubai School Hidden Costs 2026</h3>
+            <p style="font-size:.88rem;color:var(--text-muted);line-height:1.6;">Uniform, bus, trips and exam fees add AED 8,000–20,000 beyond tuition.</p>
+          </a>
+          <a href="/en/blog/dubai-school-registration/" style="display:block;background:#fff;border-radius:var(--radius-md);padding:1.5rem;box-shadow:var(--shadow-sm);border:1px solid var(--border-card);transition:var(--transition-smooth);">
+            <span style="font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);">Registration</span>
+            <h3 style="font-family:var(--font-serif);font-size:1.1rem;color:var(--primary);margin:.5rem 0;">Dubai School Registration: Step-by-Step</h3>
+            <p style="font-size:.88rem;color:var(--text-muted);line-height:1.6;">Required documents, the KHDA approval process and common mistakes to avoid.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA STRIP -->
+    <section class="cta-strip">
+      <div class="container">
+        <h2>Need a Personalised School Shortlist?</h2>
+        <p>EduBot is a great starting point. For a written 3–6 school recommendation tailored to your child's profile, budget and timeline — book a free first consultation with Ozlem Cimen.</p>
+        <div class="cta-strip-btns">
+          <a href="/en/international-school-consulting/" class="btn btn-primary">Book a Free Consultation</a>
+          <a href="/en/dubai/" class="btn btn-outline">Learn About Our Service</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Ozlem Cimen guides families through international school selection, curriculum evaluation and student adaptation with over 20 years of education experience.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="/en/why-edualist/">Why Us?</a></li>
+            <li><a href="/en/dubai/">Dubai Consulting</a></li>
+            <li><a href="/en/blog/">Blog <span class="nav-count-badge">67</span></a></li>
+            <li><a href="/en/international-school-consulting/">Book Session</a></li>
+            <li><a href="/en/international-school-fees-comparison/">School Fees Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div><span>Dubai, United Arab Emirates</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              <div><a href="https://www.linkedin.com/company/myedualist/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. All Rights Reserved.</div>
+        <div><a href="/en/privacy-policy/" style="color:inherit;opacity:0.7">Privacy Policy</a></div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp sticky -->
+  <a href="https://api.whatsapp.com/send?phone=971502709379&text=Hello,%20I%20would%20like%20more%20information" target="_blank" rel="noopener noreferrer"
+     class="whatsapp-sticky" aria-label="Chat on WhatsApp"
+     onclick="if(typeof gtag==='function'){gtag('event','whatsapp_click',{event_category:'engagement',event_label:'WhatsApp Sticky'});}">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.553 4.122 1.523 5.854L.057 23.57a.5.5 0 0 0 .611.611l5.718-1.466A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.9a9.9 9.9 0 0 1-5.042-1.377l-.361-.214-3.741.98.999-3.648-.235-.374A9.86 9.86 0 0 1 2.1 12C2.1 6.533 6.533 2.1 12 2.1S21.9 6.533 21.9 12 17.467 21.9 12 21.9z"/>
+    </svg>
+    <span class="whatsapp-sticky-label">WhatsApp</span>
+  </a>
+
+  <script src="/app.js?v=20261010" defer></script>
+  <script>
+    window.setLang = function (l) {
+      if (l === document.documentElement.lang) return;
+      try { localStorage.setItem('edualist_lang', l); } catch (e) {}
+      document.cookie = 'edualist_lang=' + l + ';path=/;max-age=31536000;samesite=lax';
+      location.href = l === 'tr' ? '/tr/' : '/en/';
+    };
+    document.querySelectorAll('.lang-btn').forEach(function (b) {
+      var l = b.getAttribute('data-lang');
+      b.classList.toggle('active', l === document.documentElement.lang);
+      if (b.hasAttribute('data-lang')) b.addEventListener('click', function () { window.setLang(l); });
+    });
+  </script>
+</body>
+</html>
