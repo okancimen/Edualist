@@ -35,6 +35,13 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 10 Aralık 2026 — 3 yeni blog yazısı (akademik koçluk kampanyası) + coaching sayfaları
+    "https://www.edualist.com/blog/ib-de-zorlaniyorum-akademik-koc/",
+    "https://www.edualist.com/blog/online-akademik-kocluk/",
+    "https://www.edualist.com/en/blog/academic-coaching-ib-students-dubai/",
+    "https://www.edualist.com/uluslararasi-akademik-kocluk/",
+    "https://www.edualist.com/en/academic-coaching/",
+
     # 10 Aralık 2026 — 2 yeni TR blog yazısı
     "https://www.edualist.com/blog/dubai-semt-okul-haritasi/",
     "https://www.edualist.com/blog/ingilizce-bilmeden-dubai-okul/",

@@ -25199,3 +25199,16 @@ A: The property investment route requires ownership of real estate valued at a m
 
 **Q: Do Turkish birth certificates and marriage certificates need Apostille for the UAE visa?**
 A: Yes. Turkish official documents such as birth certificates and marriage certificates are accepted for UAE dependent visa applications provided they carry an Apostille stamp and a certified translation. Get the Apostille done in Turkey before you leave — the process takes much longer and costs considerably more if done from the UAE.
+
+
+**URL:** https://www.edualist.com/blog/ib-de-zorlaniyorum-akademik-koc/
+**Published:** 2026-12-10
+**Author:** Ozlem Cimen
+
+Story-led TR blog post about an IB MYP 5 student from Turkey in Dubai who struggled and turned results around with 3 months of academic coaching. Covers: Month 1 (structure and diagnosis), Month 2 (confidence), Month 3 (autonomy). Pricing transparency: 900 AED/month vs Dubai IB tutoring at 2,400–4,800 AED/month. Who it's for: students entering IB, recently transitioned from Turkish curriculum, losing motivation, or not achieving grades matching their ability. 3 FAQs (is it only for failing students? when to start? what does a session look like?) with FAQPage schema.
+
+**URL:** https://www.edualist.com/blog/online-akademik-kocluk/
+**Published:** 2026-12-10
+**Author:** Ozlem Cimen
+
+TR guide to online academic coaching for Turkish families worldwide. Countries covered: Dubai/UAE (900 AED/month), Turkey (900 AED equivalent or TL pricing), Germany, Netherlands, UK, Canada, Singapore, Qatar. Explains why online coaching works as well as in-person: Zoom sessions, written action plan, WhatsApp access. Turkey-specific section: Turkish curriculum parents whose children attend international schools can still benefit. 3 FAQs with FAQPage schema.

@@ -3,6 +3,33 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
+    <loc>https://www.edualist.com/blog/ib-de-zorlaniyorum-akademik-koc/</loc>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/blog/ib-de-zorlaniyorum-akademik-koc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/blog/ib-de-zorlaniyorum-akademik-koc/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.edualist.com/blog/online-akademik-kocluk/</loc>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/blog/online-akademik-kocluk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/blog/online-akademik-kocluk/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.edualist.com/en/blog/academic-coaching-ib-students-dubai/</loc>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/blog/academic-coaching-ib-students-dubai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/blog/academic-coaching-ib-students-dubai/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://www.edualist.com/blog/dubai-ikamet-vize/</loc>
     <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/blog/dubai-ikamet-vize/"/>
     <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/blog/dubai-residence-visa-guide/"/>
@@ -837,7 +864,7 @@
     <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/uluslararasi-akademik-kocluk/"/>
     <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/academic-coaching/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/uluslararasi-akademik-kocluk/"/>
-    <lastmod>2026-09-19</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -847,7 +874,7 @@
     <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/uluslararasi-akademik-kocluk/"/>
     <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/academic-coaching/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/uluslararasi-akademik-kocluk/"/>
-    <lastmod>2026-09-19</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
