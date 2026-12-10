@@ -35,6 +35,10 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 10 Aralık 2026 — 2 yeni TR blog yazısı
+    "https://www.edualist.com/blog/dubai-semt-okul-haritasi/",
+    "https://www.edualist.com/blog/ingilizce-bilmeden-dubai-okul/",
+
     # 9 Aralık 2026 — new standalone TR pages
     "https://www.edualist.com/ozel-okul-ucretleri-karsilastirma-2026/",
     "https://www.edualist.com/dubai-okul-bulucu-edubot/",
