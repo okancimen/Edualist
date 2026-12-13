@@ -66,6 +66,13 @@ Allow: /
 User-agent: PetalBot
 Allow: /
 
+User-agent: Omgilibot
+Allow: /
+
+
+User-agent: DataForSeoBot
+Allow: /
+
 Sitemap: https://www.edualist.com/sitemap.xml
 # LLM content index (TR): https://www.edualist.com/llms.txt
 # LLM content index (EN): https://www.edualist.com/en/llms.txt

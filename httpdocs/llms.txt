@@ -52,6 +52,9 @@ Both packages include: personalised & independent advice with no school affiliat
 - [Blog](https://www.edualist.com/blog/): 107 in-depth guides on international school selection, curriculum comparison, and relocation for Turkish families
 - [Full article content index](https://www.edualist.com/llms-full.txt): Complete text of all blog articles for LLM indexing
 - [AI Chatbot — Ela (EduBot)](https://ai-edualist-com.vercel.app/): Edualist's 24/7 AI advisor for school selection questions, curriculum comparison, and country-specific guidance
+- [Akademik Koçluk](https://www.edualist.com/uluslararasi-akademik-kocluk/)
+- [Hakkımda (Özlem Çimen)](https://www.edualist.com/hakkimda/)
+- [EduBot Dubai Okul Bulucu](https://www.edualist.com/dubai-okul-bulucu-edubot/)
 
 ## Dubai School Reviews — Quick Reference
 
