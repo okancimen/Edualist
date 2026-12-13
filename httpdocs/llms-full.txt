@@ -4316,6 +4316,7 @@ A: Hayır. KHDA Outstanding genel okul kalitesini ölçer; ancak uyum çocuğun 
 URL: https://www.edualist.com/en/blog/dubai-special-education-sen-guide/
 Language: English
 Published: 2026-11-22
+Updated: 2026-11-22
 
 KHDA Inclusive Education Policy: all licensed Dubai private schools must make reasonable adjustments for SEN students, appoint a Learning Support Coordinator (LSC/SENCO), and develop individual IEPs. Schools cannot legally refuse admission on SEN grounds.
 
@@ -4337,6 +4338,7 @@ CTA: /en/academic-coaching (free consultation)
 
 URL: https://www.edualist.com/blog/dubai-ozel-egitim-sen-rehberi/
 Language: Turkish
+Updated: 2026-11-22
 Dil: Türkçe
 Yayın tarihi: 2026-11-22
 
@@ -4365,6 +4367,7 @@ CTA: /uluslararasi-akademik-kocluk (ücretsiz keşif görüşmesi)
 URL: https://www.edualist.com/en/blog/dubai-school-university-destinations/
 Language: English
 Published: 2026-11-22
+Updated: 2026-11-22
 
 Curriculum choice = university pathway choice. Three curricula in Dubai:
 
@@ -4388,6 +4391,7 @@ CTA: /en/international-school-consulting (free school consultation)
 
 URL: https://www.edualist.com/blog/dubai-okul-universite-yerlesim/
 Language: Turkish
+Updated: 2026-11-22
 Dil: Türkçe
 Yayın tarihi: 2026-11-22
 
@@ -4411,6 +4415,7 @@ CTA: /uluslararasi-okul-danismanligi (ücretsiz okul danışmanlığı görüşm
 
 URL: https://www.edualist.com/blog/cocugum-ib-ye-hazir-mi/
 Language: Turkish
+Updated: 2026-11-22
 Dil: Türkçe
 Yayın tarihi: 2026-11-22
 
@@ -4439,6 +4444,7 @@ CTA: /uluslararasi-akademik-kocluk (ücretsiz keşif görüşmesi)
 
 URL: https://www.edualist.com/blog/dubai-tasima-takvimi-2027/
 Language: Turkish
+Updated: 2026-11-22
 EN: https://www.edualist.com/en/blog/dubai-relocation-timeline-2027/
 
 Eylül 2027 için Dubai'ye taşınan Türk aileler için okul merkezli adım adım taşınma takvimi. 7 Adım: (1) 9–12 ay önce: araştırma ve karar — Dubai mi Abu Dhabi mi, hangi semt, hangi müfredat, maaş-maliyet dengesi; (2) 8–10 ay önce (EN KRİTİK): okul başvurusu — KHDA Outstanding okullar (JESS, Repton, Nord Anglia, Kings, GEMS Wellington) Ocak-Şubat'ta doluyor, en az 3 okula eş zamanlı başvurun, başvuru ücretleri 500–1.500 AED iade yok; (3) 6–8 ay önce: Türkiye'den belge zinciri — okul/MEB onayı (1-2 hafta) + yeminli tercüme (3-5 gün) + apostil (3-7 gün) + BAE Konsolosluğu tasdiki (5-10 gün), toplam 6-8 hafta; (4) 4–6 ay önce: vize — employment visa (işveren sponsoru, 2 yıl, 4-6 hafta işlem) + dependent visa (eş+çocuklar, Emirates ID için şart) + Golden Visa seçeneği (10 yıl, 2M AED yatırım veya olağanüstü yetenek); (5) 3–4 ay önce: konut — okul catchment area'ya göre semt seçimi, popüler semtler (Jumeirah 180k–280k AED/yıl villa, Mirdif 120k–180k, Arabian Ranches 150k–220k, JLT/Motor City 90k–140k daire), yıllık cheque sistemi, %5-10 depozito; (6) 1–2 ay önce: Emirates ID (biometrics, 1-3 hafta), zorunlu sağlık sigortası (DHA requirement), banka hesabı (1-3 hafta), çocuğun aşı takvimi; (7) Varış sonrası: okul oryantasyonu, EAL desteği (İngilizce dil programı), Üçüncü Kültür Çocuğu (TCK) uyumu 3-6 ay, Türkçeyi koruma. Temel risk: okul başvurusunu geciktirmek. Vize gecikmesi çözülür, konut değişebilir; ama istenen okul dolu ise seçenek kalmaz.
@@ -22518,6 +22524,7 @@ Edualist blog: Dubai ve dünya genelinde uluslararası okul danışmanlığı, K
 ### Geleceğin Meslekleri: Ebeveynlerin En Çok Sorduğu 8 Soru ve Verilere Dayalı Yanıtlar
 URL: https://www.edualist.com/blog/gelecegin-meslekleri-ebeveyn-sorulari/
 Language: Turkish
+Updated: 2026-10-04
 Tarih: 2026-10-04
 Özet: Doktorluk biter mi, kodlama öğrenmeli mi, finans hala iyi mi, yaratıcı meslekler para kazandırır mı — 8 soruya sektör bazında otomasyon riski, BLS büyüme projeksiyonları ve beceri analizi ile yönlendirici yanıt. 4 kritik beceri (eleştirel sentez, iletişim, insan merkezli yargı, yapay zeka okuryazarlığı), müfredat-kariyer eşleştirme (IB/A-Level/AP), sektör riski özet tablosu ve kariyer planlamasına başlama yaşı rehberi.
 
@@ -24574,6 +24581,7 @@ A: ADEK Outstanding okullarda (özellikle Cranleigh, BISAD, BSAK) bekleme listel
 URL: https://www.edualist.com/blog/dess-desc-dubai-incelemesi/
 Language: Turkish
 Published: 2026-11-19
+Updated: 2026-11-19
 
 > DESS ve DESC, Dubai'nin en az tanınan kaliteli okullarından. İkisi de KHDA Outstanding — ama diğer Outstanding okulların yarı fiyatına. Neden? Kar amacı gütmeyen topluluk okulu yapısı.
 
@@ -24657,6 +24665,7 @@ A: Özellikle DESS'te popüler yıl grupları için bekleme listeleri 1–2 yıl
 URL: https://www.edualist.com/blog/gems-world-academy-dubai-incelemesi/
 Language: Turkish
 Published: 2026-11-19
+Updated: 2026-11-19
 
 > GEMS World Academy Dubai: KHDA Outstanding, tam IB okulu (PYP, MYP, Diploma), prim ücretler, güçlü sonuçlar. Kime uygun — kime uygun değil?
 
@@ -24739,6 +24748,7 @@ A: PYP kademesine giriş (ilkokul) çoğu çocuk için herhangi bir geçmişten 
 URL: https://www.edualist.com/blog/raffles-world-academy-dubai-incelemesi/
 Language: Turkish
 Published: 2026-11-19
+Updated: 2026-11-19
 
 > Raffles World Academy Dubai: KHDA Outstanding, tam IB sürekliliği, güçlü IB Diploma sonuçları ve büyük zincir okullardan daha samimi bir topluluk atmosferi. Dürüst koçluk incelemesi.
 
@@ -25069,6 +25079,7 @@ A: Raffles World Academy is in Umm Suqeim 3 — a residential area popular with 
 URL: https://www.edualist.com/en/blog/dubai-residence-visa-guide/
 Language: English
 Published: 2026-12-08
+Updated: 2026-12-08
 
 > Complete guide to UAE residence visas for expat families moving to Dubai: employment visa, dependent visa, Golden Visa, Emirates ID process, documents, costs in AED, and school enrollment timeline.
 
@@ -25212,3 +25223,781 @@ Story-led TR blog post about an IB MYP 5 student from Turkey in Dubai who strugg
 **Author:** Ozlem Cimen
 
 TR guide to online academic coaching for Turkish families worldwide. Countries covered: Dubai/UAE (900 AED/month), Turkey (900 AED equivalent or TL pricing), Germany, Netherlands, UK, Canada, Singapore, Qatar. Explains why online coaching works as well as in-person: Zoom sessions, written action plan, WhatsApp access. Turkey-specific section: Turkish curriculum parents whose children attend international schools can still benefit. 3 FAQs with FAQPage schema.
+
+---
+
+## Dubai'de Nerede Oturmalıyım? Semtler ve Okul Haritası 2026
+
+URL: https://www.edualist.com/blog/dubai-semt-okul-haritasi/
+Language: Turkish
+Published: 2026-12-10
+Updated: 2026-12-10
+
+> Jumeirah, JLT, Mirdif, Dubai Hills, Arabian Ranches — her semtte hangi okullar var? Türk ailelerin ev ile okul kararını aynı anda verme rehberi.
+
+## Önce ev mi, önce okul mu?
+
+Dubai'ye taşınan her Türk ailenin sorduğu ilk soru: "Nerede oturalım?" Ama gerçek soru şu: "Hangi okulda yer açık var, ve o okul hangi semte yakın?"
+Yılda en az bir düzine aile ile görüşüyorum ve patronu değiştirince şehrin öte yakasına taşınmak zorunda kalan, çocuğunu okul değiştirmek istemeyen aileler yaşıyor. Tersini de görüyorum: Mirdif'e ev kiralayıp Jumeirah'ta okul bulan, sonra yıllık 15.000 AED servis faturasıyla karşılaşan aileler.
+Doğru sıra şu: hedeflediğiniz 2–3 okula önce başvurun, kabul aldıktan sonra o okula en yakın semtte ev arayın.
+> Dubai'de servis ücreti yıllık 10.000–18.000 AED arasındadır. Çocuğunuzu okuluna 5 dakika sürme mesafesinde otururken bu masrafı sıfıra indirebilirsiniz; ya da yanlış semt seçimiyle bütçenizden ciddi bir pay ayırmanız gerekebilir.
+
+## Dubai'nin okul haritasını anlamak
+
+Dubai yaklaşık 35 km boyunca sahil şeridine uzanan, güneybatıdan kuzeydoğuya doğru gelişen bir şehirdir. Yeni gelişim bölgeleri (Dubai Hills, Arabian Ranches, Mudon) şehrin güneybatısında; köklü bölgeler (Jumeirah, Al Barsha) ortada; Mirdif ve Rashidiya ise kuzeydoğudadır.
+İnternetteki "KHDA Outstanding" listeleri size okulun kalitesini söyler; ama okulun semtinize olan mesafesini söylemez. Aşağıdaki haritayı bölge bölge okuyun.
+
+## Semt semt okul rehberi
+
+
+## 1. Jumeirah 1, 2 ve 3 — Klasik Expat Kuşağı
+
+Dubai'nin en köklü expat semti. Sahile yakın villalar, aile dostu ortam. Türk ailelerin yoğun olmadığı ama birçoğunun tercih ettiği bölge. Kira ortalaması yüksek.
+- Jumeirah English Speaking School (JESS)— Arabian Ranches ve Jumeirah kampüsleri. KHDA Outstanding, British müfredat. Türk aileler arasında en çok başvurulan okullardan.
+- Safa Community School— British, KHDA Good. Yıllık ücret 45.000–55.000 AED. Daha erişilebilir bütçe için.
+- Al Mawakeb School— British/American karma, KHDA Very Good. Dil desteği güçlü.
+Kira aralığı (2026): 2 yatak odalı daire 90.000–140.000 AED/yıl; villa 160.000 AED ve üzeri.
+Türk aileler için not: Bölgede Türk topluluk yoğunluğu orta düzeyde. Sosyal entegrasyon hızı yüksek.
+
+## 2. Al Barsha — Okul Yoğunluğu En Yüksek Semt
+
+Dubai'nin okul başına düşen nüfus açısından en dengeli semti. Mall of the Emirates'e yakın, Metro erişimine uygun, orta-üst gelir grubuna hitap eden konutlar.
+- GEMS Wellington International School— IB + British, KHDA Outstanding. Türk ailelerin en çok başvurduğu okullardan. Bekleme listesi mevcut.
+- Dubai International Academy (DIA) Al Barsha— IB, KHDA Outstanding. Türk çocuklar için EAL programı kapsamlı.
+- Al Barsha Private School— British, KHDA Good. Uygun fiyatlı seçenek.
+- Choueifat School— SABIS sistemi, KHDA Very Good.
+Kira aralığı: 2+1 daire 70.000–110.000 AED/yıl; villa 130.000–200.000 AED.
+Türk aileler için not: Metro bağlantısı iş seyahatini kolaylaştırır. Alışveriş merkezi yakınlığı aile rutinini rahatlatır.
+
+## 3. Meadows, Springs ve Emirates Hills — Villalar ve KHDA Outstanding Okullar
+
+Dubai'nin en prestijli villa topluluklarından. Çeşitli milliyetlerden expat ailelerin yoğun olduğu, yeşil alan açısından zengin semt. Fiyatlar yüksek ama okul yakınlığı açısından üstün.
+- Dubai International Academy (DIA) Emirates Hills— IB PYP/MYP/DP, KHDA Outstanding. Dubai'nin en prestijli IB okullarından. Yıllık ücret 70.000–95.000 AED. Bekleme listesi uzun.
+- Emirates International School Meadows— IB, KHDA Very Good.
+- The Meadows School— British, KHDA Good.
+Kira aralığı: Villa 180.000–280.000 AED/yıl. Daire seçeneği sınırlı.
+Türk aileler için not: Okul ücretleri + yüksek kira = yüksek toplam yaşam maliyeti. Bütçe planlaması şart.
+
+## 4. Dubai Hills Estate — Hızla Büyüyen Yeni Merkez
+
+Son 5 yılın en hızlı büyüyen konut bölgesi. Modern daireler, iyi altyapı, Dubai Hills Mall. Türk aileler arasında giderek popülerleşiyor.
+- Repton School Dubai— British (GCSE/A-Level), KHDA Outstanding. Dubai'nin köklü British okullarından. Yıllık ücret 60.000–90.000 AED.
+- Hartland International School— IB + British, KHDA Very Good. Yeni okul, genişleyen altyapı.
+- GEMS New Millennium School— British, KHDA Very Good. Daha uygun fiyatlı seçenek.
+Kira aralığı: 2+1 daire 90.000–130.000 AED/yıl; villa 160.000–240.000 AED.
+Türk aileler için not: Yeni ve modern konut stoku. Okul–konut bütünleşik planlaması için ideal.
+
+## 5. Mirdif ve Rashidiya — Değer-Kalite Dengesi
+
+Dubai'nin en cazip fiyat-kalite dengesine sahip aile semtlerinden. Türk ailelerin yoğun olarak tercih ettiği bölge. Havaalananına yakınlık (DXB) bazı aileler için avantaj, bazıları için dezavantaj (gürültü).
+- Dubai International Academy (DIA) Mirdif— IB PYP/MYP/DP, KHDA Outstanding. Dubai'deki en güçlü IB okullarından. Türk çocuklar arasında tercih oranı yüksek.
+- Mirdif Private School— British, KHDA Good.
+- Pristine Private School— British/American, KHDA Good.
+Kira aralığı: 2+1 daire 55.000–80.000 AED/yıl; villa 100.000–140.000 AED. Dubai'nin en uygun fiyatlı semtlerinden.
+Türk aileler için not: Türk ailelerin en yoğun yaşadığı bölgelerden biri. Türkçe konuşulan market, restoran ve topluluk grupları mevcut. Sosyal adaptasyon daha hızlı olabilir — ama İngilizce pratiği için bilinçli çaba gerekebilir.
+
+## 6. Arabian Ranches ve Mudon — Sakin Villa Yaşamı
+
+Dubai merkezinden 25–35 dakika. Araçla ulaşım zorunlu. Sakin, yeşil, güvenli. Küçük çocuklu aileler için cazip ama lise çağındaki çocuğu olan aileler için izole gelebilir.
+- JESS Arabian Ranches— British, KHDA Outstanding. Semtin en güçlü seçeneği.
+- Ranches Primary School— British, KHDA Good. İlkokul odaklı.
+Lise için not: Arabian Ranches'ta lise düzeyinde güçlü okul seçeneği sınırlı. Orta-lise çağındaki çocuklar için servis veya bölge değişikliği gerekebilir.
+Kira aralığı: Villa 130.000–200.000 AED/yıl. Daire seçeneği çok sınırlı.
+
+## 7. JLT (Jumeirah Lake Towers) ve JBR — Yüksek Katlı Şehir Yaşamı
+
+Metro erişimi mükemmel, restoran ve eğlence hayatı zengin, kira görece uygun. Ama bölgenin içinde büyük uluslararası okul yok — servis zorunlu.
+- Al Barsha okulları (GEMS Wellington, DIA Al Barsha) — yaklaşık 15–20 dk
+- Meadows/Emirates Hills okulları — yaklaşık 15–20 dk
+Kira aralığı: 1+1 daire 60.000–80.000 AED; 2+1 75.000–110.000 AED.
+Türk aileler için not: İş seyahati yoğun ebeveynler için Metro avantajı büyük. Okul servis organizasyonu iyi yapıldığında JLT hem uygun hem merkezi kalır.
+
+## 8. Motor City ve Sports City — Uygun Fiyat, Büyüyen Altyapı
+
+Dubai'nin güneybatısında, göreceli olarak daha sakin ve uygun fiyatlı. Genç ailelerin keşfettiği bölge. Okul seçeneği sınırlı ama servisle Al Barsha ve Dubai Hills'e ulaşılabiliyor.
+- GEMS Metropole School— British/American, KHDA Good.
+- Dubai British School Jumeirah Park— British, KHDA Outstanding. Yaklaşık 10 dk mesafede.
+Kira aralığı: 2+1 daire 55.000–75.000 AED/yıl. Dubai'nin en uygun fiyatlı bölgelerinden.
+
+## Özet karşılaştırma tablosu
+
+
+Semt | Okul Yoğunluğu | KHDA Outstanding Seçenek | Kira (2+1 daire, AED/yıl) | Türk Yoğunluğu
+Al Barsha | Çok yüksek | GEMS Wellington, DIA | 70.000–110.000 | Orta
+Jumeirah 1-3 | Yüksek | JESS | 90.000–140.000 | Orta
+Dubai Hills | Yüksek | Repton | 90.000–130.000 | Orta-Yüksek
+Meadows/Springs | Orta | DIA Emirates Hills | 180.000–280.000 (villa) | Düşük
+Mirdif | Orta | DIA Mirdif | 55.000–80.000 | Yüksek
+Arabian Ranches | Düşük | JESS AR | 130.000–200.000 (villa) | Düşük
+JLT / JBR | Çok düşük (yakında yok) | Servisle Al Barsha | 75.000–110.000 | Orta
+Motor City | Düşük | DBSch JP (yakın) | 55.000–75.000 | Düşük
+
+
+## Türk ailelerin en çok yaptığı hatalar
+
+1. Önce evi kiralamak, sonra okul aramak. Okullar Ocak'tan itibaren dolmaya başlıyor. Eylül başında başlamak isteyenler için en geç Mart'ta başvuru gerekiyor. Bu süre geldiğinde ev kararı zaten kesinleşmiş oluyor ve aile uyumsuz bir okul-ev kombinasyonuyla mahsur kalıyor.
+2. KHDA Outstanding = yer bulunur yanılgısı. Dubai'de 23 Outstanding okul var ve bunların büyük çoğunluğunda bekleme listesi mevcut. "Outstanding okul istiyorum" demek yeterli değil; hangi Outstanding okulda yer açık, ne zaman açılır, bu araştırılmalı.
+3. Servis maliyetini bütçeye katmamak. Okul ücretini hesapladınız, kira ödüyorsunuz — ama servis yıllık 10.000–18.000 AED ek maliyet demek. Okulun hemen yanında oturmak bu masrafı tamamen ortadan kaldırabilir.
+4. Mirdif'te sadece Türklerle vakit geçirmek. Mirdif'teki Türk topluluğu güçlüdür ve sosyal adaptasyonu kolaylaştırır. Ama çocuğunuzun dil gelişimi için İngilizce pratik ortamına da ihtiyacı var. Bu iki hedefi dengelemeyi planlayın.
+> Pratikte nasıl çalışır? Benimle çalışan aileler genellikle şunu yapar: Hedef okulları seçiyoruz, bekleme durumunu ve başvuru takvimini inceliyoruz, ardından kabul/yer ihtimali yüksek olan 2–3 okula göre semt haritasını daraltıyoruz. Ev araması ancak bu adımdan sonra başlıyor.
+
+## Hangi semt size uygun?
+
+- Çocuğunuzun yaşı ve hedef müfredatı— IB istiyorsanız DIA Emirates Hills veya Al Barsha; British A-Level istiyorsanız Repton veya JESS önce geliyor.
+- İş yerinizin konumu— DIFC veya Downtown çalışanı için JLT veya Dubai Hills mantıklı; Dubai Airport veya Deira çalışanı için Mirdif ideal.
+- Bütçeniz— Mirdif ve Motor City en uygun fiyatlı; Meadows ve Jumeirah en yüksek maliyetli.
+- Türk toplulukla yakınlık ihtiyacı— Mirdif açık ara önde.
+Bu soruların cevabını biliyorsanız doğru bölgeye çok daha hızlı ulaşırsınız. Bilmiyorsanız — ücretsiz görüşmemizde birlikte çözebiliriz.
+
+## FAQ
+
+**Q: Dubai'de önce evi mi, yoksa okulu mu seçmeliyim?**
+A: Her ikisini de aynı anda araştırmanız şart. Önce hedeflediğiniz okullara başvurun; kabul aldığınız okul(lar)ın yakınında ev arayın. Çoğu ailede ters giden sürecin nedeni şu: ev kiralandı, sonra tercih edilen okul full çıktı ve uzun servis güzergâhı planlanmadı.
+
+**Q: Dubai'de en çok Türk ailenin oturduğu semt hangisi?**
+A: Mirdif, Al Barsha ve Jumeirah bölgeleri Türk ailelerin en yoğun yaşadığı semtlerdir. Mirdif özellikle uygun kira + güçlü Türk topluluğu kombinasyonuyla öne çıkmaktadır.
+
+**Q: JLT ve JBR civarında uluslararası okul var mı?**
+A: JLT ve JBR içinde büyük uluslararası okul bulunmamaktadır. Al Barsha'ya servisle 15–20 dakika, Meadows bölgesine 15 dakikadır. Servis organizasyonu iyi yapıldığında JLT uygun ve merkezi bir seçenektir.
+
+**Q: Dubai Hills Estate'de hangi okullar var?**
+A: Repton School Dubai (KHDA Outstanding, British), Hartland International School (IB + British) ve GEMS New Millennium School bölgenin başlıca okul seçenekleridir. Repton'ın sınırlı kontenjanı nedeniyle erken başvuru şarttır.
+
+**Q: Mirdif'te hangi uluslararası okullar var?**
+A: Dubai International Academy (DIA) Mirdif kampüsü, IB müfredatı ve KHDA Outstanding derecesiyle bölgenin en güçlü seçeneğidir. Türk aileler arasında tercih oranı yüksek, bu nedenle bekleme listesi mevcut olabiliyor.
+
+---
+
+## İngilizce Bilmeden Dubai'de Okul: EAL Desteği ve İlk Yıl Rehberi
+
+URL: https://www.edualist.com/blog/ingilizce-bilmeden-dubai-okul/
+Language: Turkish
+Published: 2026-12-10
+Updated: 2026-12-10
+
+> EAL (English as an Additional Language) programları neler, hangi okullar en güçlü dil desteğini veriyor, ilk 3-6 ay ne beklenmeli? Türk ailelerin en çok sorduğu sorular için kapsamlı rehber.
+
+## "İngilizce bilmeden başlayabilir mi?" sorusunun kısa cevabı
+
+Evet — ama her okul bunu eşit kalitede desteklemiyor.
+Dubai uluslararası okullarında öğrencilerin büyük çoğunluğunun anadili İngilizce değildir. Hindistan, Pakistan, Filipinler, Mısır, Rusya, Lübnan, Türkiye... Bu çeşitlilik, okulların tarihsel olarak güçlü EAL altyapısı geliştirmesine zemin hazırlamıştır.
+Ancak "EAL programımız var" demek ile "güçlü ve ölçülebilir EAL desteği sunuyoruz" demek farklı şeylerdir. Bu farkı anlamak, çocuğunuzun ilk yılını çok farklı kılacak.
+
+## EAL nedir? Pull-out mu, in-class mı?
+
+EAL, English as an Additional Language'ın kısaltmasıdır. İngilizce'nin ikinci, üçüncü veya dördüncü dili olan öğrencilere hem genel iletişim dili hem de akademik dil yeterliliği kazandırmayı amaçlar.
+İki temel uygulama modeli vardır:
+- Pull-out (çıkarma) modeli:Öğrenci belirli derslerde ana sınıfından çıkarılarak küçük bir EAL grubuyla özel çalışır. Yoğun dil desteği sunar; ama bazı ana sınıf derslerini kaçırma riski taşır.
+- In-class (sınıf içi destek) modeli:EAL uzmanı ana sınıfa girer ve öğrenciye ders içinde destek verir. Akademik bütünlüğü korur ama bireysel dil çalışması için daha az zaman bırakabilir.
+En güçlü programlar bu iki modeli kombine eder ve öğrencinin dil düzeyine göre esnekle çalışır.
+
+## Türk çocukların İngilizce profili
+
+Dubai'ye taşınan Türk ailelerin çoğu Türkiye'de uluslararası okul veya özel okuldan çocuklarını taşımaktadır. Bu çocukların önemli bir kısmı:
+- Haftada 3-5 saatlik formal İngilizce dersine sahip olmuştur
+- Temel sözlük bilgisi vardır ama konuşmaya yönelik güveni yoktur
+- Akademik İngilizce (okuma/yazmaya dayalı) konusunda zayıftır
+- Türkçe okuma/yazma becerileri sağlam olduğu için dil mantığına hakimdir
+Bu profil, tam İngilizce bilgisizliğinden çok farklıdır. Çoğu Türk çocuk Dubai'de "EAL desteğine ihtiyaç duyan ama hızla gelişen" öğrenci grubuna girmektedir.
+> Türk çocukları bu alanda beklenmedik bir avantaja sahiptir: Türkçe ile İngilizce arasındaki dil yapısı farklı olsa da, Türk eğitim sistemi güçlü analitik düşünme temelleri oluşturmaktadır. Matematik ve bilim derslerinde dil bariyerini daha hızlı aşıyorlar.
+
+## İlk yılın anatomisi: Ay ay ne beklenmeli
+
+
+## BICS ve CALP: Ailelerin bilmesi gereken fark
+
+Çocuğunuz birkaç ay sonra arkadaşlarıyla akıcı biçimde konuşmaya başladığında, pek çok ebeveyn "tamam, dil öğrendi" diye rahatlıyor. Ama bu görüntü yanıltıcı olabilir.
+BICS (sosyal iletişim dili) 1-2 yılda gelişir. Playground, yemek, gündelik sohbet.
+CALP (akademik düşünce dili) ise 5-7 yıl sürer. "Karşılaştır", "analiz et", "bağlamsal anlam çıkar", "soyut kavram kullan" gibi akademik görevler için gereken dil becerisi.
+Bu fark, çocuğunuzun GCSE'ye (10-11. sınıf) veya IB Diploma'ya (11-12. sınıf) geldiğinde hâlâ İngilizce ağır bir akademik yük taşıyabileceği anlamına gelir. Bu nedenle ilk yıldan itibaren CALP'ı desteklemek önemlidir — sadece konuşmayı değil.
+
+## Dubai'de güçlü EAL desteği sunan okullar
+
+KHDA denetim raporları her okulun EAL desteğini değerlendirir. Aşağıdaki okullar özellikle EAL kalitesi açısından Türk ailelerin danışmanlık sürecinde öne çıkardığı seçeneklerdir:
+
+Okul | Müfredat | KHDA Derecelendirme | EAL Yaklaşımı
+GEMS Wellington International School | IB + British | Outstanding | In-class + pull-out karma, ayrıntılı dil değerlendirmesi
+Dubai International Academy (DIA) | IB (PYP/MYP/DP) | Outstanding | IB'nin Language A/B yapısı; EAL sınıf içi entegre
+GEMS World Academy | IB | Outstanding | Sistematik EAL değerlendirme + raporlama
+Repton School Dubai | British (GCSE/A-Level) | Outstanding | Küçük grup pull-out + sınıf içi destek
+Jumeirah English Speaking School (JESS) | British | Outstanding | Güçlü EAL tarihi, uzman kadro
+Al Mawakeb School | British/American | Very Good | EAL desteği mevcut, daha uygun fiyat noktası
+
+Not: KHDA raporlarına schoolsinsights.khda.gov.ae adresinden ücretsiz ulaşabilirsiniz. "EAL" veya "language support" başlıkları altındaki değerlendirmeleri mutlaka okuyun.
+
+## Başvuru sürecinde sormayı unutmayın
+
+Okul ziyareti veya görüşmesi sırasında şu soruları yöneltin:
+- "EAL desteğiniz pull-out mı, in-class mi, yoksa ikisinin kombinasyonu mu?"
+- "Haftada kaç saat EAL desteği alır?"
+- "EAL uzmanı sınıf öğretmeniyle nasıl koordinasyon sağlıyor?"
+- "Dil gelişimini nasıl ölçüyor ve aileye nasıl raporluyorsunuz?"
+- "Dil nedeniyle akademik notu düşen öğrenci için ne yapıyorsunuz?"
+- "Türkçe anadilini destekleyen bir program var mı?" (IB okullarında Language A/B seçeneği)
+Bu sorulara belirsiz veya "endişelenmeyin" tarzı cevap veren okullar için dikkatli olun.
+
+## IB müfredatı EAL için neden farklı?
+
+IB (International Baccalaureate) müfredatı, dil çeşitliliğine yapısal düzeyde yer açmaktadır:
+- Language A:Öğrencinin en güçlü dili — Türkçe bu konumda kullanılabilir
+- Language B:Yabancı dil olarak öğrenilen dil — İngilizce bu konuma yerleştirilebilir
+- MYP ve DP'de:Türkçe ile bazı değerlendirmeler yapılabilir, böylece dil bariyeri akademik başarıyı doğrudan engellemez
+Bu yapı, Türkçesi güçlü ama İngilizce'si gelişmekte olan çocuklar için önemli bir koruma sağlar. Bu nedenle IB okulları, tam İngilizce hazırlıklı olmayan çocuklar için genellikle daha uyumlu bir başlangıç noktasıdır.
+
+## Taşınmadan önce evde yapabilecekleriniz
+
+İdeal süre: taşınmadan en az 6 ay önce başlamak. Ama 3 ay bile fark yaratır.
+- Seviye uygun İngilizce kitap okuma (Oxford Reading Tree, Scholastic serisi)
+- YouTube'da Türkçe izlediği kanalların İngilizce versiyonlarına geçmek
+- Hafta 2 kez 45 dakikalık native speaker ders
+- Okul günlük rutinini İngilizce öğrenmek: sınıfta kullanılan komutlar, öğretmene nasıl sorulur
+- Academic English odaklı kelime grupları (sınav bağlamında: "explain", "compare", "evaluate")
+- Hedeflenen okulun önceki yıl IGCSE/MYP soru örnekleri üzerinde çalışmak
+- İngilizce dizi izleme + not tutma alışkanlığı
+- Hedef okulun yaz programına katılım (çoğu okul Temmuz-Ağustos kampları düzenliyor)
+- IB veya A-Level denemelerine erken maruz kalma
+- Academic writing: essay yapısı, argüman kurma
+- Hedef okulun beklediği İngilizce düzeyini başvuru öncesi net öğrenmek
+- Gerekirse IELTS/Cambridge hazırlık
+> Önemli: Bazı okullar lise düzeyindeki öğrenciler için İngilizce yeterlilik testi istemektedir. Repton, GEMS Wellington ve DIA gibi Outstanding okullar genellikle asgari bir düzey bekler. Bu beklenti, ilkokul ve ortaokul başvurularında daha esnektir.
+
+## Ev ortamı: İngilizce mi, Türkçe mi?
+
+Bu soruyu sormayan Türk aile neredeyse yok. Cevap: ikisi birden, ama bilinçli biçimde.
+Araştırmalar güçlü ana dil (L1) altyapısının, ikinci dil (L2) edinimini hızlandırdığını göstermektedir. Türkçe'yi baskı altında bırakmak, İngilizce'yi hızlandırmaz — aksine bilişsel temeli zayıflatır.
+- Ev içi iletişim Türkçe kalabilir — bu çocuğun Türkçe'sini korur ve duygusal gelişimini destekler
+- Haftalık belirli bir aktiviteyi (film, oyun, bir öğün) İngilizce yapın
+- İngilizce pratik baskı ile değil, zevkle kurulsun
+- Türkçe okuma alışkanlığını sürdürün — IB Diploma'da Türkçe Language A seçeneği varsa bu yatırım geri dönecek
+
+## Türkçe anadili nasıl korunur?
+
+Dubai'deki Türk aileler içinde en çok görülen durum: çocuk 2. yıldan itibaren Türkçe'yi yavaşça terk ediyor, aile endişeleniyor ama ne yapacağını bilmiyor.
+- Türkçe kitap okuma rutini— yaşa uygun, düzenli, zevkli
+- Türkiye ile canlı bağlantı— büyükanne/büyükbaba ile video görüşmeleri, aile haberleri, ortak aktiviteler
+- IB seçiminde Türkçe'yi Language A olarak almak— bu sadece akademik değil, kimlik açısından da güçlendirici
+- Türkçe eğitim programları— Dubai'de Türk Maarif Vakfı'nın desteklediği bazı hafta sonu programları mevcuttur
+
+## EAL ile ilgili en yaygın yanlış anlamalar
+
+"Çocuklar hızla öğrenir, gerek yok." — Sosyal dil hızla gelişir, akademik dil yavaştır. CALP'ı ihmal etmek, lise başarısını olumsuz etkiler.
+"Okulun EAL programı varsa yeter." — Kalitenin nasıl ölçüldüğünü sormadan "var" ile yetinmeyin. KHDA raporundaki EAL notunu okuyun.
+"Türkçe'yi bıraksın, ne kadar çabuk olursa o kadar iyi." — Dil araştırmaları bunun tam tersini gösteriyor. Güçlü L1, güçlü L2'nin temelidir.
+"Lise başlarken geçmek çok geç." — Geç başlamak daha zorlu, ama imkansız değil. GCSE/IB Diploma'ya 2–3 yıl varken güçlü EAL + akademik destek ile sonuç alınabilir. Ancak bu süreçte danışmanlık daha kritik hale geliyor.
+
+## FAQ
+
+**Q: Çocuğum hiç İngilizce bilmeden Dubai uluslararası okuluna başlayabilir mi?**
+A: Evet, birçok Dubai uluslararası okulu EAL programları aracılığıyla sıfır İngilizce bilgisiyle başlayan öğrencileri kabul etmektedir. Ancak her okul bu desteği farklı yoğunlukta sunuyor. Başvurmadan önce okulun EAL programının yapısını ve yoğunluğunu mutlaka sorgulayın.
+
+**Q: EAL programı ne demektir?**
+A: EAL (English as an Additional Language), anadili İngilizce olmayan öğrencilere hem genel İngilizce iletişim becerisi hem de akademik dil yeterliliği kazandırmayı hedefler. Pull-out veya in-class destek olarak uygulanır.
+
+**Q: İlk yılda çocuğumun performansı nasıl etkilenir?**
+A: İlk 3-6 ay "sessiz dönem" normaldir. Akademik başarı genellikle ilk yılda düşer; ama güçlü EAL desteği ve ev ortamında tutarlı İngilizce pratiği ile çoğu Türk çocuk ikinci yılın sonunda akranlarına yaklaşmaktadır.
+
+**Q: Hangi Dubai okulları EAL desteği açısından en güçlüdür?**
+A: GEMS Wellington International School, Dubai International Academy (DIA) ve GEMS World Academy kapsamlı EAL programları ve yabancı dil geçmişine sahip öğrenci profilleriyle öne çıkmaktadır. KHDA denetim raporlarında EAL kalitesine özel notlar bulunmaktadır.
+
+**Q: Taşınmadan önce evde İngilizce için ne yapmalıyım?**
+A: En az 6 ay önceden başlamak ideal. İngilizce dizi ve kitapla maruz kalım, haftada 2-3 kez native-speaker ders, ve okul rutininde kullanılan temel komutları öğrenmek en etkili adımlardır.
+
+---
+
+## IB Academic Coaching in Dubai: Costs, What to Expect and When to Start
+
+URL: https://www.edualist.com/en/blog/academic-coaching-ib-students-dubai/
+Language: English
+Published: 2026-12-10
+Updated: 2026-12-10
+
+> How much does IB academic coaching cost in Dubai? What does a session look like? Honest guide comparing coaching vs tutoring for IB Diploma students.
+
+When parents ask me whether their child needs academic coaching or subject tutoring, the first question I ask is: "What does the problem actually look like?" Not "which subject is bad" — but what does the problem look like day to day?
+If the answer is "she doesn't understand the content," tutoring is probably right. But if the answer is "he doesn't know where to start," "she studies but nothing sticks," "he leaves everything to the last minute," or "she's smart but her grades don't reflect it" — that's a different problem. And tutoring won't fix it.
+The IB Diploma is particularly unforgiving in this regard. It's a two-year programme with continuous internal assessment, long-form essays, oral components, and a final examination — all running simultaneously. Students who succeed in national curricula by working hard the night before a test often find themselves lost in IB because that strategy simply doesn't work here.
+
+## What Is IB Academic Coaching?
+
+Academic coaching focuses on the system behind learning — not the content. A coaching session does not start with "let me explain this topic." It starts with: "What was your plan last week, what happened, and what do we adjust?"
+For IB students specifically, coaching addresses:
+- IA and EE planning.Internal assessments and the Extended Essay span months. Students who don't have a system for breaking these into weekly tasks consistently fall behind.
+- Time management across subjects.IB requires juggling 6 subjects plus ToK, CAS and EE. Without a planning structure, students react to the most urgent thing rather than working strategically.
+- Academic language and writing.IB essay criteria require a level of academic precision that most students — including native English speakers — have never been explicitly taught.
+- Exam strategy.IB mark schemes reward specific skills. Knowing how to structure an argument for maximum points in each subject is learnable — and most students don't know it yet.
+
+## How Much Does IB Academic Coaching Cost in Dubai?
+
+At Edualist, the coaching package is 900 AED per month . This includes:
+- 2 × 30-minute 1-on-1 Zoom sessions per week
+- Weekly written action plan sent by email
+- WhatsApp access during business hours for questions between sessions
+- Parent check-in sessions (in the Full Support package)
+A minimum commitment of 3 months applies, with 1 week's notice to cancel.
+For context: IB subject tutoring in Dubai typically costs 150–300 AED per session. At two sessions per week per subject, a family covering two subjects spends 2,400–4,800 AED per month. Academic coaching costs less and addresses the root cause — the absence of a learning system — that makes tutoring less efficient than it should be.
+Many families run coaching and tutoring in parallel, especially if there is both a system gap and a genuine content gap. The coaching typically makes the tutoring more effective by improving how the student absorbs and applies what they're taught.
+
+## What Does a Coaching Session Look Like?
+
+Sessions are 30 minutes via Zoom, twice a week. Each session begins with a specific agenda set in advance:
+- What happened with last week's action plan? What was done, what wasn't, and why?
+- What is the most important priority this week — an upcoming deadline, a stuck point, an IA section to draft?
+- Is there a structural obstacle — a habit, a fear, a planning gap — that we should address?
+After the session, the student receives a written action plan by email. This is not a summary — it is a specific, day-by-day list of tasks with time estimates. The WhatsApp access means that when a student gets stuck mid-week, they don't have to wait until the next session.
+Parents are involved too. The first session always includes the parents. Regular parent check-ins are built into the process — the goal is for the whole family to understand what the student is working on and why, not just the student.
+
+## When Should IB Students Start Coaching?
+
+The honest answer is: as early as possible in the IB year. The first month of IB MYP Year 4 or Diploma Year 1 is when habits form. Students who start the year with a structure almost always outperform those who try to catch up later.
+That said, mid-year starts work too. I've started coaching with students in the final semester before IB Diploma exams — it's not ideal, but it still makes a measurable difference. The approach adapts to whatever stage the student is at.
+Signs that coaching would help right now:
+- The student is behind on IA work or hasn't started the EE
+- Predicted grades are lower than expected given the student's ability
+- The student studies a lot but grades don't reflect the effort
+- The student has recently transitioned to IB from a national curriculum
+- The student is in a new country and adjusting to both the school and the curriculum simultaneously
+
+## Is It Only for Struggling Students?
+
+No — and this is an important point. Some of the most impactful coaching relationships I've had are with students who are managing fine but want to reach a 38, 39, or 40 IB point score. At that level, the marginal gains come from optimisation: sharper IA structure, more precise essay writing, more strategic exam technique. That's coaching work, not tutoring work.
+Coaching also helps high achievers who are burning out. If a student is achieving a 35 by studying 12 hours a day, there is a system problem — the output shouldn't cost that much energy. A better system gets the same or better results with less stress.
+
+## Coaching vs Tutoring: A Quick Comparison
+
+
+## Frequently Asked Questions
+
+This article is part of Edualist's academic coaching guide series: Academic Coaching for International Students →
+
+## FAQ
+
+**Q: How much does IB academic coaching cost in Dubai?▼**
+A: At Edualist, academic coaching is 900 AED per month — 2 × 30-minute 1-on-1 Zoom sessions per week, a weekly written action plan, and WhatsApp access. A minimum 3-month commitment applies. IB subject tutoring typically costs 2,400–4,800 AED/month for comparable hours, without addressing the study system problems that cause most IB struggles.
+
+**Q: When should IB students start academic coaching?▼**
+A: The ideal time is the first weeks of a new IB year. Habits and systems form early, and catching problems before they compound is far cheaper in time and stress. Mid-year starts are equally possible — the approach adapts to wherever the student is.
+
+**Q: What is the difference between IB tutoring and IB academic coaching?▼**
+A: IB tutoring teaches subject content. IB academic coaching addresses how the student learns: study systems, time management, IA planning, and working independently under pressure. Most IB struggles are caused by system failure, not content gaps — which is why tutoring alone rarely solves the problem.
+
+**Q: Is academic coaching only for students who are failing?▼**
+A: No. Some of the most effective coaching happens with students who are managing but want to reach a higher IB score. Coaching also helps high achievers who are exhausting themselves — optimising their system so they can perform at the same level with less stress.
+
+---
+
+## Dubai Schools with Mid-Year Admissions: Term 2 & Term 3 Availability Guide 2026
+
+URL: https://www.edualist.com/en/blog/dubai-schools-mid-year-admissions/
+Language: English
+Published: 2026-12-09
+
+> Which Dubai international schools accept mid-year admissions? Term 2 and Term 3 availability, year group flexibility and how a consultant improves your chances.
+
+The Dubai school year runs from September to June, divided into three terms. The vast majority of international school places are allocated in May–July for the following September start. If your family is arriving mid-year — in January (Term 2) or April (Term 3) — you are entering a compressed, competitive process for a much smaller pool of places.
+The good news: Dubai is a city with enormous family mobility. Expat families leave — and therefore create vacancies — throughout the year. The challenge is that these vacancies are not advertised publicly, they go quickly, and the schools with the strongest reputations fill them fastest through their existing waiting lists.
+> The key fact for mid-year applicants: Popular schools often have waiting lists of 10–40 families at primary level. Getting to the top of a waiting list — or knowing which schools have genuine movement — is where a consultant adds the most value in a mid-year scenario.
+
+## Dubai School Terms in 2026–27
+
+
+Term | Approximate dates | Notes for mid-year applicants
+Term 1 | Sept – Dec 2026 | Main admissions window; most places filled here
+Term 2 | Jan – March 2027 | Most families relocating in Jan/Feb apply now
+Term 3 | April – June 2027 | Hardest term to enter; short window; some schools prefer Sept wait
+
+Term 3 admissions are the most difficult. Schools know the academic year ends in June, so they have less incentive to onboard a new student for 8–10 weeks. Many schools will recommend waiting for September rather than admitting in Term 3, particularly at secondary level. For primary children, Term 3 entry is easier — the pastoral integration risk is lower.
+
+## Which Year Groups Accept Mid-Year Entry Most Easily?
+
+
+Year group | Mid-year flexibility | Notes
+Foundation / EYFS (3–5) | High | Schools generally accept when space exists; pastoral integration straightforward
+Year 1–6 (Primary) | High | Most flexible; places open up through natural movement
+Year 7–9 (Lower Secondary) | Moderate | Possible but requires assessment; more selective at popular schools
+Year 10–11 (GCSE) | Low | GCSE coursework continuity issues; most schools reluctant mid-year
+Year 12–13 (A-Level / IB) | Very low | Sixth form mid-year entry near impossible; wait for September advised
+
+> Ozlem's note: If you are relocating in Term 2 or Term 3 with a child in Year 10 or above, consider a gap term in an accredited online curriculum provider (NEC, Pamoja for IB) while you wait for a September start. This keeps academic continuity and dramatically reduces exam risk. I can advise on accredited interim options.
+
+## Schools Most Open to Mid-Year Admissions in Dubai
+
+This is based on direct experience placing families mid-year — not on marketing materials. School openness varies by year group and by how full they are in a given year. This is a general guide, not a guarantee:
+
+School | KHDA | Fees (AED/yr) | Mid-year openness
+Sunmarke School | Very Good | 35,000–75,000 | ★★★★★ — consistently open to in-year admissions
+Dubai British School EH | Outstanding | 40,000–77,000 | ★★★★☆ — movement at primary; secondary selective
+JESS Dubai | Outstanding | 50,000–92,000 | ★★★★☆ — waiting list exists but it moves
+GEMS Wellington Dubai | Outstanding | 42,000–88,000 | ★★★★☆ — large school; movement through the year
+DESS / DESC | Outstanding | 50,000–95,000 | ★★★★☆ — expat family churn creates Term 2 vacancies
+GEMS Founders | Good | 25,000–55,000 | ★★★★★ — good value; more space; American curriculum
+Nord Anglia Dubai | Outstanding | 55,000–102,000 | ★★★☆☆ — premium; selective but occasional vacancies
+Dubai College | Outstanding | 62,000–88,000 | ★★☆☆☆ — academically selective; waiting list dominant
+Brighton College Dubai | Outstanding | 65,000–110,000 | ★★☆☆☆ — selective; mid-year very limited
+
+
+## The Mid-Year Admissions Process: What to Expect
+
+The process for mid-year admissions is essentially the same as the standard process, compressed into a shorter window:
+- Register interest / join waiting list:Contact the admissions office and explicitly ask about current availability in your child's year group. If no place exists, ask to be added to the in-year waiting list.
+- Submit application documents:School reports (last 2 years), passports, UAE visa, vaccination records, Transfer Certificate from previous school.
+- Assessment:Most schools require a CAT4 assessment and/or an English and Maths test before confirming a place.
+- Offer and fee agreement:If a place exists and assessment is satisfactory, you receive a conditional offer. Fees are pro-rated from your start date.
+- KHDA registration:The school handles KHDA registration — ensure your child's residence visa is valid or in process.
+> How a consultant helps mid-year: Schools receive dozens of mid-year enquiries and handle them reactively. A consultant with established relationships gets priority call-backs, is notified of vacancies before the waiting list is contacted, and can advocate for your child's application directly. In a mid-year scenario with limited places, this is not a marginal advantage — it is often the difference between a place and a 3-month wait.
+
+## Documents Checklist for Mid-Year Dubai School Application
+
+- Child's passport (valid for duration of the academic year)
+- UAE residence visa (or entry stamp + visa application proof)
+- Last two academic years' school reports (translated to English if necessary)
+- Transfer Certificate / Leaving Certificate from previous school
+- Immunisation / vaccination record
+- CAT4 results (if available from previous school)
+- Custody / guardianship documents (if applicable)
+- Completed school application form
+> Translation note: Reports not in English or Arabic must be translated. Many Dubai schools accept certified translations. Have these ready before you apply — delays in document submission lose you places.
+
+## Interim Options While Waiting for a School Place
+
+If you cannot secure a place immediately, consider accredited interim options to keep your child on track:
+- British Columbia online school (NEC):Accredited online curriculum; synchronous lessons; widely accepted as evidence of continued education.
+- Pamoja Education (IB online):IB-accredited online courses for MYP and DP students; good for Year 10–13 students waiting for a September IB school place.
+- Local tutoring agencies:Dubai has strong tutoring agencies offering structured daily programmes. Not accredited but keeps learning routine.
+
+## Frequently Asked Questions
+
+---
+
+## Best Dubai Schools for Non-Native English Speakers: EAL Support Guide 2026
+
+URL: https://www.edualist.com/en/blog/dubai-schools-with-strong-eal-support/
+Language: English
+Published: 2026-12-09
+
+> Which Dubai schools have the strongest EAL provision? Entry requirements, language support, CAT4 impact and adaptation timelines for non-native English speakers.
+
+EAL — English as an Additional Language — is one of the least transparent parts of Dubai international school admissions. Some schools have dedicated EAL departments with specialist staff and in-class support. Others have a part-time withdrawal model that amounts to once-a-week pull-out lessons. And a few competitive schools will effectively reject EAL students at secondary level regardless of what their brochure says.
+As a consultant who has placed hundreds of expat families — many arriving with children who had little or no English — this is an area where the right school choice genuinely changes outcomes.
+> The key question to ask every school: "What does your EAL provision look like in practice at this year group — is it in-class support, withdrawal, or both?" A vague answer is itself diagnostic.
+
+## What EAL Means in Dubai International Schools
+
+EAL (English as an Additional Language) support in Dubai schools takes three forms:
+- In-class support:An EAL specialist works alongside the class teacher during lessons. The most effective model — no lost learning time, no stigma.
+- Withdrawal (pull-out):The child is taken from class for separate English lessons, 1–5 times per week. Useful but means missing curriculum content.
+- Hybrid:A combination — often withdrawal in early months, transitioning to in-class as the child develops. Best practice at good schools.
+The best schools have full-time EAL departments with Qualified Teacher Status specialists. The weakest offer ad hoc support from class teachers with no EAL training.
+
+## How Dubai Schools Assess English on Entry
+
+Most Dubai international schools assess English ability as part of their admissions process. The main tools:
+
+Assessment | What it tests | EAL impact
+CAT4 Verbal Reasoning | Language-based reasoning in English | EAL students typically score lower — but high non-verbal scores signal potential
+Reading & Writing Test | Comprehension, vocabulary, written expression | Directly disadvantages EAL students at secondary level
+Interview / conversation | Spoken English fluency and comprehension | Informal gauge; some schools weight this heavily
+Previous school report | Academic progress in context | Strong academic record in home language reassures schools
+
+> Ozlem's placement note: Schools that assess only verbal ability and reject on that basis cannot serve EAL students well. Schools that look at the full CAT4 profile — specifically the gap between verbal and non-verbal scores — are the ones genuinely equipped to close the language gap. Always ask how the school interprets CAT4 for EAL applicants.
+
+## How Long Does English Adaptation Take?
+
+This is the question every parent with limited English children asks first. The honest answer depends on age and school quality:
+
+Age group | Functional fluency | Academic language fluency
+Primary (5–10) | 6–12 months | 12–18 months
+Lower secondary (11–13) | 12–18 months | 18–24 months
+Upper secondary (14–16) | 12–18 months | 24–36 months
+Sixth form (16–18) | Difficult — not recommended without strong English base | Not realistic within the programme
+
+Sixth form (Year 12–13) entry with limited English is the one situation where I advise families strongly: unless a child already has a solid B2 English level, entering an A-Level or IB Diploma programme without language support is a very high risk. Consider a bridging year first.
+
+## Dubai Schools with Strong EAL Provision
+
+
+School | KHDA | EAL provision | EAL-friendliness
+JESS Dubai | Outstanding | Full EAL dept; in-class + withdrawal | ★★★★★
+Nord Anglia Dubai | Outstanding | Specialist EAL staff; structured programme | ★★★★★
+Sunmarke School | Very Good | Dedicated EAL team; known for language support | ★★★★★
+Dubai British School EH | Outstanding | Withdrawal + in-class; known low teacher turnover | ★★★★☆
+GEMS World Academy | Outstanding | Full IB EAL; specialist staff throughout | ★★★★☆
+Kings' School Dubai | Outstanding | EAL support available; better at primary than secondary | ★★★★☆
+DESS / DESC | Outstanding | Smaller classes; more attentive support | ★★★★☆
+DIA | Outstanding | International student body; EAL built into IB PYP/MYP | ★★★★☆
+Dubai College | Outstanding | Academic selective entry; limited EAL provision | ★★☆☆☆
+Brighton College Dubai | Outstanding | Selective; limited EAL — not recommended for EAL entry | ★★☆☆☆
+
+> Bottom line: JESS, Nord Anglia, Sunmarke and Dubai British School are my top recommendations for families where English is not the home language. Avoid Dubai College and Brighton College for EAL entry at secondary level — they are strong academic schools but were not built for language transition.
+
+## Preparing Your Child Before Entry
+
+The single best thing families can do before a Dubai school placement is invest 3–6 months in English language preparation — particularly for secondary-age children. This is not just about passing the admissions assessment. It is about giving your child the best possible start once they arrive.
+Targeted areas: spoken fluency, academic vocabulary, reading comprehension, and writing conventions. For CAT4 specifically, verbal reasoning practice significantly improves scores even for genuine EAL students. See our full EAL guide for Dubai international schools .
+
+## Frequently Asked Questions
+
+> Related guides: EAL in Dubai International Schools: Assessment, Support & What Parents Need to Know → Limited English? Starting at a Dubai International School → CAT4 Test in Dubai: Score Bands & How to Prepare →
+
+---
+
+## Moving from UK to Dubai: Year Groups, British Schools & What Changes
+
+URL: https://www.edualist.com/en/blog/relocating-to-dubai-from-uk-schools/
+Language: English
+Published: 2026-12-09
+Updated: 2026-12-09
+
+> Moving from the UK to Dubai with children? Year group conversion, British curriculum schools in Dubai, KHDA vs Ofsted, A-Level options and what actually changes.
+
+Of all the school relocations I see as a Dubai-based consultant, UK-to-Dubai is the one families most often underestimate. "It's British curriculum — how different can it be?" They're right that the curriculum is familiar. What catches them is the competitive admissions market, the KHDA inspection system they've never heard of, and the CAT4 test nobody warned them about.
+> Key timing: Top Dubai British schools — JESS, Kings', Nord Anglia, Jumeirah College, Dubai College, Brighton College, Repton — have waiting lists of 12–24 months . Apply before you book your flights.
+
+## Year Group Conversion: UK to Dubai
+
+Year group numbering is identical between UK and Dubai British schools. A child in Year 8 at a school in Manchester will enter Year 8 in Dubai. The only wrinkle is the age cut-off.
+
+UK Year Group | Typical Age | Dubai Equivalent | Key Stage
+Year 1 | 5–6 | Year 1 | KS1
+Year 3 | 7–8 | Year 3 | KS2
+Year 6 | 10–11 | Year 6 | KS2
+Year 7 | 11–12 | Year 7 | KS3
+Year 9 | 13–14 | Year 9 | KS3
+Year 10 | 14–15 | Year 10 | GCSE Year 1
+Year 11 | 15–16 | Year 11 | GCSE Year 2
+Year 12 | 16–17 | Year 12 | A-Level / IB Year 1
+Year 13 | 17–18 | Year 13 | A-Level / IB Year 2
+
+> Age cut-off: UK schools use 1 September as the cut-off; most Dubai British schools also use 1 September or 31 August. Children born in September–December are sometimes placed one year ahead by Dubai schools — verify with each school before applying.
+
+## GCSE and A-Level in Dubai: What Actually Changes
+
+Dubai's British schools sit the same GCSE and A-Level boards as UK schools — primarily Edexcel, AQA and Cambridge International (CAIE) . Subject choices transfer cleanly. If your child is mid-GCSE coursework, the Dubai school will register them with the same board — contact the exams officer immediately when a move is confirmed.
+One real difference: in Dubai, more British schools offer the IB Diploma alongside A-Levels (Nord Anglia, Sunmarke, JESS). If your child is heading into Year 12, it is worth exploring the IB option before assuming A-Levels — Dubai's university-destination landscape leans more international than UK state schools.
+
+## KHDA vs Ofsted: What You Need to Know
+
+KHDA (Knowledge and Human Development Authority) is Dubai's school inspection body. The rating scale runs Outstanding → Very Good → Good → Acceptable → Weak → Very Weak . Annual inspections are the norm — more frequent than Ofsted. All reports are free at khda.ae .
+The critical difference: KHDA Outstanding does not mean the same as Ofsted Outstanding. KHDA Outstanding schools in Dubai compete hard with each other and with top UK independent schools for the same expat families. Read the full inspection report, not just the headline grade.
+
+## British Curriculum Schools in Dubai: The Shortlist
+
+There are over 20 British curriculum schools in Dubai. The ones that matter most for UK families relocating with secondary-age children:
+
+School | KHDA | Fees (AED/yr) | Sixth Form | Wait
+JESS Dubai | Outstanding | 58,000–104,000 | A-Level | 12–24 mo
+Kings' School Dubai | Outstanding | 54,000–89,000 | A-Level | 12–18 mo
+Nord Anglia Dubai | Outstanding | 62,000–95,000 | A-Level / IB | 12–18 mo
+Dubai College | Outstanding (12 yrs) | 97,000–110,000 | A-Level only | 18–24 mo
+Jumeirah College | Outstanding | 62,000–88,000 | A-Level | 12–18 mo
+Brighton College Dubai | Outstanding | 82,000–120,000 | A-Level | 12–18 mo
+Repton School Dubai | Outstanding (10 yrs) | 57,000–103,000 | A-Level | 12–18 mo
+Dubai British School | Outstanding | 53,000–79,000 | A-Level | 3–6 mo
+Sunmarke School | Very Good | 53,000–88,000 | A-Level / IB | 1–3 mo
+DESS / DESC | Outstanding | 42,000–65,000 | A-Level | 3–9 mo
+
+> Ozlem's placement note: For families relocating with Year 10–11 children mid-GCSE, Dubai British School Emirates Hills and DESS/DESC are my first calls — both are Outstanding, fees are realistic, and waiting lists are manageable. Dubai College and Brighton College are aspirational targets worth pursuing in parallel, but don't rely on them when timing is tight.
+
+## The CAT4 Test: The Biggest Surprise for UK Families
+
+Most Dubai British schools require the CAT4 (Cognitive Abilities Test) as part of admission — a computerised assessment of verbal, non-verbal, quantitative and spatial reasoning. UK state school children rarely encounter it; UK independent school children may have done it once. In Dubai, it determines both admission decisions and academic banding (sets).
+A strong CAT4 score ( 115+ Stanine 7–9 ) meaningfully improves admission odds at competitive schools and places your child in higher sets from day one. Two to four weeks of targeted preparation is well worth it — see our CAT4 guide for Dubai .
+
+## What to Prepare Before You Apply
+
+- Last 2 years of school reports (translated if any non-English components)
+- Predicted or actual GCSE / A-Level grades if applicable
+- Passports for all children
+- Reference letter from current school Head of Year or Head Teacher
+- CAT4 preparation started before the admissions assessment
+- Vaccination records (UAE schedule differs slightly from UK)
+
+## Frequently Asked Questions
+
+> Related guides: Dubai British Schools 2026: A-Level Results Compared → CAT4 Test in Dubai: Score Bands & How to Prepare → How to Apply to a Dubai International School: 2026 →
+
+---
+
+## US to Dubai School Transition: Grade Conversion, AP vs IB & School Selection
+
+URL: https://www.edualist.com/en/blog/relocating-to-dubai-from-us-schools/
+Language: English
+Published: 2026-12-09
+Updated: 2026-12-09
+
+> Moving from the US to Dubai? Grade-to-year-group conversion, AP vs IB, American curriculum schools in Dubai and what to expect from the CAT4 test.
+
+When US families relocate to Dubai, the first question is usually about grades: "My child is in 7th Grade — what year group is that?" The second question comes a few days later: "What's a CAT4 test and why does every school want one?" This guide answers both — and covers the bigger curriculum decision that determines your child's university options.
+> The AP vs IB fork: This is the most important decision for US families relocating to Dubai during secondary school. It shapes your child's university pathway and should be made before choosing a school — not after.
+
+## US Grade to Dubai Year Group Conversion
+
+The conversion is straightforward: add 1 to the US grade number to get the Dubai year group. A child in Grade 6 enters Year 7; a child in Grade 11 enters Year 12.
+
+US Grade | Age | Dubai Year Group | Stage
+Kindergarten | 5–6 | Year 1 | Primary
+Grade 1 | 6–7 | Year 2 | Primary
+Grade 4 | 9–10 | Year 5 | Primary
+Grade 5 | 10–11 | Year 6 | Primary
+Grade 6 | 11–12 | Year 7 | Secondary
+Grade 8 | 13–14 | Year 9 | Secondary
+Grade 9 | 14–15 | Year 10 | GCSE / Pre-IB
+Grade 10 | 15–16 | Year 11 | GCSE / Pre-IB
+Grade 11 | 16–17 | Year 12 | AP / IB Year 1
+Grade 12 | 17–18 | Year 13 | AP / IB Year 2
+
+> Age cut-off: Most Dubai schools use 31 August or 1 September as the age cut-off — close to most US states. Children with September–December birthdays are occasionally placed one year behind where they were in the US; always verify with the specific school.
+
+## AP vs IB: The Decision That Matters Most
+
+This is the fork in the road for secondary-age students. Neither path is wrong — but choosing the wrong school because you didn't make this decision first is a costly mistake.
+
+ | AP (Advanced Placement) | IB Diploma
+Best for | Families likely returning to the US; students targeting top US universities | Families with global university options; students open to UK, EU, UAE or US
+Recognition | Excellent in US; limited in Europe/Asia | Accepted at 90%+ of universities worldwide
+Structure | Subject-by-subject exams; flexible mix | Prescribed 6-subject framework + extended essay + CAS
+Difficulty | High per subject; workload manageable | High overall; demanding holistic programme
+Dubai schools | ASD, GEMS DAA, GEMS Founders | DIA, GEMS World Academy, Nord Anglia, Raffles, Sunmarke
+
+> Ozlem's placement note: If your family has any chance of returning to the US within 2–3 years, go AP. If you're committed to Dubai or genuinely open to UK/European universities, IB gives your child more options at graduation. GEMS DAA is the standout AP school — but admission is competitive and fees are AED 60–85k. American School of Dubai is the lower-stress AP alternative.
+
+## American Curriculum Schools in Dubai
+
+
+School | KHDA | Fees (AED/yr) | Programme | Admission
+GEMS Dubai American Academy (DAA) | Outstanding | 60,000–85,000 | American + selective AP | Competitive; CAT4 + assessment
+American School of Dubai (ASD) | Very Good | 44,000–73,000 | American + AP | Moderate; CAT4 + assessment
+GEMS Founders School | Good | 25,000–55,000 | American + AP | Open enrolment
+
+Beyond these three, many British and IB schools in Dubai welcome US-curriculum students at secondary level — particularly at Year 9 (Grade 8) entry before the GCSE or IB programme begins.
+
+## The CAT4 Test: What US Students Need to Know
+
+The CAT4 (Cognitive Abilities Test) is required by most Dubai international schools regardless of curriculum — including American schools. It measures verbal, non-verbal, quantitative and spatial reasoning. US students entering from Common Core or IB-Prep programmes rarely encounter it; the test format is unfamiliar even to strong students.
+A score of Stanine 7–9 (SAS 115+) substantially improves admission odds at competitive schools. Practice 2–4 weeks before the assessment — see our CAT4 guide for score bands and what to expect.
+
+## Switching from US Curriculum to British or IB Mid-Stream
+
+Families relocating at Year 9 or below have the most flexibility — they can enter a British or IB school without having missed any critical programme. For families arriving in Year 10–11, switching to GCSE mid-stream is difficult; entering a British school at Year 10 means joining a 2-year GCSE programme already one year in. The practical options are:
+- Enrol in an American curriculum school and sit AP
+- Enrol in a school that offers the IGCSE as a flexible qualification (some schools accept mid-year GCSE entry)
+- Start IB Diploma at Year 12 — many IB schools accept students direct into Year 12 regardless of GCSE background
+
+## Documents to Prepare Before Applying
+
+- Last 2 years of US school transcripts (official, sealed)
+- Standardised test scores if available (MAP, NWEA, PSAT, SAT, ACT)
+- Teacher/counsellor recommendation letter
+- Passports for all children
+- Vaccination records (UAE schedule differs slightly from CDC schedule)
+- CAT4 preparation started before the admissions assessment
+
+## Frequently Asked Questions
+
+> Related guides: IB vs A-Level vs AP: Which Curriculum Wins? → CAT4 Test in Dubai: Score Bands & How to Prepare → GEMS Dubai American Academy (DAA) Review 2026 →
+
+---
+
+## Dubai School Enrollment Documents: Apostille, Transfer Certificate, Emirates ID & KHDA Parent-School Contract Guide
+
+URL: https://www.edualist.com/en/blog/dubai-school-enrollment-documents-guide/
+Language: English
+Published: 2026-11-19
+Updated: 2026-11-21
+
+> A practical guide for families enrolling in Dubai schools: apostille chain, Transfer Certificate process, provisional enrollment without Emirates ID, and KHDA Parent-School Contract essentials.
+
+## 1. Apostille and Document Attestation
+
+Documents issued abroad — particularly from countries such as Turkey — must pass through a specific attestation chain before being accepted by Dubai schools. Understanding this chain is essential for time planning; some documents can take weeks to process in the country of origin.
+
+## What is an apostille?
+
+An apostille is an international authentication stamp under the 1961 Hague Convention that certifies the validity of a document issued in one member country for use in another. Both Turkey and the UAE are signatories — meaning apostilled Turkish documents are legally recognised in the UAE without a separate UAE consulate endorsement.
+
+## Obtaining an apostille from Turkey
+
+In Turkey, apostilles are issued by different authorities depending on the document type:
+- Birth certificate / civil registration document:Civil Registration Office (Nüfus Müdürlüğü) or notarised copy, then the Provincial Civil Society Directorate / Governor's Office (Valilik)
+- School transcripts, student certificates, Transfer Certificate:Issued by the school or the provincial MEB office; apostille from the Governor's Office
+- Certified translation:Turkish documents must be translated into English by a sworn (certified) translator and notarised
+
+## UAE MOFA attestation — is it required?
+
+An apostille is usually sufficient on its own. However, some Dubai schools may also request UAE Ministry of Foreign Affairs (MOFA) attestation. This practice varies by school. Before starting the enrollment process, ask the school directly: "Is an apostille from [your home country] sufficient, or do you also require MOFA attestation?" This single question can save considerable time and cost.
+
+## Which documents may require attestation?
+
+
+## 2. The Transfer Certificate (TC): What It Is and How to Get One
+
+A Transfer Certificate (TC), also called a School Leaving Certificate, is an official document from the previous school confirming when the student left, in which year group, and with what conduct record. KHDA requires a TC for enrollment in most private schools in Dubai. Families who fail to prepare this document in time can miss an entire term.
+
+## What does a TC contain?
+
+- Student's full name and date of birth
+- Last year group attended and academic year
+- Final academic result or grade average
+- Conduct assessment
+- Date of leaving
+- School stamp and authorised signature
+
+## Obtaining a TC from Turkey — step by step
+
+- Submit a written request to the current school for a "Transfer Certificate" (Öğrenci Nakil Belgesi). Confirm the official leaving date.
+- Have the Turkish TC translated into English by a sworn (certified) translator and notarised.
+- Submit the Turkish original to the Governor's Office (Valilik) for apostille.
+- Have the English translation notarised as well (some schools require this additional step).
+- Once in Dubai, check whether your chosen school also requires MOFA attestation.
+
+## What if a TC is not available?
+
+Some Dubai schools will accept the last two years of school reports as an alternative to a formal TC. For students with a homeschooling background, a curriculum overview and work samples may be requested. This flexibility varies by school — always ask in advance rather than assuming.
+
+## 3. Provisional Enrollment Without Emirates ID
+
+One of the most common questions from families new to Dubai: Our Emirates ID and Resident Visa are still being processed — can we enroll our child now?
+The answer is yes. Most private schools in Dubai accept children under "Provisional Enrolment" status while Emirates ID and Residence Visa are being processed.
+
+## Documents typically required for provisional enrollment
+
+- Child's and parent's passport copy
+- Entry permit or visit visa
+- Previous school documents (TC or last two years of reports)
+- Vaccination / immunisation record
+- Passport-sized photograph
+
+## How does the process work?
+
+The school registers the child as "Provisional Enrolment." Under this status, the child can attend classes, participate in orientation, purchase uniform and textbooks, and access the parent portal. However, enrollment is not considered complete. Schools generally expect the Emirates ID copy to be submitted within 30–60 days.
+
+## How to expedite your Emirates ID
+
+- Apply through ICA (Federal Authority for Identity and Citizenship) or a registered typing centre on your first day in Dubai.
+- During the back-to-school season (August–September), ICA centres are extremely busy. Consider paying for the express processing option.
+- Once the Emirates ID arrives, submit it to the school together with your Residence Visa copy. Enrollment moves to full status immediately.
+- Keep the school informed of any delays — proactive communication makes the process significantly smoother for all parties.
+
+## 4. The KHDA Parent-School Contract
+
+KHDA (Knowledge and Human Development Authority) legally requires all licensed private schools in Dubai to have a signed written contract with parents. This "Parent-School Contract" is renewed annually or at the start of each enrollment period.
+
+## Why is it mandatory?
+
+KHDA introduced this requirement to protect parents' rights. The contract is the primary reference document in KHDA mediation and arbitration processes for fee disputes, disciplinary decisions, or complaints about school policies. Any school operating without a signed contract risks losing its KHDA licence.
+
+## Typical clauses in the contract
+
+
+## How to file a complaint with KHDA
+
+If the school breaches the contract — for example, by imposing a fee increase above the KHDA-approved cap or disregarding the withdrawal notice period — you can file a complaint through KHDA's official complaints portal. KHDA typically responds within 10–15 business days and can initiate a mediation process. The KHDA FOCUS app also allows you to review a school's inspection history and complaints record before enrolling.
+
+## Common Document Mistakes to Avoid
+
+Based on my experience advising families on Dubai school applications , these are the most frequent document-related mistakes I see:
+- Leaving the apostille to the last minute.Processing takes 1–3 days normally, but can stretch to weeks in peak summer periods. Start the process as early as possible.
+- Requesting the TC before formal de-registration.Schools issue the TC only after the official leaving date. Plan this into your timeline.
+- Confusing certified translation with ordinary translation.Dubai schools and KHDA require a sworn (certified) translator. Standard translation agency work may be rejected.
+- Not notifying the school about Emirates ID delays.Schools are understanding, but staying in communication is essential.
+- Signing the KHDA contract without reading it.The withdrawal notice clause in particular can lead to unexpected costs if overlooked.
+- Overlooking the vaccination requirement.KHDA mandates certain vaccinations for school enrollment. Verify your child's immunisation record is current and complete.
