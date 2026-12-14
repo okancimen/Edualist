@@ -35,6 +35,15 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 14 Aralık 2026 — title/meta/dateModified fix: school reviews + AI jobs + TR salary
+    "https://www.edualist.com/en/blog/repton-school-dubai-review/",
+    "https://www.edualist.com/en/blog/brighton-college-dubai-review/",
+    "https://www.edualist.com/en/blog/jumeirah-college-dubai-review/",
+    "https://www.edualist.com/en/blog/kings-school-dubai-review/",
+    "https://www.edualist.com/en/blog/sunmarke-school-dubai-review/",
+    "https://www.edualist.com/en/blog/ai-proof-jobs/",
+    "https://www.edualist.com/blog/dubai-maaslar-saglik/",
+
     # 10 Aralık 2026 — 3 yeni blog yazısı (akademik koçluk kampanyası) + coaching sayfaları
     "https://www.edualist.com/blog/ib-de-zorlaniyorum-akademik-koc/",
     "https://www.edualist.com/blog/online-akademik-kocluk/",
