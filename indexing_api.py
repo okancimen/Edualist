@@ -35,6 +35,21 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 15 Aralık 2026 — title/meta/H1/dateModified: Tier 2 + Tier 3 pages (pos 5–26)
+    "https://www.edualist.com/en/blog/dubai-top-schools/",
+    "https://www.edualist.com/en/blog/dubai-school-scholarships/",
+    "https://www.edualist.com/en/blog/dubai-khda-outstanding-schools/",
+    "https://www.edualist.com/en/blog/dubai-education-system/",
+    "https://www.edualist.com/en/blog/what-is-a-khda-rating/",
+    "https://www.edualist.com/en/blog/dubai-salaries-2026/",
+    "https://www.edualist.com/en/blog/dubai-ib-schools-graduate-success/",
+    "https://www.edualist.com/en/blog/dubai-boarding-schools-guide/",
+
+    # 15 Aralık 2026 — re-crawl request: biggest position drops from GSC alerts
+    "https://www.edualist.com/en/blog/dubai-cost-of-living-2026/",
+    "https://www.edualist.com/en/blog/dubai-school-fees-2026/",
+    "https://www.edualist.com/en/blog/dubai-british-school-review/",
+
     # 14 Aralık 2026 — title/meta/dateModified fix: school reviews + AI jobs + TR salary
     "https://www.edualist.com/en/blog/repton-school-dubai-review/",
     "https://www.edualist.com/en/blog/brighton-college-dubai-review/",
