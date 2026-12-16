@@ -35,6 +35,14 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 17 Aralık 2026 — new TR+EN school reviews: EIS, Greenfield, GEMS Winchester
+    "https://www.edualist.com/blog/emirates-international-school-dubai-incelemesi/",
+    "https://www.edualist.com/en/blog/emirates-international-school-dubai-review/",
+    "https://www.edualist.com/blog/greenfield-international-school-dubai-incelemesi/",
+    "https://www.edualist.com/en/blog/greenfield-international-school-dubai-review/",
+    "https://www.edualist.com/blog/gems-winchester-school-dubai-incelemesi/",
+    "https://www.edualist.com/en/blog/gems-winchester-school-dubai-review/",
+
     # 16 Aralık 2026 — new TR+EN post: yapay-zeka-caginda-ogrenciler-ne-ogrenmeli / what-students-should-learn-for-ai-era
     "https://www.edualist.com/blog/yapay-zeka-caginda-ogrenciler-ne-ogrenmeli/",
     "https://www.edualist.com/en/blog/what-students-should-learn-for-ai-era/",

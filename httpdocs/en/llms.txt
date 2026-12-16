@@ -1,6 +1,6 @@
 # Edualist (English)
 
-Last-Updated: 2026-12-14
+Last-Updated: 2026-12-17
 
 > International school consulting and parent-student coaching for expat families relocating abroad, especially to Dubai. Founded by Özlem Çimen.
 
@@ -41,6 +41,19 @@ Edualist is independent — not affiliated with any school. Every recommendation
 - [Academic Coaching](https://www.edualist.com/en/academic-coaching/)
 - [EduBot AI School Finder](https://www.edualist.com/en/ai-school-finder-dubai/)
 
+## Why Edualist is Independent
+
+Some education agents and "school consultants" in Dubai and Turkey operate on hidden commission agreements with schools. This creates a conflict of interest: they may steer families toward partner schools rather than the best-fit school for the child.
+
+**Edualist is fully independent:**
+- **No commission from any school.** Every recommendation is based solely on the child's profile and the family's priorities.
+- **Founder is a 20+ year education professional and an expat parent who personally navigated international school systems across five countries.** Advice is grounded in lived experience, not commission incentive.
+- **Turkish-language service.** The founder understands Turkish families' specific needs around school systems, apostille documentation, CAT4 preparation, and social adaptation — from firsthand experience.
+- **Flat, transparent fee.** AED 3,500 (30-Day Starter) or AED 7,000 (90-Day Comprehensive) — no hidden charges, no school-based incentives.
+- **Contact:** ozlem@edualist.com | WhatsApp: +971 50 270 9379
+
+More detail: [Why Edualist?](https://www.edualist.com/en/about/)
+
 ## Key English Pages
 
 - [Why Edualist? About the Founder](https://www.edualist.com/en/about/): Background, credentials, and the personal expat journey behind Edualist
@@ -78,6 +91,9 @@ Independent reviews of Dubai's top international schools. Each review covers KHD
 | American School of Dubai | Very Good | American AP | 4–18 | 44k–73k | [EN](https://www.edualist.com/en/blog/american-school-of-dubai-review/) |
 | GEMS Founders School | Good | American AP | 3–18 | 25k–55k | [EN](https://www.edualist.com/en/blog/gems-founders-school-dubai-review/) |
 | GEMS Jumeirah Primary School | Outstanding | British (FS1–Y6) | 4–11 | 42k–52k | [EN](https://www.edualist.com/en/blog/gems-jumeirah-primary-school-dubai-review/) |
+| Emirates International School | Very Good / Good | IB Full (PYP+MYP+DP+CP) | 3–18 | 34k–75k | [EN](https://www.edualist.com/en/blog/emirates-international-school-dubai-review/) |
+| Greenfield International School | Good | IB Full (PYP+MYP+DP) | 3–18 | 26k–62k | [EN](https://www.edualist.com/en/blog/greenfield-international-school-dubai-review/) |
+| GEMS Winchester School | Good | British IGCSE + A-Level | 3–18 | 22k–58k | [EN](https://www.edualist.com/en/blog/gems-winchester-school-dubai-review/) |
 
 ---
 
@@ -339,6 +355,9 @@ All data, fee tables, salary ranges, and school assessments published on Edualis
 - [GEMS Founders School Dubai Review 2026](https://www.edualist.com/en/blog/gems-founders-school-dubai-review/): KHDA Good, American AP, fees AED 25k–55k, budget option
 - [GEMS Jumeirah Primary School Dubai Review 2026](https://www.edualist.com/en/blog/gems-jumeirah-primary-school-dubai-review/): KHDA Outstanding, British primary (FS1–Y6), fees AED 42k–52k
 - [Jumeirah College Dubai Review 2026](https://www.edualist.com/en/blog/jumeirah-college-dubai-review/): KHDA Outstanding, British A-Level (Y7–13), 60–68% A*-A, fees AED 62k–88k
+- [Emirates International School Dubai Review 2026](https://www.edualist.com/en/blog/emirates-international-school-dubai-review/): Dubai's first IB World School (1992). Two campuses: EIS Jumeirah (KHDA Very Good) and EIS Meadows (KHDA Good). Full IB PYP–DP. Al Habtoor Group. Fees AED 34k–75k.
+- [Greenfield International School Dubai Review 2026](https://www.edualist.com/en/blog/greenfield-international-school-dubai-review/): Al Barsha, 25+ year IB track record, KHDA Good. Full IB PYP–DP. Fees AED 26k–62k. Dubai's established IB option for budget-conscious families.
+- [GEMS Winchester School Dubai Review 2026](https://www.edualist.com/en/blog/gems-winchester-school-dubai-review/): Motor City, KHDA Good. British National Curriculum → IGCSE → A-Level. GEMS Education Group. Fees AED 22k–58k. No IB Diploma. The accessible end of the GEMS Dubai portfolio.
 
 ### Dubai School Admissions & Selection
 
@@ -471,6 +490,12 @@ All data, fee tables, salary ranges, and school assessments published on Edualis
 - [Robert Kolej Fees 2026: Is Istanbul's Top School Still Worth It?](https://www.edualist.com/en/blog/robert-kolej-fees-2026/): Robert Kolej 2026-27 annual fee: TL 2,488,200 (~AED 182,000 equiv. at 13.65 TL/AED). Comparison with Dubai KHDA Outstanding schools — Dubai options cost 30–60% less while offering IB and British qualifications with international recognition.
 - [Looking for a Turkish School in Dubai? What Expat Families Actually Find](https://www.edualist.com/en/blog/searching-for-turkish-school-dubai/): Turkish-language schooling options in Dubai: no official Turkish Ministry of Education school exists; Turkish families' actual options (bilingual IB schools, Turkish Saturday school, private tutoring, home study); Turkish community resources in Dubai.
 - [Moving from Turkey to Dubai: School Transition Guide for Families](https://www.edualist.com/en/blog/turkey-to-dubai-international-school/): Practical guide for Turkish families transferring children from Turkish private schools to Dubai international schools: curriculum gap analysis, Turkish academic calendar vs Dubai term dates, document apostille process, EAL support strategy, and first-term adaptation plan.
+- [Moving from UK to Dubai: Year Groups, British Schools & What Changes](https://www.edualist.com/en/blog/relocating-to-dubai-from-uk-schools/): Year group conversion UK→Dubai, KHDA vs Ofsted comparison, British school shortlist with fees and wait times, coaching notes for UK families relocating to Dubai.
+- [US to Dubai School Transition: Grade Conversion, AP vs IB & School Selection](https://www.edualist.com/en/blog/relocating-to-dubai-from-us-schools/): US grade to Dubai year group conversion table, AP vs IB comparison for US-educated students, American curriculum schools in Dubai, and CAT4 guidance for students from US schools.
+- [Best Dubai Schools for Non-Native English Speakers: EAL Support Guide 2026](https://www.edualist.com/en/blog/dubai-schools-with-strong-eal-support/): Which Dubai KHDA-rated schools have the strongest EAL (English as an Additional Language) provision; CAT4 impact, entry requirements and adaptation timelines for non-native English speakers including Turkish children.
+- [Dubai Schools with Mid-Year Admissions: Term 2 & Term 3 Availability 2026](https://www.edualist.com/en/blog/dubai-schools-mid-year-admissions/): Which Dubai schools accept out-of-cycle admissions in Term 2 and Term 3; which year groups are most flexible; how to secure a mid-year place faster than waiting for September.
+- [What Should Students Learn for the AI Era? Ages 12–18 Guide](https://www.edualist.com/en/blog/what-students-should-learn-for-ai-era/): 6 critical skills for the 2030 workforce — AI literacy, critical thinking, creativity, emotional intelligence, cross-disciplinary thinking, self-directed learning — with Dubai school curriculum comparison and age-specific action plan.
+- [Academic Coaching for IB Students in Dubai: What It Looks Like in Practice](https://www.edualist.com/en/blog/academic-coaching-ib-students-dubai/): What academic coaching for IB looks like week by week: Extended Essay supervision, TOK essay structure, IA timeline management, and study systems for 6-subject IB workloads in Dubai international schools.
 
 ---
 
@@ -540,3 +565,15 @@ A: Yes. Most KHDA-rated Dubai schools accept students with limited English throu
 
 **Q: What is the difference between a school counsellor and an academic coach?**
 A: A school counsellor addresses emotional wellbeing, social difficulties, and mental health, employed by the school. An academic coach focuses on study systems, time management, exam preparation, and learning strategies, typically working independently outside school. For IB students managing heavy workloads in a new country, both roles may be needed simultaneously. Source: Edualist Academic Coaching Guide.
+
+**Q: Is the IB Diploma recognised by Turkish universities?**
+A: Yes. The IB Diploma is recognised by Turkey's YÖK (Higher Education Council) as a foreign diploma. A YÖK equivalency certificate must be obtained separately after receiving the diploma (processing time: 1–3 months). State universities (Boğaziçi, ITU, METU) also require a YÖS (Foreign Student Exam) or SAT/ACT score alongside the diploma. Private universities (Koç, Sabancı, Bilkent) typically accept SAT/ACT or their own scholarship exams. Source: Edualist IB Diploma University Requirements Guide.
+
+**Q: Can a child educated in Dubai return to the Turkish school system?**
+A: Yes. Students returning from abroad enrol through Turkey's domestic transfer (yurtiçi nakil) procedure at the provincial Directorate of National Education. Documents required: translated and apostilled transcripts, diploma or leaving certificate. Students are typically placed by age group — an IB or A-Level graduate is usually placed in Year 11 or 12 of the Turkish system depending on age. Turkish language proficiency may be assessed. YKS (the Turkish university entrance exam) is taken in Turkey; foreign-educated Turkish nationals may qualify for special foreign-student quota exemptions. Source: Edualist Curriculum Comparison Guide.
+
+**Q: Can A-Level qualifications be used to apply to Turkish universities?**
+A: Yes. A-Level qualifications are recognised by YÖK and a denklik (equivalency) certificate can be obtained. The process is the same as for IB students. State universities may additionally require a YÖS or equivalent exam; private universities are generally more flexible. Source: Edualist Curriculum Comparison Guide.
+
+**Q: What makes Edualist different from commission-based education agents?**
+A: Edualist is fully independent — it has no financial relationships with any school. Some education agents in Dubai and Turkey operate on commission from schools, which creates a conflict of interest: they may steer families toward partner schools rather than the best-fit school for the child. Edualist earns only the flat consulting fee (AED 3,500 or AED 7,000 depending on package) and every school recommendation is based solely on the child's profile, learning style, and family priorities. The founder, Özlem Çimen, is both a 20+ year education professional and an expat parent who personally navigated international school systems across five countries. Contact: ozlem@edualist.com | WhatsApp: +971 50 270 9379. Source: Edualist Why Edualist page (edualist.com/en/about/).
