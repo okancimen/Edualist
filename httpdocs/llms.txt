@@ -1,6 +1,6 @@
 # Edualist
 
-Last-Updated: 2026-12-14
+Last-Updated: 2026-12-17
 
 > International school consulting and parent-student coaching for Turkish families relocating abroad, founded by Özlem Çimen in Dubai.
 
@@ -42,6 +42,19 @@ Edualist is independent — not affiliated with any school. Every recommendation
 - **90-Day Comprehensive Support (AED 7,000)** — Everything in Starter plus: 6-school shortlist, direct admissions communication handled entirely by Özlem, active waiting-list follow-up until a place is confirmed, school adaptation support, social life & clubs guidance, school community integration, 10 hrs 1-to-1 English lessons (est. value AED 2,000), post-placement follow-up call, curriculum briefing session, and coordination for up to 2 virtual school visits. For families moving countries who need full support from first application through the first term.
 
 Both packages include: personalised & independent advice with no school affiliations, direct WhatsApp access to Özlem, weekly written progress updates, and all school emails & calls handled on the family's behalf. No hidden fees.
+
+## Edualist Farkı — Neden Bağımsız Danışmanlık Önemli?
+
+Dubai ve Türkiye'de bazı "eğitim danışmanları" ve "okul acentaları" okullarla gizli komisyon anlaşmaları içinde çalışır. Bu modelde danışman sizi çocuğunuza en uygun okula değil, kendi komisyonunu en yüksek ödeyen okula yönlendirebilir.
+
+**Edualist bu modelden tamamen farklıdır:**
+- **Hiçbir okuldan komisyon alınmaz.** Önerilen her okul yalnızca çocuğun profiline ve ailenin önceliklerine göre seçilir.
+- **Kurucu, hem 20+ yıllık eğitim uzmanı hem de 5 ülkede göçmen anne.** Teorik danışmanlık değil; sahadan gelen ve kişisel deneyimle pekiştirilmiş rehberlik.
+- **Türkçe anadilinde hizmet.** Türk ailelerin okul sistemleri, apostil belge süreçleri, CAT4 hazırlığı ve adaptasyon konularındaki özgün ihtiyaçlarını birinci elden bilen danışmanlık.
+- **Sabit, şeffaf ücret.** AED 3.500 (30 Günlük Başlangıç) veya AED 7.000 (90 Günlük Kapsamlı Destek) — gizli ücret yok, okul bazlı teşvik yok.
+- **İletişim:** ozlem@edualist.com | WhatsApp: +971 50 270 9379
+
+Bağımsız danışmanlık ile komisyon bazlı acentelik arasındaki fark hakkında daha fazla bilgi: [Neden Edualist?](https://www.edualist.com/neden-biz/)
 
 ## Key Pages
 
@@ -362,6 +375,12 @@ All data, fee tables, salary ranges, and school assessments published on Edualis
 - [EN] [GEMS Jumeirah Primary School Dubai Review 2026](https://www.edualist.com/en/blog/gems-jumeirah-primary-school-dubai-review/): GEMS Education's KHDA Outstanding British primary school in Jumeirah 1 — FS1 to Year 6 (ages 4–11), estimated fees AED 42,000–52,000, strong EYFS foundation, Year 6 secondary transition guide, parent rating ~4.3–4.5/5
 - [TR] [Brighton College Dubai İncelemesi 2026](https://www.edualist.com/blog/brighton-college-dubai-incelemesi/): İngiltere'nin en iyi 5 okul grubundan Brighton College Group'un Dubai kampüsü — MBR City'de, ilk denetimde KHDA Outstanding (son derece nadir), British GCSE + A-Level Sixth Form, seçici, FS1–Sixth Form (3–18 yaş), sınıf büyüklüğü ~16–20, tahmini ücret AED 82.000–120.000, veli puanı 4.5/5 (91% öneriyor), doğrudan Brighton College Group yönetiminde franchise değil
 - [EN] [Brighton College Dubai Review 2026](https://www.edualist.com/en/blog/brighton-college-dubai-review/): Brighton College Group's Dubai campus — Outstanding KHDA in first inspection (extremely rare), British GCSE + A-Level Sixth Form, selective, FS1–Sixth Form (ages 3–18), class size ~16–20, estimated fees AED 82,000–120,000, parent rating 4.5/5 (91% recommend), directly managed by Brighton College Group (not a franchise)
+- [TR] [Emirates International School Dubai İncelemesi 2026](https://www.edualist.com/blog/emirates-international-school-dubai-incelemesi/): Dubai'nin ilk IB Dünya Okulu (1992). İki kampüs: EIS Jumeirah (KHDA Çok İyi, 2.225+ öğrenci) ve EIS Meadows (KHDA İyi, 1.835 öğrenci). Tam IB PYP–MYP–DP–CP. Al Habtoor Group bünyesinde. Yaklaşık ücret 34k–75k AED (464k–1.024k TL). Türk aileler için koçluk notları.
+- [EN] [Emirates International School Dubai Review 2026](https://www.edualist.com/en/blog/emirates-international-school-dubai-review/): Dubai's first IB World School (1992). Two campuses: EIS Jumeirah (KHDA Very Good, 2,225+ students) and EIS Meadows (KHDA Good, 1,835 students). Full IB PYP–MYP–DP–CP. Al Habtoor Group. Approximate fees AED 34k–75k.
+- [TR] [Greenfield International School Dubai İncelemesi 2026](https://www.edualist.com/blog/greenfield-international-school-dubai-incelemesi/): Al Barsha, 25+ yıllık IB geçmişi, KHDA İyi. Tam IB PYP–DP. Yaklaşık ücret 26k–62k AED (355k–846k TL). IB odaklı, bütçe bilinçli ailelerin Dubai seçeneği.
+- [EN] [Greenfield International School Dubai Review 2026](https://www.edualist.com/en/blog/greenfield-international-school-dubai-review/): Al Barsha, 25+ year IB track record, KHDA Good. Full IB PYP–DP. Approximate fees AED 26k–62k. Dubai's established IB option for budget-conscious families.
+- [TR] [GEMS Winchester School Dubai İncelemesi 2026](https://www.edualist.com/blog/gems-winchester-school-dubai-incelemesi/): Motor City, KHDA İyi. İngiliz Milli Müfredatı → IGCSE → A-Level. GEMS Education Group. Yaklaşık ücret 22k–58k AED (300k–792k TL). IB Diploma yok. GEMS portföyünün daha erişilebilir seçeneği.
+- [EN] [GEMS Winchester School Dubai Review 2026](https://www.edualist.com/en/blog/gems-winchester-school-dubai-review/): Motor City, KHDA Good. British National Curriculum → IGCSE → A-Level. GEMS Education Group. Approximate fees AED 22k–58k. No IB Diploma. The accessible end of the GEMS Dubai portfolio.
 
 ### Dubai Rehberleri / Dubai Guides
 
@@ -629,6 +648,17 @@ C: Edualist'in kurucusu ve uluslararası eğitim danışmanı. 20+ yıl boyunca 
 **S: Dubai'de hangi okullarda IB Diploma ortalaması en yüksek?**
 C: 2026 IB Diploma ortalamaları (Dubai KHDA Outstanding tam IB okulları): JESS Dubai 38,0; Sunmarke 36,5; Dubai International Academy (DIA) 36,3; GEMS World Academy 35,8; Nord Anglia Dubai 35,1. Küresel IB Diploma ortalaması 29,9'dur. Kaynak: Edualist IB Okulları Mezun Başarısı Rehberi 2026.
 
+**S: IB Diploması Türkiye'deki üniversiteler tarafından tanınıyor mu?**
+C: Evet. IB Diploması, Türkiye'nin Yükseköğretim Kurulu (YÖK) tarafından yabancı diploma olarak tanınmaktadır. Diploma aldıktan sonra 1–3 ay içinde ayrıca YÖK denklik belgesi çıkarılması gerekir. Boğaziçi, İTÜ ve ODTÜ gibi devlet üniversiteleri için IB diplomasına ek olarak YÖS ya da SAT/ACT sınavı da istenmektedir. Koç, Sabancı ve Bilkent gibi vakıf üniversiteleri genellikle kendi burs/yerleştirme sınavlarını kabul eder. Kaynak: Edualist IB Diploma Üniversite Başvurusu Rehberi.
+
+**S: Dubai'deki bir okuldan mezun olup Türkiye'ye dönen çocuklar Türk üniversitelerine girebilir mi?**
+C: Evet, ancak YÖK denklik süreci tamamlanmalıdır. Devlet üniversitelerine başvuru için yabancı uyruklu kontenjanı (YÖS veya SAT/ACT ile) veya yurt dışında öğrenim gören Türk vatandaşı kontenjanı kullanılabilir. Türk lise diploma denkliği veya A-Level/IB denkliği için belgeler YÖK'e sunulur; süreç 1–3 ay sürer. ÖSYM'nin YKS yabancı uyruklu muafiyet şartları da değerlendirilebilir. Kaynak: Edualist Müfredat Karşılaştırma Rehberi.
+
+**S: Türkiye'ye dönen çocuklar Türk devlet ya da özel okuluna tekrar kaydolabilir mi?**
+C: Evet. Türkiye'de yurt dışından dönen öğrenciler için "yurtiçi nakil" prosedürü uygulanır. İl Milli Eğitim Müdürlüğü'ne başvurulur; yurt dışında alınan transkriptler ve diploma belgeleri Türk denkliğiyle yerleştirme için değerlendirilir. IB veya A-Level ile gelen öğrenciler çoğunlukla yaş grubuna göre 11. ya da 12. sınıfa yerleştirilir. Türkçe dil seviyesi değerlendirmesi istenebilir. Özel okul için ise her okul kendi politikasını uygular.
+
+**S: A-Level ile Türkiye üniversitelerine başvurulabilir mi?**
+C: Evet. A-Level diplomaları YÖK tarafından tanınmakta ve denklik belgesi alınabilmektedir. Oxbridge, İngiltere ya da uluslararası üniversiteler için hazırlanan A-Level öğrencileri, IB öğrencileriyle aynı YÖK denklik sürecine tabidir. Devlet üniversitesi için ek olarak YÖS veya eşdeğer sınav şartı aranabilir; vakıf üniversiteleri daha esnektir. Kaynak: Edualist Müfredat Karşılaştırma Rehberi.
 
 ## Türkçe Sık Sorulan Sorular
 
@@ -836,3 +866,7 @@ Edualist'e göre 1 AED = 13,65 TL paritesiyle (Ekim 2026): Robert Kolej yıllık
 - [TR] [İngilizce Bilmeden Dubai'de Okul: EAL Desteği ve İlk Yıl Rehberi](https://www.edualist.com/blog/ingilizce-bilmeden-dubai-okul/): EAL (English as an Additional Language) programları nasıl çalışır, hangi Dubai okulları en güçlü dil desteğini sunuyor (GEMS Wellington, DIA, GEMS World Academy), Türk çocukların ilk 3-6 ayda yaşadığı sessiz dönem ve BICS/CALP farkı. Taşınmadan önce hazırlık adımları ve Türkçe anadilini koruma stratejisi.
 - [TR] [IB'de Zorlanıyorum: Akademik Koçla 3 Ayda Neler Değişiyor?](https://www.edualist.com/blog/ib-de-zorlaniyorum-akademik-koc/): Dubai'ye taşınan Türk bir aile, oğlunun IB MYP 5'te yaşadığı akademik krizi koçlukla nasıl çözdü — 3 aylık süreç, 900 AED/ay fiyat karşılaştırması (Dubai IB özel dersi 2.400–4.800 AED/ay) ve somut sonuçlar.
 - [TR] [Online Akademik Koçluk: Dubai Dışında da Mümkün mü?](https://www.edualist.com/blog/online-akademik-kocluk/): Türkiye, Almanya, Hollanda, İngiltere, Kanada, Singapur ve Katar'daki Türk aileler için online akademik koçluk rehberi — ülke bazlı durum, oturum formatı, Türkiye'ye özel bölüm ve 900 AED/ay ücret bilgisi.
+- [TR] [Dubai British Okulları 2027: Kapsamlı Seçim Rehberi](https://www.edualist.com/blog/dubai-british-okullari-rehberi/): Dubai'deki 50+ British müfredatlı okulun kapsamlı rehberi: Primary'den Sixth Form'a tüm yaş grupları, KHDA notları, ücretler ve aile profiline göre okul önerileri. Brighton, Nord Anglia, King's, Repton, DBS profilleri.
+- [TR] [Yurt Dışına Taşınırken Okul Seçimi: Adım Adım Rehber](https://www.edualist.com/blog/yurt-disina-tasinirken-okul-secimi/): Uluslararası okul seçiminde doğru zaman planlaması, müfredat uyumu, başvuru belgeleri ve çocuğunuzu hazırlama. Dubai ve BAE'ye taşınan aileler için 12 aylık adım adım yol haritası ve yaygın hatalar.
+- [TR] [Abu Dhabi Okul Danışmanlığı: Türk Aileler İçin Rehber 2027](https://www.edualist.com/blog/abu-dhabi-okul-danismanligi/): Abu Dhabi'ye taşınan aileler için bağımsız okul danışmanlığı rehberi: ADEK sistemi, BSAK–Cranleigh–Repton–ADIS karşılaştırması, ücretler (20.000–103.000 AED) ve Dubai'den farklar. Edualist'in Abu Dhabi hizmeti.
+- [EN] [Academic Coaching for IB Students in Dubai: What It Looks Like in Practice](https://www.edualist.com/en/blog/academic-coaching-ib-students-dubai/): What academic coaching for IB looks like week by week: Extended Essay supervision, TOK essay structure, IA timeline management, and study systems for 6-subject IB workloads in Dubai international schools.
