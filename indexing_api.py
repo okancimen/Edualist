@@ -94,6 +94,9 @@ URLS = [
     "https://www.edualist.com/en/dubai/",
     "https://www.edualist.com/dubai/",
 
+    # 16 Aralık 2026 — new TR+EN post: yapay-zeka-caginda-ogrenciler-ne-ogrenmeli / what-students-should-learn-for-ai-era
+    "https://www.edualist.com/blog/yapay-zeka-caginda-ogrenciler-ne-ogrenmeli/",
+    "https://www.edualist.com/en/blog/what-students-should-learn-for-ai-era/",
     # 8 Aralık 2026 — new TR+EN post: dubai-ikamet-vize / dubai-residence-visa-guide
     "https://www.edualist.com/blog/dubai-ikamet-vize/",
     "https://www.edualist.com/en/blog/dubai-residence-visa-guide/",
