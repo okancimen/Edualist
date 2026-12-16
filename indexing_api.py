@@ -35,6 +35,10 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 16 Aralık 2026 — new TR+EN post: yapay-zeka-caginda-ogrenciler-ne-ogrenmeli / what-students-should-learn-for-ai-era
+    "https://www.edualist.com/blog/yapay-zeka-caginda-ogrenciler-ne-ogrenmeli/",
+    "https://www.edualist.com/en/blog/what-students-should-learn-for-ai-era/",
+
     # 15 Aralık 2026 — title/meta/H1/dateModified: Tier 2 + Tier 3 pages (pos 5–26)
     "https://www.edualist.com/en/blog/dubai-top-schools/",
     "https://www.edualist.com/en/blog/dubai-school-scholarships/",
@@ -94,9 +98,6 @@ URLS = [
     "https://www.edualist.com/en/dubai/",
     "https://www.edualist.com/dubai/",
 
-    # 16 Aralık 2026 — new TR+EN post: yapay-zeka-caginda-ogrenciler-ne-ogrenmeli / what-students-should-learn-for-ai-era
-    "https://www.edualist.com/blog/yapay-zeka-caginda-ogrenciler-ne-ogrenmeli/",
-    "https://www.edualist.com/en/blog/what-students-should-learn-for-ai-era/",
     # 8 Aralık 2026 — new TR+EN post: dubai-ikamet-vize / dubai-residence-visa-guide
     "https://www.edualist.com/blog/dubai-ikamet-vize/",
     "https://www.edualist.com/en/blog/dubai-residence-visa-guide/",
