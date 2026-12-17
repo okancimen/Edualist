@@ -725,7 +725,7 @@ C: KHDA derecesini, müfredat uyumunu, EAL desteğini ve bekleme listesi uzunlu�
 C: İlgi kaydı → tam başvuru → CAT4 değerlendirmesi → veli görüşmesi → teklif veya bekleme listesi → depozito kabulü. Gerekli belgeler: apostilli Türk transkriptleri, Transfer Belgesi, aşı kayıtları, pasaport fotokopileri. Bkz: [Dubai Okul Kaydı Apostil Rehberi](https://www.edualist.com/blog/dubai-okul-kaydi-apostil-rehberi/)
 
 **S: Okul çağında çocuklarla Dubai'de yaşam maliyeti ne kadar?**
-C: Okul ücreti hariç, okul çağında iki çocuklu bir aile için aylık yaşam maliyeti: AED 20.000–35.000. Okul ücretleri her çocuk için yılda AED 23.000–120.000 ekler. Bkz: [Dubai Yaşam Maliyeti Endeksi 2026](https://www.edualist.com/blog/dubai-yasam-maliyeti/)
+C: Okul ücreti hariç, okul çağında iki çocuklu bir aile için aylık yaşam maliyeti: AED 20.000–35.000. Okul ücretleri her çocuk için yılda AED 23.000–120.000 ekler. Bkz: [Dubai Yaşam Maliyeti Endeksi 2026](https://www.edualist.com/blog/dubai-yasam-maliyeti-2026/)
 
 **S: Türk bir expat olarak çocuk yetiştirmek için Dubai iyi bir yer midir?**
 C: Dubai, Körfez'deki en büyük Türk expat topluluğuna (~80.000) sahiptir; gelir vergisi sıfırdır, 200'den fazla KHDA düzenlemeli İngilizce eğitim veren okul mevcuttur ve 10 yıllık Altın Vize seçeneği vardır. Temel dezavantajlar: yaz sıcakları (Mayıs–Eylül) ve Türkçe devlet okulu olmaması. Bkz: [Dubai ve Türkiye Okul Ücreti Karşılaştırması](https://www.edualist.com/blog/turkiye-dubai-okul-ucreti-karsilastirma/)
@@ -739,7 +739,7 @@ C: 2023-24'te denetlenen 209 okuldan 23'ü KHDA Outstanding aldı. En yüksek de
 C: En güçlü EAL desteğine sahip okullar: GEMS Wellington, Nord Anglia, DIA ve DESS/DESC. KHDA puanlı okulların çoğu sınırlı İngilizce düzeyindeki öğrencileri kabul etmekte ve resmi EAL desteği sunmaktadır. Bkz: [EAL Desteği Dubai Rehberi](https://www.edualist.com/en/blog/dubai-schools-with-strong-eal-support/)
 
 **S: Dubai'de IB, İngiliz ve Amerikan müfredatları arasındaki fark nedir?**
-C: IB Diploma: geniş kapsamlı 6 derslik program, üniversite başvuruları için küresel esneklik. İngiliz (A-Level): 3 ders derinliği, İngiliz üniversiteleri tarafından tercih edilir. Amerikan (AP/SAT): esnek krediler, ABD üniversite başvuruları için tasarlanmıştır. Bkz: [Müfredat Karşılaştırma Rehberi](https://www.edualist.com/blog/ib-mi-ingiliz-mi-amerikan-mi/)
+C: IB Diploma: geniş kapsamlı 6 derslik program, üniversite başvuruları için küresel esneklik. İngiliz (A-Level): 3 ders derinliği, İngiliz üniversiteleri tarafından tercih edilir. Amerikan (AP/SAT): esnek krediler, ABD üniversite başvuruları için tasarlanmıştır. Bkz: [Müfredat Karşılaştırma Rehberi](https://www.edualist.com/blog/ib-alevel-amerikan-mufredat-karsilastirma/)
 
 **S: Dubai'de IB mi A-Level mi seçmeli?**
 C: ABD, Kanada, Hollanda, Avustralya hedefleyenler veya geniş kapsamlı öğrenenler için IB; İngiltere üniversitesi uzmanlaşması veya derinliği genişliğe tercih edenler için A-Level seçin. Bkz: [IB vs A-Level Karar Rehberi](https://www.edualist.com/blog/ib-mi-a-level-mi/)
@@ -761,16 +761,16 @@ C: Evet. Bazı okullar 2. Dönem (Ocak) veya 3. Dönem (Nisan) başvurularını 
 ### Müfredat
 
 **S: IB Diploması Türk üniversiteleri tarafından tanınıyor mu?**
-C: Evet. IB Diploması YÖK tarafından tanınmaktadır. Ayrıca YÖK denklik belgesi gereklidir (1–3 ay). Boğaziçi, İTÜ, ODTÜ gibi devlet üniversiteleri için YÖS veya SAT/ACT da istenmektedir. Koç, Sabancı, Bilkent gibi vakıf üniversiteleri daha esnektir. Bkz: [IB Diploma Üniversite Başvurusu Rehberi](https://www.edualist.com/blog/ib-diploma-universite-basvurusu/)
+C: Evet. IB Diploması YÖK tarafından tanınmaktadır. Ayrıca YÖK denklik belgesi gereklidir (1–3 ay). Boğaziçi, İTÜ, ODTÜ gibi devlet üniversiteleri için YÖS veya SAT/ACT da istenmektedir. Koç, Sabancı, Bilkent gibi vakıf üniversiteleri daha esnektir. Bkz: [IB Diploma Üniversite Başvurusu Rehberi](https://www.edualist.com/blog/ib-diploma-universite-basvuru/)
 
 **S: Dubai'de okuyan bir çocuk Türk okul sistemine geri dönebilir mi?**
-C: Evet. İl Milli Eğitim Müdürlüğü üzerinden yurtiçi nakil süreci işletilir. Öğrenciler yaş grubuna göre yerleştirilir; Türkçe dil yeterliliği değerlendirilebilir. Bkz: [Müfredat Karşılaştırma Rehberi](https://www.edualist.com/blog/ib-mi-ingiliz-mi-amerikan-mi/)
+C: Evet. İl Milli Eğitim Müdürlüğü üzerinden yurtiçi nakil süreci işletilir. Öğrenciler yaş grubuna göre yerleştirilir; Türkçe dil yeterliliği değerlendirilebilir. Bkz: [Müfredat Karşılaştırma Rehberi](https://www.edualist.com/blog/ib-alevel-amerikan-mufredat-karsilastirma/)
 
 **S: Dubai'de hangi okullar IB Diploma sunuyor?**
 C: KHDA Outstanding tam IB okulları (PYP'den Diploma'ya): DIA (ortalama 36,3), GEMS World Academy (35,8), Raffles (35,4), Sunmarke (çift IB+A-Level, 36,5). Yalnızca IB Diploma: GEMS Wellington (36,0), Nord Anglia (35+). Bkz: [Dubai IB Okul Seçimi Rehberi](https://www.edualist.com/blog/dubai-ib-okul-secimi/)
 
 **S: 2026-27 akademik yılı için Dubai okul ücretleri ne kadar?**
-C: Ücretler AED 23.000'den (DESS/DESC, Outstanding, İngiliz) AED 120.000'e (Brighton College, İngiliz A-Level) uzanmaktadır. Tam IB okulları: AED 44.000–110.000. 1 AED = 13,65 TL ile en iyi Dubai okulları, İstanbul'un önde gelen özel okullarından AED bazında %30–60 daha ucuzdur. Bkz: [Dubai Okul Ücreti Endeksi 2026](https://www.edualist.com/blog/dubai-uluslararasi-okul-ucretleri-2026/)
+C: Ücretler AED 23.000'den (DESS/DESC, Outstanding, İngiliz) AED 120.000'e (Brighton College, İngiliz A-Level) uzanmaktadır. Tam IB okulları: AED 44.000–110.000. 1 AED = 13,65 TL ile en iyi Dubai okulları, İstanbul'un önde gelen özel okullarından AED bazında %30–60 daha ucuzdur. Bkz: [Dubai Okul Ücreti Endeksi 2026](https://www.edualist.com/blog/dubai-okul-ucretleri-2026/)
 
 ### Eğitim Danışmanlığı
 
