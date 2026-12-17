@@ -730,6 +730,12 @@ C: Okul ücreti hariç, okul çağında iki çocuklu bir aile için aylık yaşa
 **S: Türk bir expat olarak çocuk yetiştirmek için Dubai iyi bir yer midir?**
 C: Dubai, Körfez'deki en büyük Türk expat topluluğuna (~80.000) sahiptir; gelir vergisi sıfırdır, 200'den fazla KHDA düzenlemeli İngilizce eğitim veren okul mevcuttur ve 10 yıllık Altın Vize seçeneği vardır. Temel dezavantajlar: yaz sıcakları (Mayıs–Eylül) ve Türkçe devlet okulu olmaması. Bkz: [Dubai ve Türkiye Okul Ücreti Karşılaştırması](https://www.edualist.com/blog/turkiye-dubai-okul-ucreti-karsilastirma/)
 
+**S: İstanbul'dan Dubai'ye 3 ay içinde taşınıyoruz; 9 yaşındaki çocuğumuz için yıl ortasında hangi okullar başvuru alır?**
+C: Üç aylık dar pencerede KHDA Outstanding okullarının çoğu dolu olabilir; Year 4–5 (9 yaş) için yıl ortasında hâlâ kabul açık tutan okullar arasında JESS Arabian Ranches, GEMS Wellington ve Nord Anglia öne çıkmaktadır. Öncelik sırası: (1) hedef okulların kayıt ofislerini doğrudan arayarak sınıf müsaitliği sorun; (2) KHDA Very Good veya Good dereceli okullarda genellikle daha kısa bekleme listesi vardır; (3) Türkiye'den Transfer Belgesi + apostil en az 3–4 hafta sürdüğünden belgeleri başvuruyla paralel ilerletin; (4) Year 5 ve altında EAL girişi için düşük sözel CAT4 skoru, diğer sütunlar güçlüyse esneklikle değerlendirilebilir. Acil süreç yönetimi için Edualist Başlangıç paketi (AED 3.500) tasarlanmıştır. Bkz: [Yıl Ortası Kabul Eden Dubai Okulları](https://www.edualist.com/en/blog/dubai-schools-mid-year-admissions/)
+
+**S: Dubai'de önce mahalleyi mi yoksa okul oturma yerini mi belirlemeliyim?**
+C: Edualist'in önerisi: **önce okul yeri, sonra mahalle**. Dubai'deki KHDA okulları İngiltere'deki gibi catchment area (okul bölgesi) sistemine bağlı değildir; öğrenciler şehrin her noktasından başvurabilir. Ancak bekleme listesine girildiğinde ikinci seçenek de önem kazandığından okul konumunun göz önünde bulundurulması gerekir. Pratik adımlar: (1) önce 2–3 okul kısa listesi oluşturun ve başvurun; (2) kabul sonrası okul konumunu ve Türk expat topluluğunun yoğunlaştığı mahalleleri dikkate alarak ev arayın; (3) JVC, JLT ve Dubai Marina, GEMS Wellington, Nord Anglia ve Dubai British School'a en yakın expat bölgeleridir. Bkz: [Dubai'ye Taşınma Takvimi 2027](https://www.edualist.com/blog/dubai-tasima-takvimi-2027/)
+
 ### Okul Seçimi
 
 **S: Dubai'deki en iyi uluslararası okullar hangileri?**
@@ -738,11 +744,19 @@ C: 2023-24'te denetlenen 209 okuldan 23'ü KHDA Outstanding aldı. En yüksek de
 **S: İngilizce bilmeyen bir çocuk için Dubai'de hangi okul en uygundur?**
 C: En güçlü EAL desteğine sahip okullar: GEMS Wellington, Nord Anglia, DIA ve DESS/DESC. KHDA puanlı okulların çoğu sınırlı İngilizce düzeyindeki öğrencileri kabul etmekte ve resmi EAL desteği sunmaktadır. Bkz: [EAL Desteği Dubai Rehberi](https://www.edualist.com/en/blog/dubai-schools-with-strong-eal-support/)
 
+**S: İngilizcesi gelişmekte olan çocuk için IB mi yoksa İngiliz müfredatı daha uygundur, pull-out ile push-in EAL desteği arasındaki fark nedir?**
+C: EAL geçmişine sahip çocuklar için **İngiliz müfredatı** genellikle daha az dil yükü taşır: IB PYP/MYP dönemde 10–12 ders alanı taşırken İngiliz müfredatında daha dar bir konu seçimiyle derinleşme fırsatı sunulur. EAL desteğinde iki model kullanılır: **pull-out** — öğrenci günde 1–2 ders saatinde sınıftan alınarak küçük grupta yoğun dil çalışması yapar, daha hızlı dil gelişimi sağlar; **push-in** — EAL öğretmeni sınıf içinde genel ders sırasında destek vererek sosyal uyumu hızlandırır. Araştırmalar ilk yılda en hızlı ilerlemenin iki modelin kombinasyonuyla sağlandığını göstermektedir. GEMS Wellington, Nord Anglia ve DESS/DESC güçlü pull-out programlarıyla öne çıkmaktadır. Bkz: [EAL Programlı Dubai Okulları](https://www.edualist.com/en/blog/dubai-schools-with-strong-eal-support/)
+
 **S: Dubai'de IB, İngiliz ve Amerikan müfredatları arasındaki fark nedir?**
 C: IB Diploma: geniş kapsamlı 6 derslik program, üniversite başvuruları için küresel esneklik. İngiliz (A-Level): 3 ders derinliği, İngiliz üniversiteleri tarafından tercih edilir. Amerikan (AP/SAT): esnek krediler, ABD üniversite başvuruları için tasarlanmıştır. Bkz: [Müfredat Karşılaştırma Rehberi](https://www.edualist.com/blog/ib-alevel-amerikan-mufredat-karsilastirma/)
 
 **S: Dubai'de IB mi A-Level mi seçmeli?**
 C: ABD, Kanada, Hollanda, Avustralya hedefleyenler veya geniş kapsamlı öğrenenler için IB; İngiltere üniversitesi uzmanlaşması veya derinliği genişliğe tercih edenler için A-Level seçin. Bkz: [IB vs A-Level Karar Rehberi](https://www.edualist.com/blog/ib-mi-a-level-mi/)
+
+### Özel Eğitim Gereksinimleri
+
+**S: Disleksi, ADHD veya otizm tanılı çocuğumu Dubai okuluna kaydettirirken bunu açıklamam gerekiyor mu?**
+C: Evet, açıklamanız hem KHDA düzenlemesi hem de çocuğunuzun doğru desteği alması açısından gereklidir. KHDA, 2017'den itibaren tüm lisanslı özel okullara **kapsayıcı eğitim** (inclusive education) politikası uygulatmaktadır; bu, okulların yalnızca öğrenme farklılığı gerekçesiyle öğrenci reddedemeyeceği anlamına gelir. Pratikte destek kalitesi okuldan okula önemli ölçüde değişir: güçlü SENCO (Özel Eğitim İhtiyaçları Koordinatörü) ve IEP (Bireysel Eğitim Planı) süreci sunan okullar arasında GEMS Jumeirah, Greenfield ve Nord Anglia öne çıkmaktadır. Hafif-orta ADHD veya disleksi olan öğrenciler sınav uzatması ve teknoloji araç desteği gibi resmi düzenlemeler talep edebilir. Bkz: [Dubai Özel Eğitim ve SEN Rehberi](https://www.edualist.com/blog/dubai-ozel-egitim-sen-rehberi/)
 
 ### Kabul
 
@@ -782,6 +796,9 @@ C: Komisyonlu acente okullardan yönlendirme ücreti alır ve en iyi uyum yerine
 
 **S: Edualist ile uluslararası okul danışmanlığı ne kadar tutar?**
 C: 30 Günlük Okul Yerleştirme: AED 3.500 — 3 okulluk kısa liste, tam başvuru yönetimi, mülakat desteği. 90 Günlük Kapsamlı Destek: AED 7.000 — Başlangıç paketine ek bekleme listesi takibi, 10 saat İngilizce dersi, müfredat brifingleri ve uyum koçluğu. Gizli ücret yoktur. Bkz: [Uluslararası Okul Danışmanlığı Hizmeti](https://www.edualist.com/uluslararasi-okul-danismanligi/)
+
+**S: Edualist'in ücretsiz hizmetleriyle ücretli paketleri arasındaki fark nedir?**
+C: **Ücretsiz**: EduBot AI okul bulucu (7/24, sınırsız soru), EduEntry adaptif akademik değerlendirme ve Özlem ile 20 dakikalık keşif görüşmesi (bağlayıcılık yoktur). **Ücretli paketler**: 30 Günlük Okul Yerleştirme (AED 3.500) — kişiselleştirilmiş okul kısa listesi, tam başvuru ve mülakat yönetimi; 90 Günlük Kapsamlı Destek (AED 7.000) — başvurudan ilk döneme kadar tam süreç, bekleme listesi takibi ve 10 saatlik İngilizce koçluğu. Ücretsiz araçlar bağımsız araştırma yapmanıza yardımcı olur; ücretli paketler tüm süreci Özlem'in sizin adınıza yönetmesini kapsar. Hiçbir pakette okul yönlendirme komisyonu veya gizli ücret bulunmamaktadır. Bkz: [Okul Danışmanlığı Hizmet Paketleri](https://www.edualist.com/uluslararasi-okul-danismanligi/)
 
 **S: Edualist okul yerleştirmenin yanı sıra akademik koçluk da sunuyor mu?**
 C: Evet. Edualist, IB, A-Level ve uluslararası okul programlarındaki öğrencilere akademik koçluk sunar: çalışma sistemleri, zaman yönetimi, Extended Essay danışmanlığı, TOK yazısı yapısı ve IA takvim yönetimi. Dubai'de yüz yüze ve küresel olarak online mevcuttur. Bkz: [Akademik Koçluk](https://www.edualist.com/uluslararasi-akademik-kocluk/)
