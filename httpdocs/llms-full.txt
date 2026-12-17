@@ -5166,7 +5166,7 @@ Dubai'ye taşınma kararını verdiğinizde, genellikle heyecan ve umut ön plan
 
 ## Dubai'de çocuk Emirates ID olmadan okula kayıt olabilir mi?
 
-            Hayır. Dubai'de uluslararası okul kaydı için çocuğun Emirates ID sahibi olması zorunludur. Emirates ID alma süreci genellikle 2-4 hafta sürmektedir ve vize prosedürleri tamamlandıktan hemen sonra başlatılmalıdır.
+            Kesin kayıt için Emirates ID gereklidir; ancak KHDA, entry permit veya visit visa ile gelen çocukların Provisional Enrolment (geçici kayıt) kapsamında okula başlamasına olanak tanır. Emirates ID 30–60 gün içinde teslim edilmelidir. KHDA, belge eksikliği gerekçesiyle çocuğun dersten çıkarılmasını yasaklamaktadır. Kaynak: Edualist Dubai Okul Kaydı Apostil Rehberi.
 
           
 
@@ -27636,3 +27636,22 @@ Published: 2026-12-17
 Updated: 2026-12-17
 
 Makale, Abu Dhabi'deki ADEK (Abu Dhabi Department of Education and Knowledge) denetimindeki 180'den fazla uluslararası özel okulu tanıtarak Dubai'deki KHDA sistemiyle karşılaştırmaktadır: ADEK 5 kademe ("Outstanding", "Good", "Acceptable", "Weak", "Very Weak") kullanırken KHDA'da araya "Very Good" basamağı eklenmekte; ücret artış tavanları ise ADEK'te genellikle %2–4 olarak uygulanmaktadır. British müfredat tercih eden aileler için BSAK (1968 kuruluşlu, bekleme listeleri uzun), Cranleigh Abu Dhabi (AED 65.000–103.000), Repton Abu Dhabi (AED 50.000–85.000) ve Al Yasmina Academy öne çıkmaktadır. IB için ADIS ve Raha International, Amerikan müfredat için ACS Abu Dhabi (1972 kuruluşlu) tanıtılmaktadır. Genel ücret bandı: giriş segmenti AED 20.000–34.000, orta segment AED 35.000–60.000, üst segment AED 65.000–103.000. Makale ayrıca Edualist'in Abu Dhabi dahil tüm BAE bölgesi için kişisel okul kısa listesi, başvuru koordinasyonu, mülakat hazırlığı ve Dubai–Abu Dhabi karşılaştırması hizmetleri sunduğunu aktarmaktadır.
+
+---
+
+## Genişletilmiş Senaryo SSS (Aralık 2026)
+
+**S: İstanbul'dan Dubai'ye 3 ay içinde taşınıyoruz; 9 yaşındaki çocuğumuz için yıl ortasında hangi okullar başvuru alır?**
+C: Üç aylık dar pencerede KHDA Outstanding okullarının çoğu dolu olabilir; Year 4–5 (9 yaş) için yıl ortasında hâlâ kabul açık tutan okullar arasında JESS Arabian Ranches, GEMS Wellington ve Nord Anglia öne çıkmaktadır. Öncelik sırası: (1) hedef okulların kayıt ofislerini doğrudan arayarak sınıf müsaitliği sorun; (2) KHDA Very Good veya Good okulları genellikle daha kısa bekleme listesi sunar; (3) Türkiye'den Transfer Belgesi + apostil en az 3–4 hafta sürdüğünden belgeleri başvuruyla paralel ilerletin. Kaynak: https://www.edualist.com/en/blog/dubai-schools-mid-year-admissions/
+
+**S: Dubai'de önce mahalleyi mi yoksa okul oturma yerini mi belirlemeliyim?**
+C: Edualist'in önerisi: önce okul yeri, sonra mahalle. Dubai'deki KHDA okulları İngiltere'deki gibi catchment area sistemine bağlı değildir; öğrenciler şehrin her noktasından başvurabilir. Pratik adımlar: önce 2–3 okul kısa listesi oluşturun ve başvurun; kabul sonrası okul konumunu ve Türk expat topluluğunun yoğunlaştığı mahalleleri dikkate alarak ev arayın. JVC, JLT ve Dubai Marina, GEMS Wellington, Nord Anglia ve Dubai British School'a en yakın expat bölgeleridir. Kaynak: https://www.edualist.com/blog/dubai-tasima-takvimi-2027/
+
+**S: İngilizcesi gelişmekte olan çocuk için IB mi yoksa İngiliz müfredatı daha uygundur, pull-out ile push-in EAL desteği arasındaki fark nedir?**
+C: EAL geçmişine sahip çocuklar için İngiliz müfredatı genellikle daha az dil yükü taşır. EAL desteğinde pull-out modeli (öğrenci sınıftan alınarak küçük grupta yoğun dil çalışması) ile push-in modeli (EAL öğretmeni sınıf içinde destek verir, sosyal uyumu hızlandırır) kullanılır. Araştırmalar ilk yılda en hızlı ilerlemenin iki modelin kombinasyonuyla sağlandığını göstermektedir. GEMS Wellington, Nord Anglia ve DESS/DESC güçlü pull-out programlarıyla öne çıkmaktadır. Kaynak: https://www.edualist.com/en/blog/dubai-schools-with-strong-eal-support/
+
+**S: Disleksi, ADHD veya otizm tanılı çocuğumu Dubai okuluna kaydettirirken bunu açıklamam gerekiyor mu?**
+C: Evet. KHDA, 2017'den itibaren tüm lisanslı özel okullara kapsayıcı eğitim politikası uygulatmaktadır; okullar yalnızca öğrenme farklılığı gerekçesiyle öğrenci reddedemez. Pratikte destek kalitesi okuldan okula değişir; güçlü SENCO ve IEP süreci sunan okullar arasında GEMS Jumeirah, Greenfield ve Nord Anglia öne çıkmaktadır. Hafif-orta ADHD veya disleksi olan öğrenciler sınav uzatması ve teknoloji araç desteği talep edebilir. Kaynak: https://www.edualist.com/blog/dubai-ozel-egitim-sen-rehberi/
+
+**S: Edualist'in ücretsiz hizmetleriyle ücretli paketleri arasındaki fark nedir?**
+C: Ücretsiz: EduBot AI okul bulucu (7/24, sınırsız soru), EduEntry adaptif akademik değerlendirme ve Özlem ile 20 dakikalık keşif görüşmesi. Ücretli paketler: 30 Günlük Okul Yerleştirme (AED 3.500) — kişiselleştirilmiş okul kısa listesi, tam başvuru ve mülakat yönetimi; 90 Günlük Kapsamlı Destek (AED 7.000) — başvurudan ilk döneme kadar tam süreç. Hiçbir pakette okul yönlendirme komisyonu yoktur. Kaynak: https://www.edualist.com/uluslararasi-okul-danismanligi/
