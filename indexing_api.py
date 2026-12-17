@@ -35,6 +35,24 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 17 Aralık 2026 — YENİ: Dubai Maaş Hesaplayıcı (TR + EN) + inline widget tüm 14 maaş blog yazısında
+    "https://www.edualist.com/dubai-maas-hesaplayici/",
+    "https://www.edualist.com/en/dubai-salary-calculator/",
+    "https://www.edualist.com/blog/dubai-maaslar-insaat-mimarlik/",
+    "https://www.edualist.com/blog/dubai-maaslar-saglik/",
+    "https://www.edualist.com/blog/dubai-maaslar-yazilim-teknoloji/",
+    "https://www.edualist.com/blog/dubai-maaslar-finans-muhasebe-hukuk/",
+    "https://www.edualist.com/blog/dubai-maaslar-otelcilik-turizm-havayollari/",
+    "https://www.edualist.com/blog/dubai-maaslar-ogretmen/",
+    "https://www.edualist.com/blog/dubai-maaslar-2026/",
+    "https://www.edualist.com/en/blog/dubai-construction-architecture-salaries/",
+    "https://www.edualist.com/en/blog/dubai-healthcare-salaries/",
+    "https://www.edualist.com/en/blog/dubai-software-technology-salaries/",
+    "https://www.edualist.com/en/blog/dubai-finance-accounting-legal-salaries/",
+    "https://www.edualist.com/en/blog/dubai-hospitality-tourism-aviation-salaries/",
+    "https://www.edualist.com/en/blog/dubai-teacher-salaries-2026/",
+    "https://www.edualist.com/en/blog/dubai-salaries-2026/",
+
     # 17 Aralık 2026 — llms files updated: JESS/Sunmarke fixes, Emirates ID correction, Dec 2026 Q&A blocks; .htaccess charset fix; en/dubai/ date fix
     "https://www.edualist.com/llms.txt",
     "https://www.edualist.com/llms-full.txt",
