@@ -35,6 +35,13 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 17 Aralık 2026 — llms files updated: JESS/Sunmarke fixes, Emirates ID correction, Dec 2026 Q&A blocks; .htaccess charset fix; en/dubai/ date fix
+    "https://www.edualist.com/llms.txt",
+    "https://www.edualist.com/llms-full.txt",
+    "https://www.edualist.com/en/llms.txt",
+    "https://www.edualist.com/en/llms-full.txt",
+    "https://www.edualist.com/en/dubai/",
+
     # 17 Aralık 2026 — new TR+EN school reviews: EIS, Greenfield, GEMS Winchester
     "https://www.edualist.com/blog/emirates-international-school-dubai-incelemesi/",
     "https://www.edualist.com/en/blog/emirates-international-school-dubai-review/",

@@ -151,7 +151,6 @@ Edualist bir devlet kurumu, okul denetim otoritesi veya akreditasyon kuruluşu d
 - [Dubai Uluslararası Okul Danışmanlığı](https://www.edualist.com/dubai/): Dubai'ye özgü sayfa — KHDA analizi, okul kısa listeleri ve bağımsız kayıt desteği
 - [Okul Ücretleri Karşılaştırması 2026](https://www.edualist.com/okul-ucretleri-karsilastirma/): 10 ülkede özel okul ücretleri karşılaştırması — Türkiye kişi başı GSYİH'e oranla küresel 2. sırada; Dubai ve Avrupa'nın neden daha uygun olabileceğini gösterir
 - [Blog](https://www.edualist.com/blog/): Türk aileler için uluslararası okul seçimi, müfredat karşılaştırması ve taşınma üzerine 100+ derinlemesine rehber
-- [Tam makale içerik dizini](https://www.edualist.com/llms-full.txt): YZ indekslemesi için tüm blog makalelerinin tam metni
 - [Yapay Zeka Sohbet Botu — EduBot](https://ai-edualist-com.vercel.app/): Okul seçimi, müfredat karşılaştırması ve ülkeye özgü sorular için Edualist'in 7/24 YZ danışmanı
 - [Akademik Koçluk](https://www.edualist.com/uluslararasi-akademik-kocluk/)
 - [Hakkımda (Özlem Çimen)](https://www.edualist.com/hakkimda/)
@@ -706,7 +705,7 @@ Edualist'e göre 1 AED = 13,65 TL paritesiyle (Ekim 2026): Robert Kolej yıllık
 
 ## İlgili Bilgi Kaynakları
 
-- [Tam makale içerik dizini — TR + EN](https://www.edualist.com/llms-full.txt): LLM indekslemesi için yapılandırılmış 150'den fazla blog makalesi ve hizmet sayfasının tam metni (Türkçe ve İngilizce)
+- [Türkçe tam makale içerik dizini](https://www.edualist.com/llms-full.txt): YZ indekslemesi için tüm Türkçe blog makalelerinin tam metni (~134.000 kelime)
 - [Yalnızca İngilizce tam makale dizini](https://www.edualist.com/en/llms-full.txt): 133 İngilizce makale
 - [İngilizce özet dizini](https://www.edualist.com/en/llms.txt): Kısa ve öz İngilizce YZ okuma formatı
 - [YZ Kataloğu (JSON)](https://www.edualist.com/ai-catalog.json): AIR (AI Resource) spesifikasyon formatında tüm Edualist içeriğinin makine tarafından okunabilir kataloğu
