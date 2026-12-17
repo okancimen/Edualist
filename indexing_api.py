@@ -35,6 +35,13 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 18 Aralık 2026 — GÜNCELLEME: 5 sayfa pozisyon kayıpları için güncellendi (GEMS alternatifleri, 2026-27 tatil tarihleri, 2027-28 ücret öngörüsü, keyword türevleri, okul kayıt SSS)
+    "https://www.edualist.com/en/blog/dubai-top-schools/",
+    "https://www.edualist.com/en/blog/dubai-school-holidays/",
+    "https://www.edualist.com/en/blog/dubai-school-fees-2026/",
+    "https://www.edualist.com/blog/cocugunuzun-guclu-yonleri/",
+    "https://www.edualist.com/blog/dubai-okul-kayit-rehberi/",
+
     # 17 Aralık 2026 — YENİ: Dubai Maaş Hesaplayıcı (TR + EN) + inline widget tüm 14 maaş blog yazısında
     "https://www.edualist.com/dubai-maas-hesaplayici/",
     "https://www.edualist.com/en/dubai-salary-calculator/",
