@@ -38,6 +38,11 @@ ErrorDocument 404 /404.html
   <FilesMatch "\.html$">
     Header set Cache-Control "public, max-age=3600, must-revalidate"
   </FilesMatch>
+  # Declare UTF-8 charset for plain-text files so browsers render Turkish characters correctly
+  <FilesMatch "\.txt$">
+    Header always set Content-Type "text/plain; charset=utf-8"
+  </FilesMatch>
+
   # Non-HTML utility files: tell Googlebot not to index them as webpages
   <FilesMatch "\.(txt|xml|php|json)$">
     Header always set X-Robots-Tag "noindex, nofollow"
