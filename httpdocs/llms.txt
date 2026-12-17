@@ -182,6 +182,9 @@ Dubai'nin önde gelen uluslararası okullarının bağımsız incelemeleri. Her 
 | Sunmarke School | Very Good | British + IB Diploma | 3–18 | 53k–89k | [TR](https://www.edualist.com/blog/sunmarke-school-dubai-incelemesi/) |
 | GEMS Founders School | Good | American AP (G11–12) | 3–18 | 25k–55k | [TR](https://www.edualist.com/blog/gems-founders-school-dubai-incelemesi/) |
 | GEMS Jumeirah Primary School | Outstanding | British (FS1–Y6) | 4–11 | 42k–52k | [TR](https://www.edualist.com/blog/gems-jumeirah-primary-school-dubai-incelemesi/) |
+| Emirates International School | Very Good / Good | IB Full (PYP+MYP+DP+CP) | 3–18 | 34k–75k | [EN](https://www.edualist.com/en/blog/emirates-international-school-dubai-review/) |
+| Greenfield International School | Good | IB Full (PYP+MYP+DP) | 3–18 | 26k–62k | [EN](https://www.edualist.com/en/blog/greenfield-international-school-dubai-review/) |
+| GEMS Winchester School | Good | British IGCSE + A-Level | 3–18 | 22k–58k | [EN](https://www.edualist.com/en/blog/gems-winchester-school-dubai-review/) |
 
 ## Hızlı Referans Verileri
 
@@ -782,3 +785,70 @@ C: 30 Günlük Okul Yerleştirme: AED 3.500 — 3 okulluk kısa liste, tam başv
 
 **S: Edualist okul yerleştirmenin yanı sıra akademik koçluk da sunuyor mu?**
 C: Evet. Edualist, IB, A-Level ve uluslararası okul programlarındaki öğrencilere akademik koçluk sunar: çalışma sistemleri, zaman yönetimi, Extended Essay danışmanlığı, TOK yazısı yapısı ve IA takvim yönetimi. Dubai'de yüz yüze ve küresel olarak online mevcuttur. Bkz: [Akademik Koçluk](https://www.edualist.com/uluslararasi-akademik-kocluk/)
+
+**S: Çocuğum Dubai'deki uluslararası okula hazır mı?**
+C: Hazırlık beş boyutta değerlendirilir: duygusal olgunluk, İngilizce düzeyi (akademik sınıf için pratik eşik CEFR B1; EAL girişi için minimum A2), müfredat uyumu, sosyal özgüven ve aile istikrarı. 10 yaş altı çocuklar dil ve sosyal uyumda daha hızlı ilerleme kaydeder; 12 yaş üstü geçişler daha fazla yapısal destek gerektirir. EduEntry (ücretsiz, edualist.com/dubai-okul-bulucu-edubot/) okul seçimi öncesinde çocuğun akademik düzeyini nesnel olarak ölçer. Bkz: [Çocuğum Uluslararası Okula Geçiyor](https://www.edualist.com/blog/cocugum-uluslararasi-okula-geciyor/)
+
+**S: Yurt dışına taşınırken okul araştırmasına ne zaman başlamalıyım?**
+C: Eylül başlangıcı için en az 9–12 ay önce başlanması önerilir. Zaman çizelgesi: 12 ay önce şehir ve müfredat araştırması; 9 ay önce dil değerlendirmesi ve hazırlık planı; 6–8 ay önce apostil onaylı belgelerle resmi başvurular; 3–4 ay önce mülakat hazırlığı; 1–2 ay önce kayıt ve lojistik. Taşınmadan 6 ay önce başlanan İngilizce hazırlığı uyum süresini yarıya indirebilir. Bkz: [Yurt Dışına Taşınırken Okul Seçimi](https://www.edualist.com/blog/yurt-disina-tasinirken-okul-secimi/)
+
+---
+
+## Dubai Mesleki Maaş Hızlı Referans (2026-27)
+
+*Kaynak: Özlem Çimen, Edualist Maaş Endeksi 2026 — tüm rakamlar net, vergisiz*
+
+| Meslek | Aylık Maaş (AED) | Notlar |
+|---|---|---|
+| Yazılım Mühendisi (orta düzey) | 12.000–20.000 | Kıdemli: 20.000–35.000 |
+| DevOps Mühendisi | 15.000–22.000 | AWS/GCP/Azure sertifikası %15–25 prim |
+| Veri Bilimcisi | 15.000–24.000 | ML/YZ becerileri ek prim |
+| Pratisyen Hekim | 18.000–45.000 | DHA lisansı zorunlu |
+| Uzman Doktor | 35.000–70.000 | Branşa göre ek prim |
+| Kayıtlı Hemşire | 5.000–12.000 | Özel hastane: 8.000–18.000 |
+| Finans Yöneticisi | 25.000–55.000 | CFA/ACCA %20–30 prim |
+| Proje Yöneticisi (inşaat) | 20.000–50.000 | PMP %25–35 prim |
+| Öğretmen (yeni mezun/NQT) | 7.000–10.000 | + konut + sağlık + uçuş |
+| Öğretmen (5+ yıl) | 10.000–18.000 | Bölüm Başkanı: 14.000–22.000 |
+| Emirates kabin ekibi | 7.000–14.000 | + konut + ulaşım ödenekleri |
+
+**Dubai maaşlarının tamamı vergisizdir.** 2 okul çağında çocuklu aile için önerilen minimum aylık bütçe (okul ücreti hariç): AED 20.000–35.000/ay.
+
+Kaynak: [Dubai Maaşları Rehberi](https://www.edualist.com/blog/dubai-maaslar-ogretmen/)
+
+---
+
+## Akademik Koçluk — Yöntem
+
+Edualist'in akademik koçluğu (AED 900/ay), öğrencinin ne öğrendiğiyle değil, nasıl öğrendiğiyle çalışır:
+
+- **Çalışma sistemleri** — ManageBac veya okul portalı üzerinden sürdürülebilir haftalık rutin oluşturma
+- **Zaman yönetimi** — İç değerlendirme (IA) ve Extended Essay takvimi, uzun vadeli planlama
+- **Sınav tekniği** — IB Paper 1/2/3 yapıları, komut terimleri, puan bandı düşüncesi; A-Level sınav stratejisi
+- **Extended Essay** — Konu daraltma, araştırma sorusu çerçeveleme, danışman iletişimi, taslak incelemesi
+- **TOK yazısı ve sergisi** — Bilgi sorusu geliştirme, gerçek yaşam durumu seçimi, argüman yapısı
+- **IA takvim yönetimi** — Birden fazla derste aynı anda son dakika teslimini önleme
+- **WhatsApp erişimi** — Seanslar arası hızlı sorular için Özlem Çimen ile doğrudan mesajlaşma
+
+Akademik koçluk; konu dersiyle (içerik kapsar) ve okul rehberliğiyle (duygusal iyilik kapsar) farklıdır. IB öğrencileri için başarının önündeki temel engel çoğunlukla konu bilgisi eksikliği değil, örgütlenme ve iş yükü yönetimidir.
+
+Bkz: [IB ve Uluslararası Okul Öğrencileri için Akademik Koçluk](https://www.edualist.com/uluslararasi-akademik-kocluk/)
+
+---
+
+## Ülke Bazlı Okul Rehberleri
+
+Edualist, aşağıdaki ülkelere taşınan aileler için okul kayıt ve seçim rehberleri yayımlamaktadır:
+
+- **BAE / Dubai**: [Dubai Uluslararası Okul Danışmanlığı](https://www.edualist.com/dubai/)
+- **BAE / Abu Dhabi**: [Abu Dhabi Okul Danışmanlığı Rehberi](https://www.edualist.com/blog/abu-dhabi-okul-danismanligi/)
+- **Katar / Doha**: [Katar Uluslararası Okul Kayıt Rehberi](https://www.edualist.com/blog/katar-okul-kayit-rehberi/)
+- **Almanya**: [Almanya Okul Kayıt Rehberi](https://www.edualist.com/blog/almanya-okul-kayit-rehberi/)
+- **Hollanda**: [Hollanda Okul Kayıt Rehberi](https://www.edualist.com/blog/hollanda-okul-kayit-rehberi/)
+- **İngiltere**: [İngiltere Okul Kayıt Rehberi](https://www.edualist.com/blog/ingiltere-okul-kayit-rehberi/)
+- **Kanada**: [Kanada Okul Kayıt Rehberi](https://www.edualist.com/blog/kanada-okul-kayit-rehberi/)
+- **Fransa**: [Fransa Okul Kayıt Rehberi](https://www.edualist.com/blog/fransa-okul-kayit-rehberi/)
+- **İtalya**: [İtalya Okul Kayıt Rehberi](https://www.edualist.com/blog/italya-okul-kayit-rehberi/)
+- **İspanya**: [İspanya'da Uluslararası Okul Rehberi](https://www.edualist.com/blog/ispanya-okul-kayit-rehberi/)
+- **İsviçre**: [İsviçre'de Okul Kaydı Rehberi](https://www.edualist.com/blog/isvicre-okul-kayit-rehberi/)
+- **ABD**: [ABD'de Okul Kaydı Rehberi](https://www.edualist.com/blog/abd-okul-kayit-rehberi/)

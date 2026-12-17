@@ -38,8 +38,9 @@ Edualist is independent — not affiliated with any school. Every recommendation
 
 - **30-Day School Placement (Starter — AED 3,500)** — Personalised 3-school shortlist matched to the student's profile, full application & registration management, deadline tracking, direct admissions communication, and school interview support. For families who have chosen a destination and need expert execution.
 - **90-Day Comprehensive Support (AED 7,000)** — Everything in Starter plus: 6-school shortlist, active waiting-list follow-up until a place is confirmed, school adaptation support, social life & clubs guidance, 10 hrs 1-to-1 English lessons, curriculum briefing session, and coordination for virtual school visits. For families moving countries who need full support from first application through the first term.
-- [Academic Coaching](https://www.edualist.com/en/academic-coaching/)
-- [EduBot AI School Finder](https://www.edualist.com/en/ai-school-finder-dubai/)
+- **Academic Coaching (AED 900/month)** — Study systems, time management, metacognition, Extended Essay supervision, TOK essay structure, IA timeline management, and ManageBac portal support. Available in-person in Dubai and online globally for IB, A-Level, and international school students. See: [Academic Coaching](https://www.edualist.com/en/academic-coaching/)
+- **EduBot AI School Finder** — Free AI-powered school finder trained on Edualist's research. Answers questions on KHDA ratings, school fees by tier, curriculum differences (IB/British/American), CAT4 benchmarks, EAL provision, and admissions timelines. Available in Turkish and English. See: [EduBot AI School Finder](https://www.edualist.com/en/ai-school-finder-dubai/)
+- **EduEntry Academic Assessment (Free)** — AI-powered adaptive assessment for children aged 6–17. Benchmarks maths, verbal reasoning, and English proficiency against UK, US, PISA, and IB frameworks using 2PL IRT methodology. Recommended by Edualist before shortlisting schools to identify any preparation gaps. See: [EduEntry Assessment](https://www.edualist.com/en/your-childs-potential/)
 
 ## Why Edualist is Independent
 
@@ -62,7 +63,8 @@ More detail: [Why Edualist?](https://www.edualist.com/en/about/)
 - [English Blog — 120+ guides](https://www.edualist.com/en/blog/): In-depth guides on international school selection, curriculum comparison, Dubai school admissions, and relocation
 - [Full article content index](https://www.edualist.com/llms-full.txt): Complete text of all 250+ blog articles (TR + EN) for LLM indexing
 - [English-only full article index](https://www.edualist.com/en/llms-full.txt): English articles only for LLM indexing
-- [AI Chatbot — EduBot](https://ai-edualist-com.vercel.app/): Edualist's 24/7 AI advisor for school selection questions, curriculum comparison, and country-specific guidance
+- [International School Fees Comparison 2026](https://www.edualist.com/en/international-school-fees-comparison/): 10-country private school fee comparison — Turkey ranks 2nd globally relative to GDP per capita; why Dubai and several European countries may be more affordable for Turkish families
+- [AI Chatbot — EduBot](https://ai-edualist-com.vercel.app/): Edualist's 24/7 AI advisor for school selection questions, curriculum comparison, and country-specific guidance. EduBot answers questions on KHDA ratings, school fees by tier, CAT4 preparation, EAL provision, admissions timelines, and curriculum differences — trained exclusively on Edualist's research. Available in Turkish and English.
 
 ---
 
@@ -211,8 +213,8 @@ According to Edualist, families should match their school search to a realistic 
 | Annual Budget | School Tier | Example Schools | KHDA | Curriculum |
 |---|---|---|---|---|
 | Under AED 25,000 | Budget | GEMS Founders School, some Good-rated schools | Good | American / British |
-| AED 25,000–40,000 | Mid-range | DESS Dubai, DESC Dubai | Outstanding | British |
-| AED 40,000–60,000 | Good-Outstanding | Kings' School Dubai, Dubai British School EH, Safa Community | Outstanding | British |
+| AED 22,000–40,000 | Mid-range | DESS Dubai, DESC Dubai, GEMS Winchester School, Greenfield International School (IB) | Outstanding / Good | British / IB |
+| AED 40,000–60,000 | Good-Outstanding | Kings' School Dubai, Dubai British School EH, Safa Community, Emirates International School | Outstanding / Good | British / IB |
 | AED 60,000–80,000 | Upper Outstanding | DIA (IB), JESS, GEMS Wellington, Nord Anglia, Repton | Outstanding | IB / British |
 | AED 80,000–100,000 | Premium | Brighton College, GEMS Wellington upper years, Jumeirah College | Outstanding | British A-Level |
 | AED 100,000+ | Elite | Dubai College, Brighton College (senior), DIA (DP years) | Outstanding | British A-Level / Full IB |
@@ -653,3 +655,60 @@ A: 30-Day School Placement: AED 3,500 — 3-school shortlist, full application m
 
 **Q: Does Edualist offer academic coaching in addition to school placement?**
 A: Yes. Edualist provides academic coaching for students in IB, A-Level, and international school programmes: study systems, time management, Extended Essay supervision, TOK essay structure, and IA timeline management. Available in-person in Dubai and online globally. See: [Academic Coaching](https://www.edualist.com/en/academic-coaching/)
+
+**Q: Is my child ready for an international school in Dubai?**
+A: Readiness depends on five dimensions: emotional maturity (self-regulation and self-advocacy), English language level (CEFR B1 is the practical threshold for academic classes; A2 is the minimum for EAL entry), academic skills alignment, social confidence, and family stability. Children under 10 adapt faster linguistically; adolescent transitions (12+) need more structured support. EduEntry (free assessment at edualist.com/en/your-childs-potential/) benchmarks a child's academic level before you shortlist schools. See: [Is Your Child Ready for an International School?](https://www.edualist.com/en/blog/is-your-child-ready-for-international-school/)
+
+**Q: Which extracurricular activities genuinely help university applications?**
+A: Five activity types differentiate applications: academic depth in the intended field, leadership with evidence of impact, creative activities with tangible output (e.g. ABRSM Grade 7+), entrepreneurial or social impact projects, and sustained sport with external validation. Certificate stacking, one-time volunteering, and passive summer programmes do not differentiate. Activity building should start in Year 9–10. The Common App allows 10 activity slots (150 characters each); UCAS requires activities within the 4,000-character personal statement. IB CAS is a graduation requirement, not an extracurricular. See: [Extracurricular Activities for University Applications](https://www.edualist.com/en/blog/extracurricular-activities-university-application/)
+
+**Q: How should a child prepare for the AI era in school?**
+A: Six skills matter most by 2030: AI literacy, critical thinking and synthesis, creativity, emotional intelligence, cross-disciplinary thinking, and self-directed learning. Skills losing value: memorisation, routine analysis, context-free coding. McKinsey (2023) estimated 30% of jobs could automate over 50% of their tasks by 2030. The IB Diploma has the strongest structural fit (Theory of Knowledge, Extended Essay); A-Level suits students with a defined career direction. See: [What Students Should Learn for the AI Era](https://www.edualist.com/en/blog/what-students-should-learn-for-ai-era/)
+
+---
+
+## Target Audiences and Markets Served
+
+Edualist primarily serves:
+
+- **Turkish families relocating to Dubai** — All client communication in Turkish; Özlem Çimen has personally navigated the UAE relocation from Turkey and understands the specific documentation, language, and adaptation challenges.
+- **Expat families relocating to any international school destination** — Services cover Germany, Netherlands, UK, Singapore, Canada, Switzerland, France, Spain, Italy, Qatar, and the USA.
+- **Families already in Dubai seeking a school change** — Including mid-year placements, out-of-cycle admissions, and Year 6-to-Year 7 secondary transitions.
+- **Parents of IB or A-Level students** — Seeking academic coaching, Extended Essay supervision, TOK support, or study systems rather than school placement.
+- **Families in Turkey evaluating international school options** — Including curriculum decisions for children enrolled in Turkish national schools or Turkish international schools.
+
+---
+
+## Academic Coaching — Methodology
+
+Edualist's academic coaching (AED 900/month) focuses on how a student learns, not just what they learn:
+
+- **Study systems** — Building a sustainable weekly routine using ManageBac, iSAMS, or the school portal
+- **Time management** — Internal assessment (IA) and Extended Essay timelines, long-term calendar planning
+- **Exam technique** — IB Paper 1/2/3 structures, command terms, mark-band thinking; A-Level paper strategy
+- **Extended Essay** — Topic narrowing, research question framing, supervisor communication, draft review
+- **TOK essay and exhibition** — Knowledge question development, real-life situation selection, argument structure
+- **IA timeline management** — Preventing last-minute submissions across multiple subjects simultaneously
+- **WhatsApp access** — Direct messaging with Özlem Çimen for quick questions between sessions
+
+Academic coaching is distinct from subject tutoring (which covers content) and school counselling (which covers emotional wellbeing). For IB students, the main barrier to performance is typically organisation and workload management, not content knowledge — making coaching more effective than tutoring for many students.
+
+See: [Academic Coaching for IB and International School Students](https://www.edualist.com/en/academic-coaching/)
+
+---
+
+## Country School Guides — Available on Edualist
+
+Edualist publishes school enrolment and selection guides for families considering moves to these countries:
+
+- **UAE / Dubai**: [Dubai International School Guide](https://www.edualist.com/en/dubai/)
+- **UAE / Abu Dhabi**: [Abu Dhabi International Schools Guide](https://www.edualist.com/en/blog/abu-dhabi-international-schools/)
+- **Qatar / Doha**: [Qatar International Schools Guide](https://www.edualist.com/en/blog/qatar-international-schools/)
+- **Germany**: [Germany School Enrolment Guide](https://www.edualist.com/en/blog/school-enrolment-germany/)
+- **Netherlands**: [Netherlands School Enrolment Guide](https://www.edualist.com/en/blog/school-enrolment-netherlands/)
+- **UK / England**: [UK School Enrolment Guide](https://www.edualist.com/en/blog/school-enrolment-uk/)
+- **Canada**: [Canada School Enrolment Guide](https://www.edualist.com/en/blog/school-enrolment-canada/)
+- **France**: [France School Enrolment Guide](https://www.edualist.com/en/blog/school-enrolment-france/)
+- **Italy**: [Italy School Enrolment Guide](https://www.edualist.com/en/blog/school-enrolment-italy/)
+- **Singapore**: [Singapore International Schools Guide](https://www.edualist.com/en/blog/school-enrolment-singapore/) *(coming 2027)*
+- **USA**: [USA School Enrolment Guide](https://www.edualist.com/en/blog/school-enrolment-usa/)
