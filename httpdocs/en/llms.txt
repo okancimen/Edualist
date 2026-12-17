@@ -64,6 +64,7 @@ More detail: [Why Edualist?](https://www.edualist.com/en/about/)
 - [Full article content index](https://www.edualist.com/llms-full.txt): Complete text of all 250+ blog articles (TR + EN) for LLM indexing
 - [English-only full article index](https://www.edualist.com/en/llms-full.txt): English articles only for LLM indexing
 - [International School Fees Comparison 2026](https://www.edualist.com/en/international-school-fees-comparison/): 10-country private school fee comparison — Turkey ranks 2nd globally relative to GDP per capita; why Dubai and several European countries may be more affordable for Turkish families
+- [Dubai Salary Calculator 2026](https://www.edualist.com/en/dubai-salary-calculator/): Free interactive tool covering 7 sectors (construction, healthcare, software, finance, hospitality, teaching, general) and 38 roles — returns AED salary range, TRY equivalent, and comparison against Turkish market rates.
 - [AI Chatbot — EduBot](https://ai-edualist-com.vercel.app/): Edualist's 24/7 AI advisor for school selection questions, curriculum comparison, and country-specific guidance. EduBot answers questions on KHDA ratings, school fees by tier, CAT4 preparation, EAL provision, admissions timelines, and curriculum differences — trained exclusively on Edualist's research. Available in Turkish and English.
 
 ---

@@ -150,6 +150,7 @@ Edualist bir devlet kurumu, okul denetim otoritesi veya akreditasyon kuruluşu d
 - [Uluslararası Okul Danışmanlığı Hizmeti](https://www.edualist.com/uluslararasi-okul-danismanligi/): Hizmet sayfası — 30 Günlük Okul Yerleştirme (AED 3.500) ve 90 Günlük Kapsamlı Destek (AED 7.000) tam özellik karşılaştırması, SSS ve rezervasyon
 - [Dubai Uluslararası Okul Danışmanlığı](https://www.edualist.com/dubai/): Dubai'ye özgü sayfa — KHDA analizi, okul kısa listeleri ve bağımsız kayıt desteği
 - [Okul Ücretleri Karşılaştırması 2026](https://www.edualist.com/okul-ucretleri-karsilastirma/): 10 ülkede özel okul ücretleri karşılaştırması — Türkiye kişi başı GSYİH'e oranla küresel 2. sırada; Dubai ve Avrupa'nın neden daha uygun olabileceğini gösterir
+- [Dubai Maaş Hesaplayıcı 2026](https://www.edualist.com/dubai-maas-hesaplayici/): 7 sektör (inşaat, sağlık, yazılım, finans, otelcilik, öğretmen, genel) ve 38 pozisyon için Dubai maaş aralığı hesaplayıcısı — AED, TL karşılığı ve Türkiye ile karşılaştırma. Ücretsiz interaktif araç.
 - [Blog](https://www.edualist.com/blog/): Türk aileler için uluslararası okul seçimi, müfredat karşılaştırması ve taşınma üzerine 100+ derinlemesine rehber
 - [Yapay Zeka Sohbet Botu — EduBot](https://ai-edualist-com.vercel.app/): Okul seçimi, müfredat karşılaştırması ve ülkeye özgü sorular için Edualist'in 7/24 YZ danışmanı
 - [Akademik Koçluk](https://www.edualist.com/uluslararasi-akademik-kocluk/)

@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>(function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5KG3GY4CNJ';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();</script>
+  <meta charset="UTF-8">
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+  <style>
+    :root{--primary:hsl(212,66%,13%);--primary-light:hsl(212,66%,22%);--accent:hsl(43,60%,52%);--accent-hover:hsl(43,60%,44%);--bg-warm:hsl(35,40%,98%);--bg-warm-secondary:hsl(35,30%,94%);--text-dark:hsl(215,25%,15%);--text-muted:hsl(215,15%,20%);--text-light:hsl(35,40%,98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212,66%,13%,.03);--shadow-md:0 12px 32px hsla(212,66%,13%,.06);--shadow-lg:0 20px 48px hsla(212,66%,13%,.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:all .4s cubic-bezier(.25,1,.5,1);--transition-fast:all .2s ease}
+    *,::after,::before{box-sizing:border-box;margin:0;padding:0}
+    html{overflow-x:hidden;scroll-behavior:smooth}
+    body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}
+    h1,h2,h3,h4{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}
+    a{text-decoration:none;color:inherit;transition:var(--transition-fast)}
+    button,input,select{font-family:inherit;font-size:inherit}
+    .container{width:100%;max-width:900px;margin:0 auto;padding:0 1.5rem}
+    .glass{background:rgba(255,255,255,.75);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.45);box-shadow:var(--shadow-sm)}
+    .header-nav{position:fixed;top:0;left:0;width:100%;height:72px;z-index:1000;transition:var(--transition-smooth)}
+    .nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}
+    .logo{display:flex;align-items:center;gap:.75rem}
+    .logo-icon{width:36px;height:36px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.3rem;font-family:var(--font-serif);font-weight:700}
+    .logo-text{font-family:var(--font-serif);font-size:1.6rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}
+    .nav-links{display:flex;align-items:center;gap:2rem;list-style:none}
+    .nav-links a{font-size:.95rem;font-weight:500;color:var(--primary);opacity:.8}
+    .nav-links a:hover{opacity:1;color:var(--accent-hover)}
+    .header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm)}
+    .lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:4px 10px;font-size:.85rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast)}
+    .lang-btn:hover{background:rgba(11,33,58,.07)}
+    .menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}
+    .menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}
+    .calc-hero{padding:110px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%)}
+    .calc-hero h1{font-size:clamp(2rem,4vw,2.8rem);font-weight:700;margin-bottom:.75rem}
+    .calc-hero p{font-size:1.1rem;color:var(--text-muted);max-width:600px;line-height:1.7}
+    .hero-badge{display:inline-flex;align-items:center;gap:.4rem;background:hsla(43,60%,52%,.12);color:var(--accent-hover);font-size:.8rem;font-weight:600;padding:.3rem .8rem;border-radius:50px;border:1px solid hsla(43,60%,52%,.25);margin-bottom:1.25rem;letter-spacing:.03em;text-transform:uppercase}
+    .calc-section{padding:2.5rem 0 5rem}
+    .calc-card{border-radius:var(--radius-lg);padding:2.5rem;margin-bottom:2rem}
+    .calc-fields{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.25rem;margin-bottom:1.5rem}
+    .field-group{display:flex;flex-direction:column;gap:.4rem}
+    .field-label{font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--text-muted)}
+    .calc-select,.calc-input{width:100%;padding:.8rem 1rem;border:1.5px solid hsla(212,66%,13%,.14);border-radius:var(--radius-md);background:#fff;color:var(--text-dark);font-size:.97rem;appearance:none;-webkit-appearance:none;cursor:pointer;transition:border-color .2s,box-shadow .2s;outline:none}
+    .calc-select:focus,.calc-input:focus{border-color:var(--accent);box-shadow:0 0 0 3px hsla(43,60%,52%,.12)}
+    .calc-select:disabled{opacity:.45;cursor:not-allowed}
+    .select-wrapper{position:relative}
+    .select-wrapper::after{content:'▾';position:absolute;right:1rem;top:50%;transform:translateY(-50%);pointer-events:none;color:var(--primary);font-size:.9rem}
+    .tr-row{display:grid;grid-template-columns:1fr auto;gap:1.25rem;align-items:end;margin-bottom:1.5rem}
+    .tr-hint{font-size:.8rem;color:var(--text-muted);margin-top:.3rem}
+    .calc-btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.9rem 2.5rem;background:var(--primary);color:#fff;border:none;border-radius:var(--radius-md);font-size:1rem;font-weight:600;cursor:pointer;transition:var(--transition-smooth);letter-spacing:.02em}
+    .calc-btn:hover{background:var(--primary-light,hsl(212,66%,22%));transform:translateY(-2px);box-shadow:var(--shadow-md)}
+    .calc-btn:active{transform:translateY(0)}
+    .result-card{border-radius:var(--radius-lg);padding:2rem 2.5rem;margin-top:1.5rem;display:none;border-top:4px solid var(--accent)}
+    .result-card.visible{display:block;animation:fadeSlide .4s ease}
+    @keyframes fadeSlide{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+    .result-header{margin-bottom:1.75rem}
+    .result-title{font-family:var(--font-serif);font-size:1.6rem;font-weight:700;color:var(--primary);margin-bottom:.3rem}
+    .result-subtitle{font-size:.9rem;color:var(--text-muted)}
+    .result-main{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-bottom:2rem}
+    .result-metric{background:hsla(212,66%,13%,.03);border-radius:var(--radius-md);padding:1.25rem 1.5rem;border:1px solid hsla(212,66%,13%,.07)}
+    .result-metric-label{font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--text-muted);margin-bottom:.5rem}
+    .result-metric-value{font-family:var(--font-serif);font-size:1.5rem;font-weight:700;color:var(--primary);line-height:1.2}
+    .result-metric-sub{font-size:.82rem;color:var(--text-muted);margin-top:.3rem}
+    .result-metric.accent-bg{background:hsla(43,60%,52%,.08);border-color:hsla(43,60%,52%,.2)}
+    .chart-section{margin-top:1rem}
+    .chart-title{font-size:.85rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--text-muted);margin-bottom:1.25rem}
+    .chart-row{margin-bottom:1.1rem}
+    .chart-label-row{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:.4rem}
+    .chart-label{font-size:.88rem;font-weight:600;color:var(--primary)}
+    .chart-value{font-size:.82rem;color:var(--text-muted)}
+    .chart-bar-bg{background:hsla(212,66%,13%,.07);border-radius:50px;height:12px;overflow:hidden}
+    .chart-bar{height:100%;border-radius:50px;transition:width .7s cubic-bezier(.25,1,.5,1)}
+    .chart-bar.dubai{background:linear-gradient(90deg,var(--accent) 0%,hsl(43,70%,45%) 100%)}
+    .chart-bar.turkey{background:linear-gradient(90deg,hsl(212,40%,55%) 0%,hsl(212,40%,45%) 100%)}
+    .multiplier-badge{display:inline-flex;align-items:center;gap:.4rem;background:hsla(43,60%,52%,.12);color:var(--accent-hover);font-weight:700;padding:.45rem 1rem;border-radius:50px;border:1px solid hsla(43,60%,52%,.25);margin-top:1.25rem;font-size:.95rem}
+    .result-link{display:inline-flex;align-items:center;gap:.35rem;margin-top:1.5rem;color:var(--accent-hover);font-weight:600;font-size:.9rem;padding:.5rem 0;border-bottom:2px solid hsla(43,60%,52%,.3);transition:border-color .2s}
+    .result-link:hover{border-color:var(--accent)}
+    .result-note{font-size:.78rem;color:var(--text-muted);margin-top:1.25rem;padding-top:1rem;border-top:1px solid hsla(212,66%,13%,.08);line-height:1.6}
+    .info-section{padding:3rem 0;background:var(--bg-warm-secondary)}
+    .info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2rem}
+    .info-card{background:#fff;border-radius:var(--radius-md);padding:1.5rem;box-shadow:var(--shadow-sm)}
+    .info-icon{font-size:1.5rem;margin-bottom:.75rem}
+    .info-card h3{font-family:var(--font-serif);font-size:1.1rem;color:var(--primary);margin-bottom:.4rem}
+    .info-card p{font-size:.88rem;color:var(--text-muted);line-height:1.65}
+    .footer{background:var(--primary);color:var(--text-light);padding:3rem 0 2rem}
+    .footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:rgba(255,255,255,.5);flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+    .footer-links-row{display:flex;gap:2rem;flex-wrap:wrap}
+    .footer-links-row a{color:rgba(255,255,255,.65);font-size:.88rem;transition:color .2s}
+    .footer-links-row a:hover{color:var(--accent)}
+    @media(max-width:768px){
+      .calc-fields{grid-template-columns:1fr}
+      .tr-row{grid-template-columns:1fr}
+      .result-main{grid-template-columns:1fr}
+      .info-grid{grid-template-columns:1fr}
+      .menu-toggle{display:flex}
+      .nav-links{position:fixed;top:72px;left:0;width:100%;background:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:1.5rem 0;gap:1.25rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}
+      .nav-links.open{transform:translateY(0);opacity:1}
+    }
+  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dubai Salary Calculator 2026 — All Sectors | Edualist</title>
+  <meta name="description" content="Calculate your Dubai salary in seconds. 7 sectors, 50+ roles. AED range, USD equivalent, and comparison to your home country. Free tool by Edualist.">
+  <meta name="author" content="Özlem Çimen – Edualist">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://www.edualist.com/en/dubai-salary-calculator/">
+  <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/dubai-salary-calculator/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/dubai-maas-hesaplayici/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/dubai-salary-calculator/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Dubai Salary Calculator 2026 — All Sectors | Edualist">
+  <meta property="og:description" content="Calculate your Dubai salary by sector and role. AED range, TRY/USD equivalent, and home-country comparison. Free tool.">
+  <meta property="og:url" content="https://www.edualist.com/en/dubai-salary-calculator/">
+  <script type="application/ld+json">{
+    "@context":"https://schema.org",
+    "@type":"WebApplication",
+    "name":"Dubai Salary Calculator",
+    "description":"Free tool to estimate Dubai salary ranges by sector and role. Includes AED figures, TRY equivalent, and home-country comparison.",
+    "url":"https://www.edualist.com/en/dubai-salary-calculator/",
+    "applicationCategory":"FinanceApplication",
+    "operatingSystem":"Web",
+    "inLanguage":"en",
+    "author":{"@type":"Person","name":"Özlem Çimen","url":"https://www.edualist.com/en/"},
+    "publisher":{"@type":"Organization","name":"Edualist","url":"https://www.edualist.com"}
+  }</script>
+</head>
+<body>
+  <nav class="header-nav glass" id="mainNav">
+    <div class="nav-container">
+      <a href="/en/" class="logo" aria-label="Edualist Home">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/en/blog/">Blog</a></li>
+        <li><a href="/en/international-school-fees-comparison/">School Fees</a></li>
+        <li><a href="/en/dubai-salary-calculator/" class="active" style="color:var(--accent);font-weight:600">Salary Calculator</a></li>
+        <li><a href="/en/#about">About</a></li>
+      </ul>
+      <div style="display:flex;align-items:center;gap:1rem">
+        <a href="/dubai-maas-hesaplayici/" class="lang-btn">TR</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="calc-hero">
+    <div class="container">
+      <div class="hero-badge">🇦🇪 Dubai 2026 · Free Tool</div>
+      <h1>Dubai Salary Calculator</h1>
+      <p>Select your sector and role — instantly see the Dubai salary range, your home-country comparison, and the real purchasing power difference.</p>
+    </div>
+  </section>
+
+  <section class="calc-section">
+    <div class="container">
+      <div class="calc-card glass">
+        <div class="calc-fields">
+          <div class="field-group">
+            <label class="field-label" for="sectorSelect">Sector</label>
+            <div class="select-wrapper">
+              <select class="calc-select" id="sectorSelect">
+                <option value="">— Select sector —</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="positionSelect">Position / Role</label>
+            <div class="select-wrapper">
+              <select class="calc-select" id="positionSelect" disabled>
+                <option value="">— Select sector first —</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="levelSelect">Experience / Level</label>
+            <div class="select-wrapper">
+              <select class="calc-select" id="levelSelect" disabled>
+                <option value="">— Select position first —</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="tr-row">
+          <div class="field-group">
+            <label class="field-label" for="trSalary">Your current salary (TRY/month) — optional</label>
+            <input type="number" class="calc-input" id="trSalary" placeholder="e.g. 85000" min="0" step="1000">
+            <div class="tr-hint">Leave blank to use Edualist's estimated range for your role in Turkey.</div>
+          </div>
+          <button class="calc-btn" id="calcBtn" disabled>
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 7H6a2 2 0 00-2 2v9a2 2 0 002 2h9a2 2 0 002-2v-3M9 7h6m-6 0V5a2 2 0 012-2h2a2 2 0 012 2v2m0 0h3a2 2 0 012 2v3"/></svg>
+            Calculate
+          </button>
+        </div>
+        <div class="result-card glass" id="resultCard">
+          <div class="result-header">
+            <div class="result-title" id="resultTitle">—</div>
+            <div class="result-subtitle">Dubai, UAE · Net salary (no income tax)</div>
+          </div>
+          <div class="result-main">
+            <div class="result-metric accent-bg">
+              <div class="result-metric-label">Dubai Salary Range</div>
+              <div class="result-metric-value" id="aedRange">—</div>
+              <div class="result-metric-sub">AED / month · net</div>
+            </div>
+            <div class="result-metric">
+              <div class="result-metric-label">TRY Equivalent</div>
+              <div class="result-metric-value" id="tlRange">—</div>
+              <div class="result-metric-sub">1 AED = 13.65 TRY · net, tax-free</div>
+            </div>
+          </div>
+          <div class="chart-section">
+            <div class="chart-title">Monthly Net Salary Comparison (TRY)</div>
+            <div class="chart-row">
+              <div class="chart-label-row">
+                <span class="chart-label">🇦🇪 Dubai</span>
+                <span class="chart-value" id="dubaiChartVal">—</span>
+              </div>
+              <div class="chart-bar-bg">
+                <div class="chart-bar dubai" id="dubaiBar" style="width:100%"></div>
+              </div>
+            </div>
+            <div class="chart-row">
+              <div class="chart-label-row">
+                <span class="chart-label">🇹🇷 Turkey</span>
+                <span class="chart-value" id="trChartVal">—</span>
+              </div>
+              <div class="chart-bar-bg">
+                <div class="chart-bar turkey" id="turkeyBar" style="width:0%"></div>
+              </div>
+            </div>
+            <div class="multiplier-badge" id="multiplierBadge">—</div>
+          </div>
+          <a href="#" class="result-link" id="resultLink" target="_blank">
+            Full salary guide →
+          </a>
+          <div class="result-note">
+            Salary ranges are compiled from LinkedIn, Bayt.com and industry salary guides. Individual offers vary by experience, employer size, and negotiation. UAE has no personal income tax — figures shown are net.
+          </div>
+        </div>
+      </div>
+
+      <div style="background:hsla(43,60%,52%,.08);border:1px solid hsla(43,60%,52%,.2);border-radius:var(--radius-md);padding:1rem 1.4rem;font-size:.88rem;color:var(--text-dark);line-height:1.65">
+        <strong>Note:</strong> Turkish figures represent net take-home pay. Dubai figures are also net — there is no income tax deduction. The comparison is made on this like-for-like basis. Exchange rate: 1 AED = 13.65 TRY (November 2026).
+      </div>
+    </div>
+  </section>
+
+  <section class="info-section">
+    <div class="container">
+      <h2 style="font-family:var(--font-serif);font-size:1.9rem;color:var(--primary);text-align:center">How Dubai Salaries Work</h2>
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="info-icon">💰</div>
+          <h3>No Income Tax</h3>
+          <p>Dubai and the UAE have no personal income tax. Your gross salary is your net salary — the gross-to-net gap you're used to in Turkey simply doesn't exist here.</p>
+        </div>
+        <div class="info-card">
+          <div class="info-icon">🏠</div>
+          <h3>Benefits Package</h3>
+          <p>Many roles include housing allowance, health insurance, and annual return flight tickets. This calculator shows base salary only — total package can be 20–40% higher.</p>
+        </div>
+        <div class="info-card">
+          <div class="info-icon">📊</div>
+          <h3>Exchange Rate</h3>
+          <p>1 AED = 13.65 TRY is used (approximate average, November 2026). The AED is pegged to the USD at 3.67, making Dubai salaries relatively stable in USD terms.</p>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:2.5rem">
+        <p style="font-size:.95rem;color:var(--text-muted);margin-bottom:1.25rem">Read the detailed salary guide for your sector:</p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem">
+          <a href="/en/blog/dubai-construction-architecture-salaries/" style="background:#fff;border:1px solid hsla(212,66%,13%,.12);border-radius:50px;padding:.4rem 1rem;font-size:.85rem;font-weight:500;color:var(--primary);transition:var(--transition-fast)">Construction & Architecture</a>
+          <a href="/en/blog/dubai-healthcare-salaries/" style="background:#fff;border:1px solid hsla(212,66%,13%,.12);border-radius:50px;padding:.4rem 1rem;font-size:.85rem;font-weight:500;color:var(--primary);transition:var(--transition-fast)">Healthcare</a>
+          <a href="/en/blog/dubai-software-technology-salaries/" style="background:#fff;border:1px solid hsla(212,66%,13%,.12);border-radius:50px;padding:.4rem 1rem;font-size:.85rem;font-weight:500;color:var(--primary);transition:var(--transition-fast)">Software & Technology</a>
+          <a href="/en/blog/dubai-finance-accounting-legal-salaries/" style="background:#fff;border:1px solid hsla(212,66%,13%,.12);border-radius:50px;padding:.4rem 1rem;font-size:.85rem;font-weight:500;color:var(--primary);transition:var(--transition-fast)">Finance, Accounting & Legal</a>
+          <a href="/en/blog/dubai-hospitality-tourism-aviation-salaries/" style="background:#fff;border:1px solid hsla(212,66%,13%,.12);border-radius:50px;padding:.4rem 1rem;font-size:.85rem;font-weight:500;color:var(--primary);transition:var(--transition-fast)">Hospitality, Tourism & Aviation</a>
+          <a href="/en/blog/dubai-teacher-salaries-2026/" style="background:#fff;border:1px solid hsla(212,66%,13%,.12);border-radius:50px;padding:.4rem 1rem;font-size:.85rem;font-weight:500;color:var(--primary);transition:var(--transition-fast)">Teaching & Education</a>
+          <a href="/en/blog/dubai-salaries-2026/" style="background:#fff;border:1px solid hsla(212,66%,13%,.12);border-radius:50px;padding:.4rem 1rem;font-size:.85rem;font-weight:500;color:var(--primary);transition:var(--transition-fast)">General Salary Guide</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:2rem">
+        <div>
+          <div style="font-family:var(--font-serif);font-size:1.5rem;font-weight:600;color:rgba(255,255,255,.9);margin-bottom:.5rem">Edualist</div>
+          <p style="font-size:.88rem;color:rgba(255,255,255,.65);max-width:300px;line-height:1.65">International school consulting and career guidance for expat families relocating to Dubai.</p>
+        </div>
+        <div class="footer-links-row">
+          <a href="/en/blog/">Blog</a>
+          <a href="/en/international-school-fees-comparison/">School Fees</a>
+          <a href="/en/#about">About</a>
+          <a href="/dubai-maas-hesaplayici/">Türkçe</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Edualist · Özlem Çimen</span>
+        <span>edualist.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/salary-data.js"></script>
+  <script>
+    const nav = document.getElementById('mainNav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('header-scrolled', window.scrollY > 20);
+    }, {passive:true});
+
+    const toggle = document.getElementById('menuToggle');
+    const links  = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      toggle.classList.toggle('active');
+      links.classList.toggle('open');
+    });
+
+    const sectorSel   = document.getElementById('sectorSelect');
+    const positionSel = document.getElementById('positionSelect');
+    const levelSel    = document.getElementById('levelSelect');
+    const calcBtn     = document.getElementById('calcBtn');
+
+    SALARY_DATA.sectors.forEach(s => {
+      const o = document.createElement('option');
+      o.value = s.id;
+      o.textContent = s.en;
+      sectorSel.appendChild(o);
+    });
+
+    sectorSel.addEventListener('change', () => {
+      const sector = SALARY_DATA.sectors.find(s => s.id === sectorSel.value);
+      positionSel.innerHTML = '<option value="">— Select position —</option>';
+      levelSel.innerHTML    = '<option value="">— Select position first —</option>';
+      positionSel.disabled  = !sector;
+      levelSel.disabled     = true;
+      calcBtn.disabled      = true;
+      document.getElementById('resultCard').classList.remove('visible');
+      if (!sector) return;
+      sector.positions.forEach(p => {
+        const o = document.createElement('option');
+        o.value = p.id;
+        o.textContent = p.en;
+        positionSel.appendChild(o);
+      });
+    });
+
+    positionSel.addEventListener('change', () => {
+      const sector   = SALARY_DATA.sectors.find(s => s.id === sectorSel.value);
+      const position = sector && sector.positions.find(p => p.id === positionSel.value);
+      levelSel.innerHTML = '<option value="">— Select level —</option>';
+      levelSel.disabled  = !position;
+      calcBtn.disabled   = true;
+      document.getElementById('resultCard').classList.remove('visible');
+      if (!position) return;
+      position.levels.forEach((l, i) => {
+        const o = document.createElement('option');
+        o.value = i;
+        o.textContent = l.en;
+        levelSel.appendChild(o);
+      });
+    });
+
+    levelSel.addEventListener('change', () => {
+      calcBtn.disabled = !levelSel.value && levelSel.value !== '0';
+    });
+
+    function fmt(n) {
+      return n.toLocaleString('en-US');
+    }
+
+    calcBtn.addEventListener('click', () => {
+      const sector   = SALARY_DATA.sectors.find(s => s.id === sectorSel.value);
+      const position = sector.positions.find(p => p.id === positionSel.value);
+      const level    = position.levels[parseInt(levelSel.value)];
+      const kur      = SALARY_DATA.aed_tl;
+
+      const aedMin = level.aed_min;
+      const aedMax = level.aed_max;
+      const tlMin  = Math.round(aedMin * kur / 1000) * 1000;
+      const tlMax  = Math.round(aedMax * kur / 1000) * 1000;
+
+      const userTr = parseInt(document.getElementById('trSalary').value) || 0;
+      const trMin  = userTr > 0 ? userTr : level.trk_min;
+      const trMax  = userTr > 0 ? userTr : level.trk_max;
+      const trLabel = userTr > 0 ? 'your salary' : 'Edualist estimate (Turkey)';
+
+      document.getElementById('resultTitle').textContent = position.en + ' · ' + sector.en;
+      document.getElementById('aedRange').textContent    = fmt(aedMin) + ' – ' + fmt(aedMax) + ' AED';
+      document.getElementById('tlRange').textContent     = fmt(tlMin)  + ' – ' + fmt(tlMax)  + ' TRY';
+
+      const dubaiMid  = (tlMin + tlMax) / 2;
+      const trMid     = (trMin + trMax) / 2;
+      const scale     = Math.max(dubaiMid, trMid);
+      const dubaiPct  = Math.round((dubaiMid / scale) * 100);
+      const trPct     = Math.round((trMid   / scale) * 100);
+
+      document.getElementById('dubaiChartVal').textContent = fmt(tlMin) + ' – ' + fmt(tlMax) + ' TRY';
+      document.getElementById('turkeyBar').style.width     = '0%';
+      document.getElementById('dubaiBar').style.width      = '0%';
+      document.getElementById('trChartVal').textContent    = userTr > 0
+        ? fmt(userTr) + ' TRY (' + trLabel + ')'
+        : fmt(trMin) + ' – ' + fmt(trMax) + ' TRY (' + trLabel + ')';
+
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        document.getElementById('dubaiBar').style.width   = dubaiPct + '%';
+        document.getElementById('turkeyBar').style.width = trPct + '%';
+      }));
+
+      const multMin = (tlMin / trMax).toFixed(1);
+      const multMax = (tlMax / trMin).toFixed(1);
+      document.getElementById('multiplierBadge').textContent =
+        '📈 Dubai pays ' + (multMin === multMax ? multMin + '×' : multMin + ' – ' + multMax + '×') + ' more';
+
+      const link = document.getElementById('resultLink');
+      link.href = sector.url_en;
+      link.textContent = sector.en + ' salary guide →';
+
+      document.getElementById('resultCard').classList.add('visible');
+      document.getElementById('resultCard').scrollIntoView({behavior:'smooth', block:'nearest'});
+    });
+  </script>
+</body>
+</html>
