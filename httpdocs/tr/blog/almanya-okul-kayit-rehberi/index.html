@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Google Analytics -->
+  <script>
+    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5KG3GY4CNJ';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
+  </script>
+  <meta charset="UTF-8">
+  <!-- Self-hosted fonts (Latin + Turkish subset): no third-party round trip -->
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.section{padding:4rem 0;position:relative}.section-bg-alt{background-color:var(--bg-warm-secondary)}.section-title-wrapper{text-align:center;margin-bottom:4rem;max-width:700px;margin-left:auto;margin-right:auto}.section-subtitle{font-size:1rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-weight:600;margin-bottom:.75rem;display:block}.section-title{font-size:3rem;margin-bottom:1.5rem;font-weight:600}.section-desc{font-size:1.15rem;color:var(--text-muted)}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.glass-dark{background:rgba(11,33,58,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.08);color:var(--text-light)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-accent{background-color:var(--accent);color:var(--primary);box-shadow:var(--shadow-sm);font-weight:600}.btn-accent:hover{background-color:var(--accent-hover);color:var(--text-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-outline{background-color:transparent;color:var(--primary);border-color:var(--primary)}.btn-outline:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.btn-outline-white{background-color:transparent;color:var(--text-light);border-color:var(--text-light)}.btn-outline-white:hover{background-color:var(--text-light);color:var(--primary);transform:translateY(-2px)}.btn-text{padding:.5rem 0;background:0 0;border:none;color:var(--primary);font-weight:600;cursor:pointer;position:relative;display:inline-flex;align-items:center;gap:.35rem}.btn-text::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .3s ease}.btn-text:hover{color:var(--accent)}.btn-text:hover::after{transform:scaleX(1);transform-origin:left}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a.active,.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a.active::after,.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight:hover{background:rgba(219,175,46,.2)}.nav-links a.nav-blog-highlight::after{display:none}.hero-blog-preview{padding:1.5rem 1.75rem}.hero-blog-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem}.hero-blog-label{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}.hero-blog-all{font-size:.8rem;color:var(--text-muted);text-decoration:none;transition:color .2s}.hero-blog-all:hover{color:var(--accent)}.hero-blog-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0}.hero-blog-item{border-top:1px solid var(--border);padding:.85rem 0}.hero-blog-item:first-child{border-top:none;padding-top:0}.hero-blog-item a{font-size:.92rem;font-weight:500;color:var(--text-primary);text-decoration:none;line-height:1.4;display:block;transition:color .2s}.hero-blog-item a:hover{color:var(--accent)}.hero-blog-item-meta{font-size:.75rem;color:var(--text-muted);margin-top:.2rem}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07);border-color:rgba(11,33,58,.3)}html[lang=tr] .lang-btn[data-lang=tr]{display:none!important}html[lang=en] .lang-btn[data-lang=en]{display:none!important}.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media (prefers-reduced-motion:no-preference){@supports ((animation-timeline:view()) and (animation-range:entry)){@keyframes revealUp{from{opacity:0;transform:translateY(40px)}}.scroll-reveal{animation:revealUp auto linear both;animation-timeline:view();animation-range:entry 10% cover 40%;will-change:transform,opacity}}}.reveal-init{opacity:0;transform:translateY(30px);will-change:transform,opacity;transition:opacity .8s cubic-bezier(.25, 1, .5, 1),transform .8s cubic-bezier(.25, 1, .5, 1)}.reveal-active{opacity:1;transform:translateY(0)}@media (max-width:1024px){.hero h1{font-size:3.2rem}.services-grid{grid-template-columns:1fr 1fr}.service-card:last-child{grid-column:span 2}.booking-grid,.webinar-grid{grid-template-columns:1fr;gap:3rem}.footer-grid{grid-template-columns:1fr 1fr;gap:3rem}.footer-bio-col{grid-column:span 2}}@media (max-width:768px){.section{padding:2.5rem 0}.section-title{font-size:2.25rem}.hero{min-height:auto;padding:140px 0 60px 0}.hero-grid{grid-template-columns:1fr;gap:3rem}.hero h1{font-size:2.5rem}.hero-visual{justify-content:center}.why-grid{grid-template-columns:1fr;gap:3rem}.about-grid{grid-template-columns:1fr;gap:3rem}.about-image{height:350px}.services-grid{grid-template-columns:1fr}.service-card:last-child{grid-column:span 1}.form-group-grid{grid-template-columns:1fr}.form-group.full-width{grid-column:span 1}.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}@media (max-width:480px){.hero-ctas{flex-direction:column;align-items:stretch}.why-badge-list{grid-template-columns:1fr;gap:1rem}.booking-form-wrap{padding:1.5rem}.footer-grid{grid-template-columns:1fr}.footer-bio-col{grid-column:span 1}.footer-bottom{flex-direction:column;gap:1rem;text-align:center}}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('/assets/hero-bg.webp') no-repeat center center/cover}.blog-back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);font-size:.875rem;font-weight:600;text-decoration:none;margin-bottom:2rem}.blog-post-main{padding:3.5rem 0 1.5rem}.blog-post-article{max-width:760px;margin:0 auto}.blog-post-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--text-muted);margin-bottom:1rem}.blog-post-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem, 4vw, 2.8rem);font-weight:700;color:var(--primary);line-height:1.25;margin-bottom:2.5rem}.blog-post-body{font-size:1.05rem;line-height:1.85;color:var(--text-dark)}.blog-summary{background:rgba(11,33,58,.04);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1rem 1.25rem;margin:1.25rem 0 1.75rem;font-size:.95rem;line-height:1.65;color:var(--text-dark)}.blog-callout{background:hsla(43,60%,95%,.85);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:.95rem;line-height:1.7;color:var(--text-dark)}.blog-post-body p{margin-bottom:1.25rem}.blog-post-body h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;font-weight:700;color:var(--primary);margin:2.5rem 0 .9rem;padding-bottom:.4rem;border-bottom:2px solid hsla(43,60%,52%,.25)}.blog-post-body h3{font-size:1.15rem;font-weight:600;color:var(--primary);margin:1.75rem 0 .6rem}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Almanya'da Okul Kaydı 2027: Gymnasium ve ISK | Edualist</title>
+  <meta name="description" content="Almanya'da okul kaydı: Gymnasium, Realschule ve Hauptschule farkı, DaZ dil hazırlık sınıfı (ISK), gerekli belgeler ve şehir şehir kayıt adımları.…">
+  <meta name="keywords" content="Almanya okul kayıt, Almanya'da eğitim, Gymnasium Almanya, uluslararası okul Almanya, Türk aileler Almanya, expat eğitim Almanya, Berlin okul, Münih okul, Edualist">
+  <meta name="author" content="Özlem Çimen – Edualist">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/tr/blog/almanya-okul-kayit-rehberi/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/tr/blog/almanya-okul-kayit-rehberi/">
+  <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/blog/school-enrolment-germany/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/tr/blog/almanya-okul-kayit-rehberi/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type"        content="article">
+  <meta property="og:locale"       content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title"       content="Almanya'da Okul Kaydı 2027: Gymnasium, ISK ve Dil Hazırlığı Rehberi">
+  <meta property="og:description" content="Gymnasium, Realschule, Hauptschule farkları, DaZ dil hazırlık sınıfı, gerekli belgeler ve şehir bazında kayıt adımları.">
+  <meta property="og:url"         content="https://www.edualist.com/tr/blog/almanya-okul-kayit-rehberi/">
+  <meta property="og:image"       content="https://www.edualist.com/assets/blog/thumb-almanya.webp">
+  <meta property="article:published_time" content="2026-06-07">
+  <meta property="article:modified_time" content="2026-11-17">
+  <meta property="article:author" content="Özlem Çimen">
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Almanya'da Okul Kaydı 2027: Gymnasium, ISK ve Dil Hazırlığı Rehberi">
+  <meta name="twitter:description" content="Gymnasium, Realschule, Hauptschule farkları, DaZ/ISK dil hazırlık sınıfı, gerekli belgeler ve şehir bazında kayıt adımları.">
+  <meta name="twitter:image"       content="https://www.edualist.com/assets/blog/thumb-almanya.webp">
+
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Almanya'da Okul Kayıt Süreci: Türk Aileler İçin Adım Adım Rehber",
+  "description": "Almanya'da okul kaydı nasıl yapılır? Gymnasium, Realschule, uluslararası okul seçimi, dil hazırlığı ve başvuru adımları hakkında kapsamlı rehber.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.edualist.com/#ozlem-cimen",
+    "name": "Özlem Çimen",
+    "jobTitle": "Uluslararası Eğitim Danışmanı",
+    "url": "https://www.edualist.com/hakkimda/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.edualist.com/#organization",
+    "name": "Edualist",
+    "url": "https://www.edualist.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.edualist.com/assets/favicon.svg"
+    }
+  },
+  "datePublished": "2026-06-07T00:00:00+00:00",
+  "dateModified": "2026-11-13T00:00:00+00:00",
+  "wordCount": 1300,
+  "inLanguage": "tr",
+  "url": "https://www.edualist.com/tr/blog/almanya-okul-kayit-rehberi/",
+  "image": "https://www.edualist.com/assets/blog/thumb-almanya.webp",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-summary",
+      ".blog-post-title"
+    ]
+  },
+  "keywords": [
+    "Dubai okul kaydı",
+    "Dubai uluslararası okul",
+    "Edualist",
+    "okul başvurusu",
+    "uluslararası okul kayıt"
+  ]
+}</script>
+
+
+  <link rel="preload" as="image" href="../../assets/hero-bg.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="style" href="../../styles.css?v=16">
+  <link rel="stylesheet" href="../../styles.css?v=16" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../../styles.css?v=16"></noscript>
+  <style>body{background:hsl(35,40%,98%);margin:0}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('../../assets/hero-bg.webp') no-repeat center center/cover}</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.edualist.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.edualist.com/tr/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "Almanya'da Okul Kayıt Süreci: Türk Aileler İçin Rehber", "item": "https://www.edualist.com/tr/blog/almanya-okul-kayit-rehberi/" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Almanya'da Okul Kaydı Nasıl Yapılır?",
+  "description": "Almanya'ya taşınan Türk aileler için federal eğitim sistemini, okul türlerini ve kayıt prosedürünü adım adım anlatan rehber.",
+  "author": {
+    "@type": "Person",
+    "name": "Özlem Çimen",
+    "url": "https://www.edualist.com/hakkimda/"
+  },
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Almanya Okul Sistemini Anlayın",
+      "text": "4 yıl Grundschule (ilkokul) sonrası akademik performansa göre Gymnasium, Realschule veya Hauptschule'ye yönlendirme yapılır."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Almanca Dil Seviyesini Değerlendirin",
+      "text": "Almanya'da en kritik faktör Almanca dil seviyesidir. A1/A2 seviye çocuklar için Deutschkurs ve entegrasyon sınıfları mevcuttur."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Eyalete Göre Farklılıkları Öğrenin",
+      "text": "Her Bundesland'ın kendi eğitim yasası vardır. Bayern ve Baden-Württemberg daha akademik, Berlin ve Hamburg daha esnek yapıdadır."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Yerel Okul Otoritesine (Schulamt) Başvurun",
+      "text": "İkamet adresinizin bağlı olduğu Schulamt veya Bezirksamt üzerinden çocuğunuz için okul atama talebinde bulunun."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Gerekli Belgeleri Hazırlayın",
+      "text": "Pasaport/kimlik, Anmeldebestätigung (ikamet tescili), aşı belgesi (Impfpass), önceki okul transkriptleri (Almanca tercümeli)."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Başvuru Takvimini Takip Edin",
+      "text": "Eylül başlangıcı için Şubat–Nisan arası başvuru idealdir. Uluslararası okullar için daha erken davranın."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "name": "Ücret Yapısını Anlayın",
+      "text": "Devlet okulları ücretsizdir. Uluslararası okullar yıllık 10.000–25.000 € arasındadır. Bazı işverenler eğitim yardımı sağlar."
+    }
+  ]
+}
+  </script>
+
+  <!-- FAQ Schema -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Almanya'da Türk okulu var mı?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Almanya'da MEB müfredatıyla tam zamanlı eğitim veren resmi bir Türk devlet okulu bulunmuyor. Ancak Berlin, Köln, Frankfurt ve Hamburg gibi büyük şehirlerde Türk dernekleri ve Başkonsolosluklar aracılığıyla hafta sonu Türkçe dil okulları aktif biçimde faaliyet gösteriyor. Tam zamanlı eğitim için Almanya'daki Türk aileler çocuklarını Gymnasium, Gesamtschule gibi devlet okullarına ya da uluslararası okullara kaydettiriyor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Almanya'da okul için Almanca zorunlu mu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Alman devlet okullarında öğretim dili büyük ölçüde Almancadır. Yeni gelen öğrenciler için Willkommensklasse (hoş geldin sınıfı) gibi dil destek programları mevcuttur. Uluslararası okullar ise İngilizce veya iki dilli eğitim sunarak Almanca bilmeden kayıt imkânı tanımaktadır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Almanya Gymnasium'a nasıl girilir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Almanya'da Gymnasium'a (üniversiteye hazırlayan lise kolu) geçiş genellikle 4. sınıf sonunda öğretmen tavsiyesiyle belirlenir. Bazı eyaletlerde veli isteği ve öğrenci başarısı birlikte değerlendirilir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Almanya'da okul kaydı için hangi belgeler gerekli?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Almanya'da okul kaydı için Anmeldung (oturma kaydı belgesi), pasaport, aşı kartı ve önceki okul belgelerinin Almanca onaylı çevirisi talep edilmektedir. Kayıt yerel Schulamt veya doğrudan okul aracılığıyla yapılmaktadır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Almanya'da Türk çocukları için özel dil desteği var mı?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Almanya devlet okullarında 'Deutsch als Zweitsprache' (DaZ) programı kapsamında yabancı dilli öğrencilere dil desteği sağlanmaktadır. Büyük şehirlerde Berlin, Frankfurt ve Münih bazı okullarda Türkçe konuşan öğrencilere özel destek de sunulmaktadır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Almanya'da Türk aileler için en uygun eyalet hangisi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Türk toplumunun yoğunluğu nedeniyle Kuzey Ren-Vestfalya (Köln, Düsseldorf) ve Berlin en çok tercih edilen eyaletlerdir. Bu şehirlerdeki okullarda Türkçe konuşan ailelerle iletişim kurma ve destek alma çok daha kolaydır."
+      }
+    }
+  ]
+}
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
+  </script>
+  <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+    <nav class="header-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="/tr/" class="logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/tr/dubai/">Dubai'de Okul</a></li>
+        <li><a href="/tr/#services">Hizmetler</a></li>
+        <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+        <li><a href="/tr/blog/" class="nav-blog-highlight">Blog</a></li>
+        <li><a href="/tr/hakkimda/">Hakkımızda</a></li>
+        <li><a href="/tr/uluslararasi-okul-danismanligi/">İletişim</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="lang-toggle" role="group">
+          <button class="lang-btn" id="langTR" onclick="setLang('tr')">🇹🇷 TR</button>
+          <button class="lang-btn" id="langEN" onclick="setLang('en')">🇬🇧 EN</button>
+        </div>
+        <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="padding:0.45rem 1rem;font-size:0.85rem">Görüşme Planla</a>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Menüyü aç">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="blog-post-hero">
+    <div class="container">
+      <div>
+        <div class="blog-post-meta">
+          <span><a href="../../hakkimda/" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(219,175,46,0.4)">Özlem Çimen</a></span>
+          <span>·</span>
+          <span>7 Haziran 2026</span>
+          <span>·</span>
+          <span>10 dk okuma</span>
+          <span>Güncellendi: 13 Kasım 2026</span>
+        </div>
+        <h1 class="blog-post-title">Almanya'da Okul Kayıt Süreci:<br>Türk Aileler İçin Adım Adım Rehber</h1>
+        <div class="blog-seo-tags">
+          <span class="blog-seo-tag">Almanya okul kayıt</span>
+          <span class="blog-seo-tag">Gymnasium Almanya</span>
+          <span class="blog-seo-tag">uluslararası okul Almanya</span>
+          <span class="blog-seo-tag">Berlin okul</span>
+          <span class="blog-seo-tag">Münih okul</span>
+          <span class="blog-seo-tag">expat eğitim Almanya</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLE -->
+  <main class="blog-post-main">
+    <div class="container">
+      <article class="blog-post-article">
+
+        <a href="/tr/blog/" class="blog-back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        <span>Blog'a Dön</span>
+      </a>
+
+
+        <div class="blog-summary">
+          <strong><span>Özet</span></strong>
+          <p>Almanya'ya taşınan Türk aileler için kapsamlı okul kayıt rehberi. Federal yapı nedeniyle eyaletten eyalete farklılaşan sistem, okul türleri (Gymnasium, Realschule, Hauptschule), zorunlu kayıt prosedürü ve dikkat edilmesi gereken kritik noktaları adım adım açıklıyor.</p>
+        </div>
+        <div class="blog-post-body">
+
+          <p>Almanya'ya taşınan Türk aileler için okul sistemi ilk bakışta oldukça karmaşık görünebilir. Almanya'nın federal yapısı nedeniyle her eyaletin (Bundesland) kendi eğitim yasaları vardır ve bu durum okul sistemini çok katmanlı hale getirir. Ama doğru bilgiye sahip olduğunuzda bu süreç yönetilebilir — hatta avantajlı hale gelir. Bu rehberde Almanya'daki okul türlerini, kayıt sürecini ve Türk aileler için özel ipuçlarını adım adım anlatıyorum.</p>
+
+          <div class="blog-personal-note">
+            <picture>
+              <source srcset="../../assets/founder-avatar-104.webp" type="image/webp">
+              <img src="../../assets/founder-avatar-104.webp" alt="Özlem Çimen" class="blog-personal-note-img" width="52" height="52" loading="lazy" decoding="async">
+            </picture>
+            <div class="blog-personal-note-body">
+              <span class="blog-personal-note-name">Özlem Çimen — Koçtan not</span>
+              <p>Almanya'ya taşınan ailelerle çalışırken her seferinde aynı anı yaşıyorum: Gymnasium, Realschule, Gesamtschule — ve üstelik her eyalette farklı. Ben de bu sistemi ilk incelediğimde o karışıklığı yaşadım. Bu rehberi, o karmaşayı dağıtmak ve size net bir başlangıç noktası vermek için yazdım.</p>
+            </div>
+          </div>
+
+
+          <div class="blog-callout">
+            <strong>Önemli Not:</strong> Almanya'da akademik yıl eyalete göre değişir; Eylül veya Ağustos ortasında başlar. Kayıt için ikamet adresi tescili (Anmeldung) zorunludur — okul kaydından önce bunu tamamlayın.
+          </div>
+
+          <h2>Almanya Okul Sistemi: Çok Katmanlı Yapı</h2>
+
+          <p>Almanya'da ilkokul (Grundschule) 4 yıldır (Berlin ve Brandenburg'da 6 yıl). İlkokul sonrasında çocuklar akademik performanslarına göre farklı okul türlerine yönlendirilir. Bu yönlendirme kritik bir karar noktasıdır ve aileler olarak hazırlıklı olmanız gerekir.</p>
+
+          <div class="blog-school-types">
+            <div class="blog-school-card top-gold">
+              <span class="blog-school-badge badge-academic">Okulye Hazırlık</span>
+              <h4>Gymnasium</h4>
+              <p>En akademik yol. Abitur sınavıyla biter ve okul girişine doğrudan hak verir. 5. sınıftan 12–13. sınıfa kadar sürer. Yüksek akademik beklenti.</p>
+            </div>
+            <div class="blog-school-card top-red">
+              <span class="blog-school-badge badge-practical">Pratik Odaklı</span>
+              <h4>Realschule</h4>
+              <p>Orta düzey akademik program. Meslek eğitimi veya Gymnasium'a geçiş imkânı sunar. 5–10. sınıf arası. Daha esnek bir yol.</p>
+            </div>
+            <div class="blog-school-card top-navy">
+              <span class="blog-school-badge badge-free">Karma</span>
+              <h4>Gesamtschule</h4>
+              <p>Tüm seviyeleri bünyesinde barındıran kapsamlı okul. Çocukların ilerleyişine göre yönlendirme yapılır. Esnekliği nedeniyle expat aileler için iyi bir başlangıç.</p>
+            </div>
+            <div class="blog-school-card top-green">
+              <span class="blog-school-badge badge-intl">İngilizce Eğitim</span>
+              <h4>Uluslararası Okul</h4>
+              <p><a href="/tr/blog/ib-alevel-amerikan-mufredat-karsilastirma/" style="color:var(--accent,#DBAF2E);font-weight:600">IB veya American/British müfredatı</a>. Almanca bilgisi gerekmez. Berlin, Münih, Hamburg, Frankfurt'ta yaygın. Yıllık 10.000–30.000 € ücret.</p>
+            </div>
+          </div>
+
+          <div class="blog-callout blog-callout-red">
+            <strong>Kritik Uyarı:</strong> Almanca bilmeden Alman devlet okuluna başlamak çok zordur. Dil hazırlığı olmadan yapılan kayıtlar hem çocuk hem aile için stresli bir süreç yaratır. Önce dil seviyesini değerlendirin.
+          </div>
+
+          <h2>En Kritik Konu: Almanca Dil Seviyesi</h2>
+
+          <p>Almanya'da devlet okullarının eğitim dili Almancadır. Çocuğunuzun dil seviyesi, okul türü seçimini doğrudan belirler. Aşağıdaki tablo bir başlangıç noktası sunar:</p>
+
+          <table class="blog-lang-table">
+            <thead>
+              <tr>
+                <th>Dil Seviyesi</th>
+                <th>Seviye</th>
+                <th>Öneri</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Almanca yok</td>
+                <td><span class="level-badge level-a">A0</span></td>
+                <td>Uluslararası okul veya yoğun Almanca kursu + Vorbereitungsklasse</td>
+              </tr>
+              <tr>
+                <td>Temel Almanca</td>
+                <td><span class="level-badge level-a">A1–A2</span></td>
+                <td>Gesamtschule + destek sınıfı (Förderklasse) ile başlayın</td>
+              </tr>
+              <tr>
+                <td>Orta Almanca</td>
+                <td><span class="level-badge level-b">B1–B2</span></td>
+                <td>Realschule veya Gesamtschule uygun; akademik takviye önerilir</td>
+              </tr>
+              <tr>
+                <td>İleri Almanca</td>
+                <td><span class="level-badge level-c">C1+</span></td>
+                <td>Gymnasium dahil tüm okul türleri için hazır</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h3>Vorbereitungsklasse nedir?</h3>
+          <p>Pek çok Alman okulu, dil seviyesi yetersiz olan yabancı çocuklar için "Vorbereitungsklasse" (hazırlık sınıfı) sunar. Bu sınıflarda çocuklar yoğun Almanca öğrenir ve ana sınıfa entegre olmaya hazırlanır. Genellikle 1 yıl sürer ve devlet okullarında ücretsizdir.</p>
+
+          <div class="blog-post-cta glass" style="margin:2rem 0">
+            <h3>Çocuğunuza ve dilinize uygun okul tipini birlikte belirleyelim</h3>
+            <p>Almanya'ya taşınmadan önce doğru okul stratejisini netleştirmeniz çok zaman kazandırır.</p>
+            <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="display:inline-flex">Ücretsiz Görüşme Planla</a>
+          </div>
+
+          <h2>Eyalete Göre Farklılıklar</h2>
+
+          <p>Almanya'nın 16 eyaletinin her birinde eğitim sistemi farklılık gösterir. Türk aileler için en fazla tercih edilen şehirlerdeki genel durum şöyledir:</p>
+
+          <p><em>Berlin</em> — Gesamtschule ağırlıklı, uluslararası okul seçeneği en geniş şehir. Expat aileler için en uygun. İlkokul 6 yıl.</p>
+
+          <p><em>Münih (Bayern)</em> — Almanya'nın en seçici eyaleti. Gymnasium standardı yüksek. Çocuğun akademik seviyesi güçlüyse ideal.</p>
+
+          <p><em>Hamburg</em> — Esnek yapı, güçlü uluslararası okul seçeneği. Liman şehri kültürüyle kozmopolit bir ortam.</p>
+
+          <p><em>Frankfurt</em> — İş merkezi olması nedeniyle büyük uluslararası okul ağı. Finans sektöründe çalışan expat ailelerin yoğun tercih ettiği şehir.</p>
+
+          <h2>Kayıt Süreci: 8 Adım</h2>
+
+          <ol class="blog-steps">
+            <li>
+              <span class="blog-step-num">1</span>
+              <div><strong>Anmeldung (ikamet tescili) yapın</strong> — Almanya'ya taşındıktan sonra ilk 14 gün içinde yerel Bürgeramt'ta adres kaydı yaptırmanız zorunludur. Okul kaydı için bu belge şarttır.</div>
+            </li>
+            <li>
+              <span class="blog-step-num">2</span>
+              <div><strong>Çocuğunuzun Almanca seviyesini değerlendirin</strong> — Dil seviyesine göre okul türüne karar verin. Gerekirse önce yoğun Almanca kursuna yönelin; bu süreç aceleye gelmemelidir.</div>
+            </li>
+            <li>
+              <span class="blog-step-num">3</span>
+              <div><strong>Bölgenizdeki okul listesini öğrenin</strong> — Almanya'da çoğu devlet okulunda ikamet bölgesi (Schulbezirk) belirleyicidir. Evinizin bağlı olduğu okul Schulamt'tan öğrenilebilir.</div>
+            </li>
+            <li>
+              <span class="blog-step-num">4</span>
+              <div><strong>Okulu ziyaret edin ve müdürle görüşün</strong> — Alman okulları genellikle yeni öğrenci kabulü için randevu alınmasını ister. Önceden iletişime geçin; mümkünse bir tercüman eşliğinde gidin.</div>
+            </li>
+            <li>
+              <span class="blog-step-num">5</span>
+              <div><strong>Seviye tespiti yapılır</strong> — Okul, çocuğun hangi sınıfa yerleştirileceğini belirlemek için kısa bir değerlendirme yapabilir. Bu özellikle dil ve matematik için geçerlidir.</div>
+            </li>
+            <li>
+              <span class="blog-step-num">6</span>
+              <div><strong>Gerekli belgeleri hazırlayın</strong> — Anmeldung belgesi, pasaport, önceki okul transkriptleri (Almanca veya İngilizce tercümeli), aşı kartı. Bazı eyaletler ek belgeler isteyebilir.</div>
+            </li>
+            <li>
+              <span class="blog-step-num">7</span>
+              <div><strong>Kayıt formunu doldurun</strong> — Devlet okulları için Schulamt veya doğrudan okul müdürlüğü üzerinden resmi kayıt yapılır. Uluslararası okullar için doğrudan okula başvurulur; pek çoğu öğrenci ve aile için ayrı bir <a href="/tr/blog/uluslararasi-okul-mulakat-sorulari/" style="color:var(--accent,#DBAF2E);font-weight:600">mülakat süreci</a> uygular.</div>
+            </li>
+            <li>
+              <span class="blog-step-num">8</span>
+              <div><strong>Entegrasyon ve destek planını oluşturun</strong> — İlk aylar hem çocuk hem aile için yoğundur. Vorbereitungsklasse, özel Almanca dersleri ve sosyal aktiviteler uyum sürecini hızlandırır.</div>
+            </li>
+          </ol>
+
+          <h2>Başvuru Takvimi</h2>
+          <p>Almanya'da okul başvuruları için genel takvim (eyalete göre değişebilir):</p>
+
+          <div class="blog-timeline">
+            <div class="blog-tl-item">
+              <div class="blog-tl-month">Kas–Ara</div>
+              <div class="blog-tl-label">Araştırma &amp; dil değerlendirme</div>
+            </div>
+            <div class="blog-tl-item active">
+              <div class="blog-tl-month">Oca–Şub</div>
+              <div class="blog-tl-label">Okul ziyaretleri &amp; başvurular</div>
+            </div>
+            <div class="blog-tl-item">
+              <div class="blog-tl-month">Mar–May</div>
+              <div class="blog-tl-label">Seviye tespiti &amp; kabul</div>
+            </div>
+            <div class="blog-tl-item">
+              <div class="blog-tl-month">Haz–Tem</div>
+              <div class="blog-tl-label">Dil hazırlığı</div>
+            </div>
+            <div class="blog-tl-item">
+              <div class="blog-tl-month">Ağu–Eyl</div>
+              <div class="blog-tl-label">Okul başlangıcı</div>
+            </div>
+          </div>
+
+          <h2>Gerekli Belgeler</h2>
+
+          <table class="blog-docs-table">
+            <thead>
+              <tr>
+                <th>Belge</th>
+                <th>Açıklama</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Anmeldungsbestätigung</td>
+                <td>İkamet tescil belgesi — okul kaydı için zorunlu</td>
+              </tr>
+              <tr>
+                <td>Pasaport / Kimlik</td>
+                <td>Çocuğun ve ebeveynlerin geçerli pasaportu</td>
+              </tr>
+              <tr>
+                <td>Aufenthaltstitel</td>
+                <td>Oturma izni veya vize belgesi</td>
+              </tr>
+              <tr>
+                <td>Schulzeugnisse</td>
+                <td>Önceki okul karneleri — Almanca tercüme önerilir</td>
+              </tr>
+              <tr>
+                <td>Impfausweis</td>
+                <td>Aşı kartı — özellikle Masern (kızamık) aşısı kontrol edilir</td>
+              </tr>
+              <tr>
+                <td>Lichtbild</td>
+                <td>Vesikalık fotoğraf (bazı okullar ister)</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h2>Ücretler: Devlet mi, Özel mi?</h2>
+
+          <p>Almanya'da devlet okulları tamamen ücretsizdir — üniforma, kitap ve ek malzeme masrafları çok azdır. Bu, diğer ülkelere kıyasla büyük bir avantajdır. Ancak Almanca dil bariyeri, pek çok expat aileyi uluslararası okullara yönlendirmektedir. İngiltere'yi değerlendiriyorsanız devlet ve özel okul seçenekleri arasındaki farkları karşılaştıran <a href="../ingiltere-devlet-ozel-okul/">İngiltere'de devlet mi özel mi okul</a> yazımıza bakabilirsiniz.</p>
+
+          <p>Uluslararası okullar yıllık 10.000–30.000 € arasında ücret talep eder. Berlin ve Münih'teki bazı okullar bu rakamın üzerinde olabilir. İşvereninizin eğitim yardımı (Schulkostenbeihilfe) sağlayıp sağlamadığını kontrol edin. Almanya'yı Dubai, İngiltere ve diğer ülkelerle karşılaştırmalı görmek için <a href="../yurtdisi-egitim-maliyet-karsilastirma/">Yurt Dışı Eğitim Maliyet Karşılaştırması</a> rehberimize bakın.</p>
+
+          <div class="blog-callout">
+            <strong>Pratik Öneri:</strong> Almanca öğrenimine hemen başlayın — çocuklar için Goethe-Institut'un A1–B1 kursları mükemmel bir başlangıç noktasıdır. Almanca konuşan bir aile ile dil ortaklığı (Tandem) da çok etkili bir yöntemdir.
+          </div>
+
+        <aside class="blog-author-box" style="display:flex;gap:1.1rem;align-items:flex-start;margin:2.5rem 0;padding:1.4rem 1.5rem;border:1px solid var(--border-card,rgba(11,33,58,.08));border-left:3px solid var(--accent,#DBAF2E);border-radius:10px;background:var(--bg-card,rgba(11,33,58,.02))">
+          <picture>
+            <source srcset="/assets/founder-avatar-160.webp" type="image/webp">
+            <img src="/assets/founder-avatar-160.webp" alt="Özlem Çimen" width="72" height="72" loading="lazy" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;flex-shrink:0;border:2px solid var(--accent,#DBAF2E)">
+          </picture>
+          <div>
+            <p style="margin:0;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Yazar</p>
+            <p style="margin:.15rem 0 .4rem;font-size:1.1rem;font-weight:700"><a href="/tr/hakkimda/" style="color:var(--primary,#0b213a);text-decoration:none">Özlem Çimen</a></p>
+            <p style="margin:0;font-size:.95rem;line-height:1.7">Uluslararası eğitim danışmanı ve Edualist'in kurucusu. 20 yılı aşkın süre TED İstanbul Koleji, ENKA Okulları ve IICS'te öğretmen, bölüm başkanı ve yönetici olarak çalıştı; çocuklarını 5 ülkede uluslararası okullarda büyüttü.</p>
+            <p style="margin:.5rem 0 0;font-size:.9rem"><a href="/tr/hakkimda/" style="color:var(--accent-hover,#b8921f);font-weight:600">Özlem Çimen hakkında →</a></p>
+          </div>
+        </aside>
+        <aside class="blog-cluster-box" style="margin:2rem 0;padding:1.4rem 1.5rem;border-radius:10px;background:var(--bg-warm-secondary,#f3efe8)">
+          <p style="margin:0 0 .8rem;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Bu konudaki tüm rehberler</p>
+          <p style="margin:0 0 .9rem;font-size:1.15rem;font-weight:700;color:var(--primary,#0b213a)">Ülke Ülke Okul Rehberleri</p>
+          <ul style="margin:0;padding-left:1.1rem;columns:2 260px;column-gap:2rem;line-height:1.6">
+            <li style="break-inside:avoid"><a href="/tr/blog/almanyada-turk-okulu-var-mi/" style="color:var(--primary,#0b213a)">Almanya'da Türk Okulu ve Türkçe Eğitim Var mı?</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/ingiltere-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">İngiltere Okul Kayıt Rehberi: UK Okul Sistemi</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/ingiltere-devlet-ozel-okul/" style="color:var(--primary,#0b213a)">İngiltere'de Devlet Okulu mu, Özel Okul mu?</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/fransa-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">Fransa'da Okul Kaydı: Türk Aileler İçin Rehber</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/hollanda-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">Hollanda'da Okul Kaydı ve Müfredat Rehberi</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/italya-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">İtalya'da Okul Kaydı: Türk Aileler İçin Rehber</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/ispanya-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">İspanya Uluslararası Okul Rehberi 2026</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/kanada-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">Kanada'da Okul Kaydı: Türk Aileler İçin Rehber</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/katar-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">Katar'da Uluslararası Okul Kaydı 2026: Doha</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/ingilterede-turk-okulu-var-mi/" style="color:var(--primary,#0b213a)">İngiltere'de Türk Okulu Var Mı? 2026</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/isvicre-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">İsviçre'de Okul Kaydı: Türk Aileler İçin Rehber</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/abd-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">ABD'de Okul Kaydı: Türk Aileler İçin Rehber</a></li>
+          </ul>
+        </aside>
+          <div class="blog-faq">
+          <h2>Türk Ailelerin En Çok Sorduğu Sorular</h2>
+
+          <div class="faq-item">
+            <h3 class="faq-q">Almanya'da Türk okulu var mı?</h3>
+            <p class="faq-a">Evet — ama MEB müfredatıyla tam zamanlı eğitim veren resmi bir Türk devlet okulu değil. Almanya'da yaklaşık 4 milyon Türk kökenli kişi yaşıyor ve Berlin, Köln, Frankfurt, Hamburg gibi büyük şehirlerde Türk dernekleri ile Başkonsolosluklar aracılığıyla hafta sonu Türkçe dil okulları aktif biçimde faaliyet gösteriyor. Bu programlar çocuğunuzun Türkçe okuma-yazma becerisini korumasına destek oluyor. Tam zamanlı eğitim için Almanya'daki Türk aileler çocuklarını devlet okullarına (Gymnasium, Gesamtschule) ya da uluslararası okullara kaydettiriyor. Maarif Vakfı okulları ve tüm seçenekler için <a href="../almanyada-turk-okulu-var-mi/">Almanya'da Türk Okulu rehberimize</a> bakabilirsiniz.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q">Çocuğum hiç Almanca bilmiyor, ne yapmalıyım?</h3>
+            <p class="faq-a">Öncelikle yoğun bir Almanca kursuna başlayın. Ardından Vorbereitungsklasse sunan bir Gesamtschule veya uluslararası okul tercih edin. Aceleyle devlet okuluna kayıt yaptırmak genellikle olumsuz sonuçlar doğurur.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q">Türkiye'deki okul notu Almanya'da geçerli mi?</h3>
+            <p class="faq-a">Transkriptler Almanca'ya çevrilmeli ve bazı eyaletlerde apostil onayı gerekebilir. Almanya, Türk eğitim belgelerini tanır; ancak sınıf yerleştirme okul tarafından yeniden değerlendirilebilir.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q">Gymnasium'a doğrudan başlamak mümkün mü?</h3>
+            <p class="faq-a">Çocuğunuzun akademik seviyesi ve Almanca yeterliliği güçlüyse evet. Ancak Almanca yeterliliği olmadan Gymnasium çok zorlu bir deneyim olabilir; başlangıçta Gesamtschule daha sağlıklı bir tercih olabilir.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q">Hangi şehir daha kolay entegrasyon sağlar?</h3>
+            <p class="faq-a">Berlin, çok kültürlü yapısı ve geniş uluslararası okul ağıyla en esnek şehirdir. Münih akademik açıdan güçlü ama daha bütünleşik bir Almanca ortamı gerektirir.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q">Almanya'da Türk çocukları için özel dil desteği var mı?</h3>
+            <p class="faq-a">Almanya devlet okullarında 'Deutsch als Zweitsprache' (DaZ) programı kapsamında yabancı dilli öğrencilere dil desteği sağlanmaktadır. Büyük şehirlerde Berlin, Frankfurt ve Münih bazı okullarda Türkçe konuşan öğrencilere özel destek de sunulmaktadır.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q">Almanya'da Türk aileler için en uygun eyalet hangisi?</h3>
+            <p class="faq-a">Türk toplumunun yoğunluğu nedeniyle Kuzey Ren-Vestfalya (Köln, Düsseldorf) ve Berlin en çok tercih edilen eyaletlerdir. Bu şehirlerdeki okullarda Türkçe konuşan ailelerle iletişim kurma ve destek alma çok daha kolaydır.</p>
+          </div>
+
+                    </div>
+<!-- CTA -->
+          <div class="blog-post-cta glass">
+            <h3>Aileniz için doğru okulu birlikte bulalım</h3>
+            <p>Almanya'nın karmaşık eğitim sisteminde kişisel rehberlik için Özlem Çimen ile ücretsiz bir görüşme planlayın.</p>
+            <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary">Ücretsiz Görüşme Planla →</a>
+          </div>
+
+
+        </div>
+
+      </article>
+    </div>
+
+    <div class="container" style="padding:0 0 2rem;">
+      <p style="margin:0;padding:1rem 1.25rem;background:hsla(43,60%,92%,0.7);border-left:3px solid var(--accent,#DBAF2E);border-radius:0 6px 6px 0;font-size:0.95rem;line-height:1.8;">
+        <strong>İlgili Rehberler:</strong><br>
+        <a href="/tr/blog/yurtdisi-egitim-maliyet-karsilastirma/" style="color:var(--accent,#DBAF2E);font-weight:500;">Yurt Dışı Eğitim Maliyet Karşılaştırması</a>
+        <a href="/tr/blog/ib-alevel-amerikan-mufredat-karsilastirma/" style="color:var(--accent,#DBAF2E);font-weight:500;">IB, A-Level, Amerikan Müfredat Karşılaştırması</a>
+        <a href="/tr/blog/dubai-en-iyi-uluslararasi-okullar/" style="color:var(--accent,#DBAF2E);font-weight:500;">Dubai'de En İyi 23 KHDA Outstanding Okul</a>
+      </p>
+    </div>
+  </main>
+
+
+  <!-- RELATED POSTS -->
+  <section class="blog-related-section">
+    <div class="container">
+      <h2>İlgili Yazılar</h2>
+      <div class="blog-related-grid">
+        <a href="../ingiltere-okul-kayit-rehberi/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-ingiltere.webp" alt="İngiltere'de Okul Kayıt Rehberi" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>İngiltere'de Okul Kayıt Rehberi</span>
+            </div>
+            <div class="blog-related-card-meta">7 Haziran 2026 · 10 dk</div>
+          </div>
+        </a>
+        <a href="../fransa-okul-kayit-rehberi/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-fransa.webp" alt="Fransa'da Okul Kayıt Rehberi" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>Fransa'da Okul Kayıt Rehberi</span>
+            </div>
+            <div class="blog-related-card-meta">7 Haziran 2026 · 10 dk</div>
+          </div>
+        </a>
+        <a href="../hollanda-okul-kayit-rehberi/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-hollanda.webp" alt="Hollanda'da Okul Kayıt Rehberi" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>Hollanda'da Okul Kaydı Rehberi</span>
+            </div>
+            <div class="blog-related-card-meta">7 Haziran 2026 · 10 dk</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Özlem Çimen, 20 yılı aşkın eğitim deneyimiyle uluslararası okul seçimi ve akademik koçluk hizmetlerinde ailelere rehberlik etmektedir.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Hızlı Linkler</h4>
+          <ul class="footer-links">
+            <li><a href="/tr/neden-biz/">Neden Biz?</a></li>
+            <li><a href="/tr/hakkimda/">Hakkımda</a></li>
+            <li><a href="/tr/uluslararasi-okul-danismanligi/">Görüşme Planla</a></li>
+            <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+            <li><a href="/tr/blog/">Blog <span class="nav-count-badge">92</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>İletişim</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div><span>Dubai, Birleşik Arap Emirlikleri</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <div><a href="https://www.linkedin.com/company/myedualist/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. Tüm hakları saklıdır. / All Rights Reserved.</div>
+        <div><a href="/tr/gizlilik-politikasi/" style="color:inherit;opacity:0.7">Gizlilik Politikası</a></div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky WhatsApp -->
+  <a href="https://api.whatsapp.com/send?phone=971502709379&text=Merhaba,%20Daha%20fazla%20bilgi%20almak%20istiyorum" target="_blank" rel="noopener noreferrer"
+     class="whatsapp-sticky" aria-label="Chat on WhatsApp" onclick="if(typeof gtag==='function'){gtag('event','whatsapp_click',{event_category:'engagement',event_label:'WhatsApp Sticky'});gtag('event','conversion',{send_to:'AW-18221941570/UASSCN7p18QcEMKG8_BD'});}">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.553 4.122 1.523 5.854L.057 23.57a.5.5 0 0 0 .611.611l5.718-1.466A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.9a9.9 9.9 0 0 1-5.042-1.377l-.361-.214-3.741.98.999-3.648-.235-.374A9.86 9.86 0 0 1 2.1 12C2.1 6.533 6.533 2.1 12 2.1S21.9 6.533 21.9 12 17.467 21.9 12 21.9z"/>
+    </svg>
+    <span class="whatsapp-sticky-label">WhatsApp</span>
+  </a>
+
+  <!-- EduBot -->
+  <button class="chatbot-btn" id="chatbot-btn" aria-label="EduBot">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <span class="chatbot-btn-label">EduBot</span>
+  </button>
+
+  <div class="chatbot-popup" id="chatbot-popup" hidden>
+    <div class="chatbot-popup-header">
+      <span>EduBot</span>
+      <button class="chatbot-popup-close" id="chatbot-close" aria-label="Close">✕</button>
+    </div>
+    <iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe>
+  </div>
+
+    <script>
+    
+    const toggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      toggle.classList.toggle('active', open);
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+<script>
+  window.setLang = function (l) {
+    if (l === document.documentElement.lang) return;
+    try { localStorage.setItem('edualist_lang', l); } catch (e) {}
+    document.cookie = 'edualist_lang=' + l + ';path=/;max-age=31536000;samesite=lax';
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    location.href = alt ? new URL(alt.getAttribute('href'), location.href).pathname : '/' + l + '/';
+  };
+  document.querySelectorAll('.lang-btn').forEach(function (b) {
+    var l = b.getAttribute('data-lang') || (b.id === 'langEN' ? 'en' : b.id === 'langTR' ? 'tr' : '');
+    b.classList.toggle('active', l === document.documentElement.lang);
+    if (b.hasAttribute('data-lang')) b.addEventListener('click', function () { setLang(l); });
+  });
+</script>
+</body>
+</html>

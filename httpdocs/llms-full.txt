@@ -114,7 +114,7 @@ The following clusters map related articles for multi-part questions.
 
 ## Abu Dhabi'nin En İyi Uluslararası Okulları 2026: ADEK, Ücretler ve Karşılaştırma
 
-URL: https://www.edualist.com/blog/abu-dhabi-uluslararasi-okullar/
+URL: https://www.edualist.com/tr/blog/abu-dhabi-uluslararasi-okullar/
 Language: Turkish
 Published: 2026-06-23
 Updated: 2026-06-23
@@ -478,7 +478,7 @@ Updated: 2026-06-23
 
 ## Almanya'da Türk Okulu Var Mı? Okul Kaydı Rehberi 2026
 
-URL: https://www.edualist.com/blog/almanya-okul-kayit-rehberi/
+URL: https://www.edualist.com/tr/blog/almanya-okul-kayit-rehberi/
 Language: Turkish
 Published: 2026-06-07
 Updated: 2026-06-07
@@ -815,7 +815,7 @@ Almanya'ya taşınan Türk aileler için okul sistemi ilk bakışta oldukça kar
 
 ## Almanya'da Türk Okulu Var Mı? (2026 Güncel Rehber)
 
-URL: https://www.edualist.com/blog/almanyada-turk-okulu-var-mi/
+URL: https://www.edualist.com/tr/blog/almanyada-turk-okulu-var-mi/
 Language: Turkish
 Published: 2026-09-14
 Updated: 2026-09-14
@@ -1159,7 +1159,7 @@ Almanya'ya taşınan Türk ailelerin aklındaki ilk sorulardan biri bu: "Almanya
 
 ## The Anxious Generation — Ergen Ruh Sağlığı
 
-URL: https://www.edualist.com/blog/anxious-generation-ergen-ruh-sagligi/
+URL: https://www.edualist.com/tr/blog/anxious-generation-ergen-ruh-sagligi/
 Language: Turkish
 Published: 2026-06-29
 Updated: 2026-06-29
@@ -1451,7 +1451,7 @@ Updated: 2026-06-29
 
 ## BAE'de Uluslararası Okul Seçimi Rehberi
 
-URL: https://www.edualist.com/blog/bae-uluslararasi-okul-rehberi/
+URL: https://www.edualist.com/tr/blog/bae-uluslararasi-okul-rehberi/
 Language: Turkish
 Published: 2026-06-10
 Updated: 2026-06-10
@@ -2190,7 +2190,7 @@ Updated: 2026-06-10
 
 ## CAT4 Sınavı Nedir? Dubai'de Okul Başvurularında Hazırlık Rehberi
 
-URL: https://www.edualist.com/blog/cat4-sinavi-nedir/
+URL: https://www.edualist.com/tr/blog/cat4-sinavi-nedir/
 Language: Turkish
 Published: 2026-09-10
 Updated: 2026-09-10
@@ -2565,7 +2565,7 @@ A: Edualist'in okul başvuru süreci araştırmasına göre KHDA Outstanding oku
 
 ## Çocuğumu Yurt Dışında Okutmalı Mıyım? Blog
 
-URL: https://www.edualist.com/blog/cocugumu-yurtdisinda-okutmali-miyim/
+URL: https://www.edualist.com/tr/blog/cocugumu-yurtdisinda-okutmali-miyim/
 Language: Turkish
 Published: 2026-06-07
 Updated: 2026-06-07
@@ -3086,7 +3086,7 @@ Bu soruyu son yıllarda yüzlerce Türk aileden duydum. WhatsApp gruplarında, D
 
 ## Çocuğunuz Yurt Dışında Okumaya Hazır Mı?
 
-URL: https://www.edualist.com/blog/cocugunuz-yurt-disinda-okumaya-hazir-mi/
+URL: https://www.edualist.com/tr/blog/cocugunuz-yurt-disinda-okumaya-hazir-mi/
 Language: Turkish
 Published: 2026-06-10
 Updated: 2026-06-10
@@ -3448,7 +3448,7 @@ Updated: 2026-06-10
 
 ## Dubai'de Başarılı Türk Öğrenci Rehberi
 
-URL: https://www.edualist.com/blog/dubai-basarili-turk-ogrenciler/
+URL: https://www.edualist.com/tr/blog/dubai-basarili-turk-ogrenciler/
 Language: Turkish
 Published: 2026-07-01
 Updated: 2026-07-01
@@ -3752,7 +3752,7 @@ Updated: 2026-07-01
 
 ## Dubai'de Eğitim Sistemi Nasıl Çalışır? KHDA Rehberi 2026
 
-URL: https://www.edualist.com/blog/dubai-egitim-sistemi/
+URL: https://www.edualist.com/tr/blog/dubai-egitim-sistemi/
 Language: Turkish
 Published: 2026-07-01
 Updated: 2026-07-01
@@ -4178,7 +4178,7 @@ Dubai'ye taşınmayı düşünen ya da yeni taşınan Türk aileler için en tem
 
 ## Dubai'nin En İyi 23 Uluslararası Okulu 2026 — KHDA Outstanding
 
-URL: https://www.edualist.com/blog/dubai-en-iyi-uluslararasi-okullar/
+URL: https://www.edualist.com/tr/blog/dubai-en-iyi-uluslararasi-okullar/
 Published: 2026-06-08
 Updated: 2026-06-08
 
@@ -4332,7 +4332,7 @@ CTA: /en/academic-coaching (free consultation)
 
 ## Dubai'de Özel Eğitim: Disleksi, ADHD, Otizm ve Üstün Zekâ Rehberi
 
-URL: https://www.edualist.com/blog/dubai-ozel-egitim-sen-rehberi/
+URL: https://www.edualist.com/tr/blog/dubai-ozel-egitim-sen-rehberi/
 Language: Turkish
 Updated: 2026-11-22
 Dil: Türkçe
@@ -4385,7 +4385,7 @@ CTA: /en/international-school-consulting (free school consultation)
 
 ## Dubai'de Hangi Okul Hangi Üniversiteye Gönderiyor?
 
-URL: https://www.edualist.com/blog/dubai-okul-universite-yerlesim/
+URL: https://www.edualist.com/tr/blog/dubai-okul-universite-yerlesim/
 Language: Turkish
 Updated: 2026-11-22
 Dil: Türkçe
@@ -4409,7 +4409,7 @@ CTA: /uluslararasi-okul-danismanligi (ücretsiz okul danışmanlığı görüşm
 
 ## Çocuğum IB'ye Hazır mı? 8 Soruda Değerlendirme
 
-URL: https://www.edualist.com/blog/cocugum-ib-ye-hazir-mi/
+URL: https://www.edualist.com/tr/blog/cocugum-ib-ye-hazir-mi/
 Language: Turkish
 Updated: 2026-11-22
 Dil: Türkçe
@@ -4438,7 +4438,7 @@ CTA: /uluslararasi-akademik-kocluk (ücretsiz keşif görüşmesi)
 
 ## Dubai'ye Taşınma Takvimi 2027: Türk Ailelerin Aylar Öncesinden Başlaması Gereken 7 Adım
 
-URL: https://www.edualist.com/blog/dubai-tasima-takvimi-2027/
+URL: https://www.edualist.com/tr/blog/dubai-tasima-takvimi-2027/
 Language: Turkish
 Updated: 2026-11-22
 EN: https://www.edualist.com/en/blog/dubai-relocation-timeline-2027/
@@ -4449,13 +4449,13 @@ Eylül 2027 için Dubai'ye taşınan Türk aileler için okul merkezli adım ad�
 
 URL: https://www.edualist.com/en/blog/dubai-relocation-timeline-2027/
 Language: Turkish
-TR: https://www.edualist.com/blog/dubai-tasima-takvimi-2027/
+TR: https://www.edualist.com/tr/blog/dubai-tasima-takvimi-2027/
 
 School-centred relocation guide for Turkish families targeting September 2027 in Dubai. 7 Steps: (1) 9–12 months before: research and decide — Dubai vs Abu Dhabi, neighbourhood, curriculum (IB/British/American), salary vs cost-of-living; (2) 8–10 months before (MOST CRITICAL): school applications — KHDA Outstanding schools (JESS, Repton, Nord Anglia, Kings, GEMS Wellington) close in January-February, apply to at least 3 schools simultaneously, non-refundable fees 500–1,500 AED per application; (3) 6–8 months before: Turkish document chain — school/MoE authentication (1-2 wks) + sworn translation (3-5 days) + apostille Ministry of Foreign Affairs (3-7 days) + UAE Consulate attestation (5-10 days), total 6-8 weeks; (4) 4–6 months before: visa — employment visa (employer-sponsored, 2 years, 4-6 weeks processing) + dependent visa for spouse and children (required for school enrolment) + Golden Visa option (10 years, AED 2M+ investment or exceptional talent); (5) 3–4 months before: housing — select neighbourhood by school catchment, popular family areas (Jumeirah 180k–280k AED/yr villa, Mirdif 120k–180k, Arabian Ranches 150k–220k, JLT/Motor City 90k–140k apartment), annual cheque rent system, 5-10% deposit; (6) 1–2 months before: Emirates ID (biometrics, 1-3 weeks), mandatory health insurance (DHA requirement for all employees and dependants), bank account, children's vaccination records; (7) After arrival: school orientation, EAL support programme, Third Culture Kid (TCK) adjustment (3-6 months), maintaining Turkish language. Key risk: delaying the school application — a delayed visa can be resolved but a full school is unrecoverable.
 
 ## Dubai Okul Kaydı: Apostil, Transfer Certificate, Emirates ID ve KHDA Veli-Okul Sözleşmesi Rehberi
 
-URL: https://www.edualist.com/blog/dubai-okul-kaydi-apostil-rehberi/
+URL: https://www.edualist.com/tr/blog/dubai-okul-kaydi-apostil-rehberi/
 Language: Turkish
 EN: https://www.edualist.com/en/blog/dubai-school-enrollment-documents-guide/
 
@@ -4894,7 +4894,7 @@ Dubai'de okul kaydı için 4 kritik konu: (1) Apostil ve belge onayı — Türki
 
 ## Dubai'ye Gelmeden Önce Bilmeniz Gerekenler
 
-URL: https://www.edualist.com/blog/dubai-gelmeden-once-bilmeniz-gerekenler/
+URL: https://www.edualist.com/tr/blog/dubai-gelmeden-once-bilmeniz-gerekenler/
 Language: Turkish
 Published: 2026-06-07
 Updated: 2026-06-07
@@ -5195,7 +5195,7 @@ Dubai'ye taşınma kararını verdiğinizde, genellikle heyecan ve umut ön plan
 
 ## Dubai'de Okul Başvurusu Nasıl Yapılır? 2026
 
-URL: https://www.edualist.com/blog/dubai-okul-basvuru-nasil-yapilir/
+URL: https://www.edualist.com/tr/blog/dubai-okul-basvuru-nasil-yapilir/
 Language: Turkish
 Published: 2026-06-23
 Updated: 2026-06-23
@@ -5602,7 +5602,7 @@ A: Edualist'in gözlemlediği 5 sık hata: (1) Çok geç başvurmak — DIA, JES
 
 ## Dubai Okul Bekleme Listesi: Nasıl Girilir, Ne Zaman Başvurulur?
 
-URL: https://www.edualist.com/blog/dubai-okul-bekleme-listesi/
+URL: https://www.edualist.com/tr/blog/dubai-okul-bekleme-listesi/
 Language: Turkish
 Published: 2026-09-11
 Updated: 2026-09-11
@@ -6073,7 +6073,7 @@ Dubai'ye taşınmaya karar verdiğinizde ilk çarpan gerçeklerden biri bu oluyo
 
 ## Dubai Okul Bursları 2026: Başvuru Yolları ve KHDA Okulları
 
-URL: https://www.edualist.com/blog/dubai-okul-burs-imkanlari/
+URL: https://www.edualist.com/tr/blog/dubai-okul-burs-imkanlari/
 Language: Turkish
 Published: 2026-06-23
 Updated: 2026-06-23
@@ -6465,7 +6465,7 @@ Updated: 2026-06-23
 
 ## Dubai Okul Kaydı 2026: Adım Adım Rehber ve Belge Listesi
 
-URL: https://www.edualist.com/blog/dubai-okul-kayit-rehberi/
+URL: https://www.edualist.com/tr/blog/dubai-okul-kayit-rehberi/
 Language: Turkish
 Published: 2026-06-07
 Updated: 2026-06-07
@@ -6896,7 +6896,7 @@ A: Edualist'e göre September dönemi için ideal başvuru zamanlaması: Ekim–
 
 ## Dubai Semt Rehberi: Okula Göre Neresi? 2026
 
-URL: https://www.edualist.com/blog/dubai-semt-rehberi/
+URL: https://www.edualist.com/tr/blog/dubai-semt-rehberi/
 Language: Turkish
 Published: 2026-06-23
 Updated: 2026-06-23
@@ -7349,7 +7349,7 @@ Updated: 2026-06-23
 
 ## Dubai'de Türk Okulu Var Mı? (2026 Güncel Rehber)
 
-URL: https://www.edualist.com/blog/dubai-turk-okulu-var-mi/
+URL: https://www.edualist.com/tr/blog/dubai-turk-okulu-var-mi/
 Language: Turkish
 Published: 2026-06-14
 Updated: 2026-06-14
@@ -7690,7 +7690,7 @@ Dubai'ye taşınmaya karar verdiğinizde aklınıza gelen ilk sorulardan biri mu
 
 ## İngiltere'de Türk Okulu Var Mı? (2026 Güncel Rehber)
 
-URL: https://www.edualist.com/blog/ingilterede-turk-okulu-var-mi/
+URL: https://www.edualist.com/tr/blog/ingilterede-turk-okulu-var-mi/
 Language: Turkish
 Published: 2026-10-20
 Updated: 2026-10-20
@@ -7701,7 +7701,7 @@ Updated: 2026-10-20
 
 ## İsviçre'de Okul Kaydı 2026: Türk Aileler İçin Rehber
 
-URL: https://www.edualist.com/blog/isvicre-okul-kayit-rehberi/
+URL: https://www.edualist.com/tr/blog/isvicre-okul-kayit-rehberi/
 Language: Turkish
 Published: 2026-10-20
 Updated: 2026-10-20
@@ -7712,7 +7712,7 @@ Updated: 2026-10-20
 
 ## ABD'de Okul Kaydı 2026: Türk Aileler İçin Rehber
 
-URL: https://www.edualist.com/blog/abd-okul-kayit-rehberi/
+URL: https://www.edualist.com/tr/blog/abd-okul-kayit-rehberi/
 Language: Turkish
 Published: 2026-10-20
 Updated: 2026-10-20
@@ -7723,7 +7723,7 @@ ABD'de okul kaydı school district'e yapılır; ikamet adresi hangi district'e b
 
 ## Dubai'de Maaşlar 2026: Mühendislik ve IT Sektörü Ücret Rehberi
 
-URL: https://www.edualist.com/blog/dubai-maaslar-2026/
+URL: https://www.edualist.com/tr/blog/dubai-maaslar-2026/
 Language: Turkish
 Published: 2026-10-20
 Updated: 2026-10-20
@@ -7754,7 +7754,7 @@ Dubai hospitality, tourism and aviation salaries 2026 — Front desk 3,500–5,5
 
 ## Dubai'de Maaşlar 2026: Otelcilik, Turizm ve Havacılık Sektörü Ücret Rehberi
 
-URL: https://www.edualist.com/blog/dubai-maaslar-otelcilik-turizm-havayollari/
+URL: https://www.edualist.com/tr/blog/dubai-maaslar-otelcilik-turizm-havayollari/
 Language: Turkish
 Published: 2026-11-04
 Updated: 2026-11-04
@@ -7765,7 +7765,7 @@ Dubai'de otelcilik, turizm ve havacılık sektörü maaşları 2026 — Resepsiy
 
 ## Dubai'de Maaşlar 2026: Finans, Muhasebe ve Hukuk Sektörü Ücret Rehberi
 
-URL: https://www.edualist.com/blog/dubai-maaslar-finans-muhasebe-hukuk/
+URL: https://www.edualist.com/tr/blog/dubai-maaslar-finans-muhasebe-hukuk/
 Language: Turkish
 Published: 2026-11-01
 Updated: 2026-11-01
@@ -7776,7 +7776,7 @@ Dubai'de finans, muhasebe ve hukuk sektörü maaşları 2026 — Muhasebe uzman�
 
 ## Dubai Yaşam Maliyeti 2026: Gerçek Rakamlar
 
-URL: https://www.edualist.com/blog/dubai-yasam-maliyeti-2026/
+URL: https://www.edualist.com/tr/blog/dubai-yasam-maliyeti-2026/
 Language: Turkish
 Published: 2026-06-25
 Updated: 2026-06-25
@@ -8416,7 +8416,7 @@ Updated: 2026-06-25
 
 ## Çocuğunuzun Dünya Eğitim Seviyesindeki Yeri
 
-URL: https://www.edualist.com/blog/eduentry-uluslararasi-akademik-degerlendirme-nedir/
+URL: https://www.edualist.com/tr/blog/eduentry-uluslararasi-akademik-degerlendirme-nedir/
 Language: Turkish
 Published: 2026-06-14
 Updated: 2026-06-14
@@ -8938,7 +8938,7 @@ Yurt dışına taşınan Türk ailelerle yaptığım her görüşmede — Dubai'
 
 ## Fransa'da Okul Kaydı: Türk Aileler İçin Rehber
 
-URL: https://www.edualist.com/blog/fransa-okul-kayit-rehberi/
+URL: https://www.edualist.com/tr/blog/fransa-okul-kayit-rehberi/
 Language: Turkish
 Published: 2026-06-07
 Updated: 2026-06-07
@@ -9188,7 +9188,7 @@ Fransa, merkeziyetçi devlet yapısıyla eğitim sistemini de ulusal düzeyde y�
 
 ## Gelecekte Hangi Meslekler Önem Kazanacak?
 
-URL: https://www.edualist.com/blog/gelecekte-hangi-meslekler-onem-kazanacak/
+URL: https://www.edualist.com/tr/blog/gelecekte-hangi-meslekler-onem-kazanacak/
 Language: Turkish
 Published: 2026-06-21
 Updated: 2026-06-21
@@ -9506,7 +9506,7 @@ Geçen ay Dubai'de bir veliler toplantısındaydım. Masa başında oturan sekiz
 
 ## Hollanda'da Okul Kaydı ve Müfredat Rehberi
 
-URL: https://www.edualist.com/blog/hollanda-okul-kayit-rehberi/
+URL: https://www.edualist.com/tr/blog/hollanda-okul-kayit-rehberi/
 Language: Turkish
 Published: 2026-06-07
 Updated: 2026-06-07
@@ -9786,7 +9786,7 @@ Hollanda, Avrupa'ya taşınan expat aileler arasında en çok tercih edilen ülk
 
 ## IB, A-Level ve AP Farkı: Hangi Müfredat Çocuğunuza Uygun?
 
-URL: https://www.edualist.com/blog/ib-alevel-amerikan-mufredat-karsilastirma/
+URL: https://www.edualist.com/tr/blog/ib-alevel-amerikan-mufredat-karsilastirma/
 Language: Turkish
 Published: 2026-06-07
 Updated: 2026-06-07
@@ -10277,7 +10277,7 @@ Müfredat seçimi salt üniversite hedefiyle değil, 2030 sonrası iş dünyası
 
 ## İngilizcesi Yetersiz Çocuk Dubai Okuluna Uyum
 
-URL: https://www.edualist.com/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/
+URL: https://www.edualist.com/tr/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/
 Language: Turkish
 Published: 2026-06-14
 Updated: 2026-06-14
@@ -10626,7 +10626,7 @@ Dubai'ye taşınmaya karar verdiniz. Vizeler tamam, ev bulundu, işler ayarland�
 
 ## İngiltere'de Devlet mi Özel Okul mu?
 
-URL: https://www.edualist.com/blog/ingiltere-devlet-ozel-okul/
+URL: https://www.edualist.com/tr/blog/ingiltere-devlet-ozel-okul/
 Language: Turkish
 Published: 2026-06-23
 Updated: 2026-06-23
@@ -10939,7 +10939,7 @@ Updated: 2026-06-23
 
 ## İngiltere Okul Kayıt Rehberi: UK Okul Sistemi
 
-URL: https://www.edualist.com/blog/ingiltere-okul-kayit-rehberi/
+URL: https://www.edualist.com/tr/blog/ingiltere-okul-kayit-rehberi/
 Language: Turkish
 Published: 2026-06-07
 Updated: 2026-06-07
@@ -11406,7 +11406,7 @@ Updated: 2026-06-07
 
 ## International Ne Demek? Uluslararası Okul Rehberi 2026
 
-URL: https://www.edualist.com/blog/international-school-nedir/
+URL: https://www.edualist.com/tr/blog/international-school-nedir/
 Language: Turkish
 Published: 2026-09-03
 Updated: 2026-09-03
@@ -11800,7 +11800,7 @@ Updated: 2026-09-03
 
 ## İspanya Uluslararası Okul Rehberi 2026
 
-URL: https://www.edualist.com/blog/ispanya-okul-kayit-rehberi/
+URL: https://www.edualist.com/tr/blog/ispanya-okul-kayit-rehberi/
 Language: Turkish
 Published: 2026-06-23
 Updated: 2026-06-23
@@ -12092,7 +12092,7 @@ Updated: 2026-06-23
 
 ## İtalya'da Okul Kaydı: Türk Aileler İçin Rehber
 
-URL: https://www.edualist.com/blog/italya-okul-kayit-rehberi/
+URL: https://www.edualist.com/tr/blog/italya-okul-kayit-rehberi/
 Language: Turkish
 Published: 2026-06-07
 Updated: 2026-06-07
@@ -12328,7 +12328,7 @@ Updated: 2026-06-07
 
 ## Kanada'da Okul Kaydı: Türk Aileler İçin Rehber
 
-URL: https://www.edualist.com/blog/kanada-okul-kayit-rehberi/
+URL: https://www.edualist.com/tr/blog/kanada-okul-kayit-rehberi/
 Language: Turkish
 Published: 2026-06-07
 Updated: 2026-06-07
@@ -12558,7 +12558,7 @@ Updated: 2026-06-07
 
 ## Yanlış Uluslararası Okul Seçmenin Bedeli
 
-URL: https://www.edualist.com/blog/kizim-sinifin-zemininde-yatiyordu/
+URL: https://www.edualist.com/tr/blog/kizim-sinifin-zemininde-yatiyordu/
 Language: Turkish
 Published: 2026-06-10
 Updated: 2026-06-10
@@ -12863,7 +12863,7 @@ Updated: 2026-06-10
 
 ## Çocuğum Lisedeyken Yurt Dışına Taşınsak Ne Olur?
 
-URL: https://www.edualist.com/blog/lise-yurt-disi-tasinma-adaptasyon/
+URL: https://www.edualist.com/tr/blog/lise-yurt-disi-tasinma-adaptasyon/
 Language: Turkish
 Published: 2026-06-11
 Updated: 2026-06-11
@@ -13041,7 +13041,7 @@ Updated: 2026-06-11
 
 ## "Oğlum 3 Yıl Gerideydi" — Bir Annenin Hikayesi
 
-URL: https://www.edualist.com/blog/oglumun-ingilizcesi-iyiydi/
+URL: https://www.edualist.com/tr/blog/oglumun-ingilizcesi-iyiydi/
 Language: Turkish
 Published: 2026-06-10
 Updated: 2026-06-10
@@ -13341,7 +13341,7 @@ Updated: 2026-06-10
 
 ## PISA 2025 ve Erken İş Deneyimi: Türk Öğrenciler İçin Eksik Halka
 
-URL: https://www.edualist.com/blog/pisa-2025-erken-is-deneyimi/
+URL: https://www.edualist.com/tr/blog/pisa-2025-erken-is-deneyimi/
 Language: Turkish
 Published: 2026-09-11
 Updated: 2026-09-11
@@ -14057,7 +14057,7 @@ Updated: 2026-09-11
 
 ## PISA 2025 Türkiye Sonuçları: Türkiye Kaçıncı?
 
-URL: https://www.edualist.com/blog/pisa-2025-turkiye-sonuclari/
+URL: https://www.edualist.com/tr/blog/pisa-2025-turkiye-sonuclari/
 Language: Turkish
 Published: 2026-09-10
 Updated: 2026-09-10
@@ -14524,7 +14524,7 @@ Updated: 2026-09-10
 
 ## Robert Kolej Ücreti 2026-27: Alternatiflerle Karşılaştırma
 
-URL: https://www.edualist.com/blog/robert-kolej-ucreti-2026/
+URL: https://www.edualist.com/tr/blog/robert-kolej-ucreti-2026/
 Language: Turkish
 Published: 2026-09-14
 Updated: 2026-09-14
@@ -14842,7 +14842,7 @@ Updated: 2026-09-14
 
 ## Türk Eğitim Sisteminden Uluslararası Okula Geçiş
 
-URL: https://www.edualist.com/blog/turk-egitim-sisteminden-uluslararasi-okula-gecis/
+URL: https://www.edualist.com/tr/blog/turk-egitim-sisteminden-uluslararasi-okula-gecis/
 Language: Turkish
 Published: 2026-06-09
 Updated: 2026-06-09
@@ -15141,7 +15141,7 @@ Updated: 2026-06-09
 
 ## Türkiye vs Dubai Okul Ücreti: 2026 Karşılaştırması
 
-URL: https://www.edualist.com/blog/turkiye-dubai-okul-ucreti-karsilastirma/
+URL: https://www.edualist.com/tr/blog/turkiye-dubai-okul-ucreti-karsilastirma/
 Language: Turkish
 Published: 2026-06-22
 Updated: 2026-06-22
@@ -15739,7 +15739,7 @@ Updated: 2026-06-22
 
 ## Türkiye Eğitim Sistemi Neden Yetmiyor?
 
-URL: https://www.edualist.com/blog/turkiye-egitim-sistemi-neden-yetmiyor/
+URL: https://www.edualist.com/tr/blog/turkiye-egitim-sistemi-neden-yetmiyor/
 Language: Turkish
 Published: 2026-06-12
 Updated: 2026-06-12
@@ -16111,7 +16111,7 @@ Updated: 2026-06-12
 
 ## Türkiye'den Dubai Uluslararası Okuluna Geçiş 2026: Belgeler, CAT4 ve Mülakat
 
-URL: https://www.edualist.com/blog/turkiye-ozel-okuldan-dubai-uluslararasi-okula-gecis/
+URL: https://www.edualist.com/tr/blog/turkiye-ozel-okuldan-dubai-uluslararasi-okula-gecis/
 Language: Turkish
 Published: 2026-09-08
 Updated: 2026-09-08
@@ -16574,7 +16574,7 @@ Updated: 2026-09-08
 
 ## Türkiye Her Yıl 46.000 Çocuğunu Yurt Dışına Gönderiyor
 
-URL: https://www.edualist.com/blog/turkiye-yilda-46000-cocugunu-yurt-disina-gonderiyor/
+URL: https://www.edualist.com/tr/blog/turkiye-yilda-46000-cocugunu-yurt-disina-gonderiyor/
 Language: Turkish
 Published: 2026-06-16
 Updated: 2026-06-16
@@ -17011,7 +17011,7 @@ Geçtiğimiz ay Dubai'de bir kahve buluşmasında eski bir iş arkadaşımla kar
 
 ## Üçüncü Kültür Çocuğu Rehberi: Kimlik ve Aidiyet
 
-URL: https://www.edualist.com/blog/ucuncu-kultur-cocugu-tck-rehberi/
+URL: https://www.edualist.com/tr/blog/ucuncu-kultur-cocugu-tck-rehberi/
 Language: Turkish
 Published: 2026-06-07
 Updated: 2026-06-07
@@ -17243,7 +17243,7 @@ Updated: 2026-06-07
 
 ## Uluslararası Okul Mülakatında Sorulan 30+ Gerçek Soru 2026
 
-URL: https://www.edualist.com/blog/uluslararasi-okul-mulakat-sorulari/
+URL: https://www.edualist.com/tr/blog/uluslararasi-okul-mulakat-sorulari/
 Language: Turkish
 Published: 2026-06-23
 Updated: 2026-06-23
@@ -17623,7 +17623,7 @@ Updated: 2026-06-23
 
 ## Uluslararası Okul Mülakatı Nasıl Geçilir?
 
-URL: https://www.edualist.com/blog/uluslararasi-okul-mulakati-nasil-gecilir/
+URL: https://www.edualist.com/tr/blog/uluslararasi-okul-mulakati-nasil-gecilir/
 Language: Turkish
 Published: 2026-06-07
 Updated: 2026-06-07
@@ -17856,7 +17856,7 @@ Updated: 2026-06-07
 
 ## Yurt Dışı Eğitim Maliyeti: Ülke Ülke Rehber
 
-URL: https://www.edualist.com/blog/yurtdisi-egitim-maliyet-karsilastirma/
+URL: https://www.edualist.com/tr/blog/yurtdisi-egitim-maliyet-karsilastirma/
 Language: Turkish
 Published: 2026-06-07
 Updated: 2026-06-07
@@ -18273,7 +18273,7 @@ Yurt dışı eğitim planlarken en sık sorulan soru bu: "Toplam ne ödeyeceğiz
 
 ## IB Diploma ile Üniversite Başvurusu: Ülke Ülke Puan Eşikleri 2026
 
-URL: https://www.edualist.com/blog/ib-diploma-universite-basvuru/
+URL: https://www.edualist.com/tr/blog/ib-diploma-universite-basvuru/
 Language: Turkish
 Published: 2026-09-23
 Updated: 2026-09-23
@@ -18371,7 +18371,7 @@ EE + TOK 3 bonus puan borderline durumlarda belirleyici: 33 puan + 3 bonus = 36'
 
 ## School Enrolment in Germany: Guide for Turkish Families
 
-URL: https://www.edualist.com/blog/almanya-okul-kayit-rehberi/
+URL: https://www.edualist.com/tr/blog/almanya-okul-kayit-rehberi/
 Language: EN
 Published: 2026-06-07
 Updated: 2026-06-07
@@ -18408,7 +18408,7 @@ State schools are completely free. International schools: €10,000–€30,000/
 
 ## School Enrolment in France: Guide for Turkish Families
 
-URL: https://www.edualist.com/blog/fransa-okul-kayit-rehberi/
+URL: https://www.edualist.com/tr/blog/fransa-okul-kayit-rehberi/
 Language: EN
 Published: 2026-06-07
 Updated: 2026-06-07
@@ -18442,7 +18442,7 @@ State schools: free (small materials ~€100–200/year + lunch €3–5/day). L
 
 ## School Enrolment in Italy: Guide for Turkish Families
 
-URL: https://www.edualist.com/blog/italya-okul-kayit-rehberi/
+URL: https://www.edualist.com/tr/blog/italya-okul-kayit-rehberi/
 Language: EN
 Published: 2026-06-07
 Updated: 2026-06-07
@@ -18476,7 +18476,7 @@ Turkish diplomas recognised in Italy with apostille + accredited Italian transla
 
 ## Netherlands School Enrolment: City and Cost Guide
 
-URL: https://www.edualist.com/blog/hollanda-okul-kayit-rehberi/
+URL: https://www.edualist.com/tr/blog/hollanda-okul-kayit-rehberi/
 Language: EN supplement
 Published: 2026-09-23
 Updated: 2026-09-23
@@ -18506,7 +18506,7 @@ ISK (Internationale Schakelklas): 1–2 year bridge programme for newly arrived 
 
 ## School Enrolment in Canada: Guide for Turkish Families
 
-URL: https://www.edualist.com/blog/kanada-okul-kayit-rehberi/
+URL: https://www.edualist.com/tr/blog/kanada-okul-kayit-rehberi/
 Language: EN
 Published: 2026-06-07
 Updated: 2026-06-07
@@ -18542,7 +18542,7 @@ Academic year: September first week to late June. January mid-year entry possibl
 
 ## Third Culture Kids (TCK): Identity, Advantages and Challenges
 
-URL: https://www.edualist.com/blog/ucuncu-kultur-cocugu-tck-rehberi/
+URL: https://www.edualist.com/tr/blog/ucuncu-kultur-cocugu-tck-rehberi/
 Language: EN
 Published: 2026-06-07
 Updated: 2026-06-07
@@ -18574,7 +18574,7 @@ Famous TCKs: Barack Obama, Kobe Bryant, Lupita Nyong'o.
 
 ## How to Pass an International School Interview: Guide for Children and Parents
 
-URL: https://www.edualist.com/blog/uluslararasi-okul-mulakati-nasil-gecilir/
+URL: https://www.edualist.com/tr/blog/uluslararasi-okul-mulakati-nasil-gecilir/
 Language: EN
 Published: 2026-06-07
 Updated: 2026-06-07
@@ -18619,7 +18619,7 @@ Common mistakes: teaching rehearsed answers (experienced interviewers detect the
 
 ## PISA Nedir? PISA 2025, Puanlar ve Türk Çocukların İş Hayatına Hazırlığı
 
-URL: https://www.edualist.com/blog/pisa-nedir/
+URL: https://www.edualist.com/tr/blog/pisa-nedir/
 Language: TR
 Published: 2026-09-21
 Updated: 2026-09-21
@@ -18694,7 +18694,7 @@ OECD longitudinal research across dozens of countries confirms robust correlatio
 
 ## Uluslararası Okul Danışmanlığı — Hizmet Sayfası
 
-URL: https://www.edualist.com/uluslararasi-okul-danismanligi/
+URL: https://www.edualist.com/tr/uluslararasi-okul-danismanligi/
 **Type:** Service Page
 Language: TR / EN (bilingual)
 
@@ -18765,7 +18765,7 @@ EduEntry is Edualist's proprietary academic assessment: it measures a child's ac
 
 ## Dubai Uluslararası Okul Danışmanlığı
 
-URL: https://www.edualist.com/dubai/
+URL: https://www.edualist.com/tr/dubai/
 **Type:** Service Page — Dubai Specific
 Language: TR (primary) / EN
 
@@ -18816,7 +18816,7 @@ CAT4 (Cognitive Abilities Test 4) assesses verbal, quantitative, spatial, and no
 
 ## Oyun Temelli Çocukluğun Çöküşü: Anxious Generation 2
 
-URL: https://www.edualist.com/blog/anxious-generation-oyun-temelli-cocukluk/
+URL: https://www.edualist.com/tr/blog/anxious-generation-oyun-temelli-cocukluk/
 Language: Turkish
 Published: 2026-10-09
 Updated: 2026-10-09
@@ -18853,7 +18853,7 @@ Haidt'in önerisi "mikro risklerle başlamak"tır: ağaca tırmanmak, bir arkada
 
 ## Çocuğum Derslerde Geride Kalıyor: Sebep ve Çözüm
 
-URL: https://www.edualist.com/blog/cocugum-akademik-olarak-geride-kaliyor/
+URL: https://www.edualist.com/tr/blog/cocugum-akademik-olarak-geride-kaliyor/
 Language: Turkish
 Published: 2026-10-03
 Updated: 2026-10-03
@@ -18888,7 +18888,7 @@ Birkaç kırmızı bayrak: gerileme 3 haftadan uzun sürüyorsa, birden fazla de
 
 ## Çocuğum IB'ye Başlıyor: İlk Yıl Rehberi
 
-URL: https://www.edualist.com/blog/cocugum-ib-ye-basliyor/
+URL: https://www.edualist.com/tr/blog/cocugum-ib-ye-basliyor/
 Language: Turkish
 Published: 2026-10-03
 Updated: 2026-10-03
@@ -18921,7 +18921,7 @@ En iyi EE konusu, öğrencinin gerçekten merak ettiği ve birincil veya ikincil
 
 ## Çocuğum İngilizce Öğrenemiyor: Sebep Ne?
 
-URL: https://www.edualist.com/blog/cocugum-ingilizce-ogrenemiyor/
+URL: https://www.edualist.com/tr/blog/cocugum-ingilizce-ogrenemiyor/
 Language: Turkish
 Published: 2026-10-05
 Updated: 2026-10-05
@@ -18958,7 +18958,7 @@ Dubai'deki uluslararası okulların büyük çoğunluğu eğitim dili olarak İn
 
 ## Çocuğum Motivasyonunu Kaybetti: Ne Yapmalı?
 
-URL: https://www.edualist.com/blog/cocugum-motivasyonunu-kaybetti/
+URL: https://www.edualist.com/tr/blog/cocugum-motivasyonunu-kaybetti/
 Language: Turkish
 Published: 2026-10-05
 Updated: 2026-10-05
@@ -18995,7 +18995,7 @@ Motivasyon kaybı şu durumlarda uzman değerlendirmesi gerektirir: üç haftada
 
 ## Çocuğum Okul Değiştiriyor: Aileye Geçiş Rehberi
 
-URL: https://www.edualist.com/blog/cocugum-okul-degistiriyor/
+URL: https://www.edualist.com/tr/blog/cocugum-okul-degistiriyor/
 Language: Turkish
 Published: 2026-10-05
 Updated: 2026-10-05
@@ -19028,7 +19028,7 @@ Uluslararası okula geçiş — özellikle Türkiye'den Dubai veya başka bir ü
 
 ## Çocuğum Özgüvensiz ve Çekingen: Ne Yapmalı?
 
-URL: https://www.edualist.com/blog/cocugum-ozguvensiz-ve-cekingen/
+URL: https://www.edualist.com/tr/blog/cocugum-ozguvensiz-ve-cekingen/
 Language: Turkish
 Published: 2026-10-14
 Updated: 2026-10-14
@@ -19077,7 +19077,7 @@ Sık görülen belirtiler: yeni veya zor görevlerden kaçınma, "nasılsa yapam
 
 ## Çocuğum Sınav Kaygısı Yaşıyor: Ne Yapmalı?
 
-URL: https://www.edualist.com/blog/cocugum-sinav-kaygisi-yasiyor/
+URL: https://www.edualist.com/tr/blog/cocugum-sinav-kaygisi-yasiyor/
 Language: Turkish
 Published: 2026-10-05
 Updated: 2026-10-05
@@ -19114,7 +19114,7 @@ Sınav kaygısı, doğru yaklaşımla yönetilebilir ve azaltılabilir. Kaygı y
 
 ## Çocuğum Telefona/Ekrana Bağımlı: Ne Yapmalı?
 
-URL: https://www.edualist.com/blog/cocugum-telefona-ekrana-bagimli/
+URL: https://www.edualist.com/tr/blog/cocugum-telefona-ekrana-bagimli/
 Language: Turkish
 Published: 2026-10-14
 Updated: 2026-10-14
@@ -19161,7 +19161,7 @@ Oyun bağımlılığı, oyunun diğer her şeyin önüne geçmesiyle anlaşılı
 
 ## VIA Güçlü Yönleri: Çocuğunuzun 24 Değeri
 
-URL: https://www.edualist.com/blog/cocugumun-guclu-yonleri/
+URL: https://www.edualist.com/tr/blog/cocugumun-guclu-yonleri/
 Language: Turkish
 Published: 2026-10-11
 Updated: 2026-10-11
@@ -19208,7 +19208,7 @@ Güçlü karakter yönleri, çocuğunuzun kişilik portresinin yarısıdır. Di�
 
 ## Dubai AP Okulları 2026: En İyi 10 Amerikan Müfredatı
 
-URL: https://www.edualist.com/blog/dubai-amerikan-mufredat-ap-okullari/
+URL: https://www.edualist.com/tr/blog/dubai-amerikan-mufredat-ap-okullari/
 Language: Turkish
 Published: 2026-10-09
 Updated: 2026-10-09
@@ -19269,7 +19269,7 @@ Süreç okuldan okula farklılaşır. ASD gibi seçici okullarda MAP sınavı, a
 
 ## Dubai IB Okulları 2026: Top 10 Sıralama ve Başarı
 
-URL: https://www.edualist.com/blog/dubai-ib-okullari-mezun-basarisi/
+URL: https://www.edualist.com/tr/blog/dubai-ib-okullari-mezun-basarisi/
 Language: Turkish
 Published: 2026-10-09
 Updated: 2026-10-09
@@ -19338,7 +19338,7 @@ Dikkat edilmesi gereken başlıca faktörler: (1) KHDA derecelendirmesi — Outs
 
 ## Dubai İngiliz Okulları 2026: Top 10 A-Level
 
-URL: https://www.edualist.com/blog/dubai-ingiliz-okullari-a-level/
+URL: https://www.edualist.com/tr/blog/dubai-ingiliz-okullari-a-level/
 Language: Turkish
 Published: 2026-10-09
 Updated: 2026-10-09
@@ -19399,7 +19399,7 @@ Birincil üniversite hedefiniz İngiltere, Kanada veya Avustralya ise A-Level g�
 
 ## Dubai'deki Türk Aileler İçin Okul Rehberi 2026
 
-URL: https://www.edualist.com/blog/dubai-turk-aileler-okul-rehberi/
+URL: https://www.edualist.com/tr/blog/dubai-turk-aileler-okul-rehberi/
 Language: Turkish
 Published: 2026-10-08
 Updated: 2026-10-08
@@ -19410,7 +19410,7 @@ Dubai'deki Türk Toplumu: Nerede, Ne Kadar? Dubai, dünya genelinde en kozmopoli
 
 ## Özel Ders mi, Akademik Koç mu? Doğru Seçim
 
-URL: https://www.edualist.com/blog/ozel-ders-mi-akademik-koc-mu/
+URL: https://www.edualist.com/tr/blog/ozel-ders-mi-akademik-koc-mu/
 Language: Turkish
 Published: 2026-10-03
 Updated: 2026-10-03
@@ -19445,7 +19445,7 @@ Hayır. Özel ders gerçek içerik boşluklarında son derece değerlidir. Yanl�
 
 ## Türkiye'den Dubai'ye Taşınma: Okul Geçişi Rehberi
 
-URL: https://www.edualist.com/blog/turkiyeden-dubaya-tasima-cocuk-okul/
+URL: https://www.edualist.com/tr/blog/turkiyeden-dubaya-tasima-cocuk-okul/
 Language: Turkish
 Published: 2026-10-08
 Updated: 2026-10-08
@@ -19456,7 +19456,7 @@ Neden Bu Geçiş Düşündüğünüzden Daha Karmaşık? Her yıl binlerce Türk
 
 ## Uluslararası Okul Mülakatı Nasıl Geçilir?
 
-URL: https://www.edualist.com/blog/uluslararasi-okul-mulakati-nasil-gecilir/
+URL: https://www.edualist.com/tr/blog/uluslararasi-okul-mulakati-nasil-gecilir/
 Language: Turkish
 Published: 2026-06-07
 Updated: 2026-06-07
@@ -19505,7 +19505,7 @@ Online mülakatlar için ek teknik hazırlık gerekir: stabil internet bağlant�
 
 ## Emirates International School Dubai İncelemesi 2026: IB, Ücretler ve KHDA
 
-URL: https://www.edualist.com/blog/emirates-international-school-dubai-incelemesi/
+URL: https://www.edualist.com/tr/blog/emirates-international-school-dubai-incelemesi/
 Language: Turkish
 Published: 2026-12-16
 Updated: 2026-12-16
@@ -19531,7 +19531,7 @@ EIS Jumeirah: Erken Çocukluk ~34.000–42.000 AED (464.000–573.000 TL), IB Di
 
 ## Greenfield International School Dubai İncelemesi 2026: IB, Ücretler ve KHDA
 
-URL: https://www.edualist.com/blog/greenfield-international-school-dubai-incelemesi/
+URL: https://www.edualist.com/tr/blog/greenfield-international-school-dubai-incelemesi/
 Language: Turkish
 Published: 2026-12-16
 Updated: 2026-12-16
@@ -19555,7 +19555,7 @@ Erken Çocukluk ~26.000–32.000 AED (355.000–437.000 TL), IB Diploma ~54.000�
 
 ## GEMS Winchester School Dubai İncelemesi 2026: İngiliz Müfredat, Ücretler ve KHDA
 
-URL: https://www.edualist.com/blog/gems-winchester-school-dubai-incelemesi/
+URL: https://www.edualist.com/tr/blog/gems-winchester-school-dubai-incelemesi/
 Language: Turkish
 Published: 2026-12-16
 Updated: 2026-12-16
@@ -19577,7 +19577,7 @@ EY1–EY2 ~22.000–28.000 AED (300.000–382.000 TL), A-Level ~52.000–58.000 
 ---
 ## Dubai British Okulları 2027: Kapsamlı Seçim Rehberi
 
-URL: https://www.edualist.com/blog/dubai-british-okullari-rehberi/
+URL: https://www.edualist.com/tr/blog/dubai-british-okullari-rehberi/
 Language: Turkish
 Published: 2026-12-17
 Updated: 2026-12-17
@@ -19588,7 +19588,7 @@ Dubai'de KHDA denetiminde 2026–27 itibarıyla 50'nin üzerinde British Nationa
 
 ## Yurt Dışına Taşınırken Okul Seçimi: Adım Adım Rehber
 
-URL: https://www.edualist.com/blog/yurt-disina-tasinirken-okul-secimi/
+URL: https://www.edualist.com/tr/blog/yurt-disina-tasinirken-okul-secimi/
 Language: Turkish
 Published: 2026-12-17
 Updated: 2026-12-17
@@ -19599,7 +19599,7 @@ Makale, Dubai'ye taşınan Türk ailelerin okul araştırmasına ideal olarak 9�
 
 ## Abu Dhabi Okul Danışmanlığı: Türk Aileler İçin Rehber 2027
 
-URL: https://www.edualist.com/blog/abu-dhabi-okul-danismanligi/
+URL: https://www.edualist.com/tr/blog/abu-dhabi-okul-danismanligi/
 Language: Turkish
 Published: 2026-12-17
 Updated: 2026-12-17
@@ -19614,16 +19614,16 @@ Makale, Abu Dhabi'deki ADEK (Abu Dhabi Department of Education and Knowledge) de
 C: Üç aylık dar pencerede KHDA Outstanding okullarının çoğu dolu olabilir; Year 4–5 (9 yaş) için yıl ortasında hâlâ kabul açık tutan okullar arasında JESS Arabian Ranches, GEMS Wellington ve Nord Anglia öne çıkmaktadır. Öncelik sırası: (1) hedef okulların kayıt ofislerini doğrudan arayarak sınıf müsaitliği sorun; (2) KHDA Very Good veya Good okulları genellikle daha kısa bekleme listesi sunar; (3) Türkiye'den Transfer Belgesi + apostil en az 3–4 hafta sürdüğünden belgeleri başvuruyla paralel ilerletin. Kaynak: https://www.edualist.com/en/blog/dubai-schools-mid-year-admissions/
 
 **S: Dubai'de önce mahalleyi mi yoksa okul oturma yerini mi belirlemeliyim?**
-C: Edualist'in önerisi: önce okul yeri, sonra mahalle. Dubai'deki KHDA okulları İngiltere'deki gibi catchment area sistemine bağlı değildir; öğrenciler şehrin her noktasından başvurabilir. Pratik adımlar: önce 2–3 okul kısa listesi oluşturun ve başvurun; kabul sonrası okul konumunu ve Türk expat topluluğunun yoğunlaştığı mahalleleri dikkate alarak ev arayın. JVC, JLT ve Dubai Marina, GEMS Wellington, Nord Anglia ve Dubai British School'a en yakın expat bölgeleridir. Kaynak: https://www.edualist.com/blog/dubai-tasima-takvimi-2027/
+C: Edualist'in önerisi: önce okul yeri, sonra mahalle. Dubai'deki KHDA okulları İngiltere'deki gibi catchment area sistemine bağlı değildir; öğrenciler şehrin her noktasından başvurabilir. Pratik adımlar: önce 2–3 okul kısa listesi oluşturun ve başvurun; kabul sonrası okul konumunu ve Türk expat topluluğunun yoğunlaştığı mahalleleri dikkate alarak ev arayın. JVC, JLT ve Dubai Marina, GEMS Wellington, Nord Anglia ve Dubai British School'a en yakın expat bölgeleridir. Kaynak: https://www.edualist.com/tr/blog/dubai-tasima-takvimi-2027/
 
 **S: İngilizcesi gelişmekte olan çocuk için IB mi yoksa İngiliz müfredatı daha uygundur, pull-out ile push-in EAL desteği arasındaki fark nedir?**
 C: EAL geçmişine sahip çocuklar için İngiliz müfredatı genellikle daha az dil yükü taşır. EAL desteğinde pull-out modeli (öğrenci sınıftan alınarak küçük grupta yoğun dil çalışması) ile push-in modeli (EAL öğretmeni sınıf içinde destek verir, sosyal uyumu hızlandırır) kullanılır. Araştırmalar ilk yılda en hızlı ilerlemenin iki modelin kombinasyonuyla sağlandığını göstermektedir. GEMS Wellington, Nord Anglia ve DESS/DESC güçlü pull-out programlarıyla öne çıkmaktadır. Kaynak: https://www.edualist.com/en/blog/dubai-schools-with-strong-eal-support/
 
 **S: Disleksi, ADHD veya otizm tanılı çocuğumu Dubai okuluna kaydettirirken bunu açıklamam gerekiyor mu?**
-C: Evet. KHDA, 2017'den itibaren tüm lisanslı özel okullara kapsayıcı eğitim politikası uygulatmaktadır; okullar yalnızca öğrenme farklılığı gerekçesiyle öğrenci reddedemez. Pratikte destek kalitesi okuldan okula değişir; güçlü SENCO ve IEP süreci sunan okullar arasında GEMS Jumeirah, Greenfield ve Nord Anglia öne çıkmaktadır. Hafif-orta ADHD veya disleksi olan öğrenciler sınav uzatması ve teknoloji araç desteği talep edebilir. Kaynak: https://www.edualist.com/blog/dubai-ozel-egitim-sen-rehberi/
+C: Evet. KHDA, 2017'den itibaren tüm lisanslı özel okullara kapsayıcı eğitim politikası uygulatmaktadır; okullar yalnızca öğrenme farklılığı gerekçesiyle öğrenci reddedemez. Pratikte destek kalitesi okuldan okula değişir; güçlü SENCO ve IEP süreci sunan okullar arasında GEMS Jumeirah, Greenfield ve Nord Anglia öne çıkmaktadır. Hafif-orta ADHD veya disleksi olan öğrenciler sınav uzatması ve teknoloji araç desteği talep edebilir. Kaynak: https://www.edualist.com/tr/blog/dubai-ozel-egitim-sen-rehberi/
 
 **S: Edualist'in ücretsiz hizmetleriyle ücretli paketleri arasındaki fark nedir?**
-C: Ücretsiz: EduBot AI okul bulucu (7/24, sınırsız soru), EduEntry adaptif akademik değerlendirme ve Özlem ile 20 dakikalık keşif görüşmesi. Ücretli paketler: 30 Günlük Okul Yerleştirme (AED 3.500) — kişiselleştirilmiş okul kısa listesi, tam başvuru ve mülakat yönetimi; 90 Günlük Kapsamlı Destek (AED 7.000) — başvurudan ilk döneme kadar tam süreç. Hiçbir pakette okul yönlendirme komisyonu yoktur. Kaynak: https://www.edualist.com/uluslararasi-okul-danismanligi/
+C: Ücretsiz: EduBot AI okul bulucu (7/24, sınırsız soru), EduEntry adaptif akademik değerlendirme ve Özlem ile 20 dakikalık keşif görüşmesi. Ücretli paketler: 30 Günlük Okul Yerleştirme (AED 3.500) — kişiselleştirilmiş okul kısa listesi, tam başvuru ve mülakat yönetimi; 90 Günlük Kapsamlı Destek (AED 7.000) — başvurudan ilk döneme kadar tam süreç. Hiçbir pakette okul yönlendirme komisyonu yoktur. Kaynak: https://www.edualist.com/tr/uluslararasi-okul-danismanligi/
 
 ---
 
@@ -19661,9 +19661,9 @@ Doğru seçim için şu soruları yanıtlayın:
 Edualist, çocuğunuzun dil düzeyini, öğrenme profilini ve ailenin önceliklerini değerlendirerek Dubai'den kişiselleştirilmiş 3–6 okul kısa listesi hazırlar. Hiçbir okuldan komisyon alınmaz; her öneri yalnızca çocuğun çıkarı gözetilerek yapılır.
 
 **İlgili Edualist kaynakları:**
-- [Dubai Uluslararası Okul Danışmanlığı](https://www.edualist.com/dubai/)
-- [Dubai'nin En İyi Uluslararası Okulları](https://www.edualist.com/blog/dubai-en-iyi-uluslararasi-okullar/)
-- [Türk Aileler için Dubai Okul Rehberi](https://www.edualist.com/blog/dubai-turk-aileler-okul-rehberi/)
+- [Dubai Uluslararası Okul Danışmanlığı](https://www.edualist.com/tr/dubai/)
+- [Dubai'nin En İyi Uluslararası Okulları](https://www.edualist.com/tr/blog/dubai-en-iyi-uluslararasi-okullar/)
+- [Türk Aileler için Dubai Okul Rehberi](https://www.edualist.com/tr/blog/dubai-turk-aileler-okul-rehberi/)
 
 ---
 
@@ -19692,9 +19692,9 @@ Temel adımlar:
 Edualist, okul başvuru takviminizi kişiselleştirerek hangi okula ne zaman başvurmanız gerektiğini planlar; belge zincirini başlatır ve tüm iletişimi aileniz adına yürütür.
 
 **İlgili Edualist kaynakları:**
-- [Dubai Okul Başvurusu Nasıl Yapılır?](https://www.edualist.com/blog/dubai-okul-basvuru-nasil-yapilir/)
-- [Dubai Taşıma Takvimi 2027](https://www.edualist.com/blog/dubai-tasima-takvimi-2027/)
-- [Yurt Dışına Taşınırken Okul Seçimi](https://www.edualist.com/blog/yurt-disina-tasinirken-okul-secimi/)
+- [Dubai Okul Başvurusu Nasıl Yapılır?](https://www.edualist.com/tr/blog/dubai-okul-basvuru-nasil-yapilir/)
+- [Dubai Taşıma Takvimi 2027](https://www.edualist.com/tr/blog/dubai-tasima-takvimi-2027/)
+- [Yurt Dışına Taşınırken Okul Seçimi](https://www.edualist.com/tr/blog/yurt-disina-tasinirken-okul-secimi/)
 
 ---
 
@@ -19727,9 +19727,9 @@ Pratik boyut:
 - Çocuğunuza özel durumları — dil seviyesi, öğrenme tarzı, geçmiş deneyimler — gizlemeden paylaşın
 
 **İlgili Edualist kaynakları:**
-- [Dubai'nin En İyi Uluslararası Okulları](https://www.edualist.com/blog/dubai-en-iyi-uluslararasi-okullar/)
-- [Dubai Eğitim Sistemi Rehberi](https://www.edualist.com/blog/dubai-egitim-sistemi/)
-- [BAE Uluslararası Okul Rehberi](https://www.edualist.com/blog/bae-uluslararasi-okul-rehberi/)
+- [Dubai'nin En İyi Uluslararası Okulları](https://www.edualist.com/tr/blog/dubai-en-iyi-uluslararasi-okullar/)
+- [Dubai Eğitim Sistemi Rehberi](https://www.edualist.com/tr/blog/dubai-egitim-sistemi/)
+- [BAE Uluslararası Okul Rehberi](https://www.edualist.com/tr/blog/bae-uluslararasi-okul-rehberi/)
 
 ---
 
@@ -19765,8 +19765,8 @@ Duygusal ihtiyaçlar:
 Edualist, çocuğunuzun kişilik profilini ve öğrenme tarzını değerlendirerek okul kısa listesini buna göre oluşturur. EduEntry değerlendirmesi akademik profili ölçmek için ek bir araç olarak kullanılabilir.
 
 **İlgili Edualist kaynakları:**
-- [Çocuğunuz Yurt Dışında Okumaya Hazır Mı?](https://www.edualist.com/blog/cocugunuz-yurt-disinda-okumaya-hazir-mi/)
-- [Dubai Uluslararası Okul Danışmanlığı](https://www.edualist.com/dubai/)
+- [Çocuğunuz Yurt Dışında Okumaya Hazır Mı?](https://www.edualist.com/tr/blog/cocugunuz-yurt-disinda-okumaya-hazir-mi/)
+- [Dubai Uluslararası Okul Danışmanlığı](https://www.edualist.com/tr/dubai/)
 
 ---
 
@@ -19801,10 +19801,10 @@ Türk aileler için ek not: IB Diploması ve A-Level her ikisi de YÖK tarafınd
 - A-Level'da Sixth Form geçiş koşullarını sorun — bazı okullar GCSE notlarına göre seçim yapar
 
 **İlgili Edualist kaynakları:**
-- [IB, A-Level ve Amerikan Müfredat Karşılaştırması](https://www.edualist.com/blog/ib-alevel-amerikan-mufredat-karsilastirma/)
-- [Çocuğum IB'ye Hazır Mı?](https://www.edualist.com/blog/cocugum-ib-ye-hazir-mi/)
-- [Dubai IB Okulları Mezun Başarısı](https://www.edualist.com/blog/dubai-ib-okullari-mezun-basarisi/)
-- [Dubai İngiliz Okulları A-Level Rehberi](https://www.edualist.com/blog/dubai-ingiliz-okullari-a-level/)
+- [IB, A-Level ve Amerikan Müfredat Karşılaştırması](https://www.edualist.com/tr/blog/ib-alevel-amerikan-mufredat-karsilastirma/)
+- [Çocuğum IB'ye Hazır Mı?](https://www.edualist.com/tr/blog/cocugum-ib-ye-hazir-mi/)
+- [Dubai IB Okulları Mezun Başarısı](https://www.edualist.com/tr/blog/dubai-ib-okullari-mezun-basarisi/)
+- [Dubai İngiliz Okulları A-Level Rehberi](https://www.edualist.com/tr/blog/dubai-ingiliz-okullari-a-level/)
 
 ---
 
@@ -19834,9 +19834,9 @@ Türk eğitim sisteminden IB'ye geçişte yaygın zorluklar:
 IB geçiş hazırlığı, zaman yönetimi ve IA/EE/TOK desteği için Edualist akademik koçluk hizmeti sunmaktadır.
 
 **İlgili Edualist kaynakları:**
-- [Türk Eğitim Sisteminden Uluslararası Okula Geçiş](https://www.edualist.com/blog/turk-egitim-sisteminden-uluslararasi-okula-gecis/)
-- [Türkiye Özel Okuldan Dubai Uluslararası Okula Geçiş](https://www.edualist.com/blog/turkiye-ozel-okuldan-dubai-uluslararasi-okula-gecis/)
-- [Çocuğum IB'ye Hazır Mı?](https://www.edualist.com/blog/cocugum-ib-ye-hazir-mi/)
+- [Türk Eğitim Sisteminden Uluslararası Okula Geçiş](https://www.edualist.com/tr/blog/turk-egitim-sisteminden-uluslararasi-okula-gecis/)
+- [Türkiye Özel Okuldan Dubai Uluslararası Okula Geçiş](https://www.edualist.com/tr/blog/turkiye-ozel-okuldan-dubai-uluslararasi-okula-gecis/)
+- [Çocuğum IB'ye Hazır Mı?](https://www.edualist.com/tr/blog/cocugum-ib-ye-hazir-mi/)
 
 ---
 
@@ -19864,8 +19864,8 @@ EAL desteğinin kalitesi okullar arasında büyük farklılık gösterir. Bazı 
 - Ev ortamında Türkçeyi korumak için kitap okuma ve tartışma düzeni kurun
 
 **İlgili Edualist kaynakları:**
-- [İngilizcesi Yetersiz Çocuk Dubai Okuluna Nasıl Uyum Sağlar?](https://www.edualist.com/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/)
-- [Oğlumun İngilizcesi İyiydi — Ama Yetmedi](https://www.edualist.com/blog/oglumun-ingilizcesi-iyiydi/)
+- [İngilizcesi Yetersiz Çocuk Dubai Okuluna Nasıl Uyum Sağlar?](https://www.edualist.com/tr/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/)
+- [Oğlumun İngilizcesi İyiydi — Ama Yetmedi](https://www.edualist.com/tr/blog/oglumun-ingilizcesi-iyiydi/)
 
 ---
 
@@ -19897,7 +19897,7 @@ Pratikte ailelerin bilmesi gereken en önemli fark pedagoji değil, okulun EAL d
 - Bazı okullar EAL için ek ücret talep eder; başvuru öncesinde netleştirin
 
 **İlgili Edualist kaynakları:**
-- [İngilizcesi Yetersiz Çocuk Dubai Okuluna Nasıl Uyum Sağlar?](https://www.edualist.com/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/)
+- [İngilizcesi Yetersiz Çocuk Dubai Okuluna Nasıl Uyum Sağlar?](https://www.edualist.com/tr/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/)
 
 ---
 
@@ -19922,8 +19922,8 @@ Avantajlar:
 - YÖS veya Türk üniversitesi hedefi varsa Türkçe akademik düzeyi ayrıca destekleyin
 
 **İlgili Edualist kaynakları:**
-- [Dubai'de Türk Okulu Var Mı?](https://www.edualist.com/blog/dubai-turk-okulu-var-mi/)
-- [Türk Aileler için Dubai Okul Rehberi](https://www.edualist.com/blog/dubai-turk-aileler-okul-rehberi/)
+- [Dubai'de Türk Okulu Var Mı?](https://www.edualist.com/tr/blog/dubai-turk-okulu-var-mi/)
+- [Türk Aileler için Dubai Okul Rehberi](https://www.edualist.com/tr/blog/dubai-turk-aileler-okul-rehberi/)
 
 ---
 
@@ -19957,8 +19957,8 @@ Dikkat: Yıllık ücretin yanı sıra kayıt ücreti (500–1.500 AED, iade yok)
 - "Toplam yıllık maliyet" rakamını hesaplarken servis, üniforma ve ekstra ders ücretlerini dahil edin
 
 **İlgili Edualist kaynakları:**
-- [Okul Ücretleri Karşılaştırması 2026](https://www.edualist.com/okul-ucretleri-karsilastirma/)
-- [Türkiye vs Dubai Okul Ücretleri](https://www.edualist.com/blog/turkiye-dubai-okul-ucreti-karsilastirma/)
+- [Okul Ücretleri Karşılaştırması 2026](https://www.edualist.com/tr/okul-ucretleri-karsilastirma/)
+- [Türkiye vs Dubai Okul Ücretleri](https://www.edualist.com/tr/blog/turkiye-dubai-okul-ucreti-karsilastirma/)
 
 ---
 
@@ -19994,8 +19994,8 @@ BAE yerel belgeler:
 90 Günlük Kapsamlı Destek paketinde belge hazırlık süreci baştan sona yönetilir.
 
 **İlgili Edualist kaynakları:**
-- [Dubai Okul Kayıt Rehberi](https://www.edualist.com/blog/dubai-okul-kayit-rehberi/)
-- [Dubai Okul Kaydı Apostil Rehberi](https://www.edualist.com/blog/dubai-okul-kaydi-apostil-rehberi/)
+- [Dubai Okul Kayıt Rehberi](https://www.edualist.com/tr/blog/dubai-okul-kayit-rehberi/)
+- [Dubai Okul Kaydı Apostil Rehberi](https://www.edualist.com/tr/blog/dubai-okul-kaydi-apostil-rehberi/)
 
 ---
 
@@ -20022,8 +20022,8 @@ Dikkat gerektiren durumlar:
 - IGCSE veya IB Diploma sürecindeyken transfer kararını çok dikkatli değerlendirin; akademik maliyet yüksek olabilir
 
 **İlgili Edualist kaynakları:**
-- [Çocuğum Okul Değiştiriyor](https://www.edualist.com/blog/cocugum-okul-degistiriyor/)
-- [Dubai Okul Kayıt Rehberi](https://www.edualist.com/blog/dubai-okul-kayit-rehberi/)
+- [Çocuğum Okul Değiştiriyor](https://www.edualist.com/tr/blog/cocugum-okul-degistiriyor/)
+- [Dubai Okul Kayıt Rehberi](https://www.edualist.com/tr/blog/dubai-okul-kayit-rehberi/)
 
 ---
 
@@ -20054,8 +20054,8 @@ Pratik adımlar:
 - EAL geçmişini görüşmede açıkça belirtin — bazı okullar bunu olumlu karşılar
 
 **İlgili Edualist kaynakları:**
-- [Dubai Okul Bekleme Listesi](https://www.edualist.com/blog/dubai-okul-bekleme-listesi/)
-- [Dubai Okul Başvurusu Nasıl Yapılır?](https://www.edualist.com/blog/dubai-okul-basvuru-nasil-yapilir/)
+- [Dubai Okul Bekleme Listesi](https://www.edualist.com/tr/blog/dubai-okul-bekleme-listesi/)
+- [Dubai Okul Başvurusu Nasıl Yapılır?](https://www.edualist.com/tr/blog/dubai-okul-basvuru-nasil-yapilir/)
 
 ---
 
@@ -20081,7 +20081,7 @@ Puanlama Standart Yaş Puanı (SAS) olarak raporlanır: 100 yaş ortalaması, 11
 - Okullar tek bir düşük pilden dolayı başvuruyu reddetmez — profil bütünlüğü önemlidir
 
 **İlgili Edualist kaynakları:**
-- [CAT4 Sınavı Nedir? Dubai'de Hazırlık Rehberi](https://www.edualist.com/blog/cat4-sinavi-nedir/)
+- [CAT4 Sınavı Nedir? Dubai'de Hazırlık Rehberi](https://www.edualist.com/tr/blog/cat4-sinavi-nedir/)
 
 ---
 
@@ -20107,8 +20107,8 @@ Pratikte nasıl kullanmalısınız:
 - Bazı Outstanding okullar çok yüksek bekleme listesi nedeniyle ulaşılabilir olmayabilir
 
 **İlgili Edualist kaynakları:**
-- [Dubai Eğitim Sistemi: KHDA Nasıl Çalışır?](https://www.edualist.com/blog/dubai-egitim-sistemi/)
-- [Dubai'nin En İyi 23 KHDA Outstanding Okulu](https://www.edualist.com/blog/dubai-en-iyi-uluslararasi-okullar/)
+- [Dubai Eğitim Sistemi: KHDA Nasıl Çalışır?](https://www.edualist.com/tr/blog/dubai-egitim-sistemi/)
+- [Dubai'nin En İyi 23 KHDA Outstanding Okulu](https://www.edualist.com/tr/blog/dubai-en-iyi-uluslararasi-okullar/)
 
 ---
 
@@ -20143,8 +20143,8 @@ Duygusal hazırlık:
 - İlk 3–6 ay akademik başarıdan önce duygusal güvenlik gelir
 
 **İlgili Edualist kaynakları:**
-- [Çocuğunuz Yurt Dışında Okumaya Hazır Mı?](https://www.edualist.com/blog/cocugunuz-yurt-disinda-okumaya-hazir-mi/)
-- [Türkiye'den Dubai'ye Taşıma: Çocuk ve Okul](https://www.edualist.com/blog/turkiyeden-dubaya-tasima-cocuk-okul/)
+- [Çocuğunuz Yurt Dışında Okumaya Hazır Mı?](https://www.edualist.com/tr/blog/cocugunuz-yurt-disinda-okumaya-hazir-mi/)
+- [Türkiye'den Dubai'ye Taşıma: Çocuk ve Okul](https://www.edualist.com/tr/blog/turkiyeden-dubaya-tasima-cocuk-okul/)
 
 ---
 
@@ -20170,9 +20170,9 @@ Pratik adımlar:
 90 Günlük Kapsamlı Destek paketi, okul yerleştirme sonrasında uyum desteği, TCK rehberliği ve 10 saatlik birebir İngilizce koçluk içerir.
 
 **İlgili Edualist kaynakları:**
-- [Üçüncü Kültür Çocuğu (TCK) Rehberi](https://www.edualist.com/blog/ucuncu-kultur-cocugu-tck-rehberi/)
-- [Çocuğum Lisedeyken Yurt Dışına Taşınsak Ne Olur?](https://www.edualist.com/blog/lise-yurt-disi-tasinma-adaptasyon/)
-- [Türkiye'den Dubai'ye Taşıma: Çocuk ve Okul](https://www.edualist.com/blog/turkiyeden-dubaya-tasima-cocuk-okul/)
+- [Üçüncü Kültür Çocuğu (TCK) Rehberi](https://www.edualist.com/tr/blog/ucuncu-kultur-cocugu-tck-rehberi/)
+- [Çocuğum Lisedeyken Yurt Dışına Taşınsak Ne Olur?](https://www.edualist.com/tr/blog/lise-yurt-disi-tasinma-adaptasyon/)
+- [Türkiye'den Dubai'ye Taşıma: Çocuk ve Okul](https://www.edualist.com/tr/blog/turkiyeden-dubaya-tasima-cocuk-okul/)
 
 ---
 
@@ -20203,8 +20203,8 @@ Bağımsız danışmanlığın pratik avantajları:
 - Ailenin tüm süreci takip etme yükü danışmana devredilir
 
 **İlgili Edualist kaynakları:**
-- [Neden Edualist? Bağımsız Danışmanlık](https://www.edualist.com/neden-biz/)
-- [Uluslararası Okul Danışmanlığı Hizmeti](https://www.edualist.com/uluslararasi-okul-danismanligi/)
+- [Neden Edualist? Bağımsız Danışmanlık](https://www.edualist.com/tr/neden-biz/)
+- [Uluslararası Okul Danışmanlığı Hizmeti](https://www.edualist.com/tr/uluslararasi-okul-danismanligi/)
 
 ---
 
@@ -20236,9 +20236,9 @@ Aşama 3 — Kabul ve uyum:
 - WhatsApp üzerinden Özlem Çimen ile doğrudan erişim her iki pakette mevcuttur
 
 **İlgili Edualist kaynakları:**
-- [Uluslararası Okul Danışmanlığı Hizmeti](https://www.edualist.com/uluslararasi-okul-danismanligi/)
-- [Dubai Uluslararası Okul Danışmanlığı](https://www.edualist.com/dubai/)
-- [Neden Edualist?](https://www.edualist.com/neden-biz/)
+- [Uluslararası Okul Danışmanlığı Hizmeti](https://www.edualist.com/tr/uluslararasi-okul-danismanligi/)
+- [Dubai Uluslararası Okul Danışmanlığı](https://www.edualist.com/tr/dubai/)
+- [Neden Edualist?](https://www.edualist.com/tr/neden-biz/)
 
 ---
 
@@ -20270,14 +20270,14 @@ Her iki pakette: bağımsız tavsiye, Özlem ile WhatsApp erişimi, haftalık ya
 İletişim: ozlem@edualist.com | WhatsApp: +971 50 270 9379
 
 **İlgili Edualist kaynakları:**
-- [Uluslararası Okul Danışmanlığı — Paket Detayları](https://www.edualist.com/uluslararasi-okul-danismanligi/)
+- [Uluslararası Okul Danışmanlığı — Paket Detayları](https://www.edualist.com/tr/uluslararasi-okul-danismanligi/)
 
 
 ---
 
 # Dubai Öğretmen Maaşları 2026-27: Paket, TL Karşılığı ve Çocuk Okul İndirimi
 
-Source: https://www.edualist.com/blog/dubai-maaslar-ogretmen/
+Source: https://www.edualist.com/tr/blog/dubai-maaslar-ogretmen/
 
 Dubai'de Öğretmen Maaşları 2026-27: Sınıf Öğretmeninden Müdüre Tam Rehber
 
@@ -20413,7 +20413,7 @@ Dubai'ye öğretmen olarak taşınmayı düşünüyorsanız maaş paketini tek b
 
 # Dubai'de Doktor Maaşı 2026: Sağlık Sektörü Ücret Rehberi
 
-Source: https://www.edualist.com/blog/dubai-maaslar-saglik/
+Source: https://www.edualist.com/tr/blog/dubai-maaslar-saglik/
 
 Dubai'de Doktor Maaşı 2026: Sağlık Sektörü Ücret Rehberi
 
@@ -20576,7 +20576,7 @@ Sağlık sektöründe Dubai'ye taşınmayı düşünüyorsanız maaş paketini t
 
 # Dubai İnşaat Maaşları 2026-27: İşçi, Mühendis, Mimar ve PM Ücretleri
 
-Source: https://www.edualist.com/blog/dubai-maaslar-insaat-mimarlik/
+Source: https://www.edualist.com/tr/blog/dubai-maaslar-insaat-mimarlik/
 
 Dubai'de Maaşlar 2026: İnşaat ve Mimarlık Sektörü Ücret Rehberi
 
@@ -20721,7 +20721,7 @@ Maaş teklifinizi birlikte değerlendirelim Dubai'den aldığınız inşaat veya
 
 # Dubai'de Yazılım ve Teknoloji Maaşları 2026-27 | Developer, DevOps, Data, Siber Güvenlik
 
-Source: https://www.edualist.com/blog/dubai-maaslar-yazilim-teknoloji/
+Source: https://www.edualist.com/tr/blog/dubai-maaslar-yazilim-teknoloji/
 
 Dubai'de Maaşlar 2026-27: Yazılım ve Teknoloji Sektörü Ücret Rehberi
 
@@ -20879,7 +20879,7 @@ Maaş teklifinizi birlikte değerlendirelim Dubai'den aldığınız teknoloji te
 
 # Dubai'de Otelcilik, Turizm ve Havacılık Maaşları 2026
 
-Source: https://www.edualist.com/blog/dubai-maaslar-otelcilik-turizm-havayollari/
+Source: https://www.edualist.com/tr/blog/dubai-maaslar-otelcilik-turizm-havayollari/
 
 Dubai'de Maaşlar 2026: Otelcilik, Turizm ve Havacılık Sektörü Ücret Rehberi
 
@@ -21006,7 +21006,7 @@ Maaş teklifinizi birlikte değerlendirelim Dubai'den aldığınız otelcilik ve
 
 # Dubai'de Finans, Muhasebe ve Hukuk Maaşları 2026
 
-Source: https://www.edualist.com/blog/dubai-maaslar-finans-muhasebe-hukuk/
+Source: https://www.edualist.com/tr/blog/dubai-maaslar-finans-muhasebe-hukuk/
 
 Dubai'de Maaşlar 2026: Finans, Muhasebe ve Hukuk Sektörü Ücret Rehberi
 
@@ -21144,7 +21144,7 @@ Maaş teklifinizi birlikte değerlendirelim Dubai'den aldığınız finans, muha
 
 # Dubai Maaşları 2026-27: Sektöre Göre AED+TL Karşılığı ve Vergisiz Kazanç
 
-Source: https://www.edualist.com/blog/dubai-maaslar-2026/
+Source: https://www.edualist.com/tr/blog/dubai-maaslar-2026/
 
 Dubai'de Maaşlar 2026: Mühendislik ve IT Sektörü Ücret Rehberi
 
@@ -21267,7 +21267,7 @@ Maaş teklifinizi birlikte değerlendirelim Dubai'den aldığınız iş teklifi 
 
 # Dubai Yatılı Okul Rehberi 2027: BAE ve İngiltere Seçenekleri
 
-Source: https://www.edualist.com/blog/dubai-yatili-okul-rehberi/
+Source: https://www.edualist.com/tr/blog/dubai-yatili-okul-rehberi/
 
 Dubai Yatılı Okul Rehberi 2027: Ücretler ve Expat Aileler İçin Seçenekler
 
@@ -21382,7 +21382,7 @@ Dubai'de tam yatılı okul var mı? Çok az. Repton School Dubai, emirlikteki en
 
 # International School Nedir? Dubai'de Türk Çocuklar İçin Rehber 2027
 
-Source: https://www.edualist.com/blog/international-school-nedir/
+Source: https://www.edualist.com/tr/blog/international-school-nedir/
 
 
 ## International Ne Demek?
@@ -21478,7 +21478,7 @@ Dubai'de okul seçiminizi yaptıktan sonraki adım kayıt sürecidir — başvur
 
 # Yapay Zekadan En Az Etkilenecek Meslekler: 65 Güvenli Kariyer Rehberi
 
-Source: https://www.edualist.com/blog/yapay-zekaya-direncli-meslekler/
+Source: https://www.edualist.com/tr/blog/yapay-zekaya-direncli-meslekler/
 
 Hızlı Cevap: Amerika Kariyer Enstitüsü'ne göre yapay zekadan etkilenmeyen 65 meslek 5 kategoride toplanıyor: Sağlık ve Terapötik Bakım — Nurse Practitioner (%40 büyüme), Fizyoterapist, Cerrah, Nörolog Eğitim — Özel Eğitim Öğretmeni, Okul Psikoloğu, Mesleki Danışman Hukuk ve Yönetim — Avukat, Üst Düzey Yönetici, Hâkim Sosyal ve Toplum Hizmetleri — Sosyal Hizmet Uzmanı, Toplum Sağlığı Uzmanı Araştırma, Sanat ve Liderlik — Fizikçi, Mimar, Fotoğrafçı En yüksek gelir: Cerrahlar ve Fizikçiler (166.000–239.000 $/yıl). Ortak payda: empati, yaratıcılık veya karmaşık insan ilişkisi gerektiren roller.
 
@@ -21681,7 +21681,7 @@ Sıkça Sorulan Sorular Yapay zeka işimi elimden alacak mı? Kısmen evet — a
 
 ## 
 
-URL: https://www.edualist.com/blog/abu-dhabi-okul-ucretleri-2026-2027/
+URL: https://www.edualist.com/tr/blog/abu-dhabi-okul-ucretleri-2026-2027/
 Language: Turkish
 Published: 2026-11-16
 Updated: 2026-11-16
@@ -21796,7 +21796,7 @@ Kira, okul, ulaşım ve genel bütçe analizi
 
 ## 
 
-URL: https://www.edualist.com/blog/akademik-koc-nedir/
+URL: https://www.edualist.com/tr/blog/akademik-koc-nedir/
 Language: Turkish
 Published: 2026-09-30
 Updated: 2026-11-16
@@ -21899,7 +21899,7 @@ Minimum taahhüt genellikle 3 aydır — alışkanlıkların ve sistemlerin yerl
 
 ## 
 
-URL: https://www.edualist.com/blog/american-school-of-dubai-incelemesi/
+URL: https://www.edualist.com/tr/blog/american-school-of-dubai-incelemesi/
 Language: Turkish
 Published: 2026-10-26
 Updated: 2026-11-16
@@ -22058,7 +22058,7 @@ Hangi müfredat çocuğunuza uygun?
 
 ## 
 
-URL: https://www.edualist.com/blog/basarili-ogrenciler-ib-de-neden-zorlanir/
+URL: https://www.edualist.com/tr/blog/basarili-ogrenciler-ib-de-neden-zorlanir/
 Language: Turkish
 Published: 2026-10-01
 Updated: 2026-11-22
@@ -22155,7 +22155,7 @@ Puanlı değerlendirme
 
 ## 
 
-URL: https://www.edualist.com/blog/brighton-college-dubai-incelemesi/
+URL: https://www.edualist.com/tr/blog/brighton-college-dubai-incelemesi/
 Language: Turkish
 Published: 2026-10-24
 Updated: 2026-11-16
@@ -22302,7 +22302,7 @@ Top 10 sıralama ve okul karşılaştırması
 
 ## 
 
-URL: https://www.edualist.com/blog/cat4-hazirligi-dubai/
+URL: https://www.edualist.com/tr/blog/cat4-hazirligi-dubai/
 Language: Turkish
 Published: 2026-12-07
 Updated: 2026-12-07
@@ -22381,7 +22381,7 @@ CAT4 bir başlangıç noktasıdır. Sonuçlara göre çocuğunuz için kişisell
 
 ## 
 
-URL: https://www.edualist.com/blog/cat4-ornek-sorular/
+URL: https://www.edualist.com/tr/blog/cat4-ornek-sorular/
 Language: Turkish
 Published: 2026-10-27
 Updated: 2026-11-16
@@ -22501,7 +22501,7 @@ Dubai'de aileler için tam rehber
 
 ## 
 
-URL: https://www.edualist.com/blog/cocugum-ders-calismak-istemiyor/
+URL: https://www.edualist.com/tr/blog/cocugum-ders-calismak-istemiyor/
 Language: Turkish
 Published: 2026-10-02
 Updated: 2026-11-14
@@ -22666,7 +22666,7 @@ Bu yazı Edualist'in kapsamlı rehber serisinin bir parçasıdır: Çocuğunuzun
 
 ## 
 
-URL: https://www.edualist.com/blog/cocugum-uluslararasi-okula-geciyor/
+URL: https://www.edualist.com/tr/blog/cocugum-uluslararasi-okula-geciyor/
 Language: Turkish
 Published: 2026-10-03
 Updated: 2026-11-16
@@ -22757,7 +22757,7 @@ Bu yazı Edualist'in kapsamlı rehber serisinin bir parçasıdır: Çocuğunuzun
 
 ## 
 
-URL: https://www.edualist.com/blog/cocugunuzun-gercek-akademik-seviyesi/
+URL: https://www.edualist.com/tr/blog/cocugunuzun-gercek-akademik-seviyesi/
 Language: Turkish
 Published: 2026-10-06
 Updated: 2026-11-17
@@ -22861,7 +22861,7 @@ Akademik Değerlendirme & Koçluk
 
 ## 
 
-URL: https://www.edualist.com/blog/cocugunuzun-guclu-yonleri/
+URL: https://www.edualist.com/tr/blog/cocugunuzun-guclu-yonleri/
 Language: Turkish
 Published: 2026-09-27
 Updated: 2026-12-18
@@ -23081,7 +23081,7 @@ Dil adaptasyonu ve destek programları
 
 ## 
 
-URL: https://www.edualist.com/blog/cocuklar-icin-gelecek-becerileri/
+URL: https://www.edualist.com/tr/blog/cocuklar-icin-gelecek-becerileri/
 Language: Turkish
 Published: 2026-09-28
 Updated: 2026-11-16
@@ -23208,7 +23208,7 @@ Ne yapabilirsiniz? Çocuğunuza gerçek seçim özgürlüğü tanıyın: hangi a
 
 ## 
 
-URL: https://www.edualist.com/blog/dess-desc-dubai-incelemesi/
+URL: https://www.edualist.com/tr/blog/dess-desc-dubai-incelemesi/
 Language: Turkish
 Published: 2026-11-19
 Updated: 2026-11-19
@@ -23322,7 +23322,7 @@ Koçluk perspektifinden değerlendirme
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-british-school-incelemesi/
+URL: https://www.edualist.com/tr/blog/dubai-british-school-incelemesi/
 Language: Turkish
 Published: 2026-10-24
 Updated: 2026-11-16
@@ -23495,7 +23495,7 @@ Dubai College İncelemesi 2026
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-college-incelemesi/
+URL: https://www.edualist.com/tr/blog/dubai-college-incelemesi/
 Language: Turkish
 Published: 2026-10-23
 Updated: 2026-11-16
@@ -23668,7 +23668,7 @@ En iyi A-Level okulları ve sonuçları
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-expat-cocuk-akademik-destek/
+URL: https://www.edualist.com/tr/blog/dubai-expat-cocuk-akademik-destek/
 Language: Turkish
 Published: 2026-09-30
 Updated: 2026-11-16
@@ -23810,7 +23810,7 @@ Yöntem mi, motivasyon mu, seviye mi — kök nedeni bulmak
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-gcse-nedir/
+URL: https://www.edualist.com/tr/blog/dubai-gcse-nedir/
 Language: Turkish
 Published: 2026-11-12
 Updated: 2026-11-16
@@ -23936,7 +23936,7 @@ Müfredat, IGCSE ve Sixth Form
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-ib-okul-secimi/
+URL: https://www.edualist.com/tr/blog/dubai-ib-okul-secimi/
 Language: Turkish
 Published: 2026-10-08
 Updated: 2026-11-16
@@ -24109,7 +24109,7 @@ Tam ücret tablosu ve karşılaştırma
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-ikamet-vize/
+URL: https://www.edualist.com/tr/blog/dubai-ikamet-vize/
 Language: Turkish
 Published: 2026-12-08
 Updated: 2026-12-08
@@ -24251,7 +24251,7 @@ Dubai'de Okul Kaydı: Başvuru Süreci ve Dikkat Edilmesi Gerekenler
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-ilkokul-ortaokul-gecisi/
+URL: https://www.edualist.com/tr/blog/dubai-ilkokul-ortaokul-gecisi/
 Language: Turkish
 Published: 2026-10-27
 Updated: 2026-11-17
@@ -24315,7 +24315,7 @@ Koçtan seçimler ve ücret tablosu
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-international-academy-incelemesi/
+URL: https://www.edualist.com/tr/blog/dubai-international-academy-incelemesi/
 Language: Turkish
 Published: 2026-10-23
 Updated: 2026-11-17
@@ -24486,7 +24486,7 @@ Koçtan seçimler ve ücret tablosu
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-khda-okul-dereceleri-ucret-karsilastirmasi/
+URL: https://www.edualist.com/tr/blog/dubai-khda-okul-dereceleri-ucret-karsilastirmasi/
 Language: Turkish
 Published: 2026-10-06
 Updated: 2026-11-16
@@ -24593,7 +24593,7 @@ Dubai Okul Seçimi ve Kayıt
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-lise-secimi/
+URL: https://www.edualist.com/tr/blog/dubai-lise-secimi/
 Language: Turkish
 Published: 2026-10-19
 Updated: 2026-11-16
@@ -24752,7 +24752,7 @@ Tam ücret tablosu ve karşılaştırma
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-maaslar-insaat-mimarlik/
+URL: https://www.edualist.com/tr/blog/dubai-maaslar-insaat-mimarlik/
 Language: Turkish
 Published: 2026-11-14
 Updated: 2026-12-19
@@ -24881,7 +24881,7 @@ Dubai'de Yaşam ve Maaşlar
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-maaslar-ogretmen/
+URL: https://www.edualist.com/tr/blog/dubai-maaslar-ogretmen/
 Language: Turkish
 Published: 2026-12-07
 Updated: 2026-12-19
@@ -24984,7 +24984,7 @@ Dubai'de Yaşam ve Maaşlar
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-maaslar-saglik/
+URL: https://www.edualist.com/tr/blog/dubai-maaslar-saglik/
 Language: Turkish
 Published: 2026-11-14
 Updated: 2026-12-14
@@ -25107,7 +25107,7 @@ Dubai'de Yaşam ve Maaşlar
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-maaslar-yazilim-teknoloji/
+URL: https://www.edualist.com/tr/blog/dubai-maaslar-yazilim-teknoloji/
 Language: Turkish
 Published: 2026-11-21
 Updated: 2026-11-21
@@ -25244,7 +25244,7 @@ Dubai'de Yaşam ve Maaşlar
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-mi-abu-dhabi-mi-yasam-maliyeti/
+URL: https://www.edualist.com/tr/blog/dubai-mi-abu-dhabi-mi-yasam-maliyeti/
 Language: Turkish
 Published: 2026-11-09
 Updated: 2026-11-17
@@ -25341,7 +25341,7 @@ Khalifa City ve Al Reef uluslararası aileler için en çok önerilen bölgeler.
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-okul-basvuru-takvimi-2027/
+URL: https://www.edualist.com/tr/blog/dubai-okul-basvuru-takvimi-2027/
 Language: Turkish
 Published: 2026-10-18
 Updated: 2026-11-17
@@ -25466,7 +25466,7 @@ Pratik rehber: vize, konut, okul
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-okul-gizli-maliyetler/
+URL: https://www.edualist.com/tr/blog/dubai-okul-gizli-maliyetler/
 Language: Turkish
 Published: 2026-10-27
 Updated: 2026-11-16
@@ -25535,7 +25535,7 @@ Repton, BAE ve İngiltere yatılı okul seçenekleri
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-okul-karsilastirma/
+URL: https://www.edualist.com/tr/blog/dubai-okul-karsilastirma/
 Language: Turkish
 Published: 2026-10-17
 Updated: 2026-11-17
@@ -25704,7 +25704,7 @@ Tam ücret tablosu ve karşılaştırma
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-okul-kayit-sezonu-ne-zaman-baslar/
+URL: https://www.edualist.com/tr/blog/dubai-okul-kayit-sezonu-ne-zaman-baslar/
 Language: Turkish
 Published: 2026-09-23
 Updated: 2026-11-16
@@ -25793,7 +25793,7 @@ KHDA Outstanding okullar için taşınmadan 12–18 ay önce başvurmanız gerek
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-okul-seciminde-5-hata/
+URL: https://www.edualist.com/tr/blog/dubai-okul-seciminde-5-hata/
 Language: Turkish
 Published: 2026-10-18
 Updated: 2026-11-17
@@ -25906,7 +25906,7 @@ Fark, ücret ve aile tercihleri
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-okul-tatil-tarihleri/
+URL: https://www.edualist.com/tr/blog/dubai-okul-tatil-tarihleri/
 Language: Turkish
 Published: 2026-09-26
 Updated: 2026-12-07
@@ -26032,7 +26032,7 @@ Belgeler, KHDA onayı, süreç
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-okul-ucretleri-2026/
+URL: https://www.edualist.com/tr/blog/dubai-okul-ucretleri-2026/
 Language: Turkish
 Published: 2026-09-27
 Updated: 2026-12-07
@@ -26184,7 +26184,7 @@ Denetim sistemi ve not skalası
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-okul-ucretleri-tl/
+URL: https://www.edualist.com/tr/blog/dubai-okul-ucretleri-tl/
 Language: Turkish
 Published: 2026-12-18
 Updated: 2026-12-18
@@ -26306,7 +26306,7 @@ Başvuru rehberi ve oranlar
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-okul-yil-grubu-kayit-yasi/
+URL: https://www.edualist.com/tr/blog/dubai-okul-yil-grubu-kayit-yasi/
 Language: Turkish
 Published: 2026-11-09
 Updated: 2026-11-17
@@ -26415,7 +26415,7 @@ Dubai'de İlkokuldan Ortaokula Geçiş: Başvuru Takvimi
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-ozel-okul-mu-devlet-okulu-mu/
+URL: https://www.edualist.com/tr/blog/dubai-ozel-okul-mu-devlet-okulu-mu/
 Language: Turkish
 Published: 2026-10-08
 Updated: 2026-11-16
@@ -26597,7 +26597,7 @@ KHDA Outstanding okullar
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-semt-okul-haritasi/
+URL: https://www.edualist.com/tr/blog/dubai-semt-okul-haritasi/
 Language: Turkish
 Published: 2026-12-10
 Updated: 2026-12-10
@@ -26716,7 +26716,7 @@ Bu soruların cevabını biliyorsanız doğru bölgeye çok daha hızlı ulaşı
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-top-10-okullari/
+URL: https://www.edualist.com/tr/blog/dubai-top-10-okullari/
 Language: Turkish
 Published: 2026-10-15
 Updated: 2026-11-20
@@ -26959,7 +26959,7 @@ Kayıt süreci ve belgeler
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-turk-okulu-arayanlara/
+URL: https://www.edualist.com/tr/blog/dubai-turk-okulu-arayanlara/
 Language: Turkish
 Published: 2026-10-25
 Updated: 2026-11-16
@@ -27093,7 +27093,7 @@ Hangi okul, hangi bölge, nasıl başvurulur
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-turk-toplulugu-mahalleler/
+URL: https://www.edualist.com/tr/blog/dubai-turk-toplulugu-mahalleler/
 Language: Turkish
 Published: 2026-12-18
 Updated: 2026-12-18
@@ -27202,7 +27202,7 @@ Koçtan gerçek uyarılar
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-turkce-dil-koruma/
+URL: https://www.edualist.com/tr/blog/dubai-turkce-dil-koruma/
 Language: Turkish
 Published: 2026-12-18
 Updated: 2026-12-18
@@ -27334,7 +27334,7 @@ EAL desteği ve uyum stratejileri
 
 ## 
 
-URL: https://www.edualist.com/blog/dubai-yatili-okul-rehberi/
+URL: https://www.edualist.com/tr/blog/dubai-yatili-okul-rehberi/
 Language: Turkish
 Published: 2026-10-27
 Updated: 2026-11-14
@@ -27425,7 +27425,7 @@ Adım adım başvuru rehberi
 
 ## 
 
-URL: https://www.edualist.com/blog/eal-nedir/
+URL: https://www.edualist.com/tr/blog/eal-nedir/
 Language: Turkish
 Published: 2026-09-24
 Updated: 2026-11-16
@@ -27535,7 +27535,7 @@ EAL programları ve hazırlık adımları
 
 ## 
 
-URL: https://www.edualist.com/blog/egitim-kocu-ne-yapar/
+URL: https://www.edualist.com/tr/blog/egitim-kocu-ne-yapar/
 Language: Turkish
 Published: 2026-10-01
 Updated: 2026-11-16
@@ -27638,7 +27638,7 @@ Farklılaştırılmış Öğretim Nedir?
 
 ## 
 
-URL: https://www.edualist.com/blog/farklilastirilmis-ogretim-nedir/
+URL: https://www.edualist.com/tr/blog/farklilastirilmis-ogretim-nedir/
 Language: Turkish
 Published: 2026-10-01
 Updated: 2026-11-14
@@ -27726,7 +27726,7 @@ Akademik koçluk doğası gereği bireyseldir. Görsel öğrenen bir öğrenciye
 
 ## 
 
-URL: https://www.edualist.com/blog/gelecegin-meslekleri-ebeveyn-sorulari/
+URL: https://www.edualist.com/tr/blog/gelecegin-meslekleri-ebeveyn-sorulari/
 Language: Turkish
 Published: 2026-10-04
 Updated: 2026-10-04
@@ -27855,7 +27855,7 @@ Kariyer hedefine göre doğru müfredat
 
 ## 
 
-URL: https://www.edualist.com/blog/gems-dubai-american-academy-incelemesi/
+URL: https://www.edualist.com/tr/blog/gems-dubai-american-academy-incelemesi/
 Language: Turkish
 Published: 2026-10-23
 Updated: 2026-11-16
@@ -28005,7 +28005,7 @@ Hangi okul kime uygun?
 
 ## 
 
-URL: https://www.edualist.com/blog/gems-founders-school-dubai-incelemesi/
+URL: https://www.edualist.com/tr/blog/gems-founders-school-dubai-incelemesi/
 Language: Turkish
 Published: 2026-10-25
 Updated: 2026-11-16
@@ -28104,7 +28104,7 @@ Amerikan müfredatı ve AP seçeneklerini karşılaştırın.
 
 ## 
 
-URL: https://www.edualist.com/blog/gems-jumeirah-primary-school-dubai-incelemesi/
+URL: https://www.edualist.com/tr/blog/gems-jumeirah-primary-school-dubai-incelemesi/
 Language: Turkish
 Published: 2026-10-25
 Updated: 2026-11-17
@@ -28210,7 +28210,7 @@ GCSE ve A-Level sunan tüm Dubai İngiliz okullarını karşılaştırın.
 
 ## 
 
-URL: https://www.edualist.com/blog/gems-wellington-dubai-incelemesi/
+URL: https://www.edualist.com/tr/blog/gems-wellington-dubai-incelemesi/
 Language: Turkish
 Published: 2026-10-23
 Updated: 2026-11-16
@@ -28390,7 +28390,7 @@ Adım adım başvuru rehberi
 
 ## 
 
-URL: https://www.edualist.com/blog/gems-world-academy-dubai-incelemesi/
+URL: https://www.edualist.com/tr/blog/gems-world-academy-dubai-incelemesi/
 Language: Turkish
 Published: 2026-11-19
 Updated: 2026-11-19
@@ -28503,7 +28503,7 @@ Dubai IB Okul Seçim Rehberi
 
 ## 
 
-URL: https://www.edualist.com/blog/ib-de-zorlaniyorum-akademik-koc/
+URL: https://www.edualist.com/tr/blog/ib-de-zorlaniyorum-akademik-koc/
 Language: Turkish
 Published: 2026-12-10
 Updated: 2026-12-10
@@ -28566,7 +28566,7 @@ Akademik koçluk · 6 dk
 
 ## 
 
-URL: https://www.edualist.com/blog/ib-gecisinde-akademik-kocluk/
+URL: https://www.edualist.com/tr/blog/ib-gecisinde-akademik-kocluk/
 Language: Turkish
 Published: 2026-09-30
 Updated: 2026-11-22
@@ -28657,7 +28657,7 @@ ManageBac gibi okul portallarının aktif kullanımı, IA ve araştırma ödevle
 
 ## 
 
-URL: https://www.edualist.com/blog/ingilizce-bilmeden-dubai-okul/
+URL: https://www.edualist.com/tr/blog/ingilizce-bilmeden-dubai-okul/
 Language: Turkish
 Published: 2026-12-10
 Updated: 2026-12-10
@@ -28777,7 +28777,7 @@ Hangi okul en güçlü EAL programına sahip, çocuğunuzun yaşı ve İngilizce
 
 ## 
 
-URL: https://www.edualist.com/blog/jess-dubai-incelemesi/
+URL: https://www.edualist.com/tr/blog/jess-dubai-incelemesi/
 Language: Turkish
 Published: 2026-10-23
 Updated: 2026-11-16
@@ -28944,7 +28944,7 @@ Koçtan seçimler ve ücret tablosu
 
 ## 
 
-URL: https://www.edualist.com/blog/jumeirah-college-dubai-incelemesi/
+URL: https://www.edualist.com/tr/blog/jumeirah-college-dubai-incelemesi/
 Language: Turkish
 Published: 2026-10-24
 Updated: 2026-11-16
@@ -29107,7 +29107,7 @@ Tüm A-Level okulları karşılaştırması
 
 ## 
 
-URL: https://www.edualist.com/blog/katar-okul-kayit-rehberi/
+URL: https://www.edualist.com/tr/blog/katar-okul-kayit-rehberi/
 Language: Turkish
 Published: 2026-09-26
 Updated: 2026-11-16
@@ -29240,7 +29240,7 @@ Abu Dhabi ve Dubai karşılaştırması
 
 ## 
 
-URL: https://www.edualist.com/blog/khda-notu-nedir/
+URL: https://www.edualist.com/tr/blog/khda-notu-nedir/
 Language: Turkish
 Published: 2026-09-24
 Updated: 2026-11-16
@@ -29349,7 +29349,7 @@ Dubai'de Okul Kayıt Sezonu Ne Zaman Başlar?
 
 ## 
 
-URL: https://www.edualist.com/blog/kings-school-dubai-incelemesi/
+URL: https://www.edualist.com/tr/blog/kings-school-dubai-incelemesi/
 Language: Turkish
 Published: 2026-10-23
 Updated: 2026-11-16
@@ -29519,7 +29519,7 @@ Tam ücret tablosu ve karşılaştırma
 
 ## 
 
-URL: https://www.edualist.com/blog/lgs-surecinde-ders-calis-savaslari/
+URL: https://www.edualist.com/tr/blog/lgs-surecinde-ders-calis-savaslari/
 Language: Turkish
 Published: 2026-10-01
 Updated: 2026-11-16
@@ -29602,7 +29602,7 @@ Edualist ile ücretsiz bir tanışma seansı için akademik koçluk sayfasından
 
 ## 
 
-URL: https://www.edualist.com/blog/lise-ogrencisi-staj-is-deneyimi/
+URL: https://www.edualist.com/tr/blog/lise-ogrencisi-staj-is-deneyimi/
 Language: Turkish
 Published: 2026-10-03
 Updated: 2026-11-14
@@ -29669,7 +29669,7 @@ Hayır. Sertifika öğrenme isteğini gösterir; gerçek deneyim ise uygulama ka
 
 ## 
 
-URL: https://www.edualist.com/blog/lise-ogrencisi-yaz-programlari/
+URL: https://www.edualist.com/tr/blog/lise-ogrencisi-yaz-programlari/
 Language: Turkish
 Published: 2026-10-03
 Updated: 2026-11-14
@@ -29738,7 +29738,7 @@ Hayır. Programın fiyatı veya marka değeri başvuruda belirleyici değildir. 
 
 ## 
 
-URL: https://www.edualist.com/blog/nord-anglia-dubai-incelemesi/
+URL: https://www.edualist.com/tr/blog/nord-anglia-dubai-incelemesi/
 Language: Turkish
 Published: 2026-10-24
 Updated: 2026-11-17
@@ -29917,7 +29917,7 @@ Tam ücret tablosu ve karşılaştırma
 
 ## 
 
-URL: https://www.edualist.com/blog/ogretmen-tembel-dedi/
+URL: https://www.edualist.com/tr/blog/ogretmen-tembel-dedi/
 Language: Turkish
 Published: 2026-10-02
 Updated: 2026-11-14
@@ -30019,7 +30019,7 @@ Bu yazı Edualist'in kapsamlı rehber serisinin bir parçasıdır: Çocuğunuzun
 
 ## 
 
-URL: https://www.edualist.com/blog/online-akademik-kocluk/
+URL: https://www.edualist.com/tr/blog/online-akademik-kocluk/
 Language: Turkish
 Published: 2026-12-10
 Updated: 2026-12-10
@@ -30087,7 +30087,7 @@ Akademik koçluk · 6 dk
 
 ## 
 
-URL: https://www.edualist.com/blog/raffles-world-academy-dubai-incelemesi/
+URL: https://www.edualist.com/tr/blog/raffles-world-academy-dubai-incelemesi/
 Language: Turkish
 Published: 2026-11-19
 Updated: 2026-11-19
@@ -30193,7 +30193,7 @@ Doğru IB okulunu nasıl seçersiniz
 
 ## 
 
-URL: https://www.edualist.com/blog/repton-school-dubai-incelemesi/
+URL: https://www.edualist.com/tr/blog/repton-school-dubai-incelemesi/
 Language: Turkish
 Published: 2026-10-23
 Updated: 2026-11-21
@@ -30366,7 +30366,7 @@ Tam ücret tablosu ve karşılaştırma
 
 ## 
 
-URL: https://www.edualist.com/blog/safa-community-school-dubai-incelemesi/
+URL: https://www.edualist.com/tr/blog/safa-community-school-dubai-incelemesi/
 Language: Turkish
 Published: 2026-10-24
 Updated: 2026-11-16
@@ -30542,7 +30542,7 @@ Tam ücret tablosu ve karşılaştırma
 
 ## 
 
-URL: https://www.edualist.com/blog/sunmarke-school-dubai-incelemesi/
+URL: https://www.edualist.com/tr/blog/sunmarke-school-dubai-incelemesi/
 Language: Turkish
 Published: 2026-10-24
 Updated: 2026-11-16
@@ -30705,7 +30705,7 @@ Dubai British School Emirates Hills İncelemesi
 
 ## 
 
-URL: https://www.edualist.com/blog/universitede-fark-yaratan-aktiviteler/
+URL: https://www.edualist.com/tr/blog/universitede-fark-yaratan-aktiviteler/
 Language: Turkish
 Published: 2026-10-03
 Updated: 2026-11-18
@@ -30785,7 +30785,7 @@ Yıllarca süren, liderlik içeren ve ölçülebilir sonucu olan gönüllülük 
 
 ## 
 
-URL: https://www.edualist.com/blog/yapay-zeka-caginda-ogrenciler-ne-ogrenmeli/
+URL: https://www.edualist.com/tr/blog/yapay-zeka-caginda-ogrenciler-ne-ogrenmeli/
 Language: Turkish
 Published: 2026-12-16
 Updated: 2026-12-16
@@ -30864,7 +30864,7 @@ Yapay Zeka ve Geleceğin Eğitimi
 
 ## 
 
-URL: https://www.edualist.com/blog/yapay-zekaya-direncli-meslekler/
+URL: https://www.edualist.com/tr/blog/yapay-zekaya-direncli-meslekler/
 Language: Turkish
 Published: 2026-09-28
 Updated: 2026-12-07
@@ -30993,7 +30993,7 @@ IB mi, A-Level mi, AP mi? Müfredat Karşılaştırması
 
 ## 
 
-URL: https://www.edualist.com/blog/yurt-disi-universite-hazirlik-lisede/
+URL: https://www.edualist.com/tr/blog/yurt-disi-universite-hazirlik-lisede/
 Language: Turkish
 Published: 2026-10-01
 Updated: 2026-11-18
@@ -31100,7 +31100,7 @@ Evet. Türk lise diploması çoğu yabancı üniversite tarafından tanınır. A
 
 ## 
 
-URL: https://www.edualist.com/neden-biz/
+URL: https://www.edualist.com/tr/neden-biz/
 Language: Turkish
 Published: 2026-12-20
 Updated: 2026-12-20
@@ -31180,7 +31180,7 @@ Hizmet paketlerimizi inceleyin →
 
 ## 
 
-URL: https://www.edualist.com/uluslararasi-akademik-kocluk/
+URL: https://www.edualist.com/tr/uluslararasi-akademik-kocluk/
 Language: Turkish
 Published: 2026-12-20
 Updated: 2026-12-20
@@ -31299,7 +31299,7 @@ Veya doğrudan WhatsApp'tan yazın: +971 50 270 9379
 
 ## 
 
-URL: https://www.edualist.com/cocugunuzun-potansiyeli/
+URL: https://www.edualist.com/tr/cocugunuzun-potansiyeli/
 Language: Turkish
 Published: 2026-12-20
 Updated: 2026-12-20
@@ -31358,7 +31358,7 @@ Kayıt gerektirmez · GDPR uyumlu · 6–17 yaş
 
 ## 
 
-URL: https://www.edualist.com/hakkimda/
+URL: https://www.edualist.com/tr/hakkimda/
 Language: Turkish
 Published: 2026-12-20
 Updated: 2026-12-20
@@ -31396,7 +31396,7 @@ Uluslararası eğitim, akademik değerlendirme ve çocuk gelişimi üzerine 90+ 
 
 ## 
 
-URL: https://www.edualist.com/okul-ucretleri-karsilastirma/
+URL: https://www.edualist.com/tr/okul-ucretleri-karsilastirma/
 Language: Turkish
 Published: 2026-12-20
 Updated: 2026-12-20
@@ -31448,7 +31448,7 @@ Tabloya göre Almanya (%10) ve Hollanda (%11) en düşük ücret/GSYİH oranına
 
 ## 
 
-URL: https://www.edualist.com/ozel-okul-ucretleri-karsilastirma-2026/
+URL: https://www.edualist.com/tr/ozel-okul-ucretleri-karsilastirma-2026/
 Language: Turkish
 Published: 2026-12-20
 Updated: 2026-12-20
@@ -31542,7 +31542,7 @@ Evet, KHDA her yıl okulun denetim notuna göre izin verilen maksimum ücret art
 
 ## 
 
-URL: https://www.edualist.com/dubai-maas-hesaplayici/
+URL: https://www.edualist.com/tr/dubai-maas-hesaplayici/
 Language: Turkish
 Published: 2026-12-20
 Updated: 2026-12-20
@@ -31562,7 +31562,7 @@ Sektörünüzün detaylı maaş rehberini okuyun:
 
 ## 
 
-URL: https://www.edualist.com/dubai-okul-bulucu-edubot/
+URL: https://www.edualist.com/tr/dubai-okul-bulucu-edubot/
 Language: Turkish
 Published: 2026-12-20
 Updated: 2026-12-20

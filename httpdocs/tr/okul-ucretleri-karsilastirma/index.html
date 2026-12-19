@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <script>(function(){document.documentElement.setAttribute('lang','tr');})();</script>
+  <meta charset="UTF-8">
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.section{padding:4rem 0;position:relative}.section-bg-alt{background-color:var(--bg-warm-secondary)}.section-title-wrapper{text-align:center;margin-bottom:4rem;max-width:700px;margin-left:auto;margin-right:auto}.section-subtitle{font-size:1rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-weight:600;margin-bottom:.75rem;display:block}.section-title{font-size:3rem;margin-bottom:1.5rem;font-weight:600}.section-desc{font-size:1.15rem;color:var(--text-muted)}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.glass-dark{background:rgba(11,33,58,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.08);color:var(--text-light)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-accent{background-color:var(--accent);color:var(--primary);box-shadow:var(--shadow-sm);font-weight:600}.btn-accent:hover{background-color:var(--accent-hover);color:var(--text-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-outline{background-color:transparent;color:var(--primary);border-color:var(--primary)}.btn-outline:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.btn-outline-white{background-color:transparent;color:var(--text-light);border-color:var(--text-light)}.btn-outline-white:hover{background-color:var(--text-light);color:var(--primary);transform:translateY(-2px)}.btn-text{padding:.5rem 0;background:0 0;border:none;color:var(--primary);font-weight:600;cursor:pointer;position:relative;display:inline-flex;align-items:center;gap:.35rem}.btn-text::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .3s ease}.btn-text:hover{color:var(--accent)}.btn-text:hover::after{transform:scaleX(1);transform-origin:left}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a.active,.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a.active::after,.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight:hover{background:rgba(219,175,46,.2)}.nav-links a.nav-blog-highlight::after{display:none}.hero-blog-preview{padding:1.5rem 1.75rem}.hero-blog-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem}.hero-blog-label{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}.hero-blog-all{font-size:.8rem;color:var(--text-muted);text-decoration:none;transition:color .2s}.hero-blog-all:hover{color:var(--accent)}.hero-blog-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0}.hero-blog-item{border-top:1px solid var(--border);padding:.85rem 0}.hero-blog-item:first-child{border-top:none;padding-top:0}.hero-blog-item a{font-size:.92rem;font-weight:500;color:var(--text-primary);text-decoration:none;line-height:1.4;display:block;transition:color .2s}.hero-blog-item a:hover{color:var(--accent)}.hero-blog-item-meta{font-size:.75rem;color:var(--text-muted);margin-top:.2rem}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07);border-color:rgba(11,33,58,.3)}html[lang=tr] .lang-btn[data-lang=tr]{display:none!important}html[lang=en] .lang-btn[data-lang=en]{display:none!important}.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding-top:100px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.8) 0,hsla(35,20%,96%,.9) 100%),url('/assets/hero-bg.webp') no-repeat center center/cover;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.2fr 0.8fr;gap:4rem;align-items:center}.hero-content{z-index:2}.hero-tag{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem 1rem;background-color:hsla(43,60%,52%,.12);border:1px solid hsla(43,60%,52%,.25);border-radius:50px;color:var(--primary-light);font-size:.9rem;font-weight:600;margin-bottom:1.5rem}.hero-tag svg{fill:var(--accent)}.hero h1{font-size:4rem;font-weight:700;margin-bottom:1.5rem;letter-spacing:-.01em}.hero-desc{font-size:1.25rem;color:var(--text-muted);margin-bottom:2.5rem;max-width:620px;line-height:1.5}.hero-ctas{display:flex;gap:1.5rem;align-items:center}.hero-visual{display:flex;justify-content:flex-end;position:relative;z-index:2}.hero-card{padding:2.5rem;border-radius:var(--radius-lg);max-width:400px;text-align:left;border:1px solid rgba(255,255,255,.6);box-shadow:var(--shadow-lg);position:relative;overflow:hidden}.hero-card::before{content:'';position:absolute;top:0;left:0;width:4px;height:100%;background-color:var(--accent)}.hero-card-quote{font-family:var(--font-serif);font-size:1.4rem;font-style:italic;color:var(--primary);margin-bottom:1.5rem;line-height:1.4}.hero-card-author{font-size:.95rem;font-weight:600;color:var(--text-dark)}.hero-card-role{font-size:.85rem;color:var(--text-muted)}@media (prefers-reduced-motion:no-preference){@supports ((animation-timeline:view()) and (animation-range:entry)){@keyframes revealUp{from{opacity:0;transform:translateY(40px)}}.scroll-reveal{animation:revealUp auto linear both;animation-timeline:view();animation-range:entry 10% cover 40%;will-change:transform,opacity}}}.reveal-init{opacity:0;transform:translateY(30px);will-change:transform,opacity;transition:opacity .8s cubic-bezier(.25, 1, .5, 1),transform .8s cubic-bezier(.25, 1, .5, 1)}.reveal-active{opacity:1;transform:translateY(0)}@media (max-width:1024px){.hero h1{font-size:3.2rem}.services-grid{grid-template-columns:1fr 1fr}.service-card:last-child{grid-column:span 2}.booking-grid,.webinar-grid{grid-template-columns:1fr;gap:3rem}.footer-grid{grid-template-columns:1fr 1fr;gap:3rem}.footer-bio-col{grid-column:span 2}}@media (max-width:768px){.section{padding:2.5rem 0}.section-title{font-size:2.25rem}.hero{min-height:auto;padding:140px 0 60px 0}.hero-grid{grid-template-columns:1fr;gap:3rem}.hero h1{font-size:2.5rem}.hero-visual{justify-content:center}.why-grid{grid-template-columns:1fr;gap:3rem}.about-grid{grid-template-columns:1fr;gap:3rem}.about-image{height:350px}.services-grid{grid-template-columns:1fr}.service-card:last-child{grid-column:span 1}.form-group-grid{grid-template-columns:1fr}.form-group.full-width{grid-column:span 1}.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}@media (max-width:480px){.hero-ctas{flex-direction:column;align-items:stretch}.why-badge-list{grid-template-columns:1fr;gap:1rem}.booking-form-wrap{padding:1.5rem}.footer-grid{grid-template-columns:1fr}.footer-bio-col{grid-column:span 1}.footer-bottom{flex-direction:column;gap:1rem;text-align:center}}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Özel Okul Ücretleri Karşılaştırması 2026: Türkiye, Dubai ve 9 Ülke</title>
+  <meta name="description" content="Türkiye özel okul ücreti GSYİH oranında dünya ikincisi (%147). Dubai, ABD, Almanya, Hollanda dahil 10 ülke 2026 yıllık ücreti — interaktif karşılaştırma tablosu.">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/tr/okul-ucretleri-karsilastirma/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/tr/okul-ucretleri-karsilastirma/">
+  <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/international-school-fees-comparison/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/international-school-fees-comparison/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Özel Okul Ücretleri Karşılaştırması 2026: Türkiye, Dubai ve 9 Ülke">
+  <meta property="og:description" content="Türkiye özel okul ücreti GSYİH oranında dünya ikincisi (%147). Dubai, ABD, Almanya, Hollanda dahil 10 ülke 2026 yıllık ücreti — interaktif karşılaştırma.">
+  <meta property="og:url" content="https://www.edualist.com/tr/okul-ucretleri-karsilastirma/">
+  <meta property="og:image" content="https://www.edualist.com/assets/hero-bg.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Özel Okul Ücretleri Karşılaştırması 2026: Türkiye, Dubai ve 9 Ülke">
+  <meta name="twitter:image" content="https://www.edualist.com/assets/hero-bg.webp">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://www.edualist.com/tr/okul-ucretleri-karsilastirma/#webpage",
+    "url": "https://www.edualist.com/tr/okul-ucretleri-karsilastirma/",
+    "name": "Özel Okul Ücretleri Karşılaştırması 2026 | Edualist",
+    "description": "10 ülkede özel ortaokul ve lise yıllık ücretleri karşılaştırması. Türkiye, GSYİH oranında dünya ikincisi (%147). Dubai ve Avrupa ülkeleriyle detaylı tablo.",
+    "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": ["h1", "h2", "article", ".section-desc"]
+    },
+    "publisher": { "@type": "Organization", "name": "Edualist", "url": "https://www.edualist.com" }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Özel Okul Ücretleri Karşılaştırması 2026",
+    "description": "10 ülkede özel ortaokul yıllık ücretleri karşılaştırması. Türkiye 2. sırada.",
+    "url": "https://www.edualist.com/tr/okul-ucretleri-karsilastirma/",
+    "author": { "@type": "Person", "name": "Özlem Çimen" },
+    "publisher": { "@type": "Organization", "name": "Edualist", "url": "https://www.edualist.com" },
+    "datePublished": "2026-04-01T00:00:00+00:00",
+    "dateModified": "2026-10-28T00:00:00+00:00",
+    "inLanguage": "tr",
+    "citation": [
+      { "@type": "CreativeWork", "name": "World Economic Outlook Database", "author": { "@type": "Organization", "name": "International Monetary Fund (IMF)" }, "url": "https://www.imf.org/en/Publications/WEO" },
+      { "@type": "CreativeWork", "name": "Annual School Census and Fees Data", "author": { "@type": "Organization", "name": "Knowledge and Human Development Authority (KHDA)" }, "url": "https://www.khda.gov.ae" },
+      { "@type": "CreativeWork", "name": "World School Database", "author": { "@type": "Organization", "name": "ISC Research" }, "url": "https://www.iscresearch.com" }
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: site fonts + animation fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=optional">
+
+  <link rel="preload" as="style" href="../styles.css?v=16">
+  <link rel="stylesheet" href="../styles.css?v=16" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../styles.css?v=16"></noscript>
+  <style>body{background:hsl(35,40%,98%);margin:0}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('../assets/hero-bg.webp') no-repeat center center/cover}</style>
+
+  <script>
+    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=AW-18221941570';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
+  </script>
+
+  <style>
+    .chart-section {
+      padding: 120px 0 3rem;
+      background: #ffffff;
+    }
+    .chart-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.12);
+    }
+    .article-section {
+      padding: 4rem 0;
+      background: var(--bg-warm-secondary, hsl(35, 30%, 94%));
+    }
+    .article-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    .article-inner h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      line-height: 1.2;
+    }
+    .article-inner p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: var(--text-muted, hsl(215, 12%, 40%));
+      margin-bottom: 1.25rem;
+    }
+    .article-ctas {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+    .article-source {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      opacity: 0.65;
+      margin-top: 1.5rem;
+    }
+    @media (max-width: 600px) {
+      .chart-section { padding-top: 100px; }
+    }
+  </style>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.edualist.com/tr/" },
+      { "@type": "ListItem", "position": 2, "name": "Okul Ücretleri Karşılaştırması", "item": "https://www.edualist.com/tr/okul-ucretleri-karsilastirma/" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Türkiye'de özel okul ücreti ne kadar?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "2026-27 eğitim yılında önde gelen Türk özel okullarının yıllık ücreti ₺1.000.000'ı aşmaktadır. Bu rakam kişi başına düşen milli gelirin yaklaşık %147'sine karşılık gelir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Türkiye özel okul ücreti diğer ülkelerle karşılaştırıldığında nasıl?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Türkiye, özel okul ücretinin GSYİH'ye oranında dünya 2. sıradadır (%147). ABD'de bu oran %16, Almanya'da %10, Hollanda'da %11'dir. Yurt dışındaki uluslararası okullar çoğu zaman Türkiye'deki muadillerinden daha uygun maliyetli olabilir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Dubai'de uluslararası okul Türkiye'den ucuz mu?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Evet, Dubai'deki pek çok KHDA onaylı uluslararası okul, Türkiye'nin önde gelen özel okullarına kıyasla daha uygun yıllık ücretler sunmaktadır. Üstelik Dubai'de gelir vergisi yoktur, bu da toplam aile bütçesini olumlu etkiler."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hangi ülkelerde özel okul en uygun fiyatlı?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "GSYİH oranına göre en uygun fiyatlı ülkeler Almanya (%10), Hollanda (%11) ve Fransa (%16)'dır. Mutlak rakam olarak ise Almanya (₺250.000), Portekiz (₺290.000) ve İspanya (₺310.000) öne çıkmaktadır."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Ülkelere Göre Özel Okul Ücreti Karşılaştırması 2026",
+    "description": "7 ülkede özel ortaokul/lise yıllık ücreti (₺) ve ücretin kişi başı GSYİH'ye oranı (2026). Türkiye %147 ile dünya ikincisi.",
+    "url": "https://www.edualist.com/tr/okul-ucretleri-karsilastirma/",
+    "temporalCoverage": "2026",
+    "spatialCoverage": { "@type": "Place", "name": "World" },
+    "creator": { "@type": "Organization", "name": "Edualist", "url": "https://www.edualist.com" },
+    "variableMeasured": [
+      { "@type": "PropertyValue", "name": "Yıllık Özel Okul Ücreti", "unitText": "TRY" },
+      { "@type": "PropertyValue", "name": "Kişi Başı GSYİH'ye Oran", "unitText": "%" }
+    ],
+    "distribution": {
+      "@type": "DataDownload",
+      "encodingFormat": "text/html",
+      "contentUrl": "https://www.edualist.com/tr/okul-ucretleri-karsilastirma/"
+    }
+  }
+  </script>
+  <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="header-nav glass" id="navbar">
+    <div class="container nav-container">
+      <a href="/tr/" class="logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <nav>
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="/tr/">Ana Sayfa</a></li>
+          <li><a href="/tr/neden-biz/">Neden Biz?</a></li>
+          <li><a href="/tr/neden-biz/#about">Hakkımızda</a></li>
+          <li><a href="/tr/#services">Hizmetler</a></li>
+          <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li><li><a href="/tr/blog/" class="nav-blog-highlight">Blog <span class="nav-count-badge">92</span></a></li>
+          <li><a href="/tr/#contact">İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="nav-controls">
+        <div class="lang-toggle" id="lang-switcher">
+          <button class="lang-btn active" data-lang="tr" aria-label="Türkçe">🇹🇷 TR</button>
+          <button class="lang-btn" data-lang="en" aria-label="English">🇬🇧 EN</button>
+        </div>
+        <a href="/tr/#contact" class="btn btn-primary" style="padding:0.6rem 1.2rem;font-size:0.9rem;">Görüşme Planla</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+  <!-- CHART -->
+  <section class="chart-section" aria-label="10 ülkede özel ortaokul yıllık ücreti karşılaştırması 2026. Türkiye 1.000.000 ₺ ile İngiltere'nin ardından 2. sırada; ABD, Almanya, Hollanda ve Fransa'nın önünde. Türkiye'de ücret/GSYİH oranı %147 ile en yüksek oran.">
+    <div class="container">
+      <h1 style="text-align:center;font-family:var(--font-display,'Cormorant Garamond',serif);font-size:clamp(1.5rem,4vw,2.2rem);font-weight:600;color:var(--navy,#0B213A);margin:0 0 2rem;padding:0 1rem;line-height:1.25;">Özel Okul Ücretleri Karşılaştırması 2026</h1>
+      <p style="text-align:center;max-width:760px;margin:0 auto 1.5rem;font-size:1.05rem;color:#3a4a5c;line-height:1.7;padding:0 1rem;">2026 verilerine göre Türkiye, özel ortaokul yıllık ücretinin GSYİH'ye oranında <strong>dünya ikincisi</strong> (%147). İngiltere'nin hemen arkasında yer alan Türkiye'nin önde gelen özel okulları yıllık <strong>1.000.000 ₺</strong>'yi aşıyor — ABD (%16), Almanya (%10) ve Hollanda'nın (%11) çok üzerinde. Aşağıdaki animasyon bu ilişkiyi 10 ülke için görselleştiriyor.</p>
+      <div style="overflow-x:auto;margin:0 auto 1.5rem;max-width:760px;padding:0 1rem">
+        <table style="width:100%;border-collapse:collapse;font-size:.9rem;text-align:left">
+          <thead>
+            <tr style="background:#0B213A;color:#fff">
+              <th style="padding:.6rem 1rem">Ülke</th>
+              <th style="padding:.6rem 1rem;text-align:right">Yıllık Ücret (₺)</th>
+              <th style="padding:.6rem 1rem;text-align:right">GSYİH oranı</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background:rgba(219,175,46,.12)"><td style="padding:.5rem 1rem;font-weight:600">İngiltere</td><td style="padding:.5rem 1rem;text-align:right">1.110.000 ₺</td><td style="padding:.5rem 1rem;text-align:right">%45</td></tr>
+            <tr style="background:rgba(219,175,46,.3)"><td style="padding:.5rem 1rem;font-weight:700;color:#0B213A">🇹🇷 Türkiye</td><td style="padding:.5rem 1rem;text-align:right;font-weight:700">1.000.000 ₺</td><td style="padding:.5rem 1rem;text-align:right;font-weight:700;color:#c0392b">%147</td></tr>
+            <tr><td style="padding:.5rem 1rem">ABD</td><td style="padding:.5rem 1rem;text-align:right">600.000 ₺</td><td style="padding:.5rem 1rem;text-align:right">%16</td></tr>
+            <tr style="background:rgba(11,33,58,.03)"><td style="padding:.5rem 1rem">Avustralya</td><td style="padding:.5rem 1rem;text-align:right">510.000 ₺</td><td style="padding:.5rem 1rem;text-align:right">%17</td></tr>
+            <tr><td style="padding:.5rem 1rem">Hollanda</td><td style="padding:.5rem 1rem;text-align:right">350.000 ₺</td><td style="padding:.5rem 1rem;text-align:right">%11</td></tr>
+            <tr style="background:rgba(11,33,58,.03)"><td style="padding:.5rem 1rem">Fransa</td><td style="padding:.5rem 1rem;text-align:right">340.000 ₺</td><td style="padding:.5rem 1rem;text-align:right">%16</td></tr>
+            <tr><td style="padding:.5rem 1rem">Almanya</td><td style="padding:.5rem 1rem;text-align:right">250.000 ₺</td><td style="padding:.5rem 1rem;text-align:right">%10</td></tr>
+          </tbody>
+        </table>
+        <p style="font-size:.78rem;color:#6c7a8a;margin:.5rem 0 0;padding:0 .25rem">Kaynak: IMF, ISC, KHDA, 2026 · ₺ karşılıkları 2026 ortalama kurlarıyla hesaplanmıştır</p>
+      </div>
+      <picture>
+        <source srcset="../assets/okul-ucretleri-grafik.webp" type="image/webp">
+        <img src="../assets/okul-ucretleri-grafik.png"
+             class="chart-img"
+             alt="İnfografik: 10 ülkede özel ortaokul yıllık ücretleri karşılaştırması 2026. Türkiye 1.000.000 ₺ ile İngiltere'nin (1.350.000 ₺) ardından 2. sırada; Hollanda (900.000 ₺), ABD (850.000 ₺), Almanya (750.000 ₺) ve Fransa'nın (640.000 ₺) önünde. Türkiye'de okul ücreti kişi başı GSYİH'nin %147'sine eşit — en yüksek oran. Kaynak: IMF, ISC, KHDA, 2026."
+             width="1112" height="610">
+      </picture>
+    </div>
+  </section>
+
+  <!-- Emotional hook CTA — shown immediately after chart -->
+  <div style="background:var(--accent,#DBAF2E);padding:1.25rem 1.5rem;text-align:center;">
+    <p style="color:var(--navy,#0B213A);font-weight:600;margin:0 0 .75rem;font-size:1.05rem;">Türkiye ikinci sırada. Dubai'deki muadili çoğu zaman daha uygun — üstelik vergisiz maaş ile.</p>
+    <a href="/tr/uluslararasi-okul-danismanligi/" style="display:inline-block;background:var(--navy,#0B213A);color:#fff;padding:.65rem 1.5rem;border-radius:8px;font-weight:600;text-decoration:none;font-size:.95rem;">Ücretsiz görüşme planla →</a>
+  </div>
+
+  <!-- SEO: machine-readable data table (visually hidden, crawlable) -->
+  <figure style="margin:0;padding:0;">
+    <figcaption style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;">
+      <h2>Özel Ortaokul ve Lise Yıllık Ücretleri Karşılaştırması 2026 (₺ cinsinden, 2026 ortası kurları)</h2>
+      <p>Kaynak: IMF, ISC, KHDA, MEB, S&amp;P Global. Yıllık özel okul (gündüz) ücreti. Oran = yıllık ücretin kişi başına düşen GSYİH'ye yüzdesi (2024 nominal, USD).</p>
+      <table>
+        <thead><tr><th>Ülke</th><th>Yıllık Ücret (₺)</th><th>Not</th><th>Ücret / Kişi Başı GSYİH</th></tr></thead>
+        <tbody>
+          <tr><td>İngiltere</td><td>₺1.110.000</td><td>£18.500 ortalama gündüz ücreti</td><td>%45</td></tr>
+          <tr><td>Türkiye</td><td>₺1.000.000</td><td>önde gelen özel okullar</td><td>%147</td></tr>
+          <tr><td>ABD</td><td>₺600.000</td><td>13.300 $ ulusal ortalama</td><td>%16</td></tr>
+          <tr><td>Avustralya</td><td>₺510.000</td><td>17.000 A$ bağımsız okul</td><td>%17</td></tr>
+          <tr><td>Yunanistan</td><td>₺360.000</td><td>7.000 € özel okul</td><td>%32</td></tr>
+          <tr><td>Hollanda</td><td>₺350.000</td><td>6.700 € uluslararası okul</td><td>%11</td></tr>
+          <tr><td>Fransa</td><td>₺340.000</td><td>6.500 € özel okul</td><td>%16</td></tr>
+          <tr><td>İspanya</td><td>₺310.000</td><td>6.000 € özel okul</td><td>%19</td></tr>
+          <tr><td>Portekiz</td><td>₺290.000</td><td>5.500 € özel okul</td><td>%21</td></tr>
+          <tr><td>Almanya</td><td>₺250.000</td><td>4.800 € özel okul</td><td>%10</td></tr>
+        </tbody>
+      </table>
+      <p>Türkiye, özel ortaokul yıllık ücretinde 10 ülke arasında İngiltere'nin ardından 2. sıradadır. Türkiye'de bir yıllık özel okul ücreti, kişi başına düşen milli gelirin %147'sine karşılık gelmektedir. Bu oran ABD'de %16, Almanya'da %10, Hollanda'da %11'dir. Türkiye'deki bir yıllık özel okul ücreti, asgari ücretli bir çalışanın yaklaşık dört yıllık gelirine eşdeğerdir.</p>
+    </figcaption>
+  </figure>
+
+  <!-- ARTICLE CONTEXT -->
+  <article class="article-section">
+    <div class="article-inner">
+      <h2>Türkiye'nin sessiz eğitim krizi: Özel okul ücreti ABD'yi geride bıraktı</h2>
+      <p>
+        Yukarıdaki animasyonlu grafik, 10 ülkede özel ortaokul yıllık ücretini 2026 ortası kur değerleriyle ₺ cinsinden karşılaştırmaktadır. Türkiye, önde gelen özel okullarında yıllık <strong>₺1.000.000</strong>'u aşan ücretlerle listede 2. sıraya oturmaktadır — İngiltere'nin hemen arkasında, ABD, Almanya ve Hollanda'nın önünde.
+      </p>
+      <p>
+        Ücret/GSYİH oranı %147 ile olağanüstü yüksek: Bir yıllık özel okul ücreti, Türkiye'de kişi başına düşen milli geliri aşıyor. Bu oran İngiltere'de %45, ABD'de %16, Hollanda'da %11.
+      </p>
+      <p>
+        Yurt dışına taşınan pek çok Türk aile, bu tablonun tersini yaşıyor: Dubai, Almanya veya Hollanda'daki uluslararası okulların, Türkiye'deki eşdeğer kurumlardan daha uygun maliyetli olduğunu keşfediyor. Doğru okul seçimi ve maliyet planlaması için uzman desteği kritik önem taşıyor.
+      </p>
+      <div class="article-ctas">
+        <a href="/tr/blog/yurtdisi-egitim-maliyet-karsilastirma/" class="btn btn-primary">Ülke ülke maliyet rehberi →</a>
+        <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-outline">Ücretsiz görüşme al</a>
+      </div>
+
+      <h2 style="margin-top:2.5rem;">Peki hangi ülke aileler için gerçekten uygun?</h2>
+      <p>Yukarıdaki rakamlar liste başlangıcı. Gerçek tablo daha karmaşık: Dubai'de gelir vergisi yok, Almanya'da devlet okulu ücretsiz, İngiltere'de bazı burslar var. Doğru karşılaştırma için şu ülke rehberlerine bakın:</p>
+
+      <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:0.5rem;margin:1.25rem 0 2rem;">
+        <li>→ <a href="/tr/blog/dubai-okul-kayit-rehberi/" style="color:var(--primary);font-weight:500;border-bottom:1px solid hsla(43,60%,52%,0.3)">Dubai'de Okul Kaydı: Adım Adım Rehber</a> — bekleme listeleri ve ücret yapısı</li>
+        <li>→ <a href="/tr/blog/almanya-okul-kayit-rehberi/" style="color:var(--primary);font-weight:500;border-bottom:1px solid hsla(43,60%,52%,0.3)">Almanya'da Okul Kaydı Rehberi</a> — devlet okulları ücretsiz, uluslararası seçenekler</li>
+        <li>→ <a href="/tr/blog/ingiltere-okul-kayit-rehberi/" style="color:var(--primary);font-weight:500;border-bottom:1px solid hsla(43,60%,52%,0.3)">İngiltere'de Okul Kaydı Rehberi</a> — devlet ve özel okul farkları</li>
+        <li>→ <a href="/tr/blog/hollanda-okul-kayit-rehberi/" style="color:var(--primary);font-weight:500;border-bottom:1px solid hsla(43,60%,52%,0.3)">Hollanda'da Okul Kaydı Rehberi</a> — Avrupa'nın en uygun uluslararası okul seçeneklerinden</li>
+        <li>→ <a href="/tr/blog/turkiye-dubai-okul-ucreti-karsilastirma/" style="color:var(--primary);font-weight:500;border-bottom:1px solid hsla(43,60%,52%,0.3)">Türkiye ile Dubai Okul Ücreti Karşılaştırması</a> — rakamlarla gerçek fark</li>
+      </ul>
+
+      <p>Hangi ülkenin sizin için doğru seçenek olduğunu, çocuğunuzun profiline ve ailenizin planına göre birlikte değerlendirebiliriz:</p>
+      <div class="article-ctas" style="margin-top:1rem;">
+        <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary">Ücretsiz görüşme planla →</a>
+      </div>
+
+      <p class="article-source">
+        Kaynak: IMF, ISC, KHDA, MEB, S&amp;P Global · 2026 ortası kurları · Grafik: Edualist<br>
+        Yıllık özel okul (gündüz) ücreti, kişi başına düşen GSYİH 2024 nominal ($) · Grafik interaktiftir: oynat/durdur ve ileri/geri konumlayabilirsiniz.
+      </p>
+
+      <div style="margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(11,33,58,.1);">
+        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;font-weight:600;color:#0B213A;margin-bottom:1.5rem;">Sıkça Sorulan Sorular</h2>
+
+        <div style="margin-bottom:1.5rem;">
+          <h3 style="font-size:1.05rem;font-weight:600;color:#0B213A;margin-bottom:.5rem;">Türkiye özel okul ücretleri neden bu kadar yüksek?</h3>
+          <p style="line-height:1.75;color:#2d3748;">Türkiye'de özel okul ücretleri, kişi başına düşen GSYİH'ye oranla dünya ikincisi. Bunun başlıca nedenleri: yüksek enflasyon, artan kur farkı maliyetleri (müfredat materyalleri ve öğretmen ücretleri için döviz bazlı harcamalar) ve talep fazlası. Asgari ücret ile kıyaslandığında bir yıllık önde gelen özel okul ücreti, yaklaşık dört yıllık asgari ücrete eşdeğer.</p>
+        </div>
+
+        <div style="margin-bottom:1.5rem;">
+          <h3 style="font-size:1.05rem;font-weight:600;color:#0B213A;margin-bottom:.5rem;">Dubai'de okul ücreti Türkiye'den daha mı ucuz?</h3>
+          <p style="line-height:1.75;color:#2d3748;">Ücret/GSYİH oranı açısından Dubai çok daha uygun. KHDA denetimli uluslararası okullar yıllık 30.000–80.000 AED (yaklaşık 410.000–1.090.000 ₺) aralığında; ancak Dubai'de kişi başı GSYİH Türkiye'nin yaklaşık 5 katı. Gelir vergisi olmadığı için vergi sonrası maaş kıyaslaması yapıldığında Dubai'deki benzer nitelikli okul, Türkiye'deki muadilinden genellikle çok daha uygun çıkmaktadır. Ayrıntılar için: <a href="/tr/blog/turkiye-dubai-okul-ucreti-karsilastirma/" style="color:#0B213A;font-weight:500;border-bottom:1px solid rgba(219,175,46,.4)">Türkiye ile Dubai okul ücreti karşılaştırması →</a></p>
+        </div>
+
+        <div style="margin-bottom:1.5rem;">
+          <h3 style="font-size:1.05rem;font-weight:600;color:#0B213A;margin-bottom:.5rem;">Hangi ülkede özel okul aileler için en uygun maliyetli?</h3>
+          <p style="line-height:1.75;color:#2d3748;">Tabloya göre Almanya (%10) ve Hollanda (%11) en düşük ücret/GSYİH oranına sahip; yani bu ülkelerde bir yıllık özel okul ücreti, ulusal ortalama gelirin çok küçük bir bölümünü oluşturuyor. Mutlak ücret olarak ise Portekiz ve İspanya daha uygun. Ancak gerçek karşılaştırma için yaşam maliyeti, vergiler ve müfredatın hedef ülke üniversitelerine uygunluğu da değerlendirilmeli. Ülke ülke maliyet rehberi için: <a href="/tr/blog/yurtdisi-egitim-maliyet-karsilastirma/" style="color:#0B213A;font-weight:500;border-bottom:1px solid rgba(219,175,46,.4)">Yurt dışı eğitim maliyet karşılaştırması →</a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Özlem Çimen, 20 yılı aşkın eğitim deneyimiyle uluslararası okul seçimi ve akademik koçluk hizmetlerinde ailelere rehberlik etmektedir.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Hızlı Linkler</h4>
+          <ul class="footer-links">
+            <li><a href="/tr/neden-biz/">Neden Biz?</a></li>
+            <li><a href="/tr/hakkimda/">Hakkımda</a></li>
+            <li><a href="/tr/uluslararasi-okul-danismanligi/">Görüşme Planla</a></li>
+            <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+            <li><a href="/tr/blog/">Blog <span class="nav-count-badge">92</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>İletişim</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div><span>Dubai, Birleşik Arap Emirlikleri</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <div><a href="https://www.linkedin.com/company/myedualist/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. Tüm hakları saklıdır. / All Rights Reserved.</div>
+        <div><a href="/tr/gizlilik-politikasi/" style="color:inherit;opacity:0.7">Gizlilik Politikası</a></div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp sticky -->
+  <a href="https://api.whatsapp.com/send?phone=971502709379&text=Merhaba,%20Daha%20fazla%20bilgi%20almak%20istiyorum" target="_blank" rel="noopener noreferrer"
+     class="whatsapp-sticky" aria-label="Chat on WhatsApp"
+     onclick="if(typeof gtag==='function'){gtag('event','whatsapp_click',{event_category:'engagement',event_label:'WhatsApp Sticky'});gtag('event','conversion',{send_to:'AW-18221941570/UASSCN7p18QcEMKG8_BD'});}">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.553 4.122 1.523 5.854L.057 23.57a.5.5 0 0 0 .611.611l5.718-1.466A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.9a9.9 9.9 0 0 1-5.042-1.377l-.361-.214-3.741.98.999-3.648-.235-.374A9.86 9.86 0 0 1 2.1 12C2.1 6.533 6.533 2.1 12 2.1S21.9 6.533 21.9 12 17.467 21.9 12 21.9z"/>
+    </svg>
+    <span class="whatsapp-sticky-label">WhatsApp</span>
+  </a>
+
+
+  <!-- EduBot -->
+  <button class="chatbot-btn" id="chatbot-btn" aria-label="EduBot">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <span class="chatbot-btn-label">EduBot</span>
+  </button>
+
+  <div class="chatbot-popup" id="chatbot-popup" hidden>
+    <div class="chatbot-popup-header">
+      <span>EduBot</span>
+      <button class="chatbot-popup-close" id="chatbot-close" aria-label="Close">✕</button>
+    </div>
+    <iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe>
+  </div>
+
+  <script src="../app.js?v=20261010" defer></script>
+<script>
+  window.setLang = function (l) {
+    if (l === document.documentElement.lang) return;
+    try { localStorage.setItem('edualist_lang', l); } catch (e) {}
+    document.cookie = 'edualist_lang=' + l + ';path=/;max-age=31536000;samesite=lax';
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    location.href = alt ? new URL(alt.getAttribute('href'), location.href).pathname : '/' + l + '/';
+  };
+  document.querySelectorAll('.lang-btn').forEach(function (b) {
+    var l = b.getAttribute('data-lang') || (b.id === 'langEN' ? 'en' : b.id === 'langTR' ? 'tr' : '');
+    b.classList.toggle('active', l === document.documentElement.lang);
+    if (b.hasAttribute('data-lang')) b.addEventListener('click', function () { setLang(l); });
+  });
+</script>
+</body>
+</html>

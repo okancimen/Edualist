@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Google Analytics -->
+  <script>
+    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5KG3GY4CNJ';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
+  </script>
+  <meta charset="UTF-8">
+  <!-- Self-hosted fonts (Latin + Turkish subset): no third-party round trip -->
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/assets/hero-bg.webp" fetchpriority="high">
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.section{padding:4rem 0;position:relative}.section-bg-alt{background-color:var(--bg-warm-secondary)}.section-title-wrapper{text-align:center;margin-bottom:4rem;max-width:700px;margin-left:auto;margin-right:auto}.section-subtitle{font-size:1rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-weight:600;margin-bottom:.75rem;display:block}.section-title{font-size:3rem;margin-bottom:1.5rem;font-weight:600}.section-desc{font-size:1.15rem;color:var(--text-muted)}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.glass-dark{background:rgba(11,33,58,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.08);color:var(--text-light)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-accent{background-color:var(--accent);color:var(--primary);box-shadow:var(--shadow-sm);font-weight:600}.btn-accent:hover{background-color:var(--accent-hover);color:var(--text-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-outline{background-color:transparent;color:var(--primary);border-color:var(--primary)}.btn-outline:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.btn-secondary{background:0 0;color:var(--primary);border:1.5px solid var(--primary)}.btn-secondary:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.btn-text{padding:.5rem 0;background:0 0;border:none;color:var(--primary);font-weight:600;cursor:pointer;position:relative;display:inline-flex;align-items:center;gap:.35rem}.btn-text::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .3s ease}.btn-text:hover{color:var(--accent)}.btn-text:hover::after{transform:scaleX(1);transform-origin:left}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a.active,.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a.active::after,.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight:hover{background:rgba(219,175,46,.2)}.nav-links a.nav-blog-highlight::after{display:none}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07);border-color:rgba(11,33,58,.3)}html[lang=tr] .lang-btn[data-lang=tr]{display:none!important}html[lang=en] .lang-btn[data-lang=en]{display:none!important}.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media (prefers-reduced-motion:no-preference){@supports ((animation-timeline:view()) and (animation-range:entry)){@keyframes revealUp{from{opacity:0;transform:translateY(40px)}}.scroll-reveal{animation:revealUp auto linear both;animation-timeline:view();animation-range:entry 10% cover 40%;will-change:transform,opacity}}}.reveal-init{opacity:0;transform:translateY(30px);will-change:transform,opacity;transition:opacity .8s cubic-bezier(.25, 1, .5, 1),transform .8s cubic-bezier(.25, 1, .5, 1)}.reveal-active{opacity:1;transform:translateY(0)}@media (max-width:768px){.section{padding:2.5rem 0}.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('../../assets/hero-bg.webp') no-repeat center center/cover}.blog-back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);font-size:.875rem;font-weight:600;text-decoration:none;margin-bottom:2rem}.blog-post-main{padding:3.5rem 0 1.5rem}.blog-post-article{max-width:760px;margin:0 auto}.blog-post-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--text-muted);margin-bottom:1rem}.blog-post-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem, 4vw, 2.8rem);font-weight:700;color:var(--primary);line-height:1.25;margin-bottom:2.5rem}.blog-post-body{font-size:1.05rem;line-height:1.85;color:var(--text-dark)}.blog-summary{background:rgba(11,33,58,.04);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1rem 1.25rem;margin:1.25rem 0 1.75rem;font-size:.95rem;line-height:1.65;color:var(--text-dark)}.blog-callout{background:hsla(43,60%,95%,.85);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:.95rem;line-height:1.7;color:var(--text-dark)}.blog-post-body p{margin-bottom:1.25rem}.blog-post-body h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;font-weight:700;color:var(--primary);margin:2.5rem 0 .9rem;padding-bottom:.4rem;border-bottom:2px solid hsla(43,60%,52%,.25)}.blog-post-body h3{font-size:1.15rem;font-weight:600;color:var(--primary);margin:1.75rem 0 .6rem}.blog-seo-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.75rem}.blog-seo-tag{background:hsla(43,60%,52%,.1);color:var(--primary);font-size:.78rem;font-weight:500;padding:.25rem .7rem;border-radius:50px;border:1px solid hsla(43,60%,52%,.2)}.blog-personal-note{display:flex;gap:1rem;background:hsla(212,66%,13%,.04);border-radius:var(--radius-md);padding:1.25rem 1.5rem;margin:1.75rem 0;align-items:flex-start}.blog-personal-note-img{width:52px;height:52px;border-radius:50%;object-fit:cover;flex-shrink:0}.blog-personal-note-body{flex:1}.blog-personal-note-name{font-size:.8rem;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.05em;display:block;margin-bottom:.4rem}.blog-verdict{background:hsla(212,66%,13%,.03);border:1px solid hsla(212,66%,13%,.08);border-radius:var(--radius-md);padding:1.5rem;margin:1.75rem 0}.blog-verdict h3{font-size:1rem;font-weight:700;margin-bottom:1rem;color:var(--primary)}.blog-verdict-row{display:flex;gap:1rem;padding:.6rem 0;border-bottom:1px solid hsla(212,66%,13%,.06);font-size:.92rem;align-items:flex-start}.blog-verdict-row:last-child{border-bottom:none}.blog-verdict-label{font-weight:600;min-width:200px;flex-shrink:0;color:var(--primary)}.blog-verdict-val{color:var(--text-muted)}.blog-verdict-dot{width:8px;height:8px;background:var(--accent);border-radius:50%;margin-top:.45rem;flex-shrink:0}.blog-faq{margin:2.5rem 0}.blog-faq h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;margin-bottom:1.5rem}.faq-item{border-bottom:1px solid hsla(212,66%,13%,.08);padding:1.1rem 0}.faq-q{font-size:1rem;font-weight:600;color:var(--primary);margin-bottom:.5rem}.faq-a{font-size:.93rem;color:var(--text-muted);line-height:1.7}.blog-post-cta{padding:2rem 2.5rem;border-radius:var(--radius-lg);margin:2.5rem 0}.blog-post-cta h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;font-weight:700;color:var(--primary);margin-bottom:.6rem}.blog-post-cta p{color:var(--text-muted);margin-bottom:1.25rem;font-size:.97rem}.blog-related-section{padding:3rem 0 4rem;background:var(--bg-warm-secondary)}.blog-related-section h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:2rem;color:var(--primary);margin-bottom:2rem;text-align:center}.blog-related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}@media (max-width:900px){.blog-related-grid{grid-template-columns:1fr 1fr}}@media (max-width:600px){.blog-related-grid{grid-template-columns:1fr}.blog-verdict-row{flex-direction:column;gap:.3rem}.blog-verdict-label{min-width:unset}}.blog-related-card{display:block;border-radius:var(--radius-md);overflow:hidden;background:#fff;box-shadow:var(--shadow-sm);transition:var(--transition-smooth)}.blog-related-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}.blog-related-card img{width:100%;height:160px;object-fit:cover}.blog-related-card-body{padding:1rem}.blog-related-card-title{font-size:.95rem;font-weight:600;color:var(--primary);line-height:1.4;margin-bottom:.4rem}.blog-related-card-meta{font-size:.78rem;color:var(--text-muted)}.footer{background:var(--primary);color:var(--text-light);padding:4rem 0 2rem}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;margin-bottom:3rem}@media (max-width:768px){.footer-grid{grid-template-columns:1fr;gap:2rem}}.footer-bio-col h3{font-family:var(--font-serif);font-size:1.6rem;font-weight:600;margin-bottom:1rem;color:var(--text-light)}.footer-bio-text{font-size:.92rem;color:rgba(255,255,255,.7);line-height:1.7}.footer-links-col h4,.footer-contact-col h4{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;font-weight:600;color:var(--accent);margin-bottom:1rem}.footer-links{list-style:none;display:flex;flex-direction:column;gap:.6rem}.footer-links a{font-size:.9rem;color:rgba(255,255,255,.75);transition:color .2s}.footer-links a:hover{color:var(--accent)}.footer-contact-list{list-style:none;display:flex;flex-direction:column;gap:.75rem}.footer-contact-item{display:flex;align-items:flex-start;gap:.75rem;font-size:.9rem;color:rgba(255,255,255,.75)}.footer-contact-item svg{flex-shrink:0;stroke:var(--accent);margin-top:.1rem}.footer-contact-item a{color:rgba(255,255,255,.75);transition:color .2s}.footer-contact-item a:hover{color:var(--accent)}.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:rgba(255,255,255,.5);flex-wrap:wrap;gap:.75rem}.whatsapp-sticky{position:fixed;bottom:1.5rem;right:1.5rem;width:56px;height:56px;background:#25d366;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;box-shadow:0 4px 16px rgba(37,211,102,.4);z-index:900;transition:transform .2s,box-shadow .2s}.whatsapp-sticky:hover{transform:scale(1.08);box-shadow:0 6px 20px rgba(37,211,102,.5)}.whatsapp-sticky-label{position:absolute;right:64px;background:#25d366;color:#fff;font-size:.8rem;font-weight:600;padding:.3rem .75rem;border-radius:50px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}.whatsapp-sticky:hover .whatsapp-sticky-label{opacity:1}.chatbot-btn{position:fixed;bottom:1.5rem;left:1.5rem;width:56px;height:56px;background:var(--primary);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--accent);box-shadow:var(--shadow-md);z-index:900;border:none;cursor:pointer;transition:transform .2s,box-shadow .2s}.chatbot-btn:hover{transform:scale(1.08)}.chatbot-btn-label{position:absolute;left:64px;background:var(--primary);color:#fff;font-size:.8rem;font-weight:600;padding:.3rem .75rem;border-radius:50px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}.chatbot-btn:hover .chatbot-btn-label{opacity:1}.chatbot-popup{position:fixed;bottom:5rem;left:1.5rem;width:360px;height:500px;border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-lg);z-index:901;background:#fff}.chatbot-popup-header{background:var(--primary);color:#fff;padding:.75rem 1rem;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:.95rem}.chatbot-popup-close{background:0 0;border:none;color:#fff;cursor:pointer;font-size:1.1rem;line-height:1}.chatbot-iframe{width:100%;height:calc(100% - 44px);border:none}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EAL Nedir? İngilizcesi Olmayan Çocuklar Dubai Okuluna Nasıl Uyum Sağlar?</title>
+  <meta name="description" content="EAL (English as an Additional Language): anadili İngilizce olmayan çocuklara okul içinde verilen dil desteği. Dubai'deki 180+ okulda nasıl uygulanır, Türk çocuklar ilk 3 ayda ne yaşıyor ve hangi okulların EAL desteği güçlü?">
+  <meta name="keywords" content="EAL nedir, EAL programı, English as Additional Language, Dubai EAL, uluslararası okul dil desteği, EAL ESL farkı, Dubai Türk öğrenci İngilizce, Edualist">
+  <meta name="author" content="Özlem Çimen – Edualist">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/tr/blog/eal-nedir/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/tr/blog/eal-nedir/">
+  <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/blog/what-is-eal/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/tr/blog/eal-nedir/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="EAL Nedir? İngilizcesi Olmayan Çocuklar Dubai Okuluna Nasıl Uyum Sağlar?">
+  <meta property="og:description" content="EAL (English as an Additional Language): anadili İngilizce olmayan çocuklara okul içinde verilen dil desteği. Dubai'deki 180+ okulda nasıl uygulanır, Türk çocuklar ilk 3 ayda ne yaşıyor ve hangi okulların EAL desteği güçlü?">
+  <meta property="og:url" content="https://www.edualist.com/tr/blog/eal-nedir/">
+  <meta property="og:image" content="https://www.edualist.com/assets/blog/thumb-eal-nedir.webp">
+  <meta property="article:published_time" content="2026-09-24">
+  <meta property="article:modified_time" content="2026-11-16">
+  <meta property="article:author" content="Özlem Çimen">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="What Is EAL? English as an Additional Language in Dubai International Schools">
+  <meta name="twitter:description" content="EAL explained: what it is, how Dubai schools deliver it, how long it takes, and what to look for when choosing a school for a non-native English speaker.">
+  <meta name="twitter:image" content="https://www.edualist.com/assets/blog/thumb-eal-nedir.webp">
+
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "EAL Nedir? Dubai Uluslararası Okullarında İngilizce Dil Desteği",
+  "description": "EAL (English as an Additional Language) programının ne olduğu, Dubai uluslararası okullarında nasıl uygulandığı ve Türk ailelerin okul seçiminde bunu nasıl değerlendirmesi gerektiği.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.edualist.com/#ozlem-cimen",
+    "name": "Özlem Çimen",
+    "jobTitle": "Uluslararası Eğitim Danışmanı",
+    "url": "https://www.edualist.com/hakkimda/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.edualist.com/#organization",
+    "name": "Edualist",
+    "url": "https://www.edualist.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.edualist.com/assets/favicon.svg"
+    }
+  },
+  "datePublished": "2026-09-24T00:00:00+00:00",
+  "dateModified": "2026-11-13T00:00:00+00:00",
+  "wordCount": 1600,
+  "inLanguage": "tr",
+  "url": "https://www.edualist.com/tr/blog/eal-nedir/",
+  "image": "https://www.edualist.com/assets/blog/thumb-eal-nedir.webp",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".blog-summary",
+      ".faq-q",
+      ".faq-a"
+    ]
+  },
+  "keywords": [
+    "Dubai uluslararası okul",
+    "EAL desteği",
+    "Edualist",
+    "ek dil olarak İngilizce"
+  ]
+}</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "EAL nedir?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "EAL, 'English as an Additional Language' kelimelerinin kısaltmasıdır — Türkçe karşılığı 'ek dil olarak İngilizce'dir. Anadili İngilizce olmayan öğrencilerin akademik dili kazanmasına yardımcı olan destek programlarının genel adıdır. Dubai uluslararası okullarının büyük çoğunluğu EAL programı sunar ve KHDA bu desteğin kalitesini denetim raporlarında değerlendirir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "EAL ile ESL arasındaki fark nedir?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ESL (English as a Second Language) genellikle çocuğun İngilizceyi tamamen yeni öğrendiği durumu tanımlar. EAL ise daha geniş bir kavramdır: birden fazla dil bilen öğrencilerin İngilizceyi ek bir dil olarak akademik ortamda kullanmayı öğrenmesini kapsar. Dubai gibi çok dilli şehirlerde EAL terimi tercih edilir çünkü pek çok çocuk eve zaten iki ya da üç dille gelmektedir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Dubai'de EAL programı ne kadar sürer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Çocuğun yaşına, mevcut İngilizce seviyesine ve öğrenme hızına göre değişir. Temel iletişim dili için genellikle 6–12 ay, akademik dil yeterliliği için 2–3 yıl beklenir. İlkokul çağındaki çocuklar (5–10 yaş) en hızlı gelişim gösterir. Lise döneminde başlayan EAL süreci daha uzun sürebilir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "KHDA EAL'ı nasıl değerlendirir?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "KHDA denetim raporlarında 'inclusion' (kapsayıcılık) ve 'personal development' başlıkları altında EAL desteğinin kalitesi değerlendirilir. Outstanding ve Very Good notlu okulların raporlarında EAL öğrencilerinin ne kadar hızlı ilerlediği ve ana sınıf derslerine nasıl entegre edildiği yer alır. Okul seçmeden önce tam raporu okuyun."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://www.edualist.com/"},
+      {"@type":"ListItem","position":2,"name":"Blog","item":"https://www.edualist.com/tr/blog/"},
+      {"@type":"ListItem","position":3,"name":"EAL Nedir?","item":"https://www.edualist.com/tr/blog/eal-nedir/"}
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="../../styles.css?v=16" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../../styles.css?v=16"></noscript>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
+  </script>
+  <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="header-nav" id="mainNav">
+  <div class="nav-container">
+    <a href="/tr/" class="logo">
+      <div class="logo-icon">E</div>
+      <span class="logo-text">Edualist</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="/tr/dubai/">Dubai'de Okul</a></li>
+        <li><a href="/tr/#services">Hizmetler</a></li>
+        <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+        <li><a href="/tr/blog/" class="nav-blog-highlight">Blog</a></li>
+        <li><a href="/tr/hakkimda/">Hakkımızda</a></li>
+        <li><a href="/tr/uluslararasi-okul-danismanligi/">İletişim</a></li>
+      </ul>
+    <div class="nav-controls">
+      <div class="lang-toggle">
+        <button class="lang-btn" id="langTR" onclick="setLang('tr')">🇹🇷 TR</button>
+        <button class="lang-btn" id="langEN" onclick="setLang('en')">🇬🇧 EN</button>
+      </div>
+      <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="padding:.6rem 1.25rem;font-size:.9rem;">Görüşme Planla</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menü">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="blog-post-hero">
+  <div class="container">
+    <a href="/tr/blog/" class="blog-back-link">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+      <span>Blog'a Dön</span>
+    </a>
+
+    <!-- TR Hero -->
+    <div>
+      <div class="blog-seo-tags">
+        <span class="blog-seo-tag">EAL</span>
+        <span class="blog-seo-tag">Dil Desteği</span>
+        <span class="blog-seo-tag">Dubai Uluslararası Okul</span>
+        <span class="blog-seo-tag">Türk Öğrenciler</span>
+      </div>
+      <h1 class="blog-post-title">EAL Nedir? Dubai Uluslararası Okullarında İngilizce Dil Desteği</h1>
+      <div class="blog-post-meta">
+        <span>Özlem Çimen</span>
+        <span>·</span>
+        <span>24 Eylül 2026</span>
+        <span>·</span>
+        <span>9 dk okuma</span>
+      </div>
+    </div>
+
+    <!-- EN Hero -->
+  </div>
+</section>
+
+<!-- MAIN CONTENT -->
+<section class="blog-post-main">
+  <div class="container">
+    <article class="blog-post-article">
+
+      <!-- ===== TURKISH CONTENT ===== -->
+      <div class="blog-post-body">
+
+        <div class="blog-summary">
+          EAL — English as an Additional Language — anadili İngilizce olmayan öğrencilerin akademik dili kazanmasına yardımcı olan destek programının adıdır. Dubai'ye taşınan Türk aileler için en sık sorulan sorulardan biri: "Çocuğumun İngilizcesi yok — okula gidebilir mi?" Yanıt: evet, ve EAL programı tam da bunun için var. Bu rehberde EAL'ın ne olduğunu, Dubai okullarında nasıl işlediğini ve okul seçerken nelere dikkat etmeniz gerektiğini açıklıyorum.
+        </div>
+
+        <h2>EAL Nedir, Ne Demek?</h2>
+
+        <div style="background:hsla(43,60%,52%,.1);border:1.5px solid hsla(43,60%,52%,.35);border-radius:10px;padding:1.25rem 1.5rem;margin:0 0 1.5rem">
+          <p style="margin:0 0 .6rem;font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;font-weight:700;color:var(--accent)">Kısa Tanım</p>
+          <p style="margin:0;font-size:1.05rem;font-weight:600;color:var(--primary);line-height:1.6"><strong>EAL</strong> (English as an Additional Language) = Anadili İngilizce olmayan öğrencilere okul içinde verilen akademik dil desteği programı. Türkçe karşılığı: "Ek Dil Olarak İngilizce." Dubai uluslararası okullarının neredeyse tamamında ücretsiz olarak sunulur.</p>
+        </div>
+
+        <p><strong>EAL</strong>, "English as an Additional Language" kelimelerinin kısaltmasıdır — "ek dil olarak İngilizce" demektir. Anadili İngilizce olmayan öğrencilerin derse katılım ve akademik başarı için gereken dil becerilerini kazanmasına yönelik destek programlarının genel adıdır. Dubai uluslararası okullarında yaygın biçimde uygulanır.</p>
+
+        <p>Dubai'deki uluslararası okullar, 80'den fazla milletten öğrenciye ev sahipliği yapar. Bu öğrencilerin büyük çoğunluğu okula İngilizce dil geçmişleri farklı düzeylerde gelir. EAL programları bu çeşitliliği karşılamak için tasarlanmıştır.</p>
+
+        <div class="blog-callout">
+          <strong>EAL ≠ İngilizce özel dersi.</strong> EAL, çocuğunuzu "İngilizce öğretmek" için ayrı bir sınıfa koymaz. Asıl amacı, çocuğun ana sınıf derslerine tam katılım sağlayabilmesi için gereken akademik dili kazandırmaktır — okuma, yazma, dinleme ve konuşma boyutlarıyla.
+        </div>
+
+        <h2>EAL ile ESL Arasındaki Fark</h2>
+
+        <p>İki terim zaman zaman birbirinin yerine kullanılır ama farklı şeyleri ifade eder.</p>
+
+        <div class="blog-verdict">
+          <h3>EAL ve ESL Karşılaştırması</h3>
+          <div class="blog-verdict-row">
+            <span class="blog-verdict-dot"></span>
+            <span class="blog-verdict-label">ESL (English as a Second Language)</span>
+            <span class="blog-verdict-val">Çocuğun İngilizceyi tamamen sıfırdan öğrendiği varsayımıyla tasarlanmış programlar. Genellikle çocuğun ana dilini bilen öğretmenlerle birebir ya da küçük grup çalışması yapılır.</span>
+          </div>
+          <div class="blog-verdict-row">
+            <span class="blog-verdict-dot"></span>
+            <span class="blog-verdict-label">EAL (English as an Additional Language)</span>
+            <span class="blog-verdict-val">Çocuğun hâlihazırda bir ya da birden fazla dil bildiğini kabul eden yaklaşım. İngilizceyi sıfırdan değil, mevcut dil kapasitesinin üstüne inşa eder. Dubai gibi çok dilli ortamlar için daha uygun bir modeldir.</span>
+          </div>
+        </div>
+
+        <p>Dubai uluslararası okullarının neredeyse tamamı EAL terminolojisini kullanır. Türkçe ve hatta Türkçe-İngilizce karma geçmişi olan bir Türk çocuk için de bu model daha gerçekçidir — çünkü çocuk "sıfır" değildir; yeni bir dil kapısından geçmektedir.</p>
+
+        <h2>Dubai'de EAL Nasıl Uygulanır?</h2>
+
+        <p>Her okul kendi modelini uygular, ancak Dubai'deki KHDA denetimli okullarda yaygın üç yaklaşım şunlardır:</p>
+
+        <h3>1. Çekme Modeli (Pull-Out)</h3>
+        <p>Çocuk belirli derslerde ana sınıfından çıkarılarak küçük bir EAL grubunda ek destek alır. Genellikle haftada 3–5 saat. Yeni gelen öğrenciler için en yaygın başlangıç modelidir.</p>
+
+        <h3>2. Sınıf İçi Destek (Push-In / In-Class Support)</h3>
+        <p>EAL öğretmeni ana sınıfa girerek dersin içinde destek verir. Çocuk sınıfından ayrılmaz, sosyal entegrasyon daha hızlı gelişir. Orta düzey öğrenciler için tercih edilir.</p>
+
+        <h3>3. Farklılaştırılmış Öğretim (Differentiated Instruction)</h3>
+        <p>Ana sınıf öğretmeni dersi EAL öğrencileri için uyarlar — basitleştirilmiş okuma materyalleri, görsel destekler, değerlendirme esnekliği. Programa dahil olan öğrencinin kendi hızında ilerlemesini sağlar.</p>
+
+        <div class="blog-callout">
+          En iyi okullar bu üç modeli birlikte kullanır. Okul ziyaretinde sormaya değer soru: <em>"EAL öğrencileri ana sınıf derslerinde nasıl destekleniyor?"</em> — yalnızca pull-out yanıtı veriyorlarsa in-class desteğin sınırlı olduğunu anlamış olursunuz.
+        </div>
+
+        <!-- MID-ARTICLE CTA -->
+        <div class="blog-post-cta glass" style="margin:2rem 0">
+          <h3>Çocuğunuzun İngilizcesi henüz gelişiyor mu? Birlikte planlayalım</h3>
+          <p>EAL desteği güçlü okulları belirlemek ve çocuğunuzun seviyesine uygun okul eşleşmesini yapmak için ücretsiz görüşme planlayın.</p>
+          <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="display:inline-flex">Ücretsiz Görüşme Planla</a>
+        </div>
+
+        <h2>EAL Süreci Ne Kadar Sürer?</h2>
+
+        <p>En sık sorulan soru bu. Dürüst yanıt: değişir — ama genel referans noktaları şunlardır:</p>
+
+        <div class="blog-verdict">
+          <h3>EAL Gelişim Zaman Çizelgesi</h3>
+          <div class="blog-verdict-row">
+            <span class="blog-verdict-dot"></span>
+            <span class="blog-verdict-label">Temel iletişim dili</span>
+            <span class="blog-verdict-val">6–12 ay. Çocuk arkadaşlarıyla oyun kurabilir, basit yönergeleri anlayabilir, günlük konuşmaları yürütebilir.</span>
+          </div>
+          <div class="blog-verdict-row">
+            <span class="blog-verdict-dot"></span>
+            <span class="blog-verdict-label">Akademik dil yeterliliği</span>
+            <span class="blog-verdict-val">2–3 yıl. Matematik, fen, sosyal bilgiler gibi derslerde tam anlamıyla bağımsız çalışabilme seviyesi. Bu aşama en kritik ve en uzun süreçtir.</span>
+          </div>
+          <div class="blog-verdict-row">
+            <span class="blog-verdict-dot"></span>
+            <span class="blog-verdict-label">EAL programından çıkış</span>
+            <span class="blog-verdict-val">Okulun belirlediği değerlendirme kriterlerine göre; çoğunlukla 1,5–3 yıl sonra resmi destek programı sona erer. Öğrenci ana sınıf standartlarına ulaşmış kabul edilir.</span>
+          </div>
+        </div>
+
+        <p>Yaş faktörü büyük fark yaratır. <strong>5–10 yaş arası çocuklar</strong> dili en hızlı kazanan gruptur — beyin esnekliği ve sosyal öğrenme birlikte çalışır. <strong>11–14 yaş arası</strong> orta hızda ilerler. <strong>15 yaş ve üzeri</strong> için süreç daha uzun ve daha hedefli çalışma gerektirir.</p>
+
+        <h2>KHDA EAL'ı Nasıl Değerlendirir?</h2>
+
+        <p>KHDA denetim raporlarında EAL, "Kapsayıcılık" (Inclusion) ve "Kişisel Gelişim" (Personal Development) başlıkları altında değerlendirilir. Raporlarda şu sorulara yanıt aranır:</p>
+
+        <ul style="margin:1rem 0 1.25rem 1.5rem;line-height:2">
+          <li>EAL öğrencileri ana sınıf derslerine ne ölçüde entegre ediliyor?</li>
+          <li>EAL öğrencilerinin dil gelişimi izleniyor ve belgeleniyor mu?</li>
+          <li>Öğretmenler ders planlamalarında EAL ihtiyaçlarını gözetiyor mu?</li>
+          <li>EAL programından çıkış kriterleri açık ve şeffaf mı?</li>
+        </ul>
+
+        <p>Outstanding veya Very Good notlu bir okulun KHDA raporunda EAL bölümüne bakın. Zayıf notlar ya da "geliştirilmesi gereken alan" ifadesini görüyorsanız o okuldaki EAL desteğini ayrıca sorgulayın.</p>
+
+        <h2>Okul Seçerken EAL İçin Sorulacak 5 Soru</h2>
+
+        <p>Okul ziyaretinde ya da admissions görüşmesinde bu soruları mutlaka sorun:</p>
+
+        <ol style="margin:1rem 0 1.25rem 1.5rem;line-height:2.2">
+          <li><strong>"EAL öğrencilerini nasıl değerlendiriyorsunuz?"</strong> — Standart bir giriş değerlendirmesi (örn. WIDA, <a href="../cat4-sinavi-nedir/" title="CAT4 sınavı nedir — Dubai okul başvuru rehberi">CAT4</a> dil alt testi) kullanıyorlarsa güçlü bir işaret.</li>
+          <li><strong>"Haftalık EAL desteği kaç saat?"</strong> — Haftada 3 saatin altı yetersizdir, 5 saat ve üzeri iyi bir başlangıçtır.</li>
+          <li><strong>"EAL öğretmeni sertifikalı mı?"</strong> — CELTA, Trinity TESOL veya benzeri uluslararası EAL sertifikası.</li>
+          <li><strong>"Ana sınıf öğretmenleri EAL konusunda eğitim aldı mı?"</strong> — EAL yalnızca EAL öğretmeninin işi değildir; ana sınıf öğretmeninin de farkındalığı kritiktir.</li>
+          <li><strong>"EAL'dan çıkış kriterleri neler?"</strong> — Net ve belgelenmiş bir çıkış süreci, programın ciddiyetini gösterir.</li>
+        </ol>
+
+        <h2>Türk Çocuklar İçin EAL: Avantajlar ve Zorluklar</h2>
+
+        <p>Türk eğitim sisteminden gelen çocuklar EAL sürecine güçlü bir akademik temel ile başlar. Matematik ve fen bilgisi seviyeleri genellikle Dubai sınıf ortalamalarının üzerindedir — bu, "dili öğrenirken derslerde geride kalmama" konusunda büyük bir avantaj sağlar.</p>
+
+        <p>En yaygın zorluk: <strong>akademik okuma-yazma</strong>. Türkçe sesli bir dil olduğu için ses-harf ilişkisi güçlü olan Türk çocuklar İngilizce sesletimde zorlanabilir. Öte yandan Türkçe'nin karmaşık dilbilgisi yapısı, İngilizce'nin nispeten daha sade gramerini anlamayı hızlandırır.</p>
+
+        <div class="blog-callout">
+          Çocuğunuzun Türkçe okuma-yazma seviyesi ne kadar güçlüyse, EAL süreci o kadar hızlı ilerler. Türkçe'den vazgeçmeyin — ana dil güçlü olduğunda ikinci dil daha hızlı oturur.
+        </div>
+
+        <!-- BOTTOM CTA -->
+        <div class="blog-post-cta glass" style="margin:2.5rem 0">
+          <h3>EAL desteği güçlü okulu nasıl seçeceğinizi birlikte belirleyelim</h3>
+          <p>Çocuğunuzun mevcut İngilizce seviyesini ve öğrenme profilini değerlendirerek en uygun okul eşleşmesini yapıyoruz.</p>
+          <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="display:inline-flex">Ücretsiz Görüşme Planla</a>
+        </div>
+
+        <aside class="blog-author-box" style="display:flex;gap:1.1rem;align-items:flex-start;margin:2.5rem 0;padding:1.4rem 1.5rem;border:1px solid var(--border-card,rgba(11,33,58,.08));border-left:3px solid var(--accent,#DBAF2E);border-radius:10px;background:var(--bg-card,rgba(11,33,58,.02))">
+          <picture>
+            <source srcset="/assets/founder-avatar-160.webp" type="image/webp">
+            <img src="/assets/founder-avatar-160.webp" alt="Özlem Çimen" width="72" height="72" loading="lazy" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;flex-shrink:0;border:2px solid var(--accent,#DBAF2E)">
+          </picture>
+          <div>
+            <p style="margin:0;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Yazar</p>
+            <p style="margin:.15rem 0 .4rem;font-size:1.1rem;font-weight:700"><a href="/tr/hakkimda/" style="color:var(--primary,#0b213a);text-decoration:none">Özlem Çimen</a></p>
+            <p style="margin:0;font-size:.95rem;line-height:1.7">Uluslararası eğitim danışmanı ve Edualist'in kurucusu. 20 yılı aşkın süre TED İstanbul Koleji, ENKA Okulları ve IICS'te öğretmen, bölüm başkanı ve yönetici olarak çalıştı; çocuklarını 5 ülkede uluslararası okullarda büyüttü.</p>
+            <p style="margin:.5rem 0 0;font-size:.9rem"><a href="/tr/hakkimda/" style="color:var(--accent-hover,#b8921f);font-weight:600">Özlem Çimen hakkında →</a></p>
+          </div>
+        </aside>
+        <aside class="blog-cluster-box" style="margin:2rem 0;padding:1.4rem 1.5rem;border-radius:10px;background:var(--bg-warm-secondary,#f3efe8)">
+          <p style="margin:0 0 .8rem;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Bu konudaki tüm rehberler</p>
+          <p style="margin:0 0 .9rem;font-size:1.15rem;font-weight:700;color:var(--primary,#0b213a)">Dubai'ye Taşınma ve Uyum</p>
+          <ul style="margin:0;padding-left:1.1rem;columns:2 260px;column-gap:2rem;line-height:1.6">
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-gelmeden-once-bilmeniz-gerekenler/" style="color:var(--primary,#0b213a)">Dubai'ye Gelmeden Önce Bilmeniz Gerekenler</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/turkiyeden-dubaya-tasima-cocuk-okul/" style="color:var(--primary,#0b213a)">Türkiye'den Dubai'ye Taşınma: Okul Geçişi Rehberi</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/turkiye-ozel-okuldan-dubai-uluslararasi-okula-gecis/" style="color:var(--primary,#0b213a)">Türkiye'den Dubai Okuluna Geçiş: Belgeler, CAT4</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-semt-rehberi/" style="color:var(--primary,#0b213a)">Dubai Semt Rehberi 2026: Okula Göre Ev Seçimi</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-expat-cocuk-akademik-destek/" style="color:var(--primary,#0b213a)">Dubai'de Expat Çocuklar İçin Akademik Destek</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-basarili-turk-ogrenciler/" style="color:var(--primary,#0b213a)">Dubai'de Başarılı Türk Öğrenci Rehberi</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/" style="color:var(--primary,#0b213a)">İngilizcesi Zayıf Çocuk Dubai Okuluna Uyum</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/oglumun-ingilizcesi-iyiydi/" style="color:var(--primary,#0b213a)">"Oğlum 3 Yıl Gerideydi": Akademik İngilizce</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/abu-dhabi-uluslararasi-okullar/" style="color:var(--primary,#0b213a)">Abu Dhabi'de Uluslararası Okul 2026: ADEK, Ücret</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/bae-uluslararasi-okul-rehberi/" style="color:var(--primary,#0b213a)">BAE'de Uluslararası Okul: IB, British, Amerikan</a></li>
+          </ul>
+        </aside>
+        <!-- FAQ -->
+        <div class="blog-faq">
+          <h2>Sık Sorulan Sorular</h2>
+
+          <div class="faq-item">
+            <p class="faq-q">EAL nedir?</p>
+            <p class="faq-a">EAL, "English as an Additional Language" kısaltmasıdır. Anadili İngilizce olmayan öğrencilerin akademik dili kazanmasına yardımcı olan destek programlarının genel adıdır. Dubai'deki uluslararası okulların büyük çoğunluğu EAL programı sunar.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">EAL ile ESL arasındaki fark nedir?</p>
+            <p class="faq-a">ESL çocuğun İngilizceyi sıfırdan öğrendiğini varsayar; EAL ise çocuğun mevcut dil kapasitesi üzerine inşa eder. Dubai gibi çok dilli ortamlarda EAL daha yaygın kullanılan ve daha uygun olan modeldir.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">Dubai'de EAL süreci ne kadar sürer?</p>
+            <p class="faq-a">Temel iletişim dili için 6–12 ay, akademik dil yeterliliği için 2–3 yıl beklenir. Yaş küçüldükçe süreç hızlanır — 5–10 yaş arası çocuklar en hızlı gelişim gösteren gruptur.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">KHDA EAL desteğini nasıl değerlendirir?</p>
+            <p class="faq-a">KHDA denetim raporlarında EAL, kapsayıcılık ve kişisel gelişim başlıkları altında incelenir. Öğrencilerin ana sınıfa entegrasyonu, dil gelişiminin izlenmesi ve öğretmen farkındalığı değerlendirme kriterleri arasında yer alır.</p>
+          </div>
+        </div>
+
+        <!-- RELATED LINKS -->
+        <div class="blog-callout" style="margin-top:2.5rem">
+          <strong>İlgili rehberler:</strong><br>
+          <a href="/tr/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/" style="color:var(--accent,#DBAF2E);font-weight:500;">İngilizcesi Yetersiz Çocuk Dubai Okuluna Nasıl Uyum Sağlar? →</a><br>
+          <a href="/tr/blog/turk-egitim-sisteminden-uluslararasi-okula-gecis/" style="color:var(--accent,#DBAF2E);font-weight:500;">Türk Eğitim Sisteminden Uluslararası Okula Geçiş →</a><br>
+          <a href="/tr/blog/khda-notu-nedir/" style="color:var(--accent,#DBAF2E);font-weight:500;">KHDA Notu Nedir? Outstanding, Very Good, Good Farkı →</a><br>
+          <a href="/tr/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/" style="color:var(--accent,#DBAF2E);font-weight:500;">Çocuğum İngilizce Öğrenemiyor: 4 Sebep, Çözüm →</a>
+        </div>
+
+      </div>
+      <!-- ===== ENGLISH CONTENT ===== -->
+
+    </article>
+  </div>
+</section>
+
+<!-- RELATED POSTS -->
+<section class="blog-related-section">
+  <div class="container">
+
+    <h2>İlgili Yazılar</h2>
+
+    <div class="blog-related-grid">
+
+      <a href="/tr/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/" class="blog-related-card">
+        <img src="../../assets/blog/thumb-ingilizce-uyum.webp" alt="İngilizcesi Yetersiz Çocuk Dubai Okulu" width="400" height="160" loading="lazy">
+        <div class="blog-related-card-body">
+          <p class="blog-related-card-title">İngilizcesi Yetersiz Çocuk Dubai Okuluna Nasıl Uyum Sağlar?</p>
+          <p class="blog-related-card-meta">Uyum süreci ve pratik adımlar</p>
+        </div>
+      </a>
+
+      <a href="/tr/blog/turk-egitim-sisteminden-uluslararasi-okula-gecis/" class="blog-related-card">
+        <img src="../../assets/blog/thumb-gecis.webp" alt="Türk Eğitim Sisteminden Uluslararası Okula Geçiş" width="400" height="160" loading="lazy">
+        <div class="blog-related-card-body">
+          <p class="blog-related-card-title">Türk Eğitim Sisteminden Uluslararası Okula Geçiş</p>
+          <p class="blog-related-card-meta">Farklar ve hazırlık rehberi</p>
+        </div>
+      </a>
+
+      <a href="/tr/blog/khda-notu-nedir/" class="blog-related-card">
+        <img src="../../assets/blog/thumb-khda-notu-nedir.webp" alt="KHDA Notu Nedir" width="400" height="160" loading="lazy">
+        <div class="blog-related-card-body">
+          <p class="blog-related-card-title">KHDA Notu Nedir? Outstanding, Very Good, Good Farkı</p>
+          <p class="blog-related-card-meta">Dubai okul derecelendirme rehberi</p>
+        </div>
+      </a>
+
+      <a href="/tr/blog/ingilizce-bilmeden-dubai-okul/" class="blog-related-card">
+        <img src="../../assets/blog/thumb-ingilizce-bilmeden-dubai.webp" alt="İngilizce Bilmeden Dubai'de Okul" width="400" height="160" loading="lazy">
+        <div class="blog-related-card-body">
+          <p class="blog-related-card-title">İngilizce Bilmeden Dubai'de Okul: EAL Desteği ve İlk Yıl Rehberi</p>
+          <p class="blog-related-card-meta">EAL programları ve hazırlık adımları</p>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Özlem Çimen, 20 yılı aşkın eğitim deneyimiyle uluslararası okul seçimi ve akademik koçluk hizmetlerinde ailelere rehberlik etmektedir.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Hızlı Linkler</h4>
+          <ul class="footer-links">
+            <li><a href="/tr/neden-biz/">Neden Biz?</a></li>
+            <li><a href="/tr/hakkimda/">Hakkımda</a></li>
+            <li><a href="/tr/uluslararasi-okul-danismanligi/">Görüşme Planla</a></li>
+            <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+            <li><a href="/tr/blog/">Blog <span class="nav-count-badge">92</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>İletişim</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div><span>Dubai, Birleşik Arap Emirlikleri</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <div><a href="https://www.linkedin.com/company/myedualist/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. Tüm hakları saklıdır. / All Rights Reserved.</div>
+        <div><a href="/tr/gizlilik-politikasi/" style="color:inherit;opacity:0.7">Gizlilik Politikası</a></div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+<!-- WhatsApp Sticky -->
+<a href="https://api.whatsapp.com/send?phone=971502709379&text=Merhaba,%20Dubai%20okul%20se%C3%A7imi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum" target="_blank" rel="noopener noreferrer" class="whatsapp-sticky" aria-label="WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.553 4.122 1.523 5.854L.057 23.57a.5.5 0 0 0 .611.611l5.718-1.466A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.9a9.9 9.9 0 0 1-5.042-1.377l-.361-.214-3.741.98.999-3.648-.235-.374A9.86 9.86 0 0 1 2.1 12C2.1 6.533 6.533 2.1 12 2.1S21.9 6.533 21.9 12 17.467 21.9 12 21.9z"/></svg><span class="whatsapp-sticky-label">WhatsApp</span></a>
+<!-- EduBot -->
+<button class="chatbot-btn" id="chatbot-btn" aria-label="EduBot"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/></svg><span class="chatbot-btn-label">EduBot</span></button>
+<div class="chatbot-popup" id="chatbot-popup" hidden><div class="chatbot-popup-header"><span>EduBot</span><button class="chatbot-popup-close" id="chatbot-close" aria-label="Kapat">&#x2715;</button></div><iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe></div>
+
+<script>
+  const toggle=document.getElementById('menuToggle'),navLinks=document.getElementById('navLinks');
+  toggle.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');toggle.classList.toggle('active',open);toggle.setAttribute('aria-expanded',open);});
+  document.getElementById('chatbot-btn').addEventListener('click',()=>{const popup=document.getElementById('chatbot-popup');const iframe=popup.querySelector('iframe');if(iframe.dataset.src){iframe.src=iframe.dataset.src;delete iframe.dataset.src;}popup.hidden=!popup.hidden;});
+  document.getElementById('chatbot-close').addEventListener('click',()=>{document.getElementById('chatbot-popup').hidden=true;});
+  window.setLang=function(l){if(l===document.documentElement.lang)return;try{localStorage.setItem('edualist_lang',l);}catch(e){}document.cookie='edualist_lang='+l+';path=/;max-age=31536000;samesite=lax';var alt=document.querySelector('link[rel="alternate"][hreflang="'+l+'"]');location.href=alt?new URL(alt.getAttribute('href'),location.href).pathname:'/'+l+'/';};
+  document.querySelectorAll('.lang-btn').forEach(function(b){var l=b.getAttribute('data-lang')||(b.id==='langEN'?'en':b.id==='langTR'?'tr':'');b.classList.toggle('active',l===document.documentElement.lang);if(b.hasAttribute('data-lang'))b.addEventListener('click',function(){setLang(l);});});
+</script>
+</body>
+</html>

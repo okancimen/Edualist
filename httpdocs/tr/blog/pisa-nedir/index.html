@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Google Analytics -->
+  <script>
+    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5KG3GY4CNJ';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
+  </script>
+  <meta charset="UTF-8">
+  <!-- Self-hosted fonts (Latin + Turkish subset): no third-party round trip -->
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.section{padding:4rem 0;position:relative}.section-bg-alt{background-color:var(--bg-warm-secondary)}.section-title-wrapper{text-align:center;margin-bottom:4rem;max-width:700px;margin-left:auto;margin-right:auto}.section-subtitle{font-size:1rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-weight:600;margin-bottom:.75rem;display:block}.section-title{font-size:3rem;margin-bottom:1.5rem;font-weight:600}.section-desc{font-size:1.15rem;color:var(--text-muted)}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.glass-dark{background:rgba(11,33,58,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.08);color:var(--text-light)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-accent{background-color:var(--accent);color:var(--primary);box-shadow:var(--shadow-sm);font-weight:600}.btn-accent:hover{background-color:var(--accent-hover);color:var(--text-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-outline{background-color:transparent;color:var(--primary);border-color:var(--primary)}.btn-outline:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.btn-outline-white{background-color:transparent;color:var(--text-light);border-color:var(--text-light)}.btn-outline-white:hover{background-color:var(--text-light);color:var(--primary);transform:translateY(-2px)}.btn-text{padding:.5rem 0;background:0 0;border:none;color:var(--primary);font-weight:600;cursor:pointer;position:relative;display:inline-flex;align-items:center;gap:.35rem}.btn-text::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .3s ease}.btn-text:hover{color:var(--accent)}.btn-text:hover::after{transform:scaleX(1);transform-origin:left}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a.active,.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a.active::after,.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight:hover{background:rgba(219,175,46,.2)}.nav-links a.nav-blog-highlight::after{display:none}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07);border-color:rgba(11,33,58,.3)}html[lang=tr] .lang-btn[data-lang=tr]{display:none!important}html[lang=en] .lang-btn[data-lang=en]{display:none!important}.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media (prefers-reduced-motion:no-preference){@supports ((animation-timeline:view()) and (animation-range:entry)){@keyframes revealUp{from{opacity:0;transform:translateY(40px)}}.scroll-reveal{animation:revealUp auto linear both;animation-timeline:view();animation-range:entry 10% cover 40%;will-change:transform,opacity}}}.reveal-init{opacity:0;transform:translateY(30px);will-change:transform,opacity;transition:opacity .8s cubic-bezier(.25, 1, .5, 1),transform .8s cubic-bezier(.25, 1, .5, 1)}.reveal-active{opacity:1;transform:translateY(0)}@media (max-width:1024px){.hero h1{font-size:3.2rem}.services-grid{grid-template-columns:1fr 1fr}.service-card:last-child{grid-column:span 2}.booking-grid,.webinar-grid{grid-template-columns:1fr;gap:3rem}.footer-grid{grid-template-columns:1fr 1fr;gap:3rem}.footer-bio-col{grid-column:span 2}}@media (max-width:768px){.section{padding:2.5rem 0}.section-title{font-size:2.25rem}.hero{min-height:auto;padding:140px 0 60px 0}.hero-grid{grid-template-columns:1fr;gap:3rem}.hero h1{font-size:2.5rem}.hero-visual{justify-content:center}.why-grid{grid-template-columns:1fr;gap:3rem}.about-grid{grid-template-columns:1fr;gap:3rem}.about-image{height:350px}.services-grid{grid-template-columns:1fr}.service-card:last-child{grid-column:span 1}.form-group-grid{grid-template-columns:1fr}.form-group.full-width{grid-column:span 1}.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}@media (max-width:480px){.hero-ctas{flex-direction:column;align-items:stretch}.why-badge-list{grid-template-columns:1fr;gap:1rem}.booking-form-wrap{padding:1.5rem}.footer-grid{grid-template-columns:1fr}.footer-bio-col{grid-column:span 1}.footer-bottom{flex-direction:column;gap:1rem;text-align:center}}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('/assets/hero-bg.webp') no-repeat center center/cover}.blog-back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);font-size:.875rem;font-weight:600;text-decoration:none;margin-bottom:2rem}.blog-post-main{padding:3.5rem 0 1.5rem}.blog-post-article{max-width:760px;margin:0 auto}.blog-post-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--text-muted);margin-bottom:1rem}.blog-post-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem, 4vw, 2.8rem);font-weight:700;color:var(--primary);line-height:1.25;margin-bottom:2.5rem}.blog-post-body{font-size:1.05rem;line-height:1.85;color:var(--text-dark)}.blog-summary{background:rgba(11,33,58,.04);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1rem 1.25rem;margin:1.25rem 0 1.75rem;font-size:.95rem;line-height:1.65;color:var(--text-dark)}.blog-callout{background:hsla(43,60%,95%,.85);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:.95rem;line-height:1.7;color:var(--text-dark)}.blog-post-body p{margin-bottom:1.25rem}.blog-post-body h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;font-weight:700;color:var(--primary);margin:2.5rem 0 .9rem;padding-bottom:.4rem;border-bottom:2px solid hsla(43,60%,52%,.25)}.blog-post-body h3{font-size:1.15rem;font-weight:600;color:var(--primary);margin:1.75rem 0 .6rem}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PISA Nedir? Puan Hesaplama ve 2025 Sonuçları | Edualist</title>
+  <meta name="description" content="PISA nedir, nasıl uygulanır, puanlar nasıl hesaplanır? PISA 2025 Türkiye sonuçları ve PISA becerilerinin çocuğunuzun iş hayatıyla bağlantısı: kapsamlı…">
+  <meta name="keywords" content="pisa nedir, pisa 2025 nedir, pisa 2026 nedir, pisa puanı nasıl hesaplanır, pisa türkiye sonuçları, pisa oecd, pisa seviyeleri">
+  <meta name="author" content="Özlem Çimen – Edualist">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/tr/blog/pisa-nedir/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/tr/blog/pisa-nedir/">
+  <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/en/blog/what-is-pisa/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/tr/blog/pisa-nedir/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type"        content="article">
+  <meta property="og:locale"       content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title"       content="PISA Nedir? PISA 2025 Puanı Nasıl Hesaplanır ve Türkiye Sonuçları">
+  <meta property="og:description" content="PISA nedir, nasıl uygulanır, puanlar nasıl hesaplanır? PISA 2025 Türkiye sonuçları ve PISA başarısının çocuğunuzun iş hayatıyla bağlantısı. Deneyimli bir eğitimciden kapsamlı rehber.">
+  <meta property="og:url"         content="https://www.edualist.com/tr/blog/pisa-nedir/">
+  <meta property="og:image"       content="https://www.edualist.com/assets/blog/thumb-pisa.webp">
+  <meta property="article:published_time" content="2026-09-21">
+  <meta property="article:modified_time" content="2026-11-17">
+  <meta property="article:author" content="Özlem Çimen">
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="PISA Nedir? PISA 2025 ve Türkiye: Bir Eğitimciden Dürüst Rehber">
+  <meta name="twitter:description" content="PISA nedir, puanlar nasıl hesaplanır, Türkiye 2025'te nerede? PISA başarısı iş hayatını nasıl etkiliyor? Yumuşak ama gerçekçi bir bakış.">
+  <meta name="twitter:image"       content="https://www.edualist.com/assets/blog/thumb-pisa.webp">
+
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "PISA Nedir? PISA 2025 Puanı Nasıl Hesaplanır ve Türkiye Sonuçları",
+  "description": "PISA nedir, nasıl uygulanır, puanlar nasıl hesaplanır? PISA 2025 Türkiye sonuçları ve PISA başarısının çocuğunuzun iş hayatıyla bağlantısı.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.edualist.com/#ozlem-cimen",
+    "name": "Özlem Çimen",
+    "jobTitle": "Uluslararası Eğitim Danışmanı",
+    "url": "https://www.edualist.com/hakkimda/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.edualist.com/#organization",
+    "name": "Edualist",
+    "url": "https://www.edualist.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.edualist.com/assets/favicon.svg"
+    }
+  },
+  "datePublished": "2026-09-21T00:00:00+00:00",
+  "dateModified": "2026-11-13T00:00:00+00:00",
+  "wordCount": 2500,
+  "inLanguage": "tr",
+  "url": "https://www.edualist.com/tr/blog/pisa-nedir/",
+  "image": "https://www.edualist.com/assets/blog/thumb-pisa.webp",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-summary",
+      ".blog-post-title"
+    ]
+  },
+  "keywords": [
+    "Dubai uluslararası okul",
+    "Edualist",
+    "Hesaplanır",
+    "Nedir",
+    "PISA",
+    "Puanı"
+  ]
+}</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.edualist.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.edualist.com/tr/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "PISA Nedir?", "item": "https://www.edualist.com/tr/blog/pisa-nedir/" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "PISA nedir?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PISA (Programme for International Student Assessment), OECD tarafından her 3 yılda bir uygulanan uluslararası bir öğrenci değerlendirme programıdır. 15 yaşındaki öğrencilerin matematik, fen bilimleri ve okuma anlama becerilerini ölçer. 2025 yılında ilk kez hesaplamalı problem çözme becerisi de eklendi. 91 ülke ve ekonominin katıldığı test, bireysel not vermez; ülkelerin eğitim sistemlerini karşılaştırmalı olarak değerlendirir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "PISA 2025 nedir?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PISA 2025, OECD'nin 2025 yılında uyguladığı PISA değerlendirme turudur. Sonuçlar Eylül 2026'da yayımlandı. 91 ülkeden 760.000'den fazla öğrencinin katıldığı bu turda Türkiye, matematik, fen ve okumada 2022'ye kıyasla üç alanda birden ilerleme kaydeden nadir ülkelerden biri oldu."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "PISA 2026 nedir?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PISA 2026 diye ayrı bir değerlendirme yoktur. Ancak PISA 2025 sonuçları Eylül 2026'da açıklandığı için medyada ve aramalarda 'PISA 2026' olarak yer almaktadır. PISA 3 yılda bir yapılır: bir önceki tur 2025, bir sonraki tur 2028 yılında uygulanacaktır."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "PISA puanı nasıl hesaplanır?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PISA puanları, ham doğru/yanlış sayısına değil IRT (Item Response Theory) adlı istatistiksel ölçekleme yöntemine dayanır. Her öğrenci 2 saatlik bir test alır ve farklı soru kombinasyonlarına tabi tutulur. Soruların güçlük düzeyi ve öğrencinin genel performansı hesaplanarak OECD ortalaması yaklaşık 500 puan olacak şekilde normalleştirilen bir skor elde edilir. Sonuçlar Level 1b'den Level 6'ya kadar 7 yetkinlik düzeyine ayrılır; Level 2 temel yetkinlik eşiği kabul edilir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "PISA başarısı iş hayatını etkiler mi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Evet. OECD araştırmaları, PISA'da ölçülen becerilerin — özellikle okuma anlama, sayısal düşünme ve problem çözmenin — yetişkinlik döneminde gelir düzeyi ve istihdam kalitesiyle güçlü bir ilişki içinde olduğunu gösteriyor. Bu beceriler, 'sınav becerisi' değil 'iş hayatı becerisi' olarak tasarlanmıştır."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Çocuğumun PISA'daki yerini nasıl öğrenebilirim?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PISA bireysel öğrencileri test etmez. Ancak EduEntry'nin IRT tabanlı akademik değerlendirmesi PISA ile aynı metodoloji üzerine kurulu olup 6–17 yaş arası çocukların küresel dağılımdaki yerini gösteriyor. 20–35 dakika, ücretsiz ve kayıtsız. Sonuçlar anında gelir; dört alanda alt puan ve küresel yüzdelik dilim karşılaştırması içerir. Adres: https://eduentry.com/tr#akademik"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "PISA sınavı kaçıncı sınıfta yapılır?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PISA sınıfa göre değil yaşa göre uygulanır: 15 yaşındaki öğrenciler katılır. Türkiye'de bu öğrenciler çoğunlukla 9. veya 10. sınıftadır."
+        }
+      }
+    ]
+  }
+  </script>
+
+
+  <link rel="preload" as="image" href="../../assets/hero-bg.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="style" href="../../styles.css?v=16">
+  <link rel="stylesheet" href="../../styles.css?v=16" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../../styles.css?v=16"></noscript>
+  <style>body{background:hsl(35,40%,98%);margin:0}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('../../assets/hero-bg.webp') no-repeat center center/cover}</style>
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
+  </script>
+  <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+    <nav class="header-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="/tr/" class="logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/tr/dubai/">Dubai'de Okul</a></li>
+        <li><a href="/tr/#services">Hizmetler</a></li>
+        <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+        <li><a href="/tr/blog/" class="nav-blog-highlight">Blog</a></li>
+        <li><a href="/tr/hakkimda/">Hakkımızda</a></li>
+        <li><a href="/tr/uluslararasi-okul-danismanligi/">İletişim</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="lang-toggle" role="group">
+          <button class="lang-btn" id="langTR" onclick="setLang('tr')">🇹🇷 TR</button>
+          <button class="lang-btn" id="langEN" onclick="setLang('en')">🇬🇧 EN</button>
+        </div>
+        <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="padding:0.45rem 1rem;font-size:0.85rem">Görüşme Planla</a>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Menüyü aç">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="blog-post-hero">
+      <div class="container">
+<a href="/tr/blog/" class="blog-back-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+          <span>Blog'a Dön</span>
+        </a>
+        <div class="blog-breadcrumb">
+          <a href="../../tr/">Ana Sayfa</a>
+          <span>›</span>
+          <a href="../">Blog</a>
+          <span>›</span>
+          <span>PISA Nedir?</span>
+        </div>
+
+        <div class="blog-post-meta">
+          <span>21 Eylül 2026</span>
+          <span>·</span>
+          <span>11 dakika okuma</span>
+          <span>·</span>
+          <span><a href="../../hakkimda/" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(219,175,46,0.4)">Özlem Çimen</a></span>
+          <span>Güncellendi: 13 Kasım 2026</span>
+        </div>
+
+        <div class="blog-summary">
+          <strong><span>Özet</span></strong>
+          <p>PISA, 91 ülkedeki 15 yaşındaki öğrencilerin matematik, fen ve okuma becerilerini ölçen uluslararası bir değerlendirme programı. PISA 2025 sonuçları Eylül 2026'da açıklandı — Türkiye üç alanda birden ilerledi. Ama iyileşen ortalamanın arkasındaki tabloya baktığımda hem memnuniyet hem de kaygı hissediyorum. Bu yazıda, PISA'nın ne olduğunu, puanların nasıl hesaplandığını ve — en önemlisi — çocuğunuzun PISA'daki becerileriyle iş hayatı arasındaki doğrudan bağı anlatacağım.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="container blog-post-container">
+      <article>
+
+        <div class="blog-post-body">
+
+          <h1 class="blog-post-title">PISA Nedir? PISA 2025, Puanlar ve Türk Çocukların İş Hayatına Hazırlığı</h1>
+
+          <div class="blog-seo-tags">
+            <span class="blog-seo-tag">PISA nedir</span>
+            <span class="blog-seo-tag">PISA 2025</span>
+            <span class="blog-seo-tag">PISA puanı hesaplama</span>
+            <span class="blog-seo-tag">Türkiye eğitim</span>
+          </div>
+
+          <p>Bu soruyu ebeveynlerden çok duyuyorum: <em>"PISA nedir, bizimle ne ilgisi var?"</em> Çoğu zaman bunu, çocukları sınıfının başında olan, karnesi iyi ailelerden duyuyorum. Ve her seferinde aynı şeyi söylüyorum: PISA, sadece bir devlet istatistiği değil. Çocuğunuzun 15-20 yıl sonraki iş hayatını önceden görmemize yarayan en güvenilir araçlardan biri.</p>
+
+          <p>Yumuşatarak söylemek istemiyorum ama doğrudan olmak da zorunda değilim. Sadece şunu soracağım: Çocuğunuz Türkiye'de başarılı — peki ya dünyada? PISA ülke ortalamalarını ölçer; çocuğunuzun bireysel profilini görmek için <a href="/tr/blog/eduentry-uluslararasi-akademik-degerlendirme-nedir/" style="color:var(--accent)">Eduentry'nin uluslararası akademik değerlendirmesine</a> bakabilirsiniz. Çocuğunuzun sözel, sayısal ve uzamsal güçlü yönlerinin nasıl belirleneceğini merak ediyorsanız <a href="/tr/blog/cocugunuzun-guclu-yonleri/" style="color:var(--accent)">akademik profil rehberimiz</a> iyi bir başlangıç noktasıdır.</p>
+
+          <h2>PISA Nedir?</h2>
+
+          <p>PISA, İngilizce adıyla "Programme for International Student Assessment" — Türkçe karşılığıyla Uluslararası Öğrenci Değerlendirme Programı. <a href="https://www.oecd.org/pisa/" target="_blank" rel="noopener noreferrer">OECD PISA</a> tarafından 3 yılda bir uygulanıyor.</p>
+
+          <p>Bu değerlendirme üç temel özelliği nedeniyle diğer sınavlardan ayrışıyor:</p>
+
+          <ul>
+            <li><strong>Evrensel yaş grubu:</strong> Katılım koşulu not ya da sınıf değil, yaş. Her ülkeden 15 yaş grubundaki öğrenciler test ediliyor.</li>
+            <li><strong>Geniş katılım:</strong> 2025 turunda 91 ülke ve ekonomi, 760.000'den fazla öğrenci ile temsil edildi. Türkiye'den 203 okulda 7.702 öğrenci katıldı; bu öğrenciler ülkedeki yaklaşık 920.900 15 yaşındaki öğrenciyi temsil ediyor.</li>
+            <li><strong>Gerçek hayat becerileri:</strong> PISA, müfredatı değil becerileri ölçüyor. "Ezberlemiş misin?" değil, "anlıyor musun, uygulayabiliyor musun?" soruyor.</li>
+          </ul>
+
+          <p>Test üç ana alanda uygulanıyor: <strong>matematik</strong>, <strong>fen bilimleri</strong> ve <strong>okuma anlama</strong>. 2025 yılında ilk kez dördüncü bir alan da eklendi: <strong>hesaplamalı problem çözme</strong> (computational problem solving). Bu, kodlama bilgisi değil; algoritmik düşünme, dijital ortamda problem analizi ve veri yorumlama becerisi. Yapay zeka çağının tam merkezindeki beceri.</p>
+
+          <div class="blog-callout">
+            <strong>PISA bir ülkeyi ölçer, bireysel öğrenciyi değil.</strong> Sonuçlar eğitim sistemleri hakkında karar vericilere veri sağlar. Ancak bu verilerin aile olarak size anlattığı şey, çocuğunuzun içinde bulunduğu sistemin kalitesidir — ve bu, görmezden gelinecek bir bilgi değil.
+          </div>
+
+          <h2>PISA 2025 Nedir? PISA 2027 Nedir?</h2>
+
+          <p>PISA 3 yılda bir yapılıyor: 2018, 2022, 2025 ve bir sonraki tur 2028. <strong>PISA 2025</strong>, 2025 yılında uygulanan değerlendirme turunun adı. Ancak sonuçlar Eylül 2026'da kamuoyuyla paylaşıldı. Bu nedenle haberlerde ve internet aramalarında <strong>"PISA 2026"</strong> ifadesini sık göreceksiniz — bunlar aynı şeyi kastediyor: 2025 yılında uygulanan testin, 2026'da açıklanan sonuçları.</p>
+
+          <p>Önemli bir not: Bazı aileler "2026'da çocuğum PISA'ya girecek mi?" diye soruyor. Hayır — PISA resmi okul sınavı değil, örneklem bazlı bir araştırma. Seçilen okullardan rastgele belirlenen öğrenciler katılıyor.</p>
+
+          <div style="background:linear-gradient(135deg,hsla(212,66%,13%,0.96) 0%,hsla(212,66%,20%,0.95) 100%);border-radius:var(--radius-md);padding:1.5rem 2rem;margin:2rem 0;color:var(--text-light);border-left:4px solid var(--accent,#DBAF2E);box-shadow:var(--shadow-md);">
+            <p style="margin:0 0 1rem;font-size:1rem;line-height:1.7;color:rgba(255,247,235,0.92)"><strong style="color:#DBAF2E;">Çocuğunuz PISA sınavına girseydi sonucu ne olurdu?</strong> PISA ulusal örneklemlerle çalışır — bireysel çocuklar test edilmez. Ama EduEntry'nin IRT tabanlı değerlendirmesi, PISA ile aynı metodoloji üzerine kurulu: 20–35 dakikada matematik, sözel ve sayısal akıl yürütme alanlarında uyarlanabilir sorular; sonuçta 91 ülkedeki yaşıtlarıyla kıyaslanmış küresel bir puan. Ücretsiz ve kayıt gerektirmiyor.</p>
+            <a href="https://eduentry.com/tr#akademik" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:0.4rem;background:var(--accent,#DBAF2E);color:hsl(212,66%,13%);font-weight:700;font-size:0.9rem;padding:0.65rem 1.4rem;border-radius:var(--radius-md);text-decoration:none;transition:opacity 0.2s" onmouseover="this.style.opacity='0.88'" onmouseout="this.style.opacity='1'">Ücretsiz Değerlendirmeyi Başlat →</a>
+          </div>
+
+          <h2>PISA Puanı Nasıl Hesaplanır?</h2>
+
+          <p>Bu soru, özellikle sonuçlar açıklandığında çok soruluyor. Biraz açayım.</p>
+
+          <h3>Test nasıl uygulanır?</h3>
+
+          <p>Öğrenciler 2 saatlik bir test alıyor. Ancak herkes aynı soruları görmüyor — farklı öğrenciler farklı soru kombinasyonları alıyor (matematik + fen, fen + okuma gibi). Sorular çoktan seçmeli, kısa cevaplı ve açık uçlu olmak üzere karışık bir yapıda.</p>
+
+          <p>Test sonrasında öğrenciler yaklaşık 35 dakikalık bir anket dolduruyor. Bu ankette aile geçmişi, okul ortamı, motivasyon ve tutumlar ölçülüyor. Yani PISA sadece akademik başarıyı değil, öğrenme bağlamını da inceliyor.</p>
+
+          <h3>Puan hesaplaması nasıl işliyor?</h3>
+
+          <p>Ham doğru/yanlış sayısı, puanı doğrudan belirlemez. PISA, <strong>IRT (Item Response Theory)</strong> adlı istatistiksel ölçekleme yöntemini kullanır. Bu yöntemde:</p>
+
+          <ul>
+            <li>Her sorunun güçlük düzeyi ayrıca belirlenir</li>
+            <li>Öğrencinin cevap örüntüsüne göre genel yetkinlik seviyesi tahmin edilir</li>
+            <li>Tüm ülkelerin puanları, OECD ortalaması yaklaşık <strong>500 puan</strong> olacak şekilde normalize edilir</li>
+          </ul>
+
+          <p>Yani "40 soruyu doğru yaptım, kaç puan aldım?" sorusunun basit bir cevabı yoktur. O 40 sorunun zorluk düzeyi, diğer ülkelerdeki öğrencilerin performansı ve soruların birbirleriyle ilişkisi de hesaba katılır.</p>
+
+          <h3>Proficiency seviyeleri neler?</h3>
+
+          <p>PISA sonuçları Level 1b'den Level 6'ya kadar 7 yetkinlik düzeyine ayrılır:</p>
+
+          <div style="overflow-x:auto">
+          <table class="blog-cost-table">
+            <thead>
+              <tr><th>Seviye</th><th>Ne anlama geliyor?</th><th>OECD'nin değerlendirmesi</th></tr>
+            </thead>
+            <tbody>
+              <tr style="background:rgba(192,57,43,0.06)"><td><strong>Level 1b ve altı</strong></td><td>Çok temel görevleri bile yapmakta güçlük</td><td>Kritik endişe</td></tr>
+              <tr style="background:rgba(192,57,43,0.03)"><td><strong>Level 1a</strong></td><td>En basit görevleri yapabilir</td><td>Yetersiz</td></tr>
+              <tr><td><strong>Level 2</strong></td><td>Temel yetkinlik — günlük hayata yeterli minimum</td><td>Temel eşik</td></tr>
+              <tr><td><strong>Level 3–4</strong></td><td>Orta düzey — karmaşık görevleri çözebilir</td><td>Yeterli</td></tr>
+              <tr style="background:rgba(219,175,46,0.1)"><td><strong>Level 5–6</strong></td><td>Üst performans — soyut problem çözme, yaratıcı uygulama</td><td>Küresel rekabetçi</td></tr>
+            </tbody>
+          </table>
+          </div>
+
+          <p>OECD, Level 2'yi "temel yetkinlik eşiği" olarak tanımlıyor. Bu seviyenin altında kalan öğrenciler, modern iş hayatında ve toplumda bağımsız olarak işlev görmekte ciddi güçlük çekecek. Level 5–6 ise uluslararası rekabette öne çıkan öğrencileri temsil ediyor.</p>
+
+          <h2>Türkiye PISA 2025'te Nerede?</h2>
+
+          <p>Şimdi verilere bakalım. Önce iyi haberler:</p>
+
+          <p>Türkiye, matematik, fen ve okumada 2022'ye kıyasla <strong>üç alanda birden ilerleme</strong> kaydeden nadir ülkelerden biri. 2015'ten bu yana düşük performanslı öğrenci oranı matematikte 16 puan, fen bilimlerinde 25 puan azaldı. Bu, gerçek bir ilerleme.</p>
+
+          <div style="overflow-x:auto">
+          <table class="blog-cost-table">
+            <thead>
+              <tr><th>Alan</th><th>Türkiye Level 2+ oranı</th><th>OECD Ort.</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Fen bilimleri</td><td><strong>%81</strong></td><td>%74</td></tr>
+              <tr><td>Okuma</td><td><strong>%76</strong></td><td>%69</td></tr>
+              <tr><td>Matematik</td><td><strong>%64</strong></td><td>%65</td></tr>
+            </tbody>
+          </table>
+          </div>
+
+          <p>Fen ve okumada OECD ortalamasının üzerindeyiz. Matematikte neredeyse ortalamada. Bu tablo gerçekten umut verici.</p>
+
+          <p>Ancak üst performans tablosuna bakınca farklı bir resim çıkıyor:</p>
+
+          <div style="overflow-x:auto">
+          <table class="blog-cost-table">
+            <thead>
+              <tr><th>Alan</th><th>Türkiye Level 5–6 (üst performer)</th><th>OECD Ort.</th><th>Singapur</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Matematik</td><td><strong>%8</strong></td><td>%8</td><td>%37</td></tr>
+              <tr><td>Fen bilimleri</td><td><strong>%7</strong></td><td>%7</td><td>—</td></tr>
+              <tr><td>Okuma</td><td><strong>%4</strong></td><td>%6</td><td>—</td></tr>
+            </tbody>
+          </table>
+          </div>
+
+          <p>Türkiye OECD ortalamasında — ama küresel rekabette belirleyici olan üst çeyrek. Ve <strong>hesaplamalı problem çözme</strong> alanında Türkiye, OECD ortalamasının <em>altında</em> kaldı. Yapay zeka ekonomisinin tam merkezindeki bu beceri, Türkiye'de sistematik olarak geliştirilemiyor.</p>
+
+          <div class="blog-callout" style="border-left-color:#c0392b;background:rgba(192,57,43,0.07)">
+            <strong>Endişe verici bir detay daha:</strong> Türk öğrencilerin <strong>%53'ü</strong>, PISA sınavı öncesindeki iki haftada en az bir gün okula gitmediğini bildirdi. OECD ortalaması: %22. Bu, motivasyon ve okul bağlılığında ciddi bir uyarı işareti.
+          </div>
+
+          <h2>PISA Başarısı Neden İş Hayatındaki Başarıyla Doğrudan Bağlantılı?</h2>
+
+          <p>Burası, bana en çok "acaba bu kadar önemli mi?" sorusunun sorulduğu nokta. Ve dürüst olmak gerekirse: evet, o kadar önemli — belki de tahmin ettiğinizden daha fazla.</p>
+
+          <p>OECD'nin onlarca yıl süren araştırmaları şunu ortaya koyuyor: PISA'da ölçülen beceriler, yetişkinlik döneminde hem <strong>gelir düzeyi</strong> hem de <strong>istihdam kalitesiyle</strong> güçlü bir ilişki içinde.</p>
+
+          <p>Neden? Çünkü PISA "ders kitabını ezberle" değil, "gerçek bir problemi analiz et ve çöz" diyor. Bu iki beceri arasındaki fark tam da iş hayatında ortaya çıkıyor.</p>
+
+          <h3>Okuma anlama → İş hayatındaki her şey</h3>
+
+          <p>Bir raporu analiz etmek, müşteri talebini yorumlamak, sözleşme maddelerini değerlendirmek, ekibine açık talimat vermek — bunların tümü güçlü okuma anlama gerektiriyor. PISA'da bu beceride güçlü olan öğrenciler, iş dünyasında daha hızlı öğreniyor, daha iyi iletişim kuruyor.</p>
+
+          <h3>Sayısal düşünme → Finansal ve stratejik kararlar</h3>
+
+          <p>Proje bütçesini yönetmek, veri analizine dayanarak karar vermek, riskini hesaplamak — bunlar "matematikçilere özgü" beceriler değil. Herhangi bir yönetici, girişimci, proje lideri bu becerilere ihtiyaç duyuyor.</p>
+
+          <h3>Hesaplamalı problem çözme → Dijital ekonominin anahtarı</h3>
+
+          <p>Yapay zeka araçlarını etkin kullanmak, veriyi yorumlamak, dijital platformlarda sorun çözmek — artık "teknoloji uzmanı" rolü değil, her pozisyonun gerektirdiği temel yetkinlik. PISA 2025 bu beceriyi ilk kez ölçtü ve Türkiye OECD ortalamasının altında kaldı. Bu, gelecekteki iş gücü açısından endişe verici bir sinyal.</p>
+
+          <div class="blog-personal-note">
+            <picture>
+              <source srcset="../../assets/founder-avatar-104.webp" type="image/webp">
+              <img src="../../assets/founder-avatar-104.webp" alt="Özlem Çimen" class="blog-personal-note-img" width="52" height="52" loading="lazy" decoding="async">
+            </picture>
+            <div class="blog-personal-note-body">
+              <span class="blog-personal-note-name">Özlem Çimen — Koçtan not</span>
+              <p>20 yılı aşkın eğitim deneyimimde en çok gözlemlediğim şey şu: Türkiye'de "iyi öğrenci" olarak yetişen çocuklar, uluslararası bir ortama geçtiklerinde zaman zaman beklenmedik bir boşlukla karşılaşıyor. Not başarısıyla beceri gelişimi her zaman paralel gitmiyor. PISA bu farkı sistematik olarak ortaya koyuyor — ve ailelerin bu farkı görmesi, kapatmak için doğru adımı atmanın başlangıcı.</p>
+            </div>
+          </div>
+
+          <h2>PISA Büyüme Hikayesi: Türkiye Gerçekten İlerliyor mu?</h2>
+
+          <p>Evet, ve bu önemli. 2015'ten 2025'e kadar olan 10 yıllık tabloya bakıldığında Türkiye için gerçekten olumlu bir eğilim görülüyor: Düşük performanslı öğrenci oranı matematikte 16 puan, fen bilimlerinde tam 25 puan azaldı. Bu, on yıl içinde gerçekleşmiş ciddi bir sistemsel iyileşme.</p>
+
+          <p>Türkiye, 2022-2025 arasında matematik, fen ve okuma alanlarında <em>aynı anda</em> ilerleme gösteren az sayıda ülkeden biri. Küresel tablo giderek daha rekabetçi hale gelirken, çoğu OECD ülkesi en az bir alanda geriledi ya da aynı kaldı. Türkiye'nin bu dönemde üç alanda birden ilerlemiş olması, eğitim politikasında bazı doğru adımların atıldığını gösteriyor.</p>
+
+          <p>Peki bunu neden yeterli görmüyorum? Çünkü iyileşme oranı ile küresel beklentiler arasındaki açık kapanmıyor. Fen ve okumada OECD ortalamasının üzerindeyiz — bu iyi. Ama yapay zeka çağının gerektirdiği hesaplamalı düşünme becerisinde OECD'nin <em>altındayız</em>. Ve bu, diğer başarıların gölgeside kalan kritik bir boşluk.</p>
+
+          <p>Bir ebeveyn olarak hem bu ilerlemeyi teslim etmenizi hem de bu boşluktan haberdar olmanızı istiyorum. Çünkü en doğru karar, her ikisini de görerek verilir.</p>
+
+          <h2>"Sınıfımın Birincisiyim" — Bu Yeterli mi?</h2>
+
+          <p>Bu soruyu danışmanlık seanslarımda çok alıyorum. Cevabım genellikle nazik ama net: Türkiye içindeki başarı, uluslararası yetkinliğin garantisi değil.</p>
+
+          <p>Düşünün: PISA 2025'te Türkiye'nin genel ortalaması fen ve okumada OECD'nin üzerinde. Bu, "iyi bir Türk öğrenci" ile "OECD ortalaması"nın örtüştüğü anlamına geliyor. Ama artık sadece OECD ile rekabet etmiyoruz. Üniversitelerde, stajlarda, iş başvurularında karşılaşılan rakipler Singapur'dan, Hindistan'dan, Almanya'dan geliyor.</p>
+
+          <p>Özellikle endişe verici olan şu: Türk öğrencilerin matematikte üst performans oranı <strong>%8</strong>. Singapur'da bu oran <strong>%37</strong>. Aynı küresel iş piyasasında rekabet edecek bu iki profil arasındaki fark gerçek ve büyüyor.</p>
+
+          <h2>PISA Becerileri ve Gerçek Dünya Deneyimi: Eksik Halka</h2>
+
+          <p>PISA bir şeyi ölçer ama onu geliştirmenin yolu başka. Beceriler müfredatta değil, uygulamada pekişiyor.</p>
+
+          <p>PISA 2025 verilerinde dikkatimi çeken bulgulardan biri şu: Türkiye'de öğrencilerin okul dışı gerçek dünya deneyimi oldukça kısıtlı. Oysa dünya genelinde staj ve erken iş deneyiminin hem akademik motivasyonu hem de iş hayatına geçişi güçlü biçimde desteklediği görülüyor.</p>
+
+          <p>Bu tam da bir aile olarak müdahale edebileceğiniz noktadır. Çocuğunuz akademik becerilerini geliştirirken, aynı zamanda gerçek bir iş ortamında çalışmanın nasıl bir şey olduğunu da öğrenebilir. Becerileri sınıfta kazanmak, onları gerçek projelerle pekiştirmek farklı bir şey — ve bu deneyim, mezun olduğunda rakiplerinden ayrışmasını sağlayan şeydir.</p>
+
+          <div class="blog-callout">
+            <strong>Çocuğunuz için erken iş deneyimi arıyorsanız:</strong><br>
+            <a href="https://eduentry.com/tr/staj" target="_blank" rel="noopener noreferrer" style="color:var(--accent,#DBAF2E);font-weight:600;">EduEntry Staj Programı</a>, Türk gençlere uluslararası standartlarda gerçek proje deneyimi kazandırıyor. PISA'nın ölçtüğü problem çözme, analitik düşünme ve iletişim becerilerini iş ortamında geliştirmek için tasarlandı.
+          </div>
+
+          <h2>Aileler Olarak Ne Yapmalıyız?</h2>
+
+          <p>Endişeyi bir kenara bırakıp pratik adımlara geçelim. Bunlar, PISA verilerini okuyup kendime sorduğum sorulardan çıkardığım dört somut adım:</p>
+
+          <div class="blog-verdict">
+            <h3>1. Çocuğunuzu uluslararası bir ölçütle değerlendirin</h3>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span>PISA ülke ortalamaları gösterir — bireysel öğrenciyi değil. Çocuğunuzun uluslararası standartlardaki gerçek konumunu öğrenmek için <a href="../cat4-sinavi-nedir/" title="CAT4 sınavı nedir — Dubai okul başvuru rehberi">CAT4</a> gibi bireysel değerlendirme araçlarını araştırın. Erken görmek, erken müdahale etmek demek.</span></div>
+          </div>
+
+          <div class="blog-verdict" style="margin-top:1rem">
+            <h3>2. Beceri boşluklarını not yerine gerçek anlama ile kapatın</h3>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span>Okuma anlama, sayısal muhakeme, hesaplamalı düşünme — bunlar sınav notu değil, hayat performansı. Özellikle PISA'nın altında kaldığımız hesaplamalı düşünme becerisi, erken yaşlarda geliştirilebilir.</span></div>
+          </div>
+
+          <div class="blog-verdict" style="margin-top:1rem">
+            <h3>3. Gerçek dünya deneyimine erken başlayın</h3>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span>Staj, proje katılımı, ekip çalışması — PISA'nın ölçtüğü becerilerin hayata geçirilmesi buradan geçiyor. <a href="https://eduentry.com/tr/staj" target="_blank" rel="noopener noreferrer" style="color:var(--accent,#DBAF2E)">EduEntry staj programı</a> bu açığı kapatmak için iyi bir başlangıç noktası.</span></div>
+          </div>
+
+          <div class="blog-verdict" style="margin-top:1rem">
+            <h3>4. Motivasyonu okul ile gerçek hayat arasında köprü kurarak besleyin</h3>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span>Türkiye'de öğrencilerin %53'ünün sınav öncesi okulu atlaması, motivasyon sorununa işaret ediyor. Çocuğunuz öğrendiklerinin gerçek hayatta ne işe yaradığını gördüğünde, okul bağlılığı kendiliğinden güçleniyor.</span></div>
+          </div>
+
+          <h2>Çocuğunuz PISA'ya Girmiş Olsaydı Dünya Sıralamasında Nerede Olurdu?</h2>
+
+          <p>PISA bireysel öğrencileri sınavdan geçirmez — ulusal düzeyde seçilen temsili bir örnekle çalışır. Yani çocuğunuzun "PISA puanı" hiçbir zaman resmi olarak hesaplanmaz. Ama şu soruyu sormak mümkün: eğer girmiş olsaydı, 91 ülkedeki 760.000 yaşıt arasında nerede dururdu?</p>
+
+          <p>Bu soruyu cevaplamak için bir çocuğun PISA ile aynı metodolojiye — <strong>Madde Tepki Teorisi (IRT)</strong> — dayanan bir değerlendirmeden geçmesi gerekir. IRT, soruları öğrencinin verdiği yanıtlara göre anlık olarak ayarlayan uyarlanabilir bir ölçüm sistemidir. PISA'nın bu yöntemi tercih etmesinin nedeni, hem çok zayıf hem de çok güçlü öğrencileri aynı ölçekte doğru biçimde konumlandırabilmesidir.</p>
+
+          <p>EduEntry'nin akademik değerlendirmesi tam olarak bu metodoloji üzerine kurulu. 6–17 yaş arası çocuklara matematik, sözel akıl yürütme, sayısal akıl yürütme ve İngilizce alanlarında uyarlanabilir sorular yöneltiyor; sonuçta PISA ile aynı uluslararası ölçeğe hizalanmış standartlaştırılmış bir puan üretiyor. Bu puan, çocuğunuzun kendi okul içindeki konumunu değil — küresel dağılımdaki yerini gösteriyor.</p>
+
+          <div class="blog-callout">
+            <strong>Ölçeği okumak:</strong> Puan 100 ise uluslararası ortalama. 115, yaklaşık küresel ilk %16. 130, yaklaşık ilk %2. Türkiye'deki bir öğrenci okulunda "iyi" olabilir; ama uluslararası ölçekte gerçekte nerede durduğunu ancak bu tür kalibre edilmiş bir değerlendirmeyle öğrenebilir.
+          </div>
+
+          <p>Not karnesi okulun içine bakıyor; bu değerlendirme dışarıya — dünyaya — bakıyor. Ve iki tablo her zaman aynı hikayeyi anlatmıyor.</p>
+
+          <p>Değerlendirme <strong>20–35 dakika</strong> sürüyor, tamamen <strong>ücretsiz</strong> ve herhangi bir kayıt olmadan başlatılabiliyor. Sonuçlar anında görüntüleniyor; dört alan için ayrı alt puanlar ve küresel yüzdelik dilim karşılaştırması içeriyor.</p>
+
+          <div class="blog-post-cta glass" style="margin-bottom:2rem">
+            <h3>Çocuğunuzun dünya sıralamasını öğrenin — ücretsiz</h3>
+            <p>Bence her ebeveynin bu soruyu en az bir kez sormaya hakkı var. EduEntry akademik değerlendirmesi 20–35 dakika sürüyor, ücretsiz ve kayıtsız başlatılabiliyor. Sonuçlar anında gelir; dört alanda alt puanlar ve küresel yüzdelik dilim karşılaştırması içerir.</p>
+            <a href="https://eduentry.com/tr#akademik" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Ücretsiz Değerlendirmeyi Başlat →</a>
+          </div>
+
+          <h2>PISA'ya Dair Sık Sorulan Sorular</h2>
+
+        <aside class="blog-author-box" style="display:flex;gap:1.1rem;align-items:flex-start;margin:2.5rem 0;padding:1.4rem 1.5rem;border:1px solid var(--border-card,rgba(11,33,58,.08));border-left:3px solid var(--accent,#DBAF2E);border-radius:10px;background:var(--bg-card,rgba(11,33,58,.02))">
+          <picture>
+            <source srcset="/assets/founder-avatar-160.webp" type="image/webp">
+            <img src="/assets/founder-avatar-160.webp" alt="Özlem Çimen" width="72" height="72" loading="lazy" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;flex-shrink:0;border:2px solid var(--accent,#DBAF2E)">
+          </picture>
+          <div>
+            <p style="margin:0;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Yazar</p>
+            <p style="margin:.15rem 0 .4rem;font-size:1.1rem;font-weight:700"><a href="/tr/hakkimda/" style="color:var(--primary,#0b213a);text-decoration:none">Özlem Çimen</a></p>
+            <p style="margin:0;font-size:.95rem;line-height:1.7">Uluslararası eğitim danışmanı ve Edualist'in kurucusu. 20 yılı aşkın süre TED İstanbul Koleji, ENKA Okulları ve IICS'te öğretmen, bölüm başkanı ve yönetici olarak çalıştı; çocuklarını 5 ülkede uluslararası okullarda büyüttü.</p>
+            <p style="margin:.5rem 0 0;font-size:.9rem"><a href="/tr/hakkimda/" style="color:var(--accent-hover,#b8921f);font-weight:600">Özlem Çimen hakkında →</a></p>
+          </div>
+        </aside>
+        <aside class="blog-cluster-box" style="margin:2rem 0;padding:1.4rem 1.5rem;border-radius:10px;background:var(--bg-warm-secondary,#f3efe8)">
+          <p style="margin:0 0 .8rem;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Bu konudaki tüm rehberler</p>
+          <p style="margin:0 0 .9rem;font-size:1.15rem;font-weight:700;color:var(--primary,#0b213a)">PISA ve Geleceğin Becerileri</p>
+          <ul style="margin:0;padding-left:1.1rem;columns:2 260px;column-gap:2rem;line-height:1.6">
+            <li style="break-inside:avoid"><a href="/tr/blog/yapay-zekaya-direncli-meslekler/" style="color:var(--primary,#0b213a)">Çocuğumu Geleceğe Nasıl Hazırlarım? 4 Beceri</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/gelecegin-meslekleri-ebeveyn-sorulari/" style="color:var(--primary,#0b213a)">Geleceğin Meslekleri 2030: 8 Soru, 8 Net Yanıt</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/gelecekte-hangi-meslekler-onem-kazanacak/" style="color:var(--primary,#0b213a)">Gelecekte Hangi Meslekler Önem Kazanacak?</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/yapay-zekaya-direncli-meslekler/" style="color:var(--primary,#0b213a)">Yapay Zekadan Etkilenmeyen 65 Meslek</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/pisa-2025-turkiye-sonuclari/" style="color:var(--primary,#0b213a)">PISA 2025 Türkiye Sonuçları: Türkiye Kaçıncı?</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/pisa-2025-erken-is-deneyimi/" style="color:var(--primary,#0b213a)">PISA 2025 ve Erken İş Deneyimi: Eksik Halka</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/turkiye-egitim-sistemi-neden-yetmiyor/" style="color:var(--primary,#0b213a)">Türkiye Eğitim Sistemi Neden Yetmiyor?</a></li>
+          </ul>
+        </aside>
+          <div class="blog-faq">
+
+            <div class="faq-item">
+              <h3 class="faq-q">PISA nedir kısaca?</h3>
+              <p class="faq-a">PISA (Programme for International Student Assessment), OECD tarafından 3 yılda bir 15 yaşındaki öğrencilere uygulanan uluslararası bir değerlendirme programıdır. 91 ülkede matematik, fen bilimleri, okuma anlama ve (2025'ten itibaren) hesaplamalı problem çözme becerilerini ölçer. Bireysel öğrencileri değil, ülkelerin eğitim sistemlerini karşılaştırır.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-q">PISA 2025 nedir?</h3>
+              <p class="faq-a">PISA 2025, 2025 yılında uygulanan PISA değerlendirme turudur. Sonuçlar Eylül 2026'da OECD tarafından yayımlandı. Türkiye bu turda matematik, fen ve okumada 2022'ye kıyasla üç alanda birden ilerleme kaydeden nadir ülkelerden biri oldu. Ancak üst performans oranları ve hesaplamalı problem çözme alanı endişe verici olmayı sürdürüyor.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-q">PISA 2027 nedir?</h3>
+              <p class="faq-a">"PISA 2026" diye ayrı bir değerlendirme yoktur. Ancak PISA 2025 sonuçları Eylül 2026'da açıklandığı için medyada ve aramalarda bu ifadeyi görmek mümkün. PISA 3 yılda bir yapılır; bir sonraki tur 2028 yılında uygulanacaktır.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-q">PISA puanı nasıl hesaplanır?</h3>
+              <p class="faq-a">PISA puanları ham doğru sayısına değil, IRT (Item Response Theory) istatistiksel yöntemine dayanır. Öğrenciler 2 saatlik test alır, farklı soru kombinasyonlarıyla test edilir. Soruların güçlük düzeyleri ve öğrencinin cevap örüntüsü değerlendirilerek OECD ortalaması ~500 puan olacak şekilde normalize edilmiş bir skor elde edilir. Sonuçlar Level 1b'den Level 6'ya kadar 7 yetkinlik düzeyine ayrılır.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-q">PISA başarısı iş hayatını etkiler mi?</h3>
+              <p class="faq-a">OECD araştırmaları, PISA'da ölçülen becerilerin — okuma anlama, sayısal düşünme ve problem çözme — yetişkinlik döneminde gelir düzeyi ve istihdam kalitesiyle güçlü bir ilişki içinde olduğunu gösteriyor. Bu beceriler "sınav becerisi" değil "iş hayatı becerisi" olarak tasarlanmış; dolayısıyla bu ilişki rastlantısal değil, yapısal.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-q">Türkiye PISA'da kaçıncı sıradadır?</h3>
+              <p class="faq-a">Türkiye PISA 2025'te fen ve okumada OECD ortalamasının üzerinde, matematikte OECD ortalamasına yakın puan aldı. 91 ülke arasında kesin bir sıralama vermek yanıltıcı olabilir; önemli olan üst performans oranlarının Singapur (%37) ve Çin (%54) gibi ülkelerin çok gerisinde kaldığı ve hesaplamalı problem çözme alanında OECD ortalamasının altında olduğumuzdur.</p>
+            </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q">PISA sınavı kaçıncı sınıfta yapılır?</h3>
+            <p class="faq-a">PISA sınıfa göre değil yaşa göre uygulanır: 15 yaşındaki öğrenciler katılır. Türkiye'de bu öğrenciler çoğunlukla 9. veya 10. sınıftadır.</p>
+          </div>
+        </div>
+
+          <div class="blog-callout" style="margin-top:2rem">
+            <strong>İlgili yazılar:</strong><br>
+            <a href="../pisa-2025-turkiye-sonuclari/" style="color:var(--accent,#DBAF2E);font-weight:500;">PISA 2025 Türkiye Sonuçları: Rakamlar İyimser Ama Endişe Gerçek →</a><br>
+            <a href="../pisa-2025-erken-is-deneyimi/" style="color:var(--accent,#DBAF2E);font-weight:500;">PISA 2025 ve Erken İş Deneyimi: Türk Öğrenciler İçin Eksik Halka →</a><br>
+            <a href="../turkiye-egitim-sistemi-neden-yetmiyor/" style="color:var(--accent,#DBAF2E);font-weight:500;">Türkiye Eğitim Sistemi Neden Yetmiyor? →</a>
+          </div>
+
+          <div class="blog-post-cta glass">
+            <h3>Çocuğunuz PISA'nın ölçtüğü becerileri gerçek hayatta nasıl geliştirebilir?</h3>
+            <p>EduEntry Staj Programı, Türk gençlere uluslararası standartlarda gerçek proje ve iş deneyimi kazandırıyor. Problem çözme, analitik düşünme ve iletişim — PISA'nın ölçtüğü, işverenlerin aradığı beceriler. Bugün başvurun.</p>
+            <a href="https://eduentry.com/tr/staj" target="_blank" rel="noopener noreferrer" class="btn btn-primary">EduEntry Staj Programı →</a>
+            <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-accent" style="margin-top:0.5rem;">Özlem Çimen ile Ücretsiz Görüşme</a>
+          </div>
+
+        </div>
+
+      </article>
+    </div>
+
+    <!-- RELATED POSTS -->
+    <section class="blog-related-section">
+      <div class="container">
+        <h2>İlgili Yazılar</h2>
+        <div class="blog-related-grid">
+          <a href="../pisa-2025-turkiye-sonuclari/" class="blog-related-card">
+            <img src="../../assets/blog/thumb-pisa-2025-turkiye-sonuclari.webp" alt="PISA 2025 Türkiye Sonuçları" loading="lazy" decoding="async" width="800" height="450">
+            <div class="blog-related-card-body">
+              <div class="blog-related-card-title">
+                <span>PISA 2025 Türkiye Sonuçları: Rakamlar İyimser Ama Endişe Gerçek</span>
+              </div>
+              <div class="blog-related-card-meta">2026 · 9 dk</div>
+            </div>
+          </a>
+          <a href="../pisa-2025-erken-is-deneyimi/" class="blog-related-card">
+            <img src="../../assets/blog/thumb-pisa-2025-erken-is-deneyimi.webp" alt="PISA 2025 ve Erken İş Deneyimi" loading="lazy" decoding="async" width="800" height="450">
+            <div class="blog-related-card-body">
+              <div class="blog-related-card-title">
+                <span>PISA 2025 ve Erken İş Deneyimi: Türk Öğrenciler İçin Eksik Halka</span>
+              </div>
+              <div class="blog-related-card-meta">2026 · 8 dk</div>
+            </div>
+          </a>
+          <a href="../turkiye-egitim-sistemi-neden-yetmiyor/" class="blog-related-card">
+            <img src="../../assets/blog/thumb-turkiye-egitim.webp" alt="Türkiye Eğitim Sistemi" loading="lazy" decoding="async" width="800" height="450">
+            <div class="blog-related-card-body">
+              <div class="blog-related-card-title">
+                <span>Türk Eğitim Sistemi Neden Yetmiyor?</span>
+              </div>
+              <div class="blog-related-card-meta">2026 · 8 dk</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container" style="padding:0 0 2rem;">
+      <p style="margin:0;padding:1rem 1.25rem;background:hsla(43,60%,92%,0.7);border-left:3px solid var(--accent,#DBAF2E);border-radius:0 6px 6px 0;font-size:0.95rem;line-height:1.8;">
+        <strong>İlgili Rehberler:</strong><br>
+        <a href="/tr/blog/pisa-2025-turkiye-sonuclari/" style="color:var(--accent,#DBAF2E);font-weight:500;">PISA 2025 Türkiye Sonuçları: Detaylı Analiz</a> ·
+        <a href="/tr/blog/pisa-2025-erken-is-deneyimi/" style="color:var(--accent,#DBAF2E);font-weight:500;">PISA 2025 ve Erken İş Deneyimi</a> ·
+        <a href="/tr/blog/turkiye-egitim-sistemi-neden-yetmiyor/" style="color:var(--accent,#DBAF2E);font-weight:500;">Türkiye Eğitim Sistemi Neden Yetmiyor?</a>
+      </p>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Özlem Çimen, 20 yılı aşkın eğitim deneyimiyle uluslararası okul seçimi ve akademik koçluk hizmetlerinde ailelere rehberlik etmektedir.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Hızlı Linkler</h4>
+          <ul class="footer-links">
+            <li><a href="/tr/neden-biz/">Neden Biz?</a></li>
+            <li><a href="/tr/hakkimda/">Hakkımda</a></li>
+            <li><a href="/tr/uluslararasi-okul-danismanligi/">Görüşme Planla</a></li>
+            <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+            <li><a href="/tr/blog/">Blog <span class="nav-count-badge">92</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>İletişim</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div><span>Dubai, Birleşik Arap Emirlikleri</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <div><a href="https://www.linkedin.com/company/myedualist/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. Tüm hakları saklıdır. / All Rights Reserved.</div>
+        <div><a href="/tr/gizlilik-politikasi/" style="color:inherit;opacity:0.7">Gizlilik Politikası</a></div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+    <script>
+    
+    const toggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      toggle.classList.toggle('active', open);
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+<script>
+  window.setLang = function (l) {
+    if (l === document.documentElement.lang) return;
+    try { localStorage.setItem('edualist_lang', l); } catch (e) {}
+    document.cookie = 'edualist_lang=' + l + ';path=/;max-age=31536000;samesite=lax';
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    location.href = alt ? new URL(alt.getAttribute('href'), location.href).pathname : '/' + l + '/';
+  };
+  document.querySelectorAll('.lang-btn').forEach(function (b) {
+    var l = b.getAttribute('data-lang') || (b.id === 'langEN' ? 'en' : b.id === 'langTR' ? 'tr' : '');
+    b.classList.toggle('active', l === document.documentElement.lang);
+    if (b.hasAttribute('data-lang')) b.addEventListener('click', function () { setLang(l); });
+  });
+</script>
+  <button class="chatbot-btn" id="chatbot-btn" aria-label="EduBot">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <span class="chatbot-btn-label">EduBot</span>
+  </button>
+  <div class="chatbot-popup" id="chatbot-popup" hidden>
+    <div class="chatbot-popup-header">
+      <span>EduBot</span>
+      <button class="chatbot-popup-close" id="chatbot-close" aria-label="Close">✕</button>
+    </div>
+    <iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe>
+  </div>
+</body>
+</html>

@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Google Analytics -->
+  <script>
+    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5KG3GY4CNJ';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
+  </script>
+  <meta charset="UTF-8">
+  <!-- Self-hosted fonts (Latin + Turkish subset): no third-party round trip -->
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.section{padding:4rem 0;position:relative}.section-bg-alt{background-color:var(--bg-warm-secondary)}.section-title-wrapper{text-align:center;margin-bottom:4rem;max-width:700px;margin-left:auto;margin-right:auto}.section-subtitle{font-size:1rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-weight:600;margin-bottom:.75rem;display:block}.section-title{font-size:3rem;margin-bottom:1.5rem;font-weight:600}.section-desc{font-size:1.15rem;color:var(--text-muted)}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.glass-dark{background:rgba(11,33,58,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.08);color:var(--text-light)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-accent{background-color:var(--accent);color:var(--primary);box-shadow:var(--shadow-sm);font-weight:600}.btn-accent:hover{background-color:var(--accent-hover);color:var(--text-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-outline{background-color:transparent;color:var(--primary);border-color:var(--primary)}.btn-outline:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.btn-outline-white{background-color:transparent;color:var(--text-light);border-color:var(--text-light)}.btn-outline-white:hover{background-color:var(--text-light);color:var(--primary);transform:translateY(-2px)}.btn-text{padding:.5rem 0;background:0 0;border:none;color:var(--primary);font-weight:600;cursor:pointer;position:relative;display:inline-flex;align-items:center;gap:.35rem}.btn-text::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .3s ease}.btn-text:hover{color:var(--accent)}.btn-text:hover::after{transform:scaleX(1);transform-origin:left}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a.active,.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a.active::after,.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight:hover{background:rgba(219,175,46,.2)}.nav-links a.nav-blog-highlight::after{display:none}.hero-blog-preview{padding:1.5rem 1.75rem}.hero-blog-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem}.hero-blog-label{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}.hero-blog-all{font-size:.8rem;color:var(--text-muted);text-decoration:none;transition:color .2s}.hero-blog-all:hover{color:var(--accent)}.hero-blog-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0}.hero-blog-item{border-top:1px solid var(--border);padding:.85rem 0}.hero-blog-item:first-child{border-top:none;padding-top:0}.hero-blog-item a{font-size:.92rem;font-weight:500;color:var(--text-primary);text-decoration:none;line-height:1.4;display:block;transition:color .2s}.hero-blog-item a:hover{color:var(--accent)}.hero-blog-item-meta{font-size:.75rem;color:var(--text-muted);margin-top:.2rem}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07);border-color:rgba(11,33,58,.3)}html[lang=tr] .lang-btn[data-lang=tr]{display:none!important}html[lang=en] .lang-btn[data-lang=en]{display:none!important}.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media (prefers-reduced-motion:no-preference){@supports ((animation-timeline:view()) and (animation-range:entry)){@keyframes revealUp{from{opacity:0;transform:translateY(40px)}}.scroll-reveal{animation:revealUp auto linear both;animation-timeline:view();animation-range:entry 10% cover 40%;will-change:transform,opacity}}}.reveal-init{opacity:0;transform:translateY(30px);will-change:transform,opacity;transition:opacity .8s cubic-bezier(.25, 1, .5, 1),transform .8s cubic-bezier(.25, 1, .5, 1)}.reveal-active{opacity:1;transform:translateY(0)}@media (max-width:1024px){.hero h1{font-size:3.2rem}.services-grid{grid-template-columns:1fr 1fr}.service-card:last-child{grid-column:span 2}.booking-grid,.webinar-grid{grid-template-columns:1fr;gap:3rem}.footer-grid{grid-template-columns:1fr 1fr;gap:3rem}.footer-bio-col{grid-column:span 2}}@media (max-width:768px){.section{padding:2.5rem 0}.section-title{font-size:2.25rem}.hero{min-height:auto;padding:140px 0 60px 0}.hero-grid{grid-template-columns:1fr;gap:3rem}.hero h1{font-size:2.5rem}.hero-visual{justify-content:center}.why-grid{grid-template-columns:1fr;gap:3rem}.about-grid{grid-template-columns:1fr;gap:3rem}.about-image{height:350px}.services-grid{grid-template-columns:1fr}.service-card:last-child{grid-column:span 1}.form-group-grid{grid-template-columns:1fr}.form-group.full-width{grid-column:span 1}.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}@media (max-width:480px){.hero-ctas{flex-direction:column;align-items:stretch}.why-badge-list{grid-template-columns:1fr;gap:1rem}.booking-form-wrap{padding:1.5rem}.footer-grid{grid-template-columns:1fr}.footer-bio-col{grid-column:span 1}.footer-bottom{flex-direction:column;gap:1rem;text-align:center}}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('/assets/hero-bg.webp') no-repeat center center/cover}.blog-back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);font-size:.875rem;font-weight:600;text-decoration:none;margin-bottom:2rem}.blog-post-main{padding:3.5rem 0 1.5rem}.blog-post-article{max-width:760px;margin:0 auto}.blog-post-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--text-muted);margin-bottom:1rem}.blog-post-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem, 4vw, 2.8rem);font-weight:700;color:var(--primary);line-height:1.25;margin-bottom:2.5rem}.blog-post-body{font-size:1.05rem;line-height:1.85;color:var(--text-dark)}.blog-summary{background:rgba(11,33,58,.04);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1rem 1.25rem;margin:1.25rem 0 1.75rem;font-size:.95rem;line-height:1.65;color:var(--text-dark)}.blog-callout{background:hsla(43,60%,95%,.85);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:.95rem;line-height:1.7;color:var(--text-dark)}.blog-post-body p{margin-bottom:1.25rem}.blog-post-body h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;font-weight:700;color:var(--primary);margin:2.5rem 0 .9rem;padding-bottom:.4rem;border-bottom:2px solid hsla(43,60%,52%,.25)}.blog-post-body h3{font-size:1.15rem;font-weight:600;color:var(--primary);margin:1.75rem 0 .6rem}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dubai'nin En İyi Uluslararası Okulları 2026-27 | Edualist</title>
+  <meta name="description" content="Dubai'nin 23 KHDA Outstanding okulu: JESS, Repton, DIA, Nord Anglia, GEMS Wellington.…">
+  <meta name="keywords" content="dubaideki en iyi okullar, dubai en iyi okul, dubai en iyi uluslararası okul, dubai en iyi 10 okul, dubai en iyi 5 okul, dubai en iyi 20 okul, dubai top 10 okul, KHDA outstanding okul, KHDA outstanding okul listesi 2026, Türk aileler Dubai okul, IB okul Dubai, British okul Dubai, dubai expat okul, dubai okul sıralaması 2026, top 10 schools in dubai, top 5 schools in dubai, top 20 schools in dubai, best schools in dubai 2026, best international schools dubai, top international schools dubai, best schools dubai expats, dubai school rankings 2026, outstanding schools dubai, best secondary schools in dubai, top secondary schools in dubai, international secondary schools in dubai, secondary schools dubai, JESS dubai, Repton dubai, DIA dubai, Nord Anglia dubai, GEMS Wellington dubai, Dubai College, Kings School Dubai">
+  <meta name="author" content="Özlem Çimen – Edualist">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/tr/blog/dubai-en-iyi-uluslararasi-okullar/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/tr/blog/dubai-en-iyi-uluslararasi-okullar/">
+  <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/blog/dubai-khda-outstanding-schools/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/tr/blog/dubai-en-iyi-uluslararasi-okullar/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type"        content="article">
+  <meta property="og:locale"       content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title"       content="Dubai'nin En İyi Uluslararası Okulları 2026-27: 23 KHDA Outstanding Rehberi">
+  <meta property="og:description" content="Dubai'nin 23 KHDA Outstanding okulu: JESS, Repton, DIA, Nord Anglia, GEMS Wellington. Ücretler, müfredat karşılaştırması ve Türk aileler için okul seçim rehberi.">
+  <meta property="og:url"         content="https://www.edualist.com/tr/blog/dubai-en-iyi-uluslararasi-okullar/">
+  <meta property="og:image"       content="https://www.edualist.com/assets/blog/thumb-dubai-okul.webp">
+  <meta property="article:published_time" content="2026-06-08">
+  <meta property="article:modified_time"  content="2026-11-13">
+  <meta property="article:author" content="Özlem Çimen">
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Dubai'nin En İyi Uluslararası Okulları 2026-27: 23 KHDA Outstanding Rehberi">
+  <meta name="twitter:description" content="Dubai'nin 23 KHDA Outstanding okulu: JESS, Repton, DIA, Nord Anglia, GEMS Wellington. Ücretler, müfredat karşılaştırması ve Türk aileler için okul seçim rehberi.">
+  <meta name="twitter:image"       content="https://www.edualist.com/assets/blog/thumb-dubai-okul.webp">
+
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Dubai'deki En İyi Okullar: KHDA Outstanding Listesi ve Türk Aileler İçin Rehber",
+  "description": "Dubai'de hangi okullar iyi? KHDA Outstanding dereceli 23 okulun Türk aileler için değerlendirmesi, müfredat karşılaştırması ve okul seçim rehberi.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.edualist.com/#ozlem-cimen",
+    "name": "Özlem Çimen",
+    "jobTitle": "Uluslararası Eğitim Danışmanı",
+    "url": "https://www.edualist.com/hakkimda/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.edualist.com/#organization",
+    "name": "Edualist",
+    "url": "https://www.edualist.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.edualist.com/assets/favicon.svg"
+    }
+  },
+  "datePublished": "2026-06-08T00:00:00+00:00",
+  "dateModified": "2026-11-13T00:00:00+00:00",
+  "wordCount": 2050,
+  "inLanguage": "tr",
+  "url": "https://www.edualist.com/tr/blog/dubai-en-iyi-uluslararasi-okullar/",
+  "image": "https://www.edualist.com/assets/blog/thumb-dubai-okul.webp",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-summary",
+      ".blog-post-title"
+    ]
+  },
+  "keywords": [
+    "Dubai",
+    "Dubai uluslararası okul",
+    "Edualist",
+    "KHDA",
+    "Okullar",
+    "deki"
+  ]
+}</script>
+
+
+  <link rel="preload" as="image" href="../../assets/hero-bg.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="style" href="../../styles.css?v=16">
+  <link rel="stylesheet" href="../../styles.css?v=16" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../../styles.css?v=16"></noscript>
+  <style>body{background:hsl(35,40%,98%);margin:0}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('../../assets/hero-bg.webp') no-repeat center center/cover}</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.edualist.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.edualist.com/tr/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "Dubai'deki En İyi Okullar", "item": "https://www.edualist.com/tr/blog/dubai-en-iyi-uluslararasi-okullar/" }
+    ]
+  }
+  </script>
+
+  <!-- ItemList Schema: Top Schools -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Top 10 International Schools in Dubai 2026",
+    "description": "KHDA Outstanding-rated international schools in Dubai ranked for expat families.",
+    "url": "https://www.edualist.com/tr/blog/dubai-en-iyi-uluslararasi-okullar/",
+    "numberOfItems": 10,
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1,  "name": "Jumeirah English Speaking School (JESS)",                "url": "https://www.jess.sch.ae/" },
+      { "@type": "ListItem", "position": 2,  "name": "Dubai International Academy (DIA) Emirates Hills",       "url": "https://www.diadubai.com/" },
+      { "@type": "ListItem", "position": 3,  "name": "Repton School Dubai",                                     "url": "https://www.reptondubai.org/" },
+      { "@type": "ListItem", "position": 4,  "name": "GEMS Wellington International School",                    "url": "https://www.gemswellingtoninternational.com/" },
+      { "@type": "ListItem", "position": 5,  "name": "Nord Anglia International School Dubai",                  "url": "https://www.nordanglia.com/dubai" },
+      { "@type": "ListItem", "position": 6,  "name": "Dubai College",                                           "url": "https://www.dubaicollege.org/" },
+      { "@type": "ListItem", "position": 7,  "name": "Kings School Dubai",                                      "url": "https://www.kingsacademies.ae/" },
+      { "@type": "ListItem", "position": 8,  "name": "GEMS Dubai American Academy (DAA)",                       "url": "https://www.gemsdaa.com/" },
+      { "@type": "ListItem", "position": 9,  "name": "Safa Community School",                                   "url": "https://www.safaschool.ae/" },
+      { "@type": "ListItem", "position": 10, "name": "Dubai English Speaking School (DESS)",                    "url": "https://www.desc.ae/" }
+    ]
+  }
+  </script>
+
+  <!-- FAQ Schema -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "KHDA nedir ve okul derecelendirmesi nasıl çalışır?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "KHDA (Knowledge and Human Development Authority), Dubai'deki özel okul ve kreşleri denetleyen resmi kurumdur. Okulları Outstanding, Very Good, Good, Acceptable ve Weak olmak üzere beş kategoride değerlendirir. Raporlar khda.ae adresinde kamuya açıktır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dubai'de kaç tane KHDA Outstanding okul var?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2023-24 KHDA denetim döneminde Dubai'de 23 okul 'Outstanding' (Üstün) derecesini almıştır. Bu okullar arasında IB, British ve Amerikan müfredatı uygulayan kurumlar bulunmaktadır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "KHDA derecelendirmesi okul seçiminde tek belirleyici olmalı mı?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "KHDA derecelendirmesi önemli bir başlangıç göstergesidir, ancak tek belirleyici olmamalıdır. Çocuğun dil seviyesi, ailenin bütçesi, ulaşım mesafesi, müfredat tercihi ve okulun kültürel atmosferi de en az derecelendirme kadar belirleyici faktörlerdir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dubai'deki en iyi okullar için bekleme listesi ne kadar sürer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "KHDA Outstanding dereceli okulların çoğunda 1-3 yıl bekleme listesi bulunmaktadır. GEMS Wellington, Repton, JESS gibi popüler okullar için 12-18 ay öncesinden başvuru yapılması önerilir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dubai'de hangi müfredat üniversite için en avantajlı?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "IB Diploma Programme, global üniversite başvurularında en geniş tanınırlığa sahip programdır. A-Level, Birleşik Krallık üniversiteleri için; AP ise ABD üniversiteleri için tercih edilir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dubai'de hangi okullar iyi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dubai'de en iyi okullar KHDA (Knowledge and Human Development Authority) tarafından 'Outstanding' derecesiyle değerlendirilen okullardır. 2023-24 döneminde bu listeye giren başlıca okullar: JESS (Jumeirah English Speaking School), Dubai International Academy, Repton School Dubai, Nord Anglia International School, GEMS Wellington International School, Kings School Dubai ve Safa Community School. Bu okullar akademik kalite, öğrenci refahı ve okul liderliği açısından Dubai'nin en üst seviyesinde yer almaktadır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dubai'deki en iyi okullar hangileri ve ücretleri ne kadar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dubai'deki en iyi okulların yıllık ücretleri 55.000–100.000 AED arasında değişmektedir. KHDA Outstanding listesindeki okullar — JESS, Repton, DIA, Nord Anglia, GEMS Wellington, Kings School — Dubai'nin en yüksek kalite standartlarını karşılamaktadır. Bütçeye göre DESS/DESC ve Safa Community School da yüksek kaliteye daha uygun fiyatlarla ulaşılabilen seçenekler arasındadır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dubai'de en iyi 5 okul hangileri?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dubai'de Türk aileler arasında en çok tercih edilen 5 okul: 1) JESS (Jumeirah English Speaking School) — British müfredat, iki kampüs, EYFS–A-Level; 2) Dubai International Academy (DIA) — tek tam IB zinciri; 3) Repton School Dubai — köklü British okul geleneği; 4) Nord Anglia International School — IB/British harmanı, MIT ortaklığı; 5) GEMS Wellington International School — flagship GEMS okulu, yüksek IGCSE/A-Level sonuçları. Bu okulların tümü KHDA tarafından Outstanding derecesiyle değerlendirilmiştir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dubai'de Türk aileler için en uygun okul hangisi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Türk ailelerin en çok tercih ettiği okullar JESS ve Dubai International Academy (DIA) olmakla birlikte, doğru okul çocuğun yaşına, İngilizce seviyesine ve üniversite hedefine göre değişir. Türkiye veya İngiltere üniversitesi hedefi olanlar için British veya IB müfredatı avantajlı; ABD hedefi olanlar için GEMS Dubai American Academy ön plana çıkıyor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dubai'de uluslararası okul ücretleri ne kadar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dubai'de uluslararası okul ücretleri yıllık 25.000 ile 100.000 AED arasında değişir. KHDA Outstanding dereceli okullarda genellikle 55.000–100.000 AED ödenir. Buna ek olarak kayıt ücreti (500–1.500 AED, iade edilmez), üniforma ve kitaplar (3.000–8.000 AED) ile aktivite ücretleri eklenir. Pek çok şirket expat çalışanlarına 80.000–120.000 AED'e kadar eğitim yardımı sağlamaktadır."
+      }
+    }
+  ]
+}
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "Dubai'de En İyi Uluslararası Okulu Nasıl Seçersiniz?",
+    "description": "KHDA derecelendirmesini anlayarak, bölge ve müfredatı değerlendirerek Dubai'deki en iyi uluslararası okulu seçme adımları.",
+    "inLanguage": "tr",
+    "url": "https://www.edualist.com/tr/blog/dubai-en-iyi-uluslararasi-okullar/",
+    "step": [
+      { "@type": "HowToStep", "position": 1, "name": "KHDA Derecelendirmesini Anlayın", "text": "Outstanding, Very Good, Good kategorilerini ve bu derecelerin ne anlama geldiğini öğrenin." },
+      { "@type": "HowToStep", "position": 2, "name": "Outstanding Okulları Karşılaştırın", "text": "Türk aileler için öncelikli faktörler: EAL desteği, Türkçe dil programı, öğrenci profili ve ücret." },
+      { "@type": "HowToStep", "position": 3, "name": "Bölgeye Göre Okul Haritası Çıkarın", "text": "Yaşayacağınız semte (JVC, Arabian Ranches, Downtown) göre ulaşılabilir okulları listeleyin." },
+      { "@type": "HowToStep", "position": 4, "name": "Ücret Gerçekliğini Hesaplayın", "text": "Sadece yıllık okul ücreti değil; kayıt, üniforma, ulaşım ve aktivite maliyetlerini de dahil edin." },
+      { "@type": "HowToStep", "position": 5, "name": "Kontrol Listesiyle Final Kararı Verin", "text": "Okul turu yapın, mevcut Türk aile referansları isteyin ve çocuğun akademik profiline uygunluğu değerlendirin." }
+    ]
+  }
+  </script>
+  <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+    <nav class="header-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="/tr/" class="logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/tr/dubai/">Dubai'de Okul</a></li>
+        <li><a href="/tr/#services">Hizmetler</a></li>
+        <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+        <li><a href="/tr/blog/" class="nav-blog-highlight">Blog</a></li>
+        <li><a href="/tr/hakkimda/">Hakkımızda</a></li>
+        <li><a href="/tr/uluslararasi-okul-danismanligi/">İletişim</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="lang-toggle" role="group">
+          <button class="lang-btn" id="langTR" onclick="setLang('tr')">🇹🇷 TR</button>
+          <button class="lang-btn" id="langEN" onclick="setLang('en')">🇬🇧 EN</button>
+        </div>
+        <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="padding:0.45rem 1rem;font-size:0.85rem">Görüşme Planla</a>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Menüyü aç">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- POST HERO -->
+  <section class="blog-post-hero">
+    <div class="container">
+      <a href="/tr/blog/" class="blog-back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        <span>Blog'a Dön</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- POST CONTENT -->
+  <main class="blog-post-main">
+    <div class="container">
+      <article class="blog-post-article">
+
+        <div class="blog-post-meta">
+          <span>8 Haziran 2026</span>
+          <span><a href="../../hakkimda/" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(219,175,46,0.4)">Özlem Çimen</a></span>
+          <span>12 dakika okuma</span>
+          <span>Güncellendi: 13 Kasım 2026</span>
+        </div>
+
+
+        <div class="blog-summary">
+          <strong><span>Kısa Cevap</span></strong>
+          <p>Dubai'nin en iyi uluslararası okulları KHDA Outstanding değerlendirmesine göre belirlenir. 2023–24'te 209 okul denetlendi; <strong>23 okul "Outstanding"</strong> aldı. Türk aileler arasında en çok tercih edilenler: <strong>JESS, Dubai International Academy (DIA), Repton School Dubai, Nord Anglia International School</strong> ve <strong>GEMS Wellington International School</strong>. Yıllık ücretler AED 50.000–110.000 (yaklaşık 683.000–1.502.000 ₺) arasında değişiyor.</p>
+        </div>
+        <!-- TR -->
+        <div class="blog-post-body">
+          <h1 class="blog-post-title">Dubai'de En İyi 10 Okul (2027) — KHDA Outstanding Listesi ve Koçtan Notlar</h1>
+
+          <div class="blog-seo-tags">
+            <span class="blog-seo-tag">Dubai en iyi 10 okul</span>
+            <span class="blog-seo-tag">Dubai top 5 okul</span>
+            <span class="blog-seo-tag">Dubai top 20 okul</span>
+            <span class="blog-seo-tag">Dubai'deki en iyi okullar</span>
+            <span class="blog-seo-tag">Dubai'de hangi okullar iyi</span>
+            <span class="blog-seo-tag">KHDA outstanding okul</span>
+            <span class="blog-seo-tag">Dubai okul sıralaması 2026</span>
+            <span class="blog-seo-tag">IB okul Dubai</span>
+            <span class="blog-seo-tag">British okul Dubai</span>
+            <span class="blog-seo-tag">Türk aileler Dubai okul</span>
+          </div>
+
+          <p>Her aile Dubai'ye taşınmadan önce aynı soruyu sorar: <em>"Dubai'nin en iyi okulu hangisi?"</em> Bu soruya tek bir doğru yanıt yoktur — ama nereden başlayacağınızı gösteren güvenilir bir pusula vardır: <a href="https://www.khda.gov.ae" target="_blank" rel="noopener noreferrer">KHDA resmi sitesindeki</a> yıllık okul denetim değerlendirmeleri.</p>
+
+          <p>2023–24 akademik yılında Dubai'deki 209 özel okul denetlendi. Yalnızca <strong>23 okul "Outstanding"</strong> — yani üstün başarı — derecesi aldı. Bu okulları tek tek inceledim, ziyaret ettim ve ailelerden geri bildirim topladım. Aşağıda hem KHDA verilerini hem de sahadaki gözlemlerimi bulacaksınız.</p>
+
+          <div class="blog-personal-note">
+            <picture>
+              <source srcset="../../assets/founder-avatar-104.webp" type="image/webp">
+              <img src="../../assets/founder-avatar-104.webp" alt="Özlem Çimen" class="blog-personal-note-img" width="52" height="52" loading="lazy" decoding="async">
+            </picture>
+            <div class="blog-personal-note-body">
+              <span class="blog-personal-note-name">Özlem Çimen — Koçtan not</span>
+              <p>Dubai'ye taşındığımda ilk yaptığım şey "en iyi okul listesi" aramak oldu. Facebook grupları, expat blogları, WhatsApp sohbetleri... Hepsinde farklı bir isim çıkıyordu. Sonradan anladım ki herkes kendi çocuğuna göre doğru olanı "en iyi" diye tanımlıyordu. O günden bu yana ailelerle çalışırken şunu öğrettim: önce çocuğunuzu tanıyın, sonra okulu bulun.</p>
+            </div>
+          </div>
+
+          <h2>Dubai'deki En İyi Uluslararası Okullar Hangileri?</h2>
+          <p>Dubai'deki en iyi okullar KHDA'nın (Knowledge and Human Development Authority) bağımsız yıllık denetimiyle belirlenir. 2023–24'te 209 okul arasından yalnızca 23 okul "Outstanding" derecesi aldı: JESS, Repton, Nord Anglia, GEMS Wellington, Kings' School, Dubai British School, Dubai College ve DIA bunların başında geliyor. Doğru okul çocuğunuzun yaş grubuna, müfredatına (IB / British / American) ve bütçenize göre değişir.</p>
+
+          <h2>Dubai'deki En İyi Okullar: KHDA Outstanding Listesi 2027</h2>
+
+          <h2>Dubai'de En İyi 5 Okul (2027)</h2>
+
+          <p>Hangi 5 okulu ön plana alırsınız sorusunun tek bir cevabı yok — ama Türk ailelerle yaptığım yüzlerce görüşmeden damıttığım liste şu:</p>
+
+          <div class="blog-verdict">
+            <h3>Dubai'nin En Çok Tercih Edilen 5 Uluslararası Okulu</h3>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong>1. JESS (Jumeirah English Speaking School):</strong> Dubai'nin en köklü British okullarından; iki kampüs, EYFS–A-Level. Türk aileler arasında en çok tercih edilen okul.</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong>2. Dubai International Academy (DIA):</strong> Dubai'de tam IB zinciri sunan tek okul (PYP + MYP + Diploma). Global üniversite hedefleri için birinci tercih.</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong>3. Repton School Dubai:</strong> İngiltere'nin köklü Repton okulunun Dubai şubesi. Akademik kalite, küçük sınıflar ve güçlü sportif program.</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong>4. Nord Anglia International School:</strong> IB ve British müfredatını harmanlıyor; MIT ve Juilliard ortaklıkları, bütünsel gelişim odağı.</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong>5. GEMS Wellington International School:</strong> GEMS zincirinin flagship okulu. Geniş kampüs, yüksek IGCSE/A-Level sonuçları, kapsamlı ekstra müfredat.</span></div>
+          </div>
+
+          <div class="blog-callout">
+            Bu 5 okul "herkes için en iyi" değil — her birinin güçlü olduğu öğrenci profili farklıdır. Yaş grubu, müfredat hedefi ve bütçe de değerlendirmeye girer. Tüm 23 KHDA Outstanding okulun detaylı kıyaslaması aşağıda.
+          </div>
+
+          <div class="blog-post-cta glass">
+            <h3>Çocuğunuz için hangi okul uygun?</h3>
+            <p>23 Outstanding okul arasından yaş grubu, müfredat hedefi ve bütçenize göre kişisel bir kısa liste hazırlıyoruz. 30 dakikalık ücretsiz görüşmede başlayalım.</p>
+            <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary">Ücretsiz Görüşme Planla</a>
+          </div>
+
+          <h2>KHDA Derecelendirmesi Nedir, Neden Önemlidir?</h2>
+
+          <p>KHDA (Knowledge and Human Development Authority), Dubai'deki tüm özel okulları her yıl bağımsız olarak denetler. Denetim yalnızca akademik başarıya bakmaz; öğrenci refahı, kapsayıcı eğitim, okul liderliği ve velilerle iletişim de değerlendirilir. Bu nedenle bir okulun <a href="../dubai-khda-okul-dereceleri-ucret-karsilastirmasi/" title="Dubai okul KHDA notları ve ücret karşılaştırması">KHDA notu</a>, o okulun bütünsel kalitesini en iyi yansıtan ölçüttür.</p>
+
+          <p>Derecelendirme skalası: <strong>Outstanding → Very Good → Good → Acceptable → Weak.</strong></p>
+
+          <div class="blog-callout">
+            <strong>Önemli:</strong> Dubai'deki öğrencilerin %81'i şu an "Good veya üzeri" dereceli okullara gidiyor. Outstanding dereceli okullara olan talep çok yüksek — kontenjanlar Eylül–Aralık aylarında dolabilir. Araştırmanıza erken başlayın.
+          </div>
+
+          <h2>Outstanding Dereceli Okullar: Türk Aileler İçin Değerlendirme</h2>
+
+          <p>23 outstanding okulun tamamı aşağıda. Türk ailelerin en sık tercih ettiği ve sorduğu okuller hakkında ek notlarımı da ekledim.</p>
+
+          <h3>Jumeirah English Speaking School (JESS) — UK Müfredatı</h3>
+          <p>Dubai'de en sık duyulan isimlerden biri. Hem Umm Suqeim hem Arabian Ranches lokasyonları Outstanding dereceli. EYFS'den Year 13'e güçlü bir devamlılık sunuyor. Türk aileler arasında en çok tercih edilen okullardan. <strong>Uyarı:</strong> talep çok yüksek, bekleme listesi uzayabiliyor — erkenden başvurun.</p>
+
+          <h3>Dubai International Academy (DIA) Emirates Hills — <a href="../ib-alevel-amerikan-mufredat-karsilastirma/" title="IB, A-Level ve AP müfredat karşılaştırması">IB Müfredatı</a></h3>
+          <p>Dubai'nin en prestijli tam IB okuludur; PYP, MYP ve Diploma programlarının üçünü de sunar. Okul sıralamaları etkileyici. Yıllık ücret 80.000 AED+ seviyesinde; bu, Dubai ortalamasının oldukça üzerinde. Okul hedefi net olan ve global okul kapısı arayan aileler için birinci sıra tercih.</p>
+
+          <div class="blog-personal-note">
+            <picture>
+              <source srcset="../../assets/founder-avatar-104.webp" type="image/webp">
+              <img src="../../assets/founder-avatar-104.webp" alt="Özlem Çimen" class="blog-personal-note-img" width="52" height="52" loading="lazy" decoding="async">
+            </picture>
+            <div class="blog-personal-note-body">
+              <span class="blog-personal-note-name">Özlem Çimen — Koçtan not</span>
+              <p>Aileler sık sorar: "IB mi, British mi?" Çocuğunuz 8 yaşında veya daha küçükse müfredat kararı şu an çok kritik değil — uyum ve mutluluk her şeyden önce gelir. Ama 10 yaşın üzerindeyse ve okul planı netleştiyse bu soru çok önemli hale gelir. IB en geniş global okul kapısını açar; British sistem özellikle İngiltere ve Commonwealth okulleri için güçlüdür.</p>
+            </div>
+          </div>
+
+          <div class="blog-post-cta glass" style="margin:2rem 0">
+            <h3>IB mi, British mi — hangisi çocuğunuz için doğru? Birlikte değerlendirelim</h3>
+            <p>KHDA listesi başlangıç noktası — doğru eşleşme için ücretsiz görüşme planlayın.</p>
+            <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="display:inline-flex">Ücretsiz Görüşme Planla</a>
+          </div>
+
+          <h3>Repton School Dubai — UK Müfredatı</h3>
+          <p>İngiliz özel okul geleneğini Dubai'ye taşıyan köklü bir kurum. Akademik kalite ve öğrenci refahı dengesiyle tanınır. Hem primary hem de secondary için güvenli bir seçenek. Sınıf büyüklükleri görece küçük, birebir ilgi yüksek.</p>
+
+          <h3>Nord Anglia International School — UK / <a href="../ib-alevel-amerikan-mufredat-karsilastirma/" title="IB, A-Level ve AP müfredat karşılaştırması">IB Müfredatı</a></h3>
+          <p>Küresel bir eğitim zincirinin Dubai ayağı. Müzik, sanat ve spor programları güçlü — sadece akademik değil, bütünsel gelişimi önemseyen aileler için ideal. MIT ve Juilliard gibi prestijli kurumlarla işbirliği yapıyor. Tüm değerlendirme için <a href="/tr/blog/nord-anglia-dubai-incelemesi/" style="color:var(--accent,#DBAF2E)">Nord Anglia International School Dubai 2026 incelememize</a> bakın.</p>
+
+          <h3>GEMS Wellington International School — UK Müfredatı</h3>
+          <p>GEMS zincirinin en prestijli okuludur. Geniş kampüs, zengin ekstra müfredat ve yüksek IGCSE / A-Level sonuçları. Expat ailelerin uzun süredir güvendiği bir kurum. Ücretler yüksek ama sunduğu imkânlar kapsamlı. Repton, GEMS, Nord Anglia ve JESS'i yan yana değerlendirmek istiyorsanız <a href="/tr/blog/dubai-top-10-okullari/">Dubai'nin en iyi 10 okulu rehberimizi</a> okuyun.</p>
+
+          <h3>Dubai College — UK Müfredatı</h3>
+          <p>Yalnızca Year 7–13 (secondary) için. Rekabetçi kabul süreci ve Dubai'nin en yüksek A-Level sonuçları. Akademik olarak üst düzey, çocuğu motive ve akademiye yatkın olan aileler için güçlü bir seçenek.</p>
+
+          <h3>Kings School Dubai &amp; Kings School Al Barsha — UK Müfredatı</h3>
+          <p>Her iki kampüs de Outstanding dereceli — bu Dubai'de iki kampüslü tek okul zinciri. EYFS'ten secondary'ye kesintisiz devam. "Aile sıcaklığı" olan kampüs kültürüyle öne çıkıyor; bunu birçok Türk aileden bizzat duydum. Detaylı inceleme için <a href="/tr/blog/kings-school-dubai-incelemesi/" style="color:var(--accent,#DBAF2E)">Kings' School Dubai 2026 incelememize</a> bakın.</p>
+
+          <h3>Safa Community School — UK Müfredatı</h3>
+          <p>Büyüklüğüyle değil kalitesiyle öne çıkan bir okul. Akademik performans ve öğrenci mutluluğu dengesiyle ayrışıyor. Daha samimi ve topluluk odaklı bir eğitim ortamı arayan aileler için iyi bir tercih. Detaylı bilgi için <a href="/tr/blog/safa-community-school-dubai-incelemesi/" style="color:var(--accent,#DBAF2E)">Safa Community School Dubai 2026 incelememize</a> bakın.</p>
+
+          <h3>Horizons English School — UK Müfredatı</h3>
+          <p>Jumeirah bölgesinde köklü bir okul. Outstanding derecesini birden fazla denetimde koruma başarısı gösterdi. Velilerle güçlü iletişim ile tanınıyor.</p>
+
+          <h3>Dubai English Speaking School (DESS) &amp; Dubai English Speaking College (DESC) — UK Müfredatı</h3>
+          <p>DESS primary, DESC secondary için. İkisi birlikte kesintisiz bir UK eğitim yolu sunuyor. Makul ücret aralığı ve yüksek kalitesiyle Dubai'nin "gizli mücevherleri" arasında sayılır.</p>
+
+          <h3>Dubai British School Emirates Hills &amp; Jumeirah Park — UK Müfredatı</h3>
+          <p>Her iki kampüs de Outstanding dereceli. Emirates Hills lokasyonu yerleşik bir expat topluluğuna hizmet ediyor; Jumeirah Park daha yeni kampüs, modern altyapıya sahip. Ücretler, kabul süreci ve bölge karşılaştırması için <a href="/tr/blog/dubai-british-school-incelemesi/" style="color:var(--accent,#DBAF2E)">Dubai British School Dubai 2026 incelememize</a> bakın.</p>
+
+          <h3>Brighton College Dubai — UK Müfredatı</h3>
+          <p>İngiltere'nin prestijli Brighton College markasının Dubai şubesi; Mudon bölgesinde, EYFS'ten A-Level'e tam müfredat sunuyor. KHDA Outstanding dereceli; küçük sınıf büyüklüğü ve güçlü akademik yapısıyla öne çıkıyor. Kapsamlı değerlendirme, ücretler ve kabul notları için <a href="/tr/blog/brighton-college-dubai-incelemesi/" style="color:var(--accent,#DBAF2E)">Brighton College Dubai 2026 incelememize</a> bakın.</p>
+
+          <h3>Sunmarke School Dubai — UK Müfredatı</h3>
+          <p>Jumeirah Village Circle'da KHDA Outstanding dereceli British müfredatı okulu. Erişilebilir ücret bandıyla kalite-fiyat dengesi sunan seçenekler arasında yer alıyor. Öğrenci refahı ve topluluk kültürüyle tanınıyor. Detaylı bilgi için <a href="/tr/blog/sunmarke-school-dubai-incelemesi/" style="color:var(--accent,#DBAF2E)">Sunmarke School Dubai 2026 incelememize</a> bakın.</p>
+
+          <h3>Jumeirah College — UK Müfredatı</h3>
+          <p>Yalnızca secondary (Year 7–13) eğitimi sunan KHDA Outstanding okul; Jumeirah bölgesinde güçlü A-Level sonuçları ve sıkı akademik kültürüyle biliniyor. İngiltere üniversitesi hedefleyen aileler için değerli bir seçenek. Tüm değerlendirme için <a href="/tr/blog/jumeirah-college-dubai-incelemesi/" style="color:var(--accent,#DBAF2E)">Jumeirah College Dubai 2026 incelememize</a> bakın.</p>
+
+          <h3>Victory Heights Primary School — UK Müfredatı</h3>
+          <p>Adından da anlaşılacağı üzere sadece primary (ilkokul) eğitimi sunuyor. Sports City bölgesindeki geniş spor tesisleriyle öne çıkıyor. Küçük çocuklar için aktif öğrenme ortamı.</p>
+
+          <h3>JESS Arabian Ranches — UK Müfredatı</h3>
+          <p>JESS'in ikinci kampüsü. Arabian Ranches ve çevre villalarda yaşayan aileler için coğrafi avantajlı. Ana kampüsle aynı kalite standartlarını koruyor.</p>
+
+          <h3>GEMS Jumeira Primary School — UK Müfredatı</h3>
+          <p>GEMS zincirinin primary özelinde en güçlü okuludur. Küçük çocuklar için sıcak ve yapılandırılmış bir ortam sunuyor. Secondary geçiş planlaması ayrıca yapılmalı.</p>
+
+          <h3>GEMS Dubai American Academy (DAA) — ABD Müfredatı</h3>
+          <p>Dubai'deki Amerika sisteminin en prestijlisi. AP dersleri ve SAT hazırlığı güçlü. ABD okulsine gidecek çocuklar için ideal; ancak Türkiye ya da İngiltere hedefi olan aileler için British veya IB sistemi daha uygun.</p>
+
+          <div class="blog-personal-note">
+            <picture>
+              <source srcset="../../assets/founder-avatar-104.webp" type="image/webp">
+              <img src="../../assets/founder-avatar-104.webp" alt="Özlem Çimen" class="blog-personal-note-img" width="52" height="52" loading="lazy" decoding="async">
+            </picture>
+            <div class="blog-personal-note-body">
+              <span class="blog-personal-note-name">Özlem Çimen — Kişisel deneyim</span>
+              <p>Bu iki okul arasındaki bağlantıyı bizzat yaşadım. Dubai'ye taşındığımda bekleme listesi belirsizliği nedeniyle çocuğumu <strong>Nord Anglia International School</strong>'a kaydettirdim — okulun kalitesine güveniyordum ve o sırada elimdeki en kesin seçenekti. Ama bir süre sonra, üstün akademik başarı değerlendirmesi sonucunda <strong>GEMS Dubai American Academy (DAA)</strong>'dan beklenmedik bir kabul aldık. Bu sürprizi değerlendirdik ve DAA'ya geçtik. Tek değişen okul değildi — ev lokasyonumuzu da buna göre yeniden düzenledik. Bu deneyim bana çok önemli bir şey öğretti: Dubai'de okul sürecini yalnızca tek bir seçeneğe bağlamayın. Birden fazla okula başvurun, bekleme listelerine erken girin ve planlarınızı esnek tutun. Hayat, en iyi seçeneği bazen siz planlamadan önünüze koyar.</p>
+            </div>
+          </div>
+
+          <h3>Lycée Français Georges Pompidou &amp; AFLEC — Fransız Müfredatı</h3>
+          <p>Fransız sistemini Dubai'de sürdürmek isteyen aileler için iki seçenek. Türk aileler için genellikle uygun değil, dil bariyeri nedeniyle.</p>
+
+          <h3>GEMS Modern Academy — Hint Müfredatı</h3>
+          <p>Hint müfredatında (CBSE) Outstanding dereceli tek okul. Hint expat topluluğuna hitap ediyor. Türk aileler için müfredat uyumu sınırlı.</p>
+
+          <h2>Dubai'de En İyi IB Okulları</h2>
+
+          <p>IB (<a href="../ib-alevel-amerikan-mufredat-karsilastirma/" title="IB, A-Level and AP curriculum comparison">International Baccalaureate</a>) müfredatı Dubai'deki global üniversite başvurularında en geniş tanınırlığa sahip. KHDA Outstanding dereceli IB okulları:</p>
+
+          <div class="blog-verdict">
+            <h3>KHDA Outstanding IB Okulları</h3>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong>Dubai International Academy (DIA) — Emirates Hills:</strong> Dubai'de tam IB zinciri sunan tek okul (PYP + MYP + Diploma). Türk aileler arasında en çok tercih edilen uluslararası okul. Tüm sınıflarda yıllık ücret 75.000–90.000 AED aralığında.</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong>GEMS World Academy (GWA) — Al Barsha:</strong> IB Diploma Programme ile tanınan okul; Üniversite hazırlık derinliğiyle biliniyor. GEMS grubunun IB flagship'i.</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong>Nord Anglia International School — Jumeirah Park:</strong> IB ve British müfredatını harmanlıyor; proje bazlı öğrenme ile yaratıcılık odaklı yaklaşım. MIT ve Juilliard iş birlikleri var.</span></div>
+          </div>
+
+          <p>IB müfredatının yoğun proje ve araştırma yapısı her öğrenci profiline uygun olmayabilir. Hangi müfredatın çocuğunuza gerçekten uyduğunu anlamak için <a href="../ib-alevel-amerikan-mufredat-karsilastirma/">IB, A-Level ve Amerikan müfredatı karşılaştırma rehberimizi</a> okuyun.</p>
+
+          <h2>Dubai'de En İyi British Okullar</h2>
+
+          <p>British müfredatı (EYFS → <a href="../dubai-gcse-nedir/" title="Dubai'de GCSE ve IGCSE Nedir?">GCSE</a> → A-Level) Dubai'deki Outstanding okulların büyük çoğunluğunu oluşturuyor. <a href="../dubai-gcse-nedir/">GCSE ve IGCSE sınavları</a> İngiltere, Avustralya ve Commonwealth üniversiteleri için güçlü bir zemin. A-Level sonuçlarına göre okul karşılaştırması için: <a href="../dubai-ingiliz-okullari-a-level/" style="color:var(--accent,#DBAF2E);font-weight:500">Dubai İngiliz Okulları A-Level Rehberi →</a></p>
+
+          <div class="blog-verdict">
+            <h3>KHDA Outstanding British Okulları</h3>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong>JESS — Umm Suqeim &amp; Arabian Ranches:</strong> Dubai'nin en köklü British okullarından. Her iki kampüs de Outstanding. EYFS'den A-Level'e kesintisiz yol.</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong>Repton School Dubai — Nad Al Sheba:</strong> İngiltere'nin 450 yıllık Repton School'unun Dubai şubesi. Boarding kültürü, güçlü sportif program ve yüksek A-Level puanlarıyla tanınıyor.</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong>GEMS Wellington International — Al Sufouh:</strong> Büyük ve çok uluslu kampüs; Deira International dahil birden fazla Wellington okulu var. Akademik odak güçlü.</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong>Kings School Al Barsha:</strong> Küçük sınıf büyüklüğü ve bireysel ilgisiyle biliniyor. British curriculum + IB Diploma seçeneği. Orta ve üst gelir ailelerinin tercihi.</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong><a href="/tr/blog/dubai-british-school-incelemesi/" style="color:var(--accent,#DBAF2E)">Dubai British School</a> — Emirates Hills &amp; Jumeirah Park:</strong> İki kampüs, Outstanding dereceli. British National Curriculum'un saf hali; <a href="../eal-nedir/" title="EAL nedir — Dubai uluslararası okullarında İngilizce dil desteği">EAL desteğ</a>i kuvvetli.</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong><a href="/tr/blog/brighton-college-dubai-incelemesi/" style="color:var(--accent,#DBAF2E)">Brighton College Dubai</a> — Mudon:</strong> İngiltere'nin köklü Brighton College markası; EYFS–A-Level. Küçük sınıflar ve güçlü akademik yapı.</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong><a href="/tr/blog/sunmarke-school-dubai-incelemesi/" style="color:var(--accent,#DBAF2E)">Sunmarke School Dubai</a> — JVC:</strong> KHDA Outstanding, erişilebilir ücret bandı. Kalite-fiyat dengesi arayan aileler için önerilen seçenekler arasında.</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong><a href="/tr/blog/jumeirah-college-dubai-incelemesi/" style="color:var(--accent,#DBAF2E)">Jumeirah College</a> — Jumeirah:</strong> Secondary (Y7–13) odaklı KHDA Outstanding okul; güçlü A-Level ve İngiltere üniversitesi hazırlığı.</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong>Horizons English School, DESS, DESC:</strong> Jumeirah koridorunda yerleşik; Türk aileler arasında da bilinirliği olan British okullar.</span></div>
+          </div>
+
+          <h2>Dubai'de En İyi Amerikan Okulu</h2>
+
+          <p>KHDA Outstanding dereceli tek Amerikan müfredatı okulu Dubai'de <strong>GEMS Dubai American Academy (DAA)</strong>. AP (Advanced Placement) dersleri ve SAT hazırlığıyla ABD ve Kanada üniversitelerine güçlü bir zemin sağlıyor. <a href="/tr/blog/dubai-amerikan-mufredat-ap-okullari/">Dubai'deki tüm AP okulu karşılaştırması için bu rehbere bakın.</a></p>
+
+          <div class="blog-callout">
+            <strong>Müfredat seçim notu:</strong> Hedef üniversite İngiltere veya Türkiye ise British ya da IB daha avantajlı. ABD veya Kuzey Amerika hedefi kesinse DAA birinci tercih olmalı. Karar vermeden önce <a href="../ib-alevel-amerikan-mufredat-karsilastirma/">müfredat karşılaştırma rehberini</a> okuyun.
+          </div>
+
+          <h2>Dubai'de En İyi Ortaokul ve Lise (Secondary School)</h2>
+
+          <p>Secondary school (Year 7–13) geçişinde okul seçimi, primary'den daha kritiktir: müfredat daha ağırlaşır, üniversite yolu şekillenmeye başlar. KHDA Outstanding dereceli seçenekler arasında öne çıkanlar:</p>
+          <ul>
+            <li><strong>Dubai College</strong> — Yalnızca Year 7–13. Dubai'nin en rekabetçi A-Level sonuçları. Akademik olarak üst düzey aileler için.</li>
+            <li><strong>Repton School Dubai</strong> — Primary ve secondary birlikte Outstanding. Küçük sınıflar, yüksek bireysel ilgi.</li>
+            <li><strong>GEMS Wellington Academy Al Khail</strong> — EYFS'ten Year 13'e kesintisiz. Hem primary hem secondary kampüsü Outstanding.</li>
+            <li><strong>JESS (Jumeirah English Speaking School)</strong> — Köklü, güvenilir. Secondary için Umm Suqeim kampüsü.</li>
+            <li><strong>Nord Anglia International School Dubai</strong> — IB Diploma ve IGCSE. Küçük, odaklı secondary yapısı.</li>
+          </ul>
+
+          <h2>Bölgeye Göre Okul Haritası</h2>
+
+          <p>Dubai'de okulun fiziksel konumu çok önemlidir. Uzun trafik yolculukları hem çocukları hem de ebeveynleri yorar. Yaşadığınız bölgeye göre outstanding okullar:</p>
+
+          <div class="blog-verdict">
+            <h3>Bölgeye Göre Outstanding Okul Önerileri</h3>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong>Jumeirah / Umm Suqeim:</strong> JESS Umm Suqeim, DESS, DESC, Horizons, Safa Community</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong>Emirates Hills / Al Barsha:</strong> DIA Emirates Hills, Kings Al Barsha, Dubai British School EH</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong>Arabian Ranches / Dubailand:</strong> JESS Arabian Ranches, Victory Heights</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong>Jumeirah Park / JVC:</strong> Dubai British School JP, Nord Anglia</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span><strong>Deira / Mirdif:</strong> Deira International School, GEMS Wellington</span></div>
+          </div>
+
+          <h2>Ücret Gerçekliği</h2>
+
+          <p>Outstanding dereceli okullar için yıllık ücretler genellikle <strong>55.000–100.000 AED</strong> arasında. Bu rakamın dışında kayıt ücreti (500–1.500 AED, iade edilmez), üniforma ve kitaplar (3.000–8.000 AED) ve ekstra aktiviteler ekleniyor.</p>
+
+          <div class="blog-callout">
+            <strong>İşveren yardımı:</strong> Pek çok şirket, Dubai'deki expat çalışanlarına eğitim yardımı (education allowance) sağlar. İnsan kaynakları departmanınızla görüşün — bazı paketlerde yıllık 80.000–120.000 AED'e kadar eğitim desteği bulunuyor.
+          </div>
+
+          <p>Ücretlerin bir kısmını burs veya okul yardımıyla karşılamak istiyorsanız, GEMS, Nord Anglia ve Repton başta olmak üzere pek çok Outstanding okul akademik, spor ve sanat bursları sunuyor. Detaylar için <a href="../dubai-okul-burs-imkanlari/">Dubai'de Okul Bursu İmkânları</a> rehberimize bakın. KHDA derecesine göre sınıf bazlı ücret tablosu için: <a href="../dubai-khda-okul-dereceleri-ucret-karsilastirmasi/" style="color:var(--accent,#DBAF2E);font-weight:500">Dubai Okul Dereceleri ve Ücret Karşılaştırması →</a></p>
+
+          <h2>Doğru Okulu Bulmak İçin Kontrol Listesi</h2>
+
+          <div class="blog-verdict">
+            <h3>Okul seçiminden önce kendinize sorun</h3>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span>Çocuğunuzun İngilizce seviyesi okul gereksinimini karşılıyor mu?</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span>Okul evinize makul mesafede mi (trafiği hesaba katın)?</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span>Müfredat okul hedefinizle uyuşuyor mu?</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span>Yıllık ücret bütçenize uygun mu (işveren yardımı dahil)?</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span>Okul turu yaptınız mı ve çocuğunuz o ortamda nasıl hissetti?</span></div>
+            <div class="blog-verdict-row"><span class="blog-verdict-dot"></span><span>Birden fazla okula başvuruyor musunuz?</span></div>
+          </div>
+
+          <div class="blog-personal-note">
+            <picture>
+              <source srcset="../../assets/founder-avatar-104.webp" type="image/webp">
+              <img src="../../assets/founder-avatar-104.webp" alt="Özlem Çimen" class="blog-personal-note-img" width="52" height="52" loading="lazy" decoding="async">
+            </picture>
+            <div class="blog-personal-note-body">
+              <span class="blog-personal-note-name">Özlem Çimen — Koçtan not</span>
+              <p>Yıllarca ailelerle çalıştım ve şunu gördüm: KHDA'nın Outstanding dediği okula giden her çocuk mutlu olmuyor. Ama çocuğun karakterine, öğrenme stiline ve ailenin değerlerine göre seçilmiş bir okula giden çocuklar — hangi KHDA derecesinde olursa olsun — çok daha iyi sonuçlar alıyor. Liste yalnızca bir başlangıç noktası. Gerisi sizin ve çocuğunuzun hikâyesi.</p>
+            </div>
+          </div>
+
+          <!-- CTA -->
+
+          <div class="blog-callout">
+            <strong>Abu Dhabi'yi de değerlendiriyor musunuz?</strong> Bazı aileler iş lokasyonuna veya yaşam tercihine göre Abu Dhabi'yi tercih ediyor. ADEK denetim sistemi, okul profilleri ve Dubai ile fark için <a href="../abu-dhabi-uluslararasi-okullar/">Abu Dhabi'de Uluslararası Okul</a> rehberimize bakın.
+          </div>
+
+        <aside class="blog-author-box" style="display:flex;gap:1.1rem;align-items:flex-start;margin:2.5rem 0;padding:1.4rem 1.5rem;border:1px solid var(--border-card,rgba(11,33,58,.08));border-left:3px solid var(--accent,#DBAF2E);border-radius:10px;background:var(--bg-card,rgba(11,33,58,.02))">
+          <picture>
+            <source srcset="/assets/founder-avatar-160.webp" type="image/webp">
+            <img src="/assets/founder-avatar-160.webp" alt="Özlem Çimen" width="72" height="72" loading="lazy" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;flex-shrink:0;border:2px solid var(--accent,#DBAF2E)">
+          </picture>
+          <div>
+            <p style="margin:0;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Yazar</p>
+            <p style="margin:.15rem 0 .4rem;font-size:1.1rem;font-weight:700"><a href="/tr/hakkimda/" style="color:var(--primary,#0b213a);text-decoration:none">Özlem Çimen</a></p>
+            <p style="margin:0;font-size:.95rem;line-height:1.7">Uluslararası eğitim danışmanı ve Edualist'in kurucusu. 20 yılı aşkın süre TED İstanbul Koleji, ENKA Okulları ve IICS'te öğretmen, bölüm başkanı ve yönetici olarak çalıştı; çocuklarını 5 ülkede uluslararası okullarda büyüttü.</p>
+            <p style="margin:.5rem 0 0;font-size:.9rem"><a href="/tr/hakkimda/" style="color:var(--accent-hover,#b8921f);font-weight:600">Özlem Çimen hakkında →</a></p>
+          </div>
+        </aside>
+        <aside class="blog-cluster-box" style="margin:2rem 0;padding:1.4rem 1.5rem;border-radius:10px;background:var(--bg-warm-secondary,#f3efe8)">
+          <p style="margin:0 0 .8rem;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Bu konudaki tüm rehberler</p>
+          <p style="margin:0 0 .9rem;font-size:1.15rem;font-weight:700;color:var(--primary,#0b213a)">Dubai'de Okul</p>
+          <ul style="margin:0;padding-left:1.1rem;columns:2 260px;column-gap:2rem;line-height:1.6">
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-egitim-sistemi/" style="color:var(--primary,#0b213a)">Dubai'de Eğitim Sistemi Nasıl İşler? KHDA 2026</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-turk-aileler-okul-rehberi/" style="color:var(--primary,#0b213a)">Dubai'deki Türk Aileler İçin Okul Rehberi 2026</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/khda-notu-nedir/" style="color:var(--primary,#0b213a)">KHDA Notu Nedir? Outstanding, Very Good, Good</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-ib-okul-secimi/" style="color:var(--primary,#0b213a)">Dubai'de IB Okulu Nasıl Seçilir? Aile Rehberi</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-ozel-okul-mu-devlet-okulu-mu/" style="color:var(--primary,#0b213a)">Dubai'de Özel Okul mu, Devlet Okulu mu?</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">Dubai Okul Kaydı 2026: Adım Adım ve Belgeler</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-okul-kayit-sezonu-ne-zaman-baslar/" style="color:var(--primary,#0b213a)">Dubai Okul Kayıt Sezonu: 2026–2027 Takvimi</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-okul-basvuru-nasil-yapilir/" style="color:var(--primary,#0b213a)">Dubai'de Okul Başvurusu Nasıl Yapılır? 2026</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-okul-bekleme-listesi/" style="color:var(--primary,#0b213a)">Dubai Okul Bekleme Listesi: Ne Zaman Başvurmalı?</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/cat4-sinavi-nedir/" style="color:var(--primary,#0b213a)">CAT4 Sınavı Nedir? Dubai Okulları İçin Hazırlık</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-okul-tatil-tarihleri/" style="color:var(--primary,#0b213a)">Dubai Okul Tatil Tarihleri 2026–2027</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-turk-okulu-var-mi/" style="color:var(--primary,#0b213a)">Dubai'de Türk Okulu Var Mı? (2026 Güncel Rehber)</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-top-10-okullari/" style="color:var(--primary,#0b213a)">Dubai'de En İyi 10 Okul 2026: KHDA Rehberi</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-ib-okullari-mezun-basarisi/" style="color:var(--primary,#0b213a)">Dubai IB Okulları: Mezunların Küresel Başarısı</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-gelmeden-once-bilmeniz-gerekenler/" style="color:var(--primary,#0b213a)">Dubai'ye Taşınmadan Önce Bilmeniz Gerekenler</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-semt-rehberi/" style="color:var(--primary,#0b213a)">Dubai'de Hangi Semtte Hangi Okul? 2026 Haritası</a></li>
+          </ul>
+        </aside>
+          <div class="blog-faq">
+            <h2>Türk Ailelerin En Çok Sorduğu Sorular</h2>
+
+            <div class="faq-item">
+              <h3 class="faq-q">KHDA nedir ve okul derecelendirmesi nasıl çalışır?</h3>
+              <p class="faq-a">KHDA (Knowledge and Human Development Authority), Dubai'deki özel okul ve kreşleri denetleyen resmi kurumdur. Okulları Outstanding, Very Good, Good, Acceptable ve Weak olmak üzere beş kategoride değerlendirir. Denetim yalnızca akademik başarıyı değil; öğrenci refahı, okul liderliği ve kapsayıcı eğitimi de kapsar. Raporlar <strong>khda.ae</strong> adresinde kamuya açıktır.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-q">Dubai'de kaç tane KHDA Outstanding okul var?</h3>
+              <p class="faq-a">2023-24 KHDA denetim döneminde Dubai'deki 209 özel okulun yalnızca <strong>23'ü "Outstanding"</strong> (Üstün) derecesini almıştır. Bu okullar arasında IB, British ve Amerikan müfredatı uygulayan kurumlar bulunmaktadır.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-q">KHDA derecelendirmesi okul seçiminde tek belirleyici olmalı mı?</h3>
+              <p class="faq-a">KHDA derecesi önemli bir başlangıç göstergesidir ancak tek belirleyici olmamalıdır. Çocuğun İngilizce seviyesi, ailenin bütçesi, ulaşım mesafesi, müfredat tercihi ve okulun kültürel atmosferi de en az derecelendirme kadar önem taşır.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-q">Dubai'deki en iyi okullar için bekleme listesi ne kadar sürer?</h3>
+              <p class="faq-a">KHDA Outstanding dereceli okulların büyük çoğunluğunda <strong>1–3 yıl</strong> bekleme listesi vardır. GEMS Wellington, Repton, JESS gibi popüler okullara <strong>12–18 ay öncesinden</strong> başvurmanız önerilir. Birden fazla okula eş zamanlı başvurmak, kabulü hızlandırmanın en güvenli yoludur.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-q">Dubai'de hangi müfredat üniversite için en avantajlı?</h3>
+              <p class="faq-a"><strong>IB Diploma Programme</strong> global üniversite başvurularında en geniş tanınırlığa sahip programdır. <strong>A-Level</strong> özellikle İngiltere ve Commonwealth üniversiteleri için güçlüdür; <strong>AP</strong> ise ABD üniversitelerini hedefleyenler için tercih edilir.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-q">Dubai'de hangi okullar iyi?</h3>
+              <p class="faq-a">Dubai'nin en iyi okulları KHDA'nın "Outstanding" derecelendirdiği 23 kurumdur. Öne çıkanlar: JESS, Repton, Dubai International Academy (DIA), Nord Anglia, GEMS Wellington, Kings School Dubai ve Safa Community School. Bu okullar akademik kalite, öğrenci refahı ve liderlik açısından Dubai'nin zirvesinde yer almaktadır.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-q">Dubai'deki en iyi okulların ücretleri ne kadar?</h3>
+              <p class="faq-a">Outstanding dereceli okullar için yıllık ücretler <strong>55.000–100.000 AED</strong> arasında değişmektedir. Daha uygun fiyatlı Outstanding alternatifler arasında DESS, DESC ve Safa Community School sayılabilir. Pek çok şirket expat çalışanlarına 80.000–120.000 AED'e kadar eğitim yardımı sağlamaktadır.</p>
+            </div>
+          </div>
+
+                    <div class="blog-post-cta glass">
+            <h3>Çocuğunuz için doğru okulu birlikte bulalım</h3>
+            <p>Özlem Çimen ile birebir görüşmede çocuğunuzun profilini, müfredat seçeneklerini ve başvuru takvimini birlikte ele alabilirsiniz.</p>
+            <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="display:inline-flex">Ücretsiz Görüşme Planla</a>
+          <a href="../../dubai/" class="btn btn-secondary" style="margin-top:0.5rem;">Dubai Danışmanlık Sayfamız →</a>
+          </div>
+</div>
+
+        </div>
+
+        <!-- EN body -->
+
+      </article>
+    </div>
+
+    <div class="container" style="padding:0 0 2rem;">
+      <p style="margin:0;padding:1rem 1.25rem;background:hsla(43,60%,92%,0.7);border-left:3px solid var(--accent,#DBAF2E);border-radius:0 6px 6px 0;font-size:0.95rem;line-height:1.8;">
+        <strong>İlgili Rehberler:</strong><br>
+        <a href="/tr/blog/dubai-okul-basvuru-nasil-yapilir/" style="color:var(--accent,#DBAF2E);font-weight:500;">Dubai'de Okul Başvurusu Nasıl Yapılır? 2026</a> ·
+        <a href="/tr/blog/ib-alevel-amerikan-mufredat-karsilastirma/" style="color:var(--accent,#DBAF2E);font-weight:500;">IB, A-Level ve AP Farkı: Hangi Müfredat Çocuğunuza Uygun?</a> ·
+        <a href="/tr/blog/dubai-okul-burs-imkanlari/" style="color:var(--accent,#DBAF2E);font-weight:500;">Dubai Okul Bursları 2026: Başvuru Yolları ve KHDA Okulları</a>
+        <a href="/tr/cocugunuzun-potansiyeli/" style="color:var(--accent,#DBAF2E);font-weight:500;">Çocuğunuzun Potansiyeli: Tam Rehber</a> ·
+        <a href="/tr/blog/dubai-khda-okul-dereceleri-ucret-karsilastirmasi/" style="color:var(--accent,#DBAF2E);font-weight:500;">18 Okul Karşılaştırması: KHDA Dereceleri + 2026 Ücretleri</a> ·
+        <a href="/tr/blog/dubai-ingiliz-okullari-a-level/" style="color:var(--accent,#DBAF2E);font-weight:500;">Dubai İngiliz Okulları: Top 10 A-Level Sıralaması 2026</a>
+      </p>
+    </div>
+  </main>
+
+
+  <!-- RELATED POSTS -->
+  <section class="blog-related-section">
+    <div class="container">
+      <h2>İlgili Yazılar</h2>
+      <div class="blog-related-grid">
+        <a href="../bae-uluslararasi-okul-rehberi/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-bae-okul.webp" alt="BAE'de Uluslararası Okul Seçimi Rehberi" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>BAE'de Uluslararası Okul Seçimi Rehberi</span>
+            </div>
+            <div class="blog-related-card-meta">10 Haziran 2026 · 14 dk</div>
+          </div>
+        </a>
+        <a href="../dubai-okul-kayit-rehberi/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-dubai-kayit-sureci.webp" alt="Dubai'de Okul Kayıt Rehberi" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>Dubai'de Okul Kayıt Rehberi</span>
+            </div>
+            <div class="blog-related-card-meta">7 Haziran 2026 · 10 dk</div>
+          </div>
+        </a>
+        <a href="../ib-alevel-amerikan-mufredat-karsilastirma/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-mufredat.webp" alt="IB, A-Level ve Amerikan Müfredatı: Karşılaştırma" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>IB, A-Level ve Amerikan Müfredatı: Karşılaştırma</span>
+            </div>
+            <div class="blog-related-card-meta">7 Haziran 2026 · 11 dk</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Özlem Çimen, 20 yılı aşkın eğitim deneyimiyle uluslararası okul seçimi ve akademik koçluk hizmetlerinde ailelere rehberlik etmektedir.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Hızlı Linkler</h4>
+          <ul class="footer-links">
+            <li><a href="/tr/neden-biz/">Neden Biz?</a></li>
+            <li><a href="/tr/hakkimda/">Hakkımda</a></li>
+            <li><a href="/tr/uluslararasi-okul-danismanligi/">Görüşme Planla</a></li>
+            <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+            <li><a href="/tr/blog/">Blog <span class="nav-count-badge">92</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>İletişim</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div><span>Dubai, Birleşik Arap Emirlikleri</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <div><a href="https://www.linkedin.com/company/myedualist/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. Tüm hakları saklıdır. / All Rights Reserved.</div>
+        <div><a href="/tr/gizlilik-politikasi/" style="color:inherit;opacity:0.7">Gizlilik Politikası</a></div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky WhatsApp -->
+  <a href="https://api.whatsapp.com/send?phone=971502709379&text=Merhaba,%20Daha%20fazla%20bilgi%20almak%20istiyorum" target="_blank" rel="noopener noreferrer"
+     class="whatsapp-sticky" aria-label="Chat on WhatsApp" onclick="if(typeof gtag==='function'){gtag('event','whatsapp_click',{event_category:'engagement',event_label:'WhatsApp Sticky'});gtag('event','conversion',{send_to:'AW-18221941570/UASSCN7p18QcEMKG8_BD'});}">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.553 4.122 1.523 5.854L.057 23.57a.5.5 0 0 0 .611.611l5.718-1.466A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.9a9.9 9.9 0 0 1-5.042-1.377l-.361-.214-3.741.98.999-3.648-.235-.374A9.86 9.86 0 0 1 2.1 12C2.1 6.533 6.533 2.1 12 2.1S21.9 6.533 21.9 12 17.467 21.9 12 21.9z"/>
+    </svg>
+    <span class="whatsapp-sticky-label">WhatsApp</span>
+  </a>
+
+  <!-- AI Chatbot Button -->
+  <button class="chatbot-btn" id="chatbot-btn" aria-label="EduBot">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <span class="chatbot-btn-label">EduBot</span>
+  </button>
+
+  <!-- AI Chatbot Popup -->
+  <div class="chatbot-popup" id="chatbot-popup" hidden>
+    <div class="chatbot-popup-header">
+      <span>EduBot</span>
+      <button class="chatbot-popup-close" id="chatbot-close" aria-label="Kapat">✕</button>
+    </div>
+    <iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe>
+  </div>
+
+    <script>
+    
+    const toggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      toggle.classList.toggle('active', open);
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+<script>
+  window.setLang = function (l) {
+    if (l === document.documentElement.lang) return;
+    try { localStorage.setItem('edualist_lang', l); } catch (e) {}
+    document.cookie = 'edualist_lang=' + l + ';path=/;max-age=31536000;samesite=lax';
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    location.href = alt ? new URL(alt.getAttribute('href'), location.href).pathname : '/' + l + '/';
+  };
+  document.querySelectorAll('.lang-btn').forEach(function (b) {
+    var l = b.getAttribute('data-lang') || (b.id === 'langEN' ? 'en' : b.id === 'langTR' ? 'tr' : '');
+    b.classList.toggle('active', l === document.documentElement.lang);
+    if (b.hasAttribute('data-lang')) b.addEventListener('click', function () { setLang(l); });
+  });
+</script>
+</body>
+</html>

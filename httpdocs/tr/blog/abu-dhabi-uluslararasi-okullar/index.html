@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Google Analytics -->
+  <script>
+    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5KG3GY4CNJ';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
+  </script>
+  <meta charset="UTF-8">
+  <!-- Self-hosted fonts (Latin + Turkish subset): no third-party round trip -->
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.section{padding:4rem 0;position:relative}.section-bg-alt{background-color:var(--bg-warm-secondary)}.section-title-wrapper{text-align:center;margin-bottom:4rem;max-width:700px;margin-left:auto;margin-right:auto}.section-subtitle{font-size:1rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-weight:600;margin-bottom:.75rem;display:block}.section-title{font-size:3rem;margin-bottom:1.5rem;font-weight:600}.section-desc{font-size:1.15rem;color:var(--text-muted)}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.glass-dark{background:rgba(11,33,58,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.08);color:var(--text-light)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-accent{background-color:var(--accent);color:var(--primary);box-shadow:var(--shadow-sm);font-weight:600}.btn-accent:hover{background-color:var(--accent-hover);color:var(--text-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-outline{background-color:transparent;color:var(--primary);border-color:var(--primary)}.btn-outline:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.btn-outline-white{background-color:transparent;color:var(--text-light);border-color:var(--text-light)}.btn-outline-white:hover{background-color:var(--text-light);color:var(--primary);transform:translateY(-2px)}.btn-text{padding:.5rem 0;background:0 0;border:none;color:var(--primary);font-weight:600;cursor:pointer;position:relative;display:inline-flex;align-items:center;gap:.35rem}.btn-text::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .3s ease}.btn-text:hover{color:var(--accent)}.btn-text:hover::after{transform:scaleX(1);transform-origin:left}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a.active,.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a.active::after,.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight:hover{background:rgba(219,175,46,.2)}.nav-links a.nav-blog-highlight::after{display:none}.hero-blog-preview{padding:1.5rem 1.75rem}.hero-blog-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem}.hero-blog-label{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}.hero-blog-all{font-size:.8rem;color:var(--text-muted);text-decoration:none;transition:color .2s}.hero-blog-all:hover{color:var(--accent)}.hero-blog-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0}.hero-blog-item{border-top:1px solid var(--border);padding:.85rem 0}.hero-blog-item:first-child{border-top:none;padding-top:0}.hero-blog-item a{font-size:.92rem;font-weight:500;color:var(--text-primary);text-decoration:none;line-height:1.4;display:block;transition:color .2s}.hero-blog-item a:hover{color:var(--accent)}.hero-blog-item-meta{font-size:.75rem;color:var(--text-muted);margin-top:.2rem}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07);border-color:rgba(11,33,58,.3)}html[lang=tr] .lang-btn[data-lang=tr]{display:none!important}html[lang=en] .lang-btn[data-lang=en]{display:none!important}.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media (prefers-reduced-motion:no-preference){@supports ((animation-timeline:view()) and (animation-range:entry)){@keyframes revealUp{from{opacity:0;transform:translateY(40px)}}.scroll-reveal{animation:revealUp auto linear both;animation-timeline:view();animation-range:entry 10% cover 40%;will-change:transform,opacity}}}.reveal-init{opacity:0;transform:translateY(30px);will-change:transform,opacity;transition:opacity .8s cubic-bezier(.25, 1, .5, 1),transform .8s cubic-bezier(.25, 1, .5, 1)}.reveal-active{opacity:1;transform:translateY(0)}@media (max-width:1024px){.hero h1{font-size:3.2rem}.services-grid{grid-template-columns:1fr 1fr}.service-card:last-child{grid-column:span 2}.booking-grid,.webinar-grid{grid-template-columns:1fr;gap:3rem}.footer-grid{grid-template-columns:1fr 1fr;gap:3rem}.footer-bio-col{grid-column:span 2}}@media (max-width:768px){.section{padding:2.5rem 0}.section-title{font-size:2.25rem}.hero{min-height:auto;padding:140px 0 60px 0}.hero-grid{grid-template-columns:1fr;gap:3rem}.hero h1{font-size:2.5rem}.hero-visual{justify-content:center}.why-grid{grid-template-columns:1fr;gap:3rem}.about-grid{grid-template-columns:1fr;gap:3rem}.about-image{height:350px}.services-grid{grid-template-columns:1fr}.service-card:last-child{grid-column:span 1}.form-group-grid{grid-template-columns:1fr}.form-group.full-width{grid-column:span 1}.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}@media (max-width:480px){.hero-ctas{flex-direction:column;align-items:stretch}.why-badge-list{grid-template-columns:1fr;gap:1rem}.booking-form-wrap{padding:1.5rem}.footer-grid{grid-template-columns:1fr}.footer-bio-col{grid-column:span 1}.footer-bottom{flex-direction:column;gap:1rem;text-align:center}}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('/assets/hero-bg.webp') no-repeat center center/cover}.blog-back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);font-size:.875rem;font-weight:600;text-decoration:none;margin-bottom:2rem}.blog-post-main{padding:3.5rem 0 1.5rem}.blog-post-article{max-width:760px;margin:0 auto}.blog-post-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--text-muted);margin-bottom:1rem}.blog-post-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem, 4vw, 2.8rem);font-weight:700;color:var(--primary);line-height:1.25;margin-bottom:2.5rem}.blog-post-body{font-size:1.05rem;line-height:1.85;color:var(--text-dark)}.blog-summary{background:rgba(11,33,58,.04);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1rem 1.25rem;margin:1.25rem 0 1.75rem;font-size:.95rem;line-height:1.65;color:var(--text-dark)}.blog-callout{background:hsla(43,60%,95%,.85);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:.95rem;line-height:1.7;color:var(--text-dark)}.blog-post-body p{margin-bottom:1.25rem}.blog-post-body h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;font-weight:700;color:var(--primary);margin:2.5rem 0 .9rem;padding-bottom:.4rem;border-bottom:2px solid hsla(43,60%,52%,.25)}.blog-post-body h3{font-size:1.15rem;font-weight:600;color:var(--primary);margin:1.75rem 0 .6rem}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abu Dhabi'de Uluslararası Okul 2027: ADEK, Ücret | Edualist</title>
+  <meta name="description" content="Abu Dhabi'de ADEK denetimi nasıl işler, hangi okullar öne çıkıyor, ücretler ne kadar? BSAK, Cranleigh ve Repton dahil, Dubai karşılaştırmalı 2026 rehberi.">
+  <meta name="keywords" content="Abu Dhabi uluslararası okul, Abu Dhabi okul ADEK, Abu Dhabi IB okul, Abu Dhabi expat okul, Abu Dhabi Türk aileler, BSAK, Cranleigh Abu Dhabi">
+  <meta name="author" content="Özlem Çimen – Edualist">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/tr/blog/abu-dhabi-uluslararasi-okullar/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/tr/blog/abu-dhabi-uluslararasi-okullar/">
+  <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/blog/abu-dhabi-international-schools/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/tr/blog/abu-dhabi-uluslararasi-okullar/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type"        content="article">
+  <meta property="og:locale"       content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title"       content="Abu Dhabi's Best International Schools 2027: ADEK, Fees & Comparison">
+  <meta property="og:description" content="Top international schools in Abu Dhabi: BSAK, Cranleigh, Repton, AGS and more. ADEK ratings, fees and how Abu Dhabi compares to Dubai.">
+  <meta property="og:url"         content="https://www.edualist.com/tr/blog/abu-dhabi-uluslararasi-okullar/">
+  <meta property="og:image"       content="https://www.edualist.com/assets/blog/thumb-abudhabi.webp">
+  <meta property="article:published_time" content="2026-06-23">
+  <meta property="article:modified_time" content="2026-11-17">
+  <meta property="article:author" content="Özlem Çimen">
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Abu Dhabi International Schools 2027: ADEK Guide">
+  <meta name="twitter:description" content="Best international schools in Abu Dhabi, ADEK inspection system, fees and comparison with Dubai.">
+  <meta name="twitter:image"       content="https://www.edualist.com/assets/blog/thumb-abudhabi.webp">
+
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Abu Dhabi'de Uluslararası Okul: ADEK, Ücretler ve Rehber 2026",
+  "description": "Abu Dhabi'nin en iyi uluslararası okulları, ADEK denetim sistemi ve Türk aileler için kayıt rehberi.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.edualist.com/#ozlem-cimen",
+    "name": "Özlem Çimen",
+    "jobTitle": "Uluslararası Eğitim Danışmanı",
+    "url": "https://www.edualist.com/hakkimda/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.edualist.com/#organization",
+    "name": "Edualist",
+    "url": "https://www.edualist.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.edualist.com/assets/favicon.svg"
+    }
+  },
+  "datePublished": "2026-06-23T00:00:00+00:00",
+  "dateModified": "2026-11-13T00:00:00+00:00",
+  "wordCount": 1700,
+  "inLanguage": "tr",
+  "url": "https://www.edualist.com/tr/blog/abu-dhabi-uluslararasi-okullar/",
+  "image": "https://www.edualist.com/assets/blog/thumb-abudhabi.webp",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-summary",
+      ".blog-post-title"
+    ]
+  },
+  "keywords": [
+    "ADEK",
+    "Abu Dhabi uluslararası okul",
+    "BAE okulu",
+    "Dubai uluslararası okul",
+    "Edualist"
+  ]
+}</script>
+
+
+  <link rel="preload" as="image" href="../../assets/hero-bg.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="style" href="../../styles.css?v=16">
+  <link rel="stylesheet" href="../../styles.css?v=16" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../../styles.css?v=16"></noscript>
+  <style>body{background:hsl(35,40%,98%);margin:0}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('../../assets/hero-bg.webp') no-repeat center center/cover}</style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.edualist.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.edualist.com/tr/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "Abu Dhabi'de Uluslararası Okul: ADEK ve Rehber 2026", "item": "https://www.edualist.com/tr/blog/abu-dhabi-uluslararasi-okullar/" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Abu Dhabi'de uluslararası okullar ADEK tarafından mı denetleniyor?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Evet. Abu Dhabi Eğitim ve Bilgi Departmanı (ADEK) Dubai'deki KHDA'nın muadilidir. ADEK denetim sonuçları Outstanding, Good, Acceptable ve Weak kategorilerine göre sınıflandırılır. ADEK raporlarına adek.gov.ae üzerinden ulaşılabilir; okul seçiminde KHDA kadar güvenilir bir referans noktasıdır."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Abu Dhabi okul ücretleri Dubai'ye göre nasıl?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Abu Dhabi'deki uluslararası okul ücretleri genel olarak Dubai ile benzer aralıkta seyretmektedir: yıllık 30.000–95.000 AED arası. BSAK (British School Al Khubairat) ve American Community School gibi köklü okullar 60.000–90.000 AED aralığında konumlanırken, Raha International ve bazı GEMS şubeleri 40.000–65.000 AED bandında yer almaktadır."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Abu Dhabi ile Dubai arasında okul kalitesi farkı var mı?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Her iki emirlik de dünya standartlarında uluslararası okullar barındırıyor. Abu Dhabi'nin avantajı daha az kalabalık bir okul ortamı ve bazı okullarda daha güçlü topluluk hissi. Dubai ise daha geniş okul yelpazesi, daha çok KHDA Outstanding seçenek ve ağırlıklı olarak expat ağırlıklı nüfusuyla öne çıkıyor."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Abu Dhabi'de IB okulu var mı?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Evet. Abu Dhabi Grammar School Canada (AGS) tam IB programı (PYP+MYP+Diploma) sunmaktadır. Cranleigh Abu Dhabi, GEMS World Academy ve bazı American Community School programları da IB veya A-Level ile entegre müfredat sunmaktadır."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Dubai yerine Abu Dhabi'de okul tercih edilmeli mi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Bu karar çalıştığınız şehre, bölgeye ve yaşam tarzı tercihlerinize bağlıdır. Abu Dhabi'de çalışıyorsanız Abu Dhabi'deki okul daha mantıklıdır; günlük şehirlerarası okul yolculuğu çok ağır bir yük oluşturabilir. Eğer Dubai'de çalışıyor ve Abu Dhabi'de oturuyorsanız veya tam tersi ise, trafik çok kritik bir faktördür — E11 otoyolunda sabah trafiği saatlerce sürebilir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ADEK nedir?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ADEK (Abu Dhabi Department of Education and Knowledge), Abu Dhabi Eğitim ve Bilgi Dairesi'dir. Abu Dhabi'deki özel okulları denetler ve Dubai'deki KHDA gibi okulları Outstanding'den Very Weak'e kadar derecelendirir."
+        }
+      }
+    ]
+  }
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "Abu Dhabi'de Uluslararası Okula Nasıl Kayıt Yaptırılır?",
+    "description": "ADEK onaylı Abu Dhabi uluslararası okullarını araştırma, başvurma ve kayıt sürecini tamamlama adımları.",
+    "inLanguage": "tr",
+    "url": "https://www.edualist.com/tr/blog/abu-dhabi-uluslararasi-okullar/",
+    "step": [
+      { "@type": "HowToStep", "position": 1, "name": "ADEK Sistemini Anlayın", "text": "Abu Dhabi Eğitim Bilgi Otoritesi (ADEK) derecelendirmesini ve okulların bu çerçevede nasıl değerlendirildiğini öğrenin." },
+      { "@type": "HowToStep", "position": 2, "name": "En İyi Okulları Listeleyin", "text": "ADEK Outstanding okullarını müfredat (IB, British, American) ve bölgeye göre filtreleyin." },
+      { "@type": "HowToStep", "position": 3, "name": "Ücret ve Kontenjan Araştırın", "text": "Abu Dhabi okul ücretlerini Dubai ile karşılaştırın; erken kayıt için bekleme listesi durumunu sorun." },
+      { "@type": "HowToStep", "position": 4, "name": "Kayıt Başvurusunu Yapın", "text": "Akademik kayıtlar, pasaport, aşı belgesi ve başvuru formuyla okul admissions ofisine başvurun." },
+      { "@type": "HowToStep", "position": 5, "name": "Dubai mi Abu Dhabi mi Karar Verin", "text": "İş yerinizin konumuna, kira bütçenize ve tercih ettiğiniz okul müfredatına göre şehir karşılaştırması yapın." }
+    ]
+  }
+  </script>
+  <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+    <nav class="header-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="/tr/" class="logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/tr/dubai/">Dubai'de Okul</a></li>
+        <li><a href="/tr/#services">Hizmetler</a></li>
+        <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+        <li><a href="/tr/blog/" class="nav-blog-highlight">Blog</a></li>
+        <li><a href="/tr/hakkimda/">Hakkımızda</a></li>
+        <li><a href="/tr/uluslararasi-okul-danismanligi/">İletişim</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="lang-toggle" role="group">
+          <button class="lang-btn" id="langTR" onclick="setLang('tr')">🇹🇷 TR</button>
+          <button class="lang-btn" id="langEN" onclick="setLang('en')">🇬🇧 EN</button>
+        </div>
+        <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="padding:0.45rem 1rem;font-size:0.85rem">Görüşme Planla</a>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Menüyü aç">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="blog-post-hero">
+    <div class="container">
+      <a href="/tr/blog/" class="blog-back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        <span>Blog'a Dön</span>
+      </a>
+    </div>
+  </section>
+
+  <main class="blog-post-main">
+    <div class="container">
+      <article class="blog-post-article">
+
+        <div class="blog-post-meta">
+          <span>23 Haziran 2026</span>
+          <span><a href="../../hakkimda/" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(219,175,46,0.4)">Özlem Çimen</a></span>
+          <span>11 dakika okuma</span>
+          <span>Güncellendi: 13 Kasım 2026</span>
+        </div>
+
+        <div class="blog-summary">
+          <strong><span>Özet</span></strong>
+          <p>Abu Dhabi'deki uluslararası okullar, ADEK denetim sistemi ve Dubai ile kıyaslama. Hangi okullar öne çıkıyor, ücretler nasıl şekilleniyor ve hangi ailelere Abu Dhabi daha uygun? Türk aileler için kapsamlı rehber.</p>
+        </div>
+
+        <!-- TR -->
+        <div>
+          <h1 class="blog-post-title">Abu Dhabi'de Uluslararası Okul: ADEK, En İyi Okullar ve Türk Aileler İçin 2027 Rehberi</h1>
+
+          <div class="blog-seo-tags">
+            <span class="blog-seo-tag">Abu Dhabi uluslararası okul</span>
+            <span class="blog-seo-tag">ADEK okul</span>
+            <span class="blog-seo-tag">Abu Dhabi IB okul</span>
+            <span class="blog-seo-tag">Abu Dhabi expat okul</span>
+            <span class="blog-seo-tag">Türk aileler Abu Dhabi</span>
+          </div>
+
+          <div class="blog-post-body">
+
+            <p>Dubai'deki okul içeriklerimize gelen en sık yorum şu: <em>"Peki ya Abu Dhabi'ye taşınırsak?"</em> BAE'ye gelen Türk ailelerin büyük çoğunluğu Dubai'ye yerleşiyor, ancak Abu Dhabi'de çalışan ya da oturmayı düşünen aileler sayısı giderek artıyor. Abu Dhabi, Dubai kadar bilinmese de uluslararası okul açısından son derece güçlü bir altyapıya sahip. Bu rehberde Abu Dhabi'nin okul ekosistemini, denetim sistemini ve öne çıkan okulları ele alıyorum; ardından iki emirliği karşılaştırarak hangi aile için hangisinin daha uygun olduğunu tartışıyorum.</p>
+
+            <h2>Abu Dhabi Okul Sistemi: ADEK Nedir?</h2>
+          <p><strong>ADEK (Abu Dhabi Department of Education and Knowledge)</strong>, Abu Dhabi'deki özel okulları denetleyen ve derecelendiren resmi kurumdur — Dubai'deki KHDA'nın Abu Dhabi karşılığı. ADEK notları Outstanding, Good, Acceptable ve Weak olarak dörde ayrılır ve kamuya açık yayınlanır.</p>
+
+            <p>Dubai'de KHDA (Knowledge and Human Development Authority) özel okulları denetlerken, Abu Dhabi'de bu görevi ADEK (Abu Dhabi Department of Education and Knowledge) üstleniyor. ADEK, her özel okulu yıllık denetimle değerlendiriyor ve dört kategori kullanıyor: <strong>Outstanding</strong>, <strong>Good</strong>, <strong>Acceptable</strong> ve <strong>Weak</strong>. KHDA'ya çok benzer bir sistem — derecelendirme kriterleri arasında akademik performans, öğretmen kalitesi, liderlik yapısı ve öğrenci refahı yer alıyor.</p>
+
+            <p>ADEK raporlarına adek.gov.ae adresinden ücretsiz ulaşabilirsiniz. Dubai'de KHDA raporlarını okumaya alışkınsanız, ADEK formatı size hemen tanıdık gelecek. Okul seçimi yaparken bu raporlar en nesnel rehber olma özelliğini taşıyor.</p>
+
+            <div class="blog-callout">
+              <strong>Önemli fark:</strong> Abu Dhabi'de bazı okullar "Circle Schools" adıyla bilinen yapıya dahil — bu okullar Birleşik Arap Emirlikleri vatandaşlarına ayrılmış devlet okullarıyla aynı kampüste bulunabiliyor. Expat aileler için özel uluslararası okullara odaklanmak daha doğru.
+            </div>
+
+            <h2>Abu Dhabi'nin En İyi Uluslararası Okulları</h2>
+
+            <h3>British School Al Khubairat (BSAK)</h3>
+            <p>1968'de kurulan BSAK, Abu Dhabi'nin en köklü ve en tanınmış uluslararası okullarından biri. British müfredat (IGCSE ve A-Level) sunan okul, ADEK Outstanding derecesine sahip. Nüfus profili çeşitli, öğretim kadrosu köklü. Dezavantajı: çok talep gördüğü için bekleme listesi uzun olabiliyor. Yıllık ücret: 55.000–75.000 AED aralığı.</p>
+
+            <h3>Cranleigh Abu Dhabi</h3>
+            <p>İngiltere'deki Surrey'in prestijli Cranleigh School'unun Abu Dhabi kampüsü. A-Level ve GCSE müfredatıyla çalışıyor, yatılı eğitim seçeneği de mevcut. Akademik başarı oranları yüksek; özellikle İngiltere üniversitelerine giriş için güçlü bir zemin oluşturuyor. Ücret: 65.000–90.000 AED.</p>
+
+            <h3>Abu Dhabi Grammar School Canada (AGS)</h3>
+            <p>Kanada Ontario müfredatını temel alarak tam <a href="../ib-alevel-amerikan-mufredat-karsilastirma/" title="IB, A-Level ve AP müfredat karşılaştırması">IB programı</a> (PYP + MYP + Diploma) sunan nadir okullardan biri. Kuzey Amerika üniversitelerine yönelen aileler için ideal. Daha küçük ve topluluk odaklı yapısı bazı aileler için güçlü bir tercih nedeni. Ücret: 45.000–70.000 AED.</p>
+
+            <h3>Repton Abu Dhabi</h3>
+            <p>Dubai'deki Repton'un kardeş okulu. British GCSE/A-Level müfredatıyla çalışıyor, ADEK Outstanding dereceli. Kampüs kalitesi ve spor imkânları güçlü. Yıllık ücret: 55.000–80.000 AED aralığı.</p>
+
+            <h3>GEMS World Academy Abu Dhabi</h3>
+            <p>Dubai'deki GWA ile aynı grup, <a href="../ib-alevel-amerikan-mufredat-karsilastirma/" title="IB, A-Level ve AP müfredat karşılaştırması">IB müfredatı</a>. Uluslararası IB çıkışı arayan aileler için anlamlı bir seçenek. ADEK Outstanding dereceli. Ücret: 50.000–75.000 AED.</p>
+
+            <h3>American Community School (ACS)</h3>
+            <p>Amerikan AP müfredatıyla çalışan ve özellikle ABD üniversitelerine yönelen aileler için güçlü bir tercih. Uzun yıllara dayanan expat topluluğu kültürü. Ücret: 55.000–85.000 AED.</p>
+
+            <h3>Raha International School</h3>
+            <p>Küçük kampüsü ve topluluk hissiyle öne çıkan Raha, IB ve British müfredatı sunuyor. Ücret aralığı diğer Outstanding okullara göre daha erişilebilir: 38.000–58.000 AED.</p>
+
+            <div class="blog-personal-note">
+              <picture>
+                <source srcset="../../assets/founder-avatar-104.webp" type="image/webp">
+                <img src="../../assets/founder-avatar-104.webp" alt="Özlem Çimen" class="blog-personal-note-img" width="52" height="52" loading="lazy" decoding="async">
+              </picture>
+              <div class="blog-personal-note-body">
+                <span class="blog-personal-note-name">Özlem Çimen — Koçtan not</span>
+                <p>Abu Dhabi'de çalışan ailelere verdiğim en önemli tavsiye şu: çocuğu Abu Dhabi'de okutun, Dubai'de değil. E11 otoyolunda gidiş 45 dakika olsa bile günde iki kez bu yolculuk hem çocuk hem aile için ciddi bir yük. Türk ailelerin çok sevdiği "okulun yanında oturalım" mantığı Abu Dhabi'de de geçerli — okul seçimi çoğu zaman mahalle kararını da şekillendiriyor.</p>
+              </div>
+            </div>
+
+            <h2>Abu Dhabi'de <a href="../abu-dhabi-okul-ucretleri-2026-2027/" title="Abu Dhabi okul ücretleri 2026-2027: ADEK notlu top 15 okul">Okul Ücretleri</a></h2>
+
+            <p>Abu Dhabi'deki uluslararası <a href="../abu-dhabi-okul-ucretleri-2026-2027/" title="Abu Dhabi okul ücretleri 2026-2027: ADEK notlu top 15 okul">okul ücretleri</a> 2026-27'de 20.000–103.000 AED arasında değişiyor. ADEK Outstanding dereceli okullarda yıllık 45.000–103.000 AED aralığı (Cranleigh, BISAD, BSAK); Aldar Academies ağından Outstanding okullar 38.000–75.000 AED bandında. Kayıt ücretleri genellikle 500–1.500 AED ve iade edilmiyor. Tam ücret tablosu ve top 15 okul karşılaştırması için <a href="../abu-dhabi-okul-ucretleri-2026-2027/" title="Abu Dhabi okul ücretleri 2026-2027 kapsamlı rehber">detaylı rehberi</a> inceleyin.</p>
+
+            <p>ADEK, Dubai'deki KHDA gibi okullara yıllık ücret artışı için üst sınır belirliyor. Outstanding dereceli okullar daha yüksek artış yapabilirken, daha düşük dereceli okullarda artış oranı sınırlı tutuluyor. Bu mekanizma, ücretlerin çok hızlı artmasını frenliyor — ancak popüler okullardaki talebi de azaltmıyor.</p>
+
+            <h2>Kayıt Süreci: Dubai'den Farkı Var Mı?</h2>
+
+            <p>Temel süreç Dubai ile benzer: ADEK portali üzerinden okul araştırması → okul turu → başvuru formu + ücreti → değerlendirme → kabul mektubu → kayıt tamamlama. Belgeler de aynı: pasaport, vize, önceki okul transkripti (noter onaylı İngilizce çeviri), aşı kartı.</p>
+
+            <p>Dikkat edilmesi gereken bir nokta: bazı Abu Dhabi okulları başvuru sürecinde ADEC (Abu Dhabi Executive Council) onaylı Sağlık Kartı (Health Card) talep ediyor. Bu kart Emirates ID çıkmadan alınabiliyor, ancak Dubai'de pek rastlanmayan bir gereklilik. Admissions ile konuşurken bu konuyu açık sormanızı tavsiye ederim.</p>
+
+            <h2>Dubai mi, Abu Dhabi mi?</h2>
+
+            <p>Bu sorunun cevabı büyük ölçüde <strong>nerede çalıştığınıza</strong> bağlı. Abu Dhabi'de çalışıyorsanız çocuğunuzu Abu Dhabi'de okutmak en mantıklı seçenek. Her gün Dubai–Abu Dhabi arası okul yolculuğu ne pratik ne de sağlıklı.</p>
+
+            <p>Okul seçeneği açısından Dubai daha geniş bir yelpaze sunuyor: 200'den fazla uluslararası okul, daha fazla KHDA Outstanding seçenek ve daha çeşitli müfredat alternatifleri. Ancak Abu Dhabi'nin avantajları da var: daha sakin ve daha az kalabalık bir şehir yapısı, bazı okullarda daha güçlü topluluk bağı ve orta ölçekli okullarda daha kişiselleşmiş bir eğitim ortamı.</p>
+
+            <p>Müfredat açısından her iki emirlikte de IB, British ve American seçenekler mevcut. Seçim kriterleri aynı: üniversite hedefi, çocuğun profili ve dil altyapısı. Bu konuda daha fazla bilgi için <a href="../ib-alevel-amerikan-mufredat-karsilastirma/">IB, A-Level ve Amerikan müfredat karşılaştırması yazımızı</a> okuyabilirsiniz.</p>
+
+            <h2>Abu Dhabi'de Türk Toplumu ve Okul Çevresi</h2>
+
+            <p>Abu Dhabi'de Dubai'ye kıyasla daha küçük bir Türk topluluğu bulunuyor. Bu durum çocuğunuzun okul çevresinde Türk yaşıtlarıyla tanışma fırsatını azaltıyor — ama aynı zamanda İngilizce dil gelişimi açısından daha hızlı adaptasyon anlamına gelebiliyor. Bazı aileler bu "daha az Türkçe ortam" faktörünü bilinçli olarak tercih nedeni yapıyor.</p>
+
+            <p>Sosyal çevre açısından BSAK ve Cranleigh, geniş ve köklü expat topluluklarına ev sahipliği yapıyor. Yeni taşınan aileler için bu okulların veli ağı anlamlı bir sosyal destek sağlıyor. Raha International ise daha küçük ölçekli ama sıcak bir topluluk hissine sahip — birkaç ailece birbirine yakın taşınmak gibi somut bağlar kurulabiliyor.</p>
+
+          </div>
+
+        <aside class="blog-author-box" style="display:flex;gap:1.1rem;align-items:flex-start;margin:2.5rem 0;padding:1.4rem 1.5rem;border:1px solid var(--border-card,rgba(11,33,58,.08));border-left:3px solid var(--accent,#DBAF2E);border-radius:10px;background:var(--bg-card,rgba(11,33,58,.02))">
+          <picture>
+            <source srcset="/assets/founder-avatar-160.webp" type="image/webp">
+            <img src="/assets/founder-avatar-160.webp" alt="Özlem Çimen" width="72" height="72" loading="lazy" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;flex-shrink:0;border:2px solid var(--accent,#DBAF2E)">
+          </picture>
+          <div>
+            <p style="margin:0;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Yazar</p>
+            <p style="margin:.15rem 0 .4rem;font-size:1.1rem;font-weight:700"><a href="/tr/hakkimda/" style="color:var(--primary,#0b213a);text-decoration:none">Özlem Çimen</a></p>
+            <p style="margin:0;font-size:.95rem;line-height:1.7">Uluslararası eğitim danışmanı ve Edualist'in kurucusu. 20 yılı aşkın süre TED İstanbul Koleji, ENKA Okulları ve IICS'te öğretmen, bölüm başkanı ve yönetici olarak çalıştı; çocuklarını 5 ülkede uluslararası okullarda büyüttü.</p>
+            <p style="margin:.5rem 0 0;font-size:.9rem"><a href="/tr/hakkimda/" style="color:var(--accent-hover,#b8921f);font-weight:600">Özlem Çimen hakkında →</a></p>
+          </div>
+        </aside>
+        <aside class="blog-cluster-box" style="margin:2rem 0;padding:1.4rem 1.5rem;border-radius:10px;background:var(--bg-warm-secondary,#f3efe8)">
+          <p style="margin:0 0 .8rem;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Bu konudaki tüm rehberler</p>
+          <p style="margin:0 0 .9rem;font-size:1.15rem;font-weight:700;color:var(--primary,#0b213a)">Dubai'ye Taşınma ve Uyum</p>
+          <ul style="margin:0;padding-left:1.1rem;columns:2 260px;column-gap:2rem;line-height:1.6">
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-gelmeden-once-bilmeniz-gerekenler/" style="color:var(--primary,#0b213a)">Dubai'ye Gelmeden Önce Bilmeniz Gerekenler</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/turkiyeden-dubaya-tasima-cocuk-okul/" style="color:var(--primary,#0b213a)">Türkiye'den Dubai'ye Taşınma: Okul Geçişi Rehberi</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/turkiye-ozel-okuldan-dubai-uluslararasi-okula-gecis/" style="color:var(--primary,#0b213a)">Türkiye'den Dubai Okuluna Geçiş: Belgeler, CAT4</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-semt-rehberi/" style="color:var(--primary,#0b213a)">Dubai Semt Rehberi 2026: Okula Göre Ev Seçimi</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-expat-cocuk-akademik-destek/" style="color:var(--primary,#0b213a)">Dubai'de Expat Çocuklar İçin Akademik Destek</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-basarili-turk-ogrenciler/" style="color:var(--primary,#0b213a)">Dubai'de Başarılı Türk Öğrenci Rehberi</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/eal-nedir/" style="color:var(--primary,#0b213a)">EAL Nedir? Dubai Okullarında İngilizce Desteği</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/" style="color:var(--primary,#0b213a)">İngilizcesi Zayıf Çocuk Dubai Okuluna Uyum</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/oglumun-ingilizcesi-iyiydi/" style="color:var(--primary,#0b213a)">"Oğlum 3 Yıl Gerideydi": Akademik İngilizce</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/bae-uluslararasi-okul-rehberi/" style="color:var(--primary,#0b213a)">BAE'de Uluslararası Okul: IB, British, Amerikan</a></li>
+          </ul>
+        </aside>
+
+          <h2>BAE'de Müfredat Seçenekleri: IB, British, Amerikan</h2>
+          <p>Abu Dhabi'de üç ana müfredat akımı var. Hangisini seçeceğiniz çocuğunuzun öğrenme stiline ve üniversite hedef ülkesine göre değişir:</p>
+          <table style="width:100%;border-collapse:collapse;font-size:.9rem;margin:1rem 0 1.5rem">
+            <thead>
+              <tr style="background:rgba(11,33,58,.06)">
+                <th style="padding:.6rem .8rem;text-align:left;border-bottom:2px solid rgba(11,33,58,.1)">Müfredat</th>
+                <th style="padding:.6rem .8rem;text-align:left;border-bottom:2px solid rgba(11,33,58,.1)">Özellik</th>
+                <th style="padding:.6rem .8rem;text-align:left;border-bottom:2px solid rgba(11,33,58,.1)">Ücret (AED/yıl)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td style="padding:.55rem .8rem;border-bottom:1px solid rgba(11,33,58,.06)">IB (PYP/MYP/DP)</td><td style="padding:.55rem .8rem;border-bottom:1px solid rgba(11,33,58,.06)">Geniş yetkinlik, küresel üniversite geçerliliği</td><td style="padding:.55rem .8rem;border-bottom:1px solid rgba(11,33,58,.06)">60.000–110.000</td></tr>
+              <tr><td style="padding:.55rem .8rem;border-bottom:1px solid rgba(11,33,58,.06)">British (GCSE/A-Level)</td><td style="padding:.55rem .8rem;border-bottom:1px solid rgba(11,33,58,.06)">Uzmanlaşma, İngiltere ve Körfez üniversiteleri</td><td style="padding:.55rem .8rem;border-bottom:1px solid rgba(11,33,58,.06)">45.000–90.000</td></tr>
+              <tr><td style="padding:.55rem .8rem">Amerikan (AP)</td><td style="padding:.55rem .8rem">Geniş konu yelpazesi, ABD üniversiteleri</td><td style="padding:.55rem .8rem">38.000–75.000</td></tr>
+            </tbody>
+          </table>
+
+          <h2>Abu Dhabi vs Dubai: Aileler İçin Önemli Farklar</h2>
+          <p>İki şehir arasındaki farklar genellikle küçük görünür ama pratik hayatı etkiler:</p>
+          <ul style="line-height:2;padding-left:1.2rem">
+            <li><strong>Ulaşım:</strong> Abu Dhabi'de metro yok; araç veya okul servisi zorunlu.</li>
+            <li><strong>Kira:</strong> Aynı metrekarede Dubai'ye kıyasla %15–25 daha ucuz, özellikle Al Reem ve Khalidiyah'ta. İki şehrin tam maliyet karşılaştırması için <a href="/tr/blog/dubai-mi-abu-dhabi-mi-yasam-maliyeti/" style="color:var(--accent,#DBAF2E)">Dubai mi, Abu Dhabi mi? 2026 Yaşam Maliyeti</a> rehberimize bakın.</li>
+            <li><strong>Okul kontenjanı:</strong> Dubai kadar rekabetçi değil — bekleme listesi süreci daha az stresli.</li>
+            <li><strong>Türk topluluk:</strong> Dubai'ye göre küçük ama Al Wahda ve Corniche bölgelerinde aktif.</li>
+          </ul>
+          <div class="blog-faq">
+          <h2>Türk Ailelerin En Çok Sorduğu Sorular</h2>
+
+          <div class="faq-item">
+            <h3 class="faq-q">Abu Dhabi'de uluslararası okullar ADEK tarafından mı denetleniyor?</h3>
+            <p class="faq-a">Evet, ADEK denetim sonuçları Outstanding/Good/Acceptable/Weak olarak sınıflandırılıyor; adek.gov.ae üzerinden ulaşılabilir.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-q">Abu Dhabi okul ücretleri Dubai'ye göre nasıl?</h3>
+            <p class="faq-a">Benzer aralıkta: yıllık 30.000–95.000 AED. Outstanding okullar 50.000–90.000 AED bandında.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-q">Abu Dhabi ile Dubai arasında okul kalitesi farkı var mı?</h3>
+            <p class="faq-a">Her iki emirlikte de dünya standartlarında okullar var; Dubai daha geniş yelpaze, Abu Dhabi daha sakin ortam sunuyor.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-q">Abu Dhabi'de IB okulu var mı?</h3>
+            <p class="faq-a">Evet; AGS tam <a href="../ib-alevel-amerikan-mufredat-karsilastirma/" title="IB, A-Level ve AP müfredat karşılaştırması">IB programı</a> sunuyor; GEMS World Academy, Cranleigh ve bazı okullar IB veya A-Level ile entegre müfredat sunuyor.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-q">Dubai yerine Abu Dhabi'de okul tercih edilmeli mi?</h3>
+            <p class="faq-a">Çalıştığınız şehre göre karar verin; günlük şehirlerarası yolculuk ciddi bir yük oluşturur.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q">ADEK nedir?</h3>
+            <p class="faq-a">ADEK (Abu Dhabi Department of Education and Knowledge), Abu Dhabi Eğitim ve Bilgi Dairesi'dir. Abu Dhabi'deki özel okulları denetler ve Dubai'deki KHDA gibi okulları Outstanding'den Very Weak'e kadar derecelendirir.</p>
+          </div>
+        </div>
+<div class="blog-post-cta glass">
+            <h3>Abu Dhabi veya Dubai — aileniz için doğru şehri birlikte belirleyelim</h3>
+            <p>Özlem Çimen ile ücretsiz ilk görüşmede çocuğunuzun profiline göre hem şehir hem okul seçimini birlikte değerlendirebilirsiniz.</p>
+            <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="display:inline-flex">Ücretsiz Görüşme Planla</a>
+            <a href="../../dubai/" class="btn btn-secondary" style="margin-top:0.5rem;">Dubai Danışmanlık Sayfamız →</a>
+          </div>
+        </div>
+
+        <!-- EN body -->
+
+      </article>
+    </div>
+
+    <div class="container" style="padding:0 0 2rem;">
+      <p style="margin:0;padding:1rem 1.25rem;background:hsla(43,60%,92%,0.7);border-left:3px solid var(--accent,#DBAF2E);border-radius:0 6px 6px 0;font-size:0.95rem;line-height:1.8;">
+        <strong>İlgili Rehberler:</strong><br>
+        <a href="/tr/blog/abu-dhabi-okul-danismanligi/" style="color:var(--accent,#DBAF2E);font-weight:500;">Abu Dhabi Okul Danışmanlığı Rehberi</a> ·
+        <a href="/tr/blog/dubai-mi-abu-dhabi-mi-yasam-maliyeti/" style="color:var(--accent,#DBAF2E);font-weight:500;">Dubai mi, Abu Dhabi mi? 2026 Yaşam Maliyeti Karşılaştırması</a> ·
+        <a href="/tr/blog/bae-uluslararasi-okul-rehberi/" style="color:var(--accent,#DBAF2E);font-weight:500;">Dubai ve Abu Dhabi'de Uluslararası Okul: IB, British, Amerikan 2026</a> ·
+        <a href="/tr/blog/dubai-en-iyi-uluslararasi-okullar/" style="color:var(--accent,#DBAF2E);font-weight:500;">Dubai'nin En İyi 23 Uluslararası Okulu 2026 — KHDA Outstanding</a>
+      </p>
+    </div>
+  </main>
+
+  <!-- RELATED POSTS -->
+  <section class="blog-related-section">
+    <div class="container">
+      <h2>İlgili Yazılar</h2>
+      <div class="blog-related-grid">
+        <a href="../bae-uluslararasi-okul-rehberi/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-bae-okul.webp" alt="BAE'de Uluslararası Okul Seçimi Rehberi" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>BAE'de Uluslararası Okul Seçimi Rehberi</span>
+            </div>
+            <div class="blog-related-card-meta">10 Haziran 2026 · 14 dk</div>
+          </div>
+        </a>
+        <a href="../dubai-en-iyi-uluslararasi-okullar/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-dubai-okul.webp" alt="Dubai'deki En İyi Uluslararası Okullar" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>Dubai'deki En İyi Okullar: KHDA Listesi</span>
+            </div>
+            <div class="blog-related-card-meta">7 Haziran 2026 · 11 dk</div>
+          </div>
+        </a>
+        <a href="../abu-dhabi-okul-ucretleri-2026-2027/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-abudhabi.webp" alt="Abu Dhabi Okul Ücretleri 2026-2027 ADEK Top 15" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>Abu Dhabi Okul Ücretleri 2026–2027: ADEK Top 15</span>
+            </div>
+            <div class="blog-related-card-meta">16 Kasım 2026 · 10 dk</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Özlem Çimen, 20 yılı aşkın eğitim deneyimiyle uluslararası okul seçimi ve akademik koçluk hizmetlerinde ailelere rehberlik etmektedir.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Hızlı Linkler</h4>
+          <ul class="footer-links">
+            <li><a href="/tr/neden-biz/">Neden Biz?</a></li>
+            <li><a href="/tr/hakkimda/">Hakkımda</a></li>
+            <li><a href="/tr/uluslararasi-okul-danismanligi/">Görüşme Planla</a></li>
+            <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+            <li><a href="/tr/blog/">Blog <span class="nav-count-badge">92</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>İletişim</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div><span>Dubai, Birleşik Arap Emirlikleri</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <div><a href="https://www.linkedin.com/company/myedualist/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. Tüm hakları saklıdır. / All Rights Reserved.</div>
+        <div><a href="/tr/gizlilik-politikasi/" style="color:inherit;opacity:0.7">Gizlilik Politikası</a></div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://api.whatsapp.com/send?phone=971502709379&text=Merhaba,%20Daha%20fazla%20bilgi%20almak%20istiyorum" target="_blank" rel="noopener noreferrer"
+     class="whatsapp-sticky" aria-label="Chat on WhatsApp" onclick="if(typeof gtag==='function'){gtag('event','whatsapp_click',{event_category:'engagement',event_label:'WhatsApp Sticky'});gtag('event','conversion',{send_to:'AW-18221941570/UASSCN7p18QcEMKG8_BD'});}">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.553 4.122 1.523 5.854L.057 23.57a.5.5 0 0 0 .611.611l5.718-1.466A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.9a9.9 9.9 0 0 1-5.042-1.377l-.361-.214-3.741.98.999-3.648-.235-.374A9.86 9.86 0 0 1 2.1 12C2.1 6.533 6.533 2.1 12 2.1S21.9 6.533 21.9 12 17.467 21.9 12 21.9z"/>
+    </svg>
+    <span class="whatsapp-sticky-label">WhatsApp</span>
+  </a>
+
+  <button class="chatbot-btn" id="chatbot-btn" aria-label="EduBot">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <span class="chatbot-btn-label">EduBot</span>
+  </button>
+
+  <div class="chatbot-popup" id="chatbot-popup" hidden>
+    <div class="chatbot-popup-header">
+      <span>EduBot</span>
+      <button class="chatbot-popup-close" id="chatbot-close" aria-label="Close">✕</button>
+    </div>
+    <iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe>
+  </div>
+
+    <script>
+    
+    const toggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      toggle.classList.toggle('active', open);
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+<script>
+  window.setLang = function (l) {
+    if (l === document.documentElement.lang) return;
+    try { localStorage.setItem('edualist_lang', l); } catch (e) {}
+    document.cookie = 'edualist_lang=' + l + ';path=/;max-age=31536000;samesite=lax';
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    location.href = alt ? new URL(alt.getAttribute('href'), location.href).pathname : '/' + l + '/';
+  };
+  document.querySelectorAll('.lang-btn').forEach(function (b) {
+    var l = b.getAttribute('data-lang') || (b.id === 'langEN' ? 'en' : b.id === 'langTR' ? 'tr' : '');
+    b.classList.toggle('active', l === document.documentElement.lang);
+    if (b.hasAttribute('data-lang')) b.addEventListener('click', function () { setLang(l); });
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Google Analytics -->
+  <script>
+    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5KG3GY4CNJ';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
+  </script>
+  <meta charset="UTF-8">
+  <!-- Self-hosted fonts (Latin + Turkish subset): no third-party round trip -->
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.section{padding:4rem 0;position:relative}.section-bg-alt{background-color:var(--bg-warm-secondary)}.section-title-wrapper{text-align:center;margin-bottom:4rem;max-width:700px;margin-left:auto;margin-right:auto}.section-subtitle{font-size:1rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-weight:600;margin-bottom:.75rem;display:block}.section-title{font-size:3rem;margin-bottom:1.5rem;font-weight:600}.section-desc{font-size:1.15rem;color:var(--text-muted)}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.glass-dark{background:rgba(11,33,58,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.08);color:var(--text-light)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-accent{background-color:var(--accent);color:var(--primary);box-shadow:var(--shadow-sm);font-weight:600}.btn-accent:hover{background-color:var(--accent-hover);color:var(--text-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-outline{background-color:transparent;color:var(--primary);border-color:var(--primary)}.btn-outline:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.btn-outline-white{background-color:transparent;color:var(--text-light);border-color:var(--text-light)}.btn-outline-white:hover{background-color:var(--text-light);color:var(--primary);transform:translateY(-2px)}.btn-text{padding:.5rem 0;background:0 0;border:none;color:var(--primary);font-weight:600;cursor:pointer;position:relative;display:inline-flex;align-items:center;gap:.35rem}.btn-text::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .3s ease}.btn-text:hover{color:var(--accent)}.btn-text:hover::after{transform:scaleX(1);transform-origin:left}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a.active,.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a.active::after,.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight:hover{background:rgba(219,175,46,.2)}.nav-links a.nav-blog-highlight::after{display:none}.hero-blog-preview{padding:1.5rem 1.75rem}.hero-blog-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem}.hero-blog-label{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}.hero-blog-all{font-size:.8rem;color:var(--text-muted);text-decoration:none;transition:color .2s}.hero-blog-all:hover{color:var(--accent)}.hero-blog-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0}.hero-blog-item{border-top:1px solid var(--border);padding:.85rem 0}.hero-blog-item:first-child{border-top:none;padding-top:0}.hero-blog-item a{font-size:.92rem;font-weight:500;color:var(--text-primary);text-decoration:none;line-height:1.4;display:block;transition:color .2s}.hero-blog-item a:hover{color:var(--accent)}.hero-blog-item-meta{font-size:.75rem;color:var(--text-muted);margin-top:.2rem}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07);border-color:rgba(11,33,58,.3)}html[lang=tr] .lang-btn[data-lang=tr]{display:none!important}html[lang=en] .lang-btn[data-lang=en]{display:none!important}.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media (prefers-reduced-motion:no-preference){@supports ((animation-timeline:view()) and (animation-range:entry)){@keyframes revealUp{from{opacity:0;transform:translateY(40px)}}.scroll-reveal{animation:revealUp auto linear both;animation-timeline:view();animation-range:entry 10% cover 40%;will-change:transform,opacity}}}.reveal-init{opacity:0;transform:translateY(30px);will-change:transform,opacity;transition:opacity .8s cubic-bezier(.25, 1, .5, 1),transform .8s cubic-bezier(.25, 1, .5, 1)}.reveal-active{opacity:1;transform:translateY(0)}@media (max-width:1024px){.hero h1{font-size:3.2rem}.services-grid{grid-template-columns:1fr 1fr}.service-card:last-child{grid-column:span 2}.booking-grid,.webinar-grid{grid-template-columns:1fr;gap:3rem}.footer-grid{grid-template-columns:1fr 1fr;gap:3rem}.footer-bio-col{grid-column:span 2}}@media (max-width:768px){.section{padding:2.5rem 0}.section-title{font-size:2.25rem}.hero{min-height:auto;padding:140px 0 60px 0}.hero-grid{grid-template-columns:1fr;gap:3rem}.hero h1{font-size:2.5rem}.hero-visual{justify-content:center}.why-grid{grid-template-columns:1fr;gap:3rem}.about-grid{grid-template-columns:1fr;gap:3rem}.about-image{height:350px}.services-grid{grid-template-columns:1fr}.service-card:last-child{grid-column:span 1}.form-group-grid{grid-template-columns:1fr}.form-group.full-width{grid-column:span 1}.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}@media (max-width:480px){.hero-ctas{flex-direction:column;align-items:stretch}.why-badge-list{grid-template-columns:1fr;gap:1rem}.booking-form-wrap{padding:1.5rem}.footer-grid{grid-template-columns:1fr}.footer-bio-col{grid-column:span 1}.footer-bottom{flex-direction:column;gap:1rem;text-align:center}}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('/assets/hero-bg.webp') no-repeat center center/cover}.blog-back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);font-size:.875rem;font-weight:600;text-decoration:none;margin-bottom:2rem}.blog-post-main{padding:3.5rem 0 1.5rem}.blog-post-article{max-width:760px;margin:0 auto}.blog-post-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--text-muted);margin-bottom:1rem}.blog-post-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem, 4vw, 2.8rem);font-weight:700;color:var(--primary);line-height:1.25;margin-bottom:2.5rem}.blog-post-body{font-size:1.05rem;line-height:1.85;color:var(--text-dark)}.blog-summary{background:rgba(11,33,58,.04);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1rem 1.25rem;margin:1.25rem 0 1.75rem;font-size:.95rem;line-height:1.65;color:var(--text-dark)}.blog-callout{background:hsla(43,60%,95%,.85);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:.95rem;line-height:1.7;color:var(--text-dark)}.blog-post-body p{margin-bottom:1.25rem}.blog-post-body h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;font-weight:700;color:var(--primary);margin:2.5rem 0 .9rem;padding-bottom:.4rem;border-bottom:2px solid hsla(43,60%,52%,.25)}.blog-post-body h3{font-size:1.15rem;font-weight:600;color:var(--primary);margin:1.75rem 0 .6rem}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Çocuklara Erken İş Deneyimi Neden Şart? PISA 2025 Verisiyle</title>
+  <meta name="description" content="PISA 2025: Türkiye problem çözmede geride, devamsızlık %53. Akademik başarının göstermediği şeyi iş deneyimi kapatır — PISA verisi…">
+  <meta name="keywords" content="PISA 2025 Türkiye sonuçları, erken iş deneyimi eğitim, öğrenci staj önemi, PISA hesaplamalı problem çözme, okul devamsızlığı Türkiye, uluslararası okul farkı, PISA OECD Türkiye, iş dünyası entegrasyonu eğitim, PISA 2025 Turkey results, early work experience education, PISA computational problem solving, school absenteeism Turkey">
+  <meta name="author" content="Özlem Çimen – Edualist">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/tr/blog/pisa-2025-erken-is-deneyimi/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/tr/blog/pisa-2025-erken-is-deneyimi/">
+  <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/blog/pisa-2025-early-work-experience/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/tr/blog/pisa-2025-erken-is-deneyimi/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type"        content="article">
+  <meta property="og:locale"       content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title"       content="Çocuklara Erken İş Deneyimi Neden Şart? PISA 2025 Verisiyle">
+  <meta property="og:description" content="PISA 2025: Türkiye problem çözmede geride, devamsızlık %53. Akademik başarının göstermediği şeyi iş deneyimi kapatır — PISA verisi, araştırma bulguları ve pratik çerçeve.">
+  <meta property="og:url"         content="https://www.edualist.com/tr/blog/pisa-2025-erken-is-deneyimi/">
+  <meta property="og:image"       content="https://www.edualist.com/assets/blog/thumb-pisa-2025-erken-is-deneyimi.webp">
+  <meta property="article:published_time" content="2026-09-11">
+  <meta property="article:modified_time" content="2026-11-17">
+  <meta property="article:author" content="Özlem Çimen">
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Çocuklara Erken İş Deneyimi Neden Şart? PISA 2025 Verisiyle | Edualist">
+  <meta name="twitter:description" content="PISA 2025 verilerine göre Türk öğrencilerin %53'ü okul atlıyor, hesaplamalı problem çözme OECD'nin altında. Çözüm: erken iş hayatı deneyimi.">
+  <meta name="twitter:image"       content="https://www.edualist.com/assets/blog/thumb-pisa-2025-erken-is-deneyimi.webp">
+
+
+  <link rel="preload" as="image" href="../../assets/hero-bg.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="style" href="../../styles.css?v=16">
+  <link rel="stylesheet" href="../../styles.css?v=16" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../../styles.css?v=16"></noscript>
+  <style>body{background:hsl(35,40%,98%);margin:0}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('../../assets/hero-bg.webp') no-repeat center center/cover}</style>
+
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Çocuklara Erken İş Deneyimi Neden Şart? PISA 2025 Verisiyle",
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.edualist.com/#ozlem-cimen",
+    "name": "Özlem Çimen",
+    "jobTitle": "Uluslararası Eğitim Danışmanı",
+    "url": "https://www.edualist.com/hakkimda/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.edualist.com/#organization",
+    "name": "Edualist",
+    "url": "https://www.edualist.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.edualist.com/assets/favicon.svg"
+    }
+  },
+  "inLanguage": "tr",
+  "datePublished": "2026-09-11T00:00:00+00:00",
+  "dateModified": "2026-11-16T00:00:00+00:00",
+  "wordCount": 3000,
+  "url": "https://www.edualist.com/tr/blog/pisa-2025-erken-is-deneyimi/",
+  "image": "https://www.edualist.com/assets/blog/thumb-pisa-2025-erken-is-deneyimi.webp",
+  "description": "PISA 2025 Türkiye sonuçları analizi: fen ve okumada OECD üzeri performans, hesaplamalı problem çözme açığı, %53 devamsızlık ve erken iş deneyiminin bu boşluğu kapatmadaki rolü.",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-summary",
+      ".blog-post-title"
+    ]
+  },
+  "keywords": [
+    "Deneyimi",
+    "Dubai uluslararası okul",
+    "Edualist",
+    "Erken",
+    "Neden",
+    "Çocuklara"
+  ]
+}</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.edualist.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.edualist.com/tr/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "PISA 2025 ve Erken İş Deneyimi", "item": "https://www.edualist.com/tr/blog/pisa-2025-erken-is-deneyimi/" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "PISA 2025'te Türkiye nasıl bir performans sergiledi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Türkiye, PISA 2025'te fen bilimleri ve okumada OECD ortalamasının üzerinde, matematikte OECD ortalamasına yakın puan aldı. 91 ülke arasında 2022'ye kıyasla üç alanda birden ilerleme kaydeden az sayıda ülkeden biri oldu. Ancak hesaplamalı problem çözme becerisinde OECD ortalamasının altında kaldı ve öğrencilerin %53'ü sınav öncesi iki haftada en az bir gün okulu atladı."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Erken iş deneyimi akademik başarıyı nasıl etkiler?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PISA 2025 verileri, hedef belirleme ve öz-düzenlemenin bilimsel performansla güçlü biçimde ilişkili olduğunu gösteriyor. İş dünyasına erken dahil olan öğrenciler bu becerileri doğal ortamda geliştirir: gerçek projeler, gerçek son tarihler ve gerçek geri bildirim. Ayrıca okula olan motivasyon ve bağlılık artar — devamsızlığın tam tersi yönünde."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "EduEntry nedir ve öğrencilere nasıl yardımcı olur?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "EduEntry (eduentry.com), lise ve üniversite öğrencilerini okul hayatları devam ederken uluslararası staj ve iş deneyimi fırsatlarıyla buluşturan bir platformdur. Dubai ve uluslararası iş ortamlarında staj imkânı sunar; PISA'nın ölçtüğü hesaplamalı düşünme ve problem çözme becerilerini gerçek iş hayatında geliştirmeyi mümkün kılar."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Türk öğrencilerin PISA'da en zayıf olduğu alan nedir?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PISA 2025'in ilk kez ölçtüğü hesaplamalı problem çözme becerisinde Türkiye OECD ortalamasının altında kaldı. Üst performans (Level 5-6) oranları da düşük: matematikte %8, fende %7, okumada sadece %4. Bu oranlar Singapur (%37 matematikde Level 5-6), Çin ve Japonya gibi ülkelerin çok gerisinde."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Türkiye'de okul devamsızlığı ne kadar yüksek?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PISA 2025 verilerine göre Türkiye'de 15 yaşındaki öğrencilerin %53'ü sınav öncesi iki haftada en az bir gün okulu atladı. OECD ortalaması %22. Bu, Türkiye'nin devamsızlık oranının OECD ortalamasının 2,4 katı olduğu anlamına geliyor."
+        }
+      }
+    ]
+  }
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
+  </script>
+  <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+    <nav class="header-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="/tr/" class="logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/tr/dubai/">Dubai'de Okul</a></li>
+        <li><a href="/tr/#services">Hizmetler</a></li>
+        <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+        <li><a href="/tr/blog/" class="nav-blog-highlight">Blog</a></li>
+        <li><a href="/tr/hakkimda/">Hakkımızda</a></li>
+        <li><a href="/tr/uluslararasi-okul-danismanligi/">İletişim</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="lang-toggle" role="group">
+          <button class="lang-btn" id="langTR" onclick="setLang('tr')">🇹🇷 TR</button>
+          <button class="lang-btn" id="langEN" onclick="setLang('en')">🇬🇧 EN</button>
+        </div>
+        <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="padding:0.45rem 1rem;font-size:0.85rem">Görüşme Planla</a>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Menüyü aç">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- POST HERO -->
+  <section class="blog-post-hero">
+    <div class="container">
+      <a href="/tr/blog/" class="blog-back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        <span>Blog'a Dön</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- POST CONTENT -->
+  <main class="blog-post-main">
+    <div class="container">
+      <article class="blog-post-article">
+
+        <div class="blog-post-meta">
+          <span>11 Eylül 2026</span>
+          <span><a href="../../hakkimda/" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(219,175,46,0.4)">Özlem Çimen</a></span>
+          <span>
+            <span>13 dakika okuma</span>
+          </span>
+          <span>Güncellendi: 13 Kasım 2026</span>
+        </div>
+
+        <h1 class="blog-post-title">
+          <span>PISA 2025 ve Erken İş Deneyimi: Türk Öğrenciler İçin Eksik Halka</span>
+        </h1>
+
+        <div class="blog-summary">
+          <strong><span>Kısa Cevap</span></strong>
+          <p>PISA 2025 Türkiye sonuçları iki zıt tablo sunuyor: fen ve okumada OECD ortalamasının üzerindeyiz, ama geleceğin en kritik becerisi olan hesaplamalı problem çözme OECD ortalamasının <strong>altında</strong>. Üstelik öğrencilerin <strong>%53'ü</strong> sınav öncesi iki haftada okulu atlıyor — OECD ortalamasının 2,4 katı. Bu veriler, okul başarısının tek başına yetmediğini açıkça ortaya koyuyor. Eksik halka: gerçek iş hayatı deneyimi. <a href="https://eduentry.com" target="_blank" rel="noopener noreferrer">EduEntry</a>, öğrencilerin okul hayatları devam ederken uluslararası staj deneyimi edinmesini sağlıyor.</p>
+        </div>
+
+        <!-- TURKISH CONTENT -->
+        <div class="blog-post-body">
+
+          <p>8 Eylül 2026'da <a href="https://www.oecd.org/pisa/" target="_blank" rel="noopener noreferrer">OECD PISA</a>, 91 ülke ve ekonomiden 760.000'den fazla 15 yaşındaki öğrencinin katıldığı <a href="../pisa-2025-turkiye-sonuclari/">PISA 2025 sonuçlarını</a> açıkladı. Türkiye'den 203 okulda 7.702 öğrenci sınava katıldı ve temsil ettikleri yaklaşık 920.900 kişilik bir neslin tablosunu ortaya çıkardı. Sonuçlar yüzeysel bakışta iyimser görünüyor — ama derine inince önemli uyarılar veriyor.</p>
+
+          <p>Bu yazıda PISA 2025 Türkiye verilerini olduğu gibi aktarıyorum: ne iyi, ne endişe verici, neyi değiştirmemiz gerekiyor. Ve bu tablonun gözden kaçırdığı bir boyutu ele alıyorum: erken iş deneyiminin Türk öğrencilerin küresel rekabete hazırlanmasındaki kritik rolü. Lise öğrencisinin iş deneyimine nasıl adım atabileceğini merak ediyorsanız <a href="/tr/blog/lise-ogrencisi-staj-is-deneyimi/" style="color:var(--accent)">lise öğrencisi iş deneyimi rehberimize</a> bakabilirsiniz; bu deneyimi üniversite başvurusunda nasıl değerlendireceğinizi de <a href="/tr/blog/universitede-fark-yaratan-aktiviteler/" style="color:var(--accent)">üniversite başvurusunda fark yaratan aktiviteler</a> yazımızda ele aldık.</p>
+
+          <h2>PISA 2025 Türkiye Sonuçları: Olumlu Haberler Önce</h2>
+
+          <p>Dürüst bir değerlendirme için önce gerçek başarıları teslim etmek gerekiyor. Türkiye, PISA 2025'te matematik, fen ve okuma alanlarında <strong>2022'ye göre üç alanda birden ilerleme kaydeden</strong> az sayıda ülkeden biri. Bu, küçümsenmemesi gereken bir performans.</p>
+
+          <div style="overflow-x:auto;margin:1.5rem 0;">
+            <table class="blog-cost-table">
+              <thead>
+                <tr>
+                  <th>Alan</th>
+                  <th>Türkiye — Level 2+ Oranı</th>
+                  <th>OECD Ortalaması</th>
+                  <th>Fark</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Fen Bilimleri</strong></td>
+                  <td>%81</td>
+                  <td>%74</td>
+                  <td style="color:green;font-weight:600;">+7 puan üstünde</td>
+                </tr>
+                <tr>
+                  <td><strong>Okuma</strong></td>
+                  <td>%76</td>
+                  <td>%69</td>
+                  <td style="color:green;font-weight:600;">+7 puan üstünde</td>
+                </tr>
+                <tr>
+                  <td><strong>Matematik</strong></td>
+                  <td>%64</td>
+                  <td>%65</td>
+                  <td style="color:#888;">OECD ortalamasına yakın</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>2015'e kıyasla daha da çarpıcı: düşük performanslı öğrenci (Level 2 altı) oranı matematikte <strong>16 puan</strong>, fende <strong>25 puan</strong> azaldı. Türkiye bu alanda gerçek bir ilerleme kaydetti.</p>
+
+          <div class="blog-personal-note">
+            <picture>
+              <source srcset="../../assets/founder-avatar-104.webp" type="image/webp">
+              <img src="../../assets/founder-avatar-104.webp" alt="Özlem Çimen" class="blog-personal-note-img" width="52" height="52" loading="lazy" decoding="async">
+            </picture>
+            <div class="blog-personal-note-body">
+              <span class="blog-personal-note-name">Özlem Çimen — Koçtan not</span>
+              <p>Bu iyileşmeler gerçek. Türk öğrencilerin güçlü matematik ve fen temeli uluslararası okullarda da kendini gösteriyor — bunu 20 yıllık deneyimimde defalarca gözlemledim. Ama "ortalamanın biraz üzerindeyiz" cümlesini bir başarı çıtası olarak kutlamak, asıl soruyu görmezden gelmek demek: küresel rekabette neredeyiz ve nereye ulaşmamız gerekiyor?</p>
+            </div>
+          </div>
+
+          <h2>Endişe Verici Tablo: Üç Kritik Bulgu</h2>
+
+          <h3>1. Üst Performans Oranı Küresel Liderlerden Çok Geride</h3>
+
+          <p>PISA'da Level 2 ve üzeri "temel yeterlilik" eşiğidir. Ama küresel rekabette önemli olan sadece eşiği geçmek değil — üst çeyreğe girmek. İşte Türkiye'nin gerçek tablosu:</p>
+
+          <div style="overflow-x:auto;margin:1.5rem 0;">
+            <table class="blog-cost-table">
+              <thead>
+                <tr>
+                  <th>Alan</th>
+                  <th>Türkiye — Level 5-6 (Üst Performans)</th>
+                  <th>OECD Ort.</th>
+                  <th>Singapur</th>
+                  <th>Çin (B-S-J-Z)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Matematik</strong></td>
+                  <td>%8</td>
+                  <td>%8</td>
+                  <td>%37</td>
+                  <td>%54</td>
+                </tr>
+                <tr>
+                  <td><strong>Fen</strong></td>
+                  <td>%7</td>
+                  <td>%7</td>
+                  <td>—</td>
+                  <td>—</td>
+                </tr>
+                <tr>
+                  <td><strong>Okuma</strong></td>
+                  <td>%4</td>
+                  <td>%6</td>
+                  <td>—</td>
+                  <td>—</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>Türkiye OECD ortalamasında — ama küresel iş hayatında rekabet etmesi gereken ülkeler OECD ortalamasında değil, üst çeyrekte. Singapur'da matematikte her 3 öğrenciden 1'i en üst seviyede. Türkiye'de ise 12'de 1.</p>
+
+          <h3>2. Hesaplamalı Problem Çözme: Yapay Zeka Çağının Kritik Becerisi — OECD'nin Altında</h3>
+
+          <p>PISA 2025, tarihinde ilk kez <strong>hesaplamalı problem çözme</strong> becerisini ölçtü. Bu, kodlama değil — algoritmik düşünme, veriyi yorumlama, dijital ortamda mantık kurma. Yapay zekanın işgücü piyasasını dönüştürdüğü çağda bu beceri, okuma ve matematiğin önüne geçiyor. Ve Türkiye bu alanda OECD ortalamasının <strong>altında</strong> kaldı.</p>
+
+          <div class="blog-callout">
+            <strong>Neden önemli?</strong> Bir öğrenci iyi matematik biliyor olabilir ama gerçek bir problemi adımlara bölüp algoritmik bir çözüm üretemiyorsa, işverenlerin aradığı profil değil. PISA 2025 verileri bu uçurumu ilk kez sayısal olarak ortaya koydu.
+          </div>
+
+          <p>Dikkat çekici bir bulgu daha: Türkiye'de öğrencilerin <strong>%52'si</strong> AI chatbot'ları haftada en az bir kez okul işleri için kullanıyor (OECD: %46). Araç kullanımı yüksek ama hesaplamalı düşünme becerisi düşük. Bu, AI araçlarını <em>kullanan</em> ama AI çağında <em>değer yaratan</em> profili geliştiremeyen bir tabloyu işaret ediyor.</p>
+
+          <h3>3. Devamsızlık Krizi: Okulla Bağ Kopuyor</h3>
+
+          <p>PISA 2025'in en çarpıcı Türkiye bulgularından biri bu:</p>
+
+          <div style="overflow-x:auto;margin:1.5rem 0;">
+            <table class="blog-cost-table">
+              <thead>
+                <tr>
+                  <th>Gösterge</th>
+                  <th>Türkiye</th>
+                  <th>OECD Ortalaması</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Sınav öncesi 2 haftada en az 1 gün okul atlayan</td>
+                  <td><strong>%53</strong></td>
+                  <td>%22</td>
+                </tr>
+                <tr>
+                  <td>En az 1 ders atlayan</td>
+                  <td><strong>%41</strong></td>
+                  <td>%24</td>
+                </tr>
+                <tr>
+                  <td>Okula geç gelen</td>
+                  <td><strong>%49</strong></td>
+                  <td>%50</td>
+                </tr>
+                <tr>
+                  <td>"Okul zaman kaybı" diyen</td>
+                  <td><strong>%28</strong></td>
+                  <td>%24</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>Her iki Türk öğrenciden biri, en kritik dönemde — PISA sınavı haftasında bile — okulu atlıyor. Ve bu oran 2018'den bu yana değişmedi: 2018'de %52, 2022'de %53, 2025'te %53.</p>
+
+          <p>Bu bir tesadüf değil, yapısal bir sorun. Öğrenciler motivasyonlarını kaybettiklerinde önce devamsızlığa başlıyorlar — bu, dünyanın her yerinde eğitimcilerin bildiği bir örüntü. Ve bu tablonun kökeninde okulun "gerçek hayatla" bağını yitirmesi yatıyor.</p>
+
+          <h2>PISA'nın Görmediği Şey: İş Hayatına Hazırlık</h2>
+
+          <p>PISA güçlü bir araç ama sınırlı: akademik bilgiyi ve bazı bilişsel becerileri ölçüyor. İş hayatında başarıyı belirleyen çok sayıda beceriyi ölçemiyor — çünkü bu beceriler sınıf ortamında gelişmiyor.</p>
+
+          <p>Düşünün: bir 15 yaşındaki fen testinde %81 başarı oranına sahip bir ülkedeyiz. Ama aynı ülkede işverenler, yeni mezunların "gerçek projelerde nasıl çalışılacağını bilmediğinden", "deadline yönetimini beceremediğinden", "müşteri iletişimi kuramadığından" yakınıyor.</p>
+
+          <p>Bu çelişki rastlantı değil. Akademik başarı ile iş hayatı hazırlığı arasındaki uçurum, Türkiye'nin eğitim sisteminin yapısal bir özelliği. Ve bu uçurum, öğrenci yurtdışına gittiğinde — <a href="../dubai-egitim-sistemi/">Dubai</a>, İngiltere veya başka bir ülkede uluslararası bir okula başladığında — daha da belirgin hale geliyor.</p>
+
+          <h2>Erken İş Deneyiminin Akademik Performansa Etkisi</h2>
+
+          <p>PISA 2025 verileri içinde ilginç bir bulgu var: Türkiye'de hedef belirleme indeksinde 1 birimlik artış, fen performansında <strong>7 puan</strong> artışa karşılık geliyor — OECD ortalaması (3 puan) ile karşılaştırıldığında bu oran çok yüksek. Başka bir deyişle: hedef odaklı davranmayı öğrenen Türk öğrenciler, bu beceriden OECD ortalamasının iki katından fazla fayda sağlıyor.</p>
+
+          <p>İş hayatı tam da bu becerileri geliştirir:</p>
+
+          <ul>
+            <li><strong>Hedef belirleme:</strong> Her proje bir teslim tarihi, her görev bir sonuç gerektiriyor</li>
+            <li><strong>Öz-düzenleme:</strong> Patronun hatırlatmasını beklemeden çalışmayı öğrenmek</li>
+            <li><strong>Gerçek geri bildirim:</strong> "87 aldın" değil, "bu raporu yeniden yaz" — sonuçlar anlık ve somut</li>
+            <li><strong>Problem çözme baskısı:</strong> Sorunlar sınav sorusu gibi temiz değil, gürültülü ve belirsiz</li>
+            <li><strong>İletişim:</strong> Bir fikri yazılı ve sözlü olarak aktarabilmek — PISA'nın ölçemediği ama işverenlerin ödediği beceri</li>
+          </ul>
+
+          <p>Araştırmalar, iş hayatıyla erken tanışan öğrencilerin okula olan bağlılığının da arttığını gösteriyor. Devamsızlık verilerini hatırlayın: öğrenciler okulun neden önemli olduğunu anlayamazlarsa bağı kopuyor. Gerçek bir proje deneyimi, sınıf konularını somut bir anlam kazandırıyor — "matematiği nerede kullanacağım" sorusu cevap buluyor.</p>
+
+          <h2>Hesaplamalı Problem Çözme Açığını Kapatmak</h2>
+
+          <p>Türkiye'nin OECD'nin altında kaldığı tek alan hesaplamalı problem çözme. Bu beceri sınıfta öğretmek için en zor olan beceri — çünkü gerçek bağlam olmadan öğretilemiyor.</p>
+
+          <p>Hesaplamalı düşünme şunları kapsıyor:</p>
+
+          <ul>
+            <li>Karmaşık bir problemi küçük parçalara bölmek (ayrıştırma)</li>
+            <li>Örüntü tanıma</li>
+            <li>Genel bir çözümü somut adımlara çevirmek (algoritmik düşünme)</li>
+            <li>Belirsizlik ve eksik veriyle karar vermek</li>
+          </ul>
+
+          <p>Bunların hepsi gerçek iş projelerinde doğal olarak karşılaşılan durumlar. Bir stajyer için "müşteri şikayetlerini kategorize et ve hangi ürünün en fazla soruna yol açtığını bul" görevi, aslında hesaplamalı düşünmenin tam ortasında bir egzersiz.</p>
+
+          <div class="blog-callout">
+            <strong>Singapur farkı nereden geliyor?</strong> Singapur'da matematikte Level 5-6 oranı %37. Bu sadece iyi matematik öğretiminin sonucu değil — Singapur eğitim sisteminde problem çözme, gerçek dünya bağlamı ve erken kariyer keşfi müfredatın ayrılmaz bir parçası. Türkiye'de ise konu anlatımı ve sınav hazırlığı odaklı bir sistem var.
+          </div>
+
+          <h2>EduEntry: Okuldayken İş Hayatının İçine Girmek</h2>
+
+          <p>Tam bu noktada <a href="https://eduentry.com" target="_blank" rel="noopener noreferrer"><strong>EduEntry</strong></a> devreye giriyor.</p>
+
+          <p>EduEntry, lise ve üniversite öğrencilerini okul hayatları <em>devam ederken</em> gerçek iş deneyimiyle buluşturan bir platform. Dubai ve uluslararası iş ortamlarındaki şirketlerde staj fırsatları sunuyor — ve bunu yaparken akademik takvimle uyumlu bir yapı sağlıyor.</p>
+
+          <p>Neden bu önemli? Çünkü Türkiye'de ve yurt dışındaki Türk ailelerin büyük çoğunluğu iş deneyimini "üniversite sonrası" bir konu olarak görüyor. Oysa iş hayatının gerektirdiği beceriler ne mezuniyet gecesinde ne de ilk işe başlama gününde ortaya çıkıyor — bunlar yıllar içinde, gerçek deneyimle ve erken başlanarak kazanılıyor.</p>
+
+          <h3>EduEntry ile Neler Kazanılıyor?</h3>
+
+          <ul>
+            <li><strong>Gerçek proje deneyimi:</strong> Şirket ortamında görev almak, ekip dinamiklerini anlamak</li>
+            <li><strong>Hesaplamalı düşünme pratiği:</strong> Belirsiz ve karmaşık sorunları yapılandırmayı öğrenmek</li>
+            <li><strong>İngilizce iş iletişimi:</strong> Uluslararası okullarda başarı için kritik olan dili gerçek ortamda kullanmak</li>
+            <li><strong>Özgeçmiş ve referans:</strong> Üniversite başvurularında Türk öğrencileri diğerlerinden ayıran en güçlü unsur</li>
+            <li><strong>Motivasyon ve okul bağlılığı:</strong> "Neden okuyorum?" sorusunun cevabı somut hale geliyor</li>
+          </ul>
+
+          <p>PISA 2025 verisini hatırlayın: Türk öğrencilerin <strong>%68'i</strong> zorlandığında ek çaba harcadığını bildiriyor — OECD ortalaması %60. Türk öğrencilerin azmi OECD'nin üzerinde. Sorun azim değil, bu azmi kanalize edecek gerçek hederin ve anlamlı deneyimlerin eksikliği.</p>
+
+          <h2>Dubai'deki Türk Aileler İçin Özel Not</h2>
+
+          <p>Dubai'de 5.000'den fazla Türk öğrenci <a href="../international-school-nedir/">uluslararası okullarda</a> eğitim görüyor. Bu öğrencilerin büyük çoğunluğu KHDA Outstanding veya Very Good dereceli okullarda — yani akademik açıdan sağlam bir zeminde. Ama üniversite başvurularında Singapurlu, Hindistanlı ve İngiliz akranlarıyla yarışırken sadece not ortalaması yetmiyor.</p>
+
+          <p>Dubai'nin iş ekosistemi — startup'lardan uluslararası şirketlere, teknoloji firmalarından lojistik devlerine kadar — staj konusunda küresel standartlarda fırsatlar sunuyor. EduEntry tam da bu ekosistemi Türk öğrenciler için erişilebilir kılıyor.</p>
+
+          <div class="blog-callout" style="background:hsla(43,60%,88%,0.5);border-left:4px solid var(--accent);">
+            <strong>PISA 2025 verisinden doğrudan çıkarım:</strong> Türkiye'de öğrencilerin %79'u gelecekteki işlerinde çevreyi korumaya katkıda bulunmak istediklerini söylüyor — OECD ortalaması %62. Türk öğrenciler anlam arıyor. EduEntry gibi platformlar bu anlam arayışına somut bir çerçeve sunuyor: "Öğrendiklerimi gerçek bir işte uyguluyorum."
+          </div>
+
+          <h2>Ebeveynler İçin Pratik Çerçeve</h2>
+
+          <p>PISA 2025 bulgularını ve erken iş deneyiminin önemini göz önünde bulundurarak şu soruları kendinize sorun:</p>
+
+          <ol class="blog-steps">
+            <li>
+              <span class="blog-step-num">1</span>
+              <div><strong>Çocuğunuz "okul neden önemli?" sorusuna somut bir cevap verebiliyor mu?</strong> Veremiyorsa devamsızlık ve motivasyon sorunları kaçınılmaz hale gelir. İş deneyimi bu soruyu cevaplar.</div>
+            </li>
+            <li>
+              <span class="blog-step-num">2</span>
+              <div><strong>Öğrendiği konular gerçek problemlerle bağlanıyor mu?</strong> Hesaplamalı düşünme becerisi kitaptan değil, gerçek projelerden geliyor. PISA 2025 bunu sayısal olarak doğruladı.</div>
+            </li>
+            <li>
+              <span class="blog-step-num">3</span>
+              <div><strong>Üniversite başvurusunda ne fark yaratacak?</strong> İngiliz, Amerikalı ve Singapurlu akranları arasında Türk öğrencileri öne çıkaran en güçlü unsur: gerçek iş deneyimi ve güçlü referanslar.</div>
+            </li>
+            <li>
+              <span class="blog-step-num">4</span>
+              <div><strong>Staj için "üniversiteye kadar bekleyelim" mantığı ne kadar riskli?</strong> Erken başlayan öğrenciler, ilk stajda öğrenme sürecini geçirmiş olarak üniversiteye başlıyor. Geç başlayanlar bu süreci okul yıllarında yaşıyor.</div>
+            </li>
+            <li>
+              <span class="blog-step-num">5</span>
+              <div><strong><a href="https://eduentry.com" target="_blank" rel="noopener noreferrer">EduEntry</a>'yi incelediniz mi?</strong> Dubai ve uluslararası ortamlarda, okul takvimiyle uyumlu, Türk öğrencilere yönelik staj programları sunuyor.</div>
+            </li>
+          </ol>
+
+          <h2>Sonuç: PISA'yı Doğru Okumak</h2>
+
+          <p>PISA 2025 Türkiye için şunu söylüyor: temel yetkinlik alanında ilerliyoruz. Bu gerçek ve önemli. Ama aynı veri şunu da söylüyor: hesaplamalı düşünmede gerideyiz, üst performans oranlarımız küresel liderlerden çok uzakta ve her iki öğrenciden biri okulla gerçek bir bağ kuramıyor.</p>
+
+          <p>Bu tablonun çözümü sadece daha iyi sınav hazırlığı değil. Çözüm, öğrencileri okul hayatlarının içindeyken gerçek dünyayla buluşturmak — onlara "neden öğreniyorum" sorusunu cevaplayan somut bir deneyim sunmak.</p>
+
+          <p>Erken iş hayatına katılım, PISA'nın ölçtüğü ama sistemin yeterince geliştirmediği becerilerin —hedef belirleme, öz-düzenleme, hesaplamalı düşünme — en doğal öğrenme ortamını oluşturuyor. Ve <a href="https://eduentry.com" target="_blank" rel="noopener noreferrer">EduEntry</a>, bu fırsatı Türk öğrenciler için erişilebilir hale getiriyor.</p>
+
+        </div>
+
+        <!-- ENGLISH CONTENT -->
+
+        <aside class="blog-author-box" style="display:flex;gap:1.1rem;align-items:flex-start;margin:2.5rem 0;padding:1.4rem 1.5rem;border:1px solid var(--border-card,rgba(11,33,58,.08));border-left:3px solid var(--accent,#DBAF2E);border-radius:10px;background:var(--bg-card,rgba(11,33,58,.02))">
+          <picture>
+            <source srcset="/assets/founder-avatar-160.webp" type="image/webp">
+            <img src="/assets/founder-avatar-160.webp" alt="Özlem Çimen" width="72" height="72" loading="lazy" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;flex-shrink:0;border:2px solid var(--accent,#DBAF2E)">
+          </picture>
+          <div>
+            <p style="margin:0;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Yazar</p>
+            <p style="margin:.15rem 0 .4rem;font-size:1.1rem;font-weight:700"><a href="/tr/hakkimda/" style="color:var(--primary,#0b213a);text-decoration:none">Özlem Çimen</a></p>
+            <p style="margin:0;font-size:.95rem;line-height:1.7">Uluslararası eğitim danışmanı ve Edualist'in kurucusu. 20 yılı aşkın süre TED İstanbul Koleji, ENKA Okulları ve IICS'te öğretmen, bölüm başkanı ve yönetici olarak çalıştı; çocuklarını 5 ülkede uluslararası okullarda büyüttü.</p>
+            <p style="margin:.5rem 0 0;font-size:.9rem"><a href="/tr/hakkimda/" style="color:var(--accent-hover,#b8921f);font-weight:600">Özlem Çimen hakkında →</a></p>
+          </div>
+        </aside>
+        <aside class="blog-cluster-box" style="margin:2rem 0;padding:1.4rem 1.5rem;border-radius:10px;background:var(--bg-warm-secondary,#f3efe8)">
+          <p style="margin:0 0 .8rem;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Bu konudaki tüm rehberler</p>
+          <p style="margin:0 0 .9rem;font-size:1.15rem;font-weight:700;color:var(--primary,#0b213a)">PISA ve Geleceğin Becerileri</p>
+          <ul style="margin:0;padding-left:1.1rem;columns:2 260px;column-gap:2rem;line-height:1.6">
+            <li style="break-inside:avoid"><a href="/tr/blog/yapay-zekaya-direncli-meslekler/" style="color:var(--primary,#0b213a)">Çocuğumu Geleceğe Nasıl Hazırlarım? 4 Beceri</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/gelecegin-meslekleri-ebeveyn-sorulari/" style="color:var(--primary,#0b213a)">Geleceğin Meslekleri 2030: 8 Soru, 8 Net Yanıt</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/gelecekte-hangi-meslekler-onem-kazanacak/" style="color:var(--primary,#0b213a)">Gelecekte Hangi Meslekler Önem Kazanacak?</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/yapay-zekaya-direncli-meslekler/" style="color:var(--primary,#0b213a)">Yapay Zekadan Etkilenmeyen 65 Meslek</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/pisa-nedir/" style="color:var(--primary,#0b213a)">PISA Nedir? Puan Hesaplama ve 2025 Sonuçları</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/pisa-2025-turkiye-sonuclari/" style="color:var(--primary,#0b213a)">PISA 2025 Türkiye Sonuçları: Türkiye Kaçıncı?</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/turkiye-egitim-sistemi-neden-yetmiyor/" style="color:var(--primary,#0b213a)">Türkiye Eğitim Sistemi Neden Yetmiyor?</a></li>
+          </ul>
+        </aside>
+        <!-- FAQ -->
+        <div class="blog-faq">
+          <h2>Sık Sorulan Sorular</h2>
+
+          <div class="faq-item">
+            <h3 class="faq-q">PISA 2025'te Türkiye nasıl bir performans sergiledi?</h3>
+            <p class="faq-a">Türkiye fen ve okumada OECD ortalamasının üzerinde, matematikte OECD ortalamasına yakın puan aldı. 2022'ye kıyasla üç alanda birden ilerleme kaydeden nadir ülkelerden biri. Ama hesaplamalı problem çözmede OECD ortalamasının altında kaldı ve öğrencilerin %53'ü sınav öncesi 2 haftada en az 1 gün okulu atladı.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q">Erken iş deneyimi akademik başarıyı nasıl etkiler?</h3>
+            <p class="faq-a">PISA 2025 verileri hedef belirleme ve öz-düzenlemenin bilimsel performansla güçlü biçimde ilişkili olduğunu gösteriyor. Türkiye'de bu ilişki OECD ortalamasının iki katından fazla. İş hayatı bu becerileri gerçek bağlamda geliştirir; ayrıca okula olan bağlılık ve motivasyonu artırır.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q">EduEntry nedir?</h3>
+            <p class="faq-a">EduEntry (eduentry.com), lise ve üniversite öğrencilerini okul hayatları devam ederken uluslararası staj ve iş deneyimi fırsatlarıyla buluşturan bir platform. Dubai ve uluslararası iş ortamlarında akademik takvimle uyumlu staj programları sunuyor.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q">Türk öğrencilerin PISA 2025'teki en zayıf alanı nedir?</h3>
+            <p class="faq-a">Hesaplamalı problem çözme — PISA'nın 2025'te ilk kez ölçtüğü ve yapay zeka çağında en kritik iş becerisi. Türkiye bu alanda OECD ortalamasının altında. Üst performans (Level 5-6) oranları da düşük: matematikte %8, fende %7, okumada %4.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q">Türkiye'de okul devamsızlığı ne kadar yüksek?</h3>
+            <p class="faq-a">%53 — OECD ortalamasının (22%) 2,4 katı. Her iki öğrenciden biri sınav öncesi 2 haftada bile okulu atlıyor. Bu oran 2018'den bu yana değişmedi: okul ile gerçek yaşam arasındaki bağın kopukluğunun yapısal bir sonucu.</p>
+          </div>
+        </div>
+
+
+        <!-- CTA -->
+        <div class="blog-post-cta glass">
+          <h3>Çocuğunuzun okul hayatı devam ederken iş deneyimi kazanmasını sağlayın.</h3>
+          <p>EduEntry, Dubai ve uluslararası iş ortamlarında öğrencilerin okul takvimiyle uyumlu staj yapmasını sağlıyor. PISA 2025'in ortaya koyduğu beceri açıklarını kapatmanın en doğal yolu: gerçek deneyim. <a href="https://eduentry.com" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">EduEntry'yi inceleyin →</a></p>
+          <p>Bu konuda kapsamlı rehberimize de göz atın: <a href="/tr/cocugunuzun-potansiyeli/">Çocuğunuzun Akademik Gelişimi: Kapsamlı Rehber →</a></p>
+          
+          <a href="https://eduentry.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">EduEntry'ye Git</a>
+        </div>
+
+        <div class="blog-seo-tags">
+          <span>PISA 2025 Türkiye</span>
+          <span>erken iş deneyimi</span>
+          <span>öğrenci staj</span>
+          <span>EduEntry</span>
+          <span>hesaplamalı problem çözme</span>
+        </div>
+
+      </article>
+    </div>
+
+    <div class="container" style="padding:0 0 2rem;">
+      <p style="margin:0;padding:1rem 1.25rem;background:hsla(43,60%,92%,0.7);border-left:3px solid var(--accent,#DBAF2E);border-radius:0 6px 6px 0;font-size:0.95rem;line-height:1.8;">
+        <strong>İlgili Rehberler:</strong><br>
+        <a href="/tr/blog/pisa-2025-turkiye-sonuclari/" style="color:var(--accent,#DBAF2E);font-weight:500;">PISA 2025 Türkiye Sonuçları: Türkiye Kaçıncı?</a> ·
+        <a href="/tr/blog/turkiye-egitim-sistemi-neden-yetmiyor/" style="color:var(--accent,#DBAF2E);font-weight:500;">Türkiye Eğitim Sistemi Neden Yetmiyor?</a> ·
+        <a href="/tr/blog/gelecekte-hangi-meslekler-onem-kazanacak/" style="color:var(--accent,#DBAF2E);font-weight:500;">Gelecekte Hangi Meslekler Önem Kazanacak?</a>
+      </p>
+    </div>
+  </main>
+
+  <!-- RELATED POSTS -->
+  <section class="blog-related-section">
+    <div class="container">
+      <h2>İlgili Yazılar</h2>
+      <div class="blog-related-grid">
+        <a href="../pisa-2025-turkiye-sonuclari/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-pisa-2025-turkiye-sonuclari.webp" alt="PISA 2025 Türkiye Sonuçları" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>PISA 2025 Türkiye Sonuçları: Rakamlar İyimser Ama Endişe Gerçek</span>
+            </div>
+            <div class="blog-related-card-meta">8 Eylül 2026 · 9 dk</div>
+          </div>
+        </a>
+        <a href="../international-school-nedir/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-international-school-nedir.webp" alt="International School Nedir?" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>International Ne Demek? Uluslararası Okul Tam Rehberi</span>
+            </div>
+            <div class="blog-related-card-meta">Eylül 2026 · 9 dk</div>
+          </div>
+        </a>
+        <a href="../turk-egitim-sisteminden-uluslararasi-okula-gecis/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-gecis.webp" alt="Türkiye Eğitim Sisteminden Uluslararası Okula Geçiş" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>Türk Eğitim Sisteminden Uluslararası Okula Geçiş</span>
+            </div>
+            <div class="blog-related-card-meta">2026 · 10 dk</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Özlem Çimen, 20 yılı aşkın eğitim deneyimiyle uluslararası okul seçimi ve akademik koçluk hizmetlerinde ailelere rehberlik etmektedir.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Hızlı Linkler</h4>
+          <ul class="footer-links">
+            <li><a href="/tr/neden-biz/">Neden Biz?</a></li>
+            <li><a href="/tr/hakkimda/">Hakkımda</a></li>
+            <li><a href="/tr/uluslararasi-okul-danismanligi/">Görüşme Planla</a></li>
+            <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+            <li><a href="/tr/blog/">Blog <span class="nav-count-badge">92</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>İletişim</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div><span>Dubai, Birleşik Arap Emirlikleri</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <div><a href="https://www.linkedin.com/company/myedualist/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. Tüm hakları saklıdır. / All Rights Reserved.</div>
+        <div><a href="/tr/gizlilik-politikasi/" style="color:inherit;opacity:0.7">Gizlilik Politikası</a></div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    
+    const toggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      toggle.classList.toggle('active', open);
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+<script>
+  window.setLang = function (l) {
+    if (l === document.documentElement.lang) return;
+    try { localStorage.setItem('edualist_lang', l); } catch (e) {}
+    document.cookie = 'edualist_lang=' + l + ';path=/;max-age=31536000;samesite=lax';
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    location.href = alt ? new URL(alt.getAttribute('href'), location.href).pathname : '/' + l + '/';
+  };
+  document.querySelectorAll('.lang-btn').forEach(function (b) {
+    var l = b.getAttribute('data-lang') || (b.id === 'langEN' ? 'en' : b.id === 'langTR' ? 'tr' : '');
+    b.classList.toggle('active', l === document.documentElement.lang);
+    if (b.hasAttribute('data-lang')) b.addEventListener('click', function () { setLang(l); });
+  });
+</script>
+  <button class="chatbot-btn" id="chatbot-btn" aria-label="EduBot">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <span class="chatbot-btn-label">EduBot</span>
+  </button>
+  <div class="chatbot-popup" id="chatbot-popup" hidden>
+    <div class="chatbot-popup-header">
+      <span>EduBot</span>
+      <button class="chatbot-popup-close" id="chatbot-close" aria-label="Close">✕</button>
+    </div>
+    <iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe>
+  </div>
+</body>
+</html>

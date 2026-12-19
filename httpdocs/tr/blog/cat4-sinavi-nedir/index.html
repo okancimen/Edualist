@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Google Analytics -->
+  <script>
+    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5KG3GY4CNJ';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "yf8tc516c9");},5000);});</script>
+  <meta charset="UTF-8">
+  <!-- Self-hosted fonts (Latin + Turkish subset): no third-party round trip -->
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.section{padding:4rem 0;position:relative}.section-bg-alt{background-color:var(--bg-warm-secondary)}.section-title-wrapper{text-align:center;margin-bottom:4rem;max-width:700px;margin-left:auto;margin-right:auto}.section-subtitle{font-size:1rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-weight:600;margin-bottom:.75rem;display:block}.section-title{font-size:3rem;margin-bottom:1.5rem;font-weight:600}.section-desc{font-size:1.15rem;color:var(--text-muted)}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.glass-dark{background:rgba(11,33,58,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.08);color:var(--text-light)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-accent{background-color:var(--accent);color:var(--primary);box-shadow:var(--shadow-sm);font-weight:600}.btn-accent:hover{background-color:var(--accent-hover);color:var(--text-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-outline{background-color:transparent;color:var(--primary);border-color:var(--primary)}.btn-outline:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.btn-outline-white{background-color:transparent;color:var(--text-light);border-color:var(--text-light)}.btn-outline-white:hover{background-color:var(--text-light);color:var(--primary);transform:translateY(-2px)}.btn-text{padding:.5rem 0;background:0 0;border:none;color:var(--primary);font-weight:600;cursor:pointer;position:relative;display:inline-flex;align-items:center;gap:.35rem}.btn-text::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .3s ease}.btn-text:hover{color:var(--accent)}.btn-text:hover::after{transform:scaleX(1);transform-origin:left}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a.active,.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a.active::after,.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight:hover{background:rgba(219,175,46,.2)}.nav-links a.nav-blog-highlight::after{display:none}.hero-blog-preview{padding:1.5rem 1.75rem}.hero-blog-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem}.hero-blog-label{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}.hero-blog-all{font-size:.8rem;color:var(--text-muted);text-decoration:none;transition:color .2s}.hero-blog-all:hover{color:var(--accent)}.hero-blog-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0}.hero-blog-item{border-top:1px solid var(--border);padding:.85rem 0}.hero-blog-item:first-child{border-top:none;padding-top:0}.hero-blog-item a{font-size:.92rem;font-weight:500;color:var(--text-primary);text-decoration:none;line-height:1.4;display:block;transition:color .2s}.hero-blog-item a:hover{color:var(--accent)}.hero-blog-item-meta{font-size:.75rem;color:var(--text-muted);margin-top:.2rem}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07);border-color:rgba(11,33,58,.3)}html[lang=tr] .lang-btn[data-lang=tr]{display:none!important}html[lang=en] .lang-btn[data-lang=en]{display:none!important}.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media (prefers-reduced-motion:no-preference){@supports ((animation-timeline:view()) and (animation-range:entry)){@keyframes revealUp{from{opacity:0;transform:translateY(40px)}}.scroll-reveal{animation:revealUp auto linear both;animation-timeline:view();animation-range:entry 10% cover 40%;will-change:transform,opacity}}}.reveal-init{opacity:0;transform:translateY(30px);will-change:transform,opacity;transition:opacity .8s cubic-bezier(.25, 1, .5, 1),transform .8s cubic-bezier(.25, 1, .5, 1)}.reveal-active{opacity:1;transform:translateY(0)}@media (max-width:1024px){.hero h1{font-size:3.2rem}.services-grid{grid-template-columns:1fr 1fr}.service-card:last-child{grid-column:span 2}.booking-grid,.webinar-grid{grid-template-columns:1fr;gap:3rem}.footer-grid{grid-template-columns:1fr 1fr;gap:3rem}.footer-bio-col{grid-column:span 2}}@media (max-width:768px){.section{padding:2.5rem 0}.section-title{font-size:2.25rem}.hero{min-height:auto;padding:140px 0 60px 0}.hero-grid{grid-template-columns:1fr;gap:3rem}.hero h1{font-size:2.5rem}.hero-visual{justify-content:center}.why-grid{grid-template-columns:1fr;gap:3rem}.about-grid{grid-template-columns:1fr;gap:3rem}.about-image{height:350px}.services-grid{grid-template-columns:1fr}.service-card:last-child{grid-column:span 1}.form-group-grid{grid-template-columns:1fr}.form-group.full-width{grid-column:span 1}.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}@media (max-width:480px){.hero-ctas{flex-direction:column;align-items:stretch}.why-badge-list{grid-template-columns:1fr;gap:1rem}.booking-form-wrap{padding:1.5rem}.footer-grid{grid-template-columns:1fr}.footer-bio-col{grid-column:span 1}.footer-bottom{flex-direction:column;gap:1rem;text-align:center}}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('/assets/hero-bg.webp') no-repeat center center/cover}.blog-back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);font-size:.875rem;font-weight:600;text-decoration:none;margin-bottom:2rem}.blog-post-main{padding:3.5rem 0 1.5rem}.blog-post-article{max-width:760px;margin:0 auto}.blog-post-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--text-muted);margin-bottom:1rem}.blog-post-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem, 4vw, 2.8rem);font-weight:700;color:var(--primary);line-height:1.25;margin-bottom:2.5rem}.blog-post-body{font-size:1.05rem;line-height:1.85;color:var(--text-dark)}.blog-summary{background:rgba(11,33,58,.04);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1rem 1.25rem;margin:1.25rem 0 1.75rem;font-size:.95rem;line-height:1.65;color:var(--text-dark)}.blog-callout{background:hsla(43,60%,95%,.85);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:.95rem;line-height:1.7;color:var(--text-dark)}.blog-post-body p{margin-bottom:1.25rem}.blog-post-body h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;font-weight:700;color:var(--primary);margin:2.5rem 0 .9rem;padding-bottom:.4rem;border-bottom:2px solid hsla(43,60%,52%,.25)}.blog-post-body h3{font-size:1.15rem;font-weight:600;color:var(--primary);margin:1.75rem 0 .6rem}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAT4 Sınavı Nedir? Dubai Okulları İçin Hazırlık | Edualist</title>
+  <meta name="description" content="CAT4 nedir, Dubai okulları neden kullanır, sonuçlar nasıl yorumlanır ve çocuğunuzu nasıl hazırlarsınız? Türk aileler için bilişsel yetenek testi rehberi.">
+  <meta name="keywords" content="CAT4 sınav Dubai, CAT4 hazırlık, CAT4 nedir, BCAT sınav Dubai, BCAT nedir, CAT4 BCAT hazırlık, bilişsel yetenek testi, Dubai uluslararası okul giriş sınavı, CAT4 test preparation Dubai">
+  <meta name="author" content="Özlem Çimen – Edualist">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/tr/blog/cat4-sinavi-nedir/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/tr/blog/cat4-sinavi-nedir/">
+  <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/blog/cat4-test-dubai/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/tr/blog/cat4-sinavi-nedir/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type"        content="article">
+  <meta property="og:locale"       content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title"       content="CAT4 Test Dubai: What It Is, How Schools Use It and How to Prepare">
+  <meta property="og:description" content="The CAT4 is used by most Dubai international schools for admissions and learning profiles. Learn what it measures, how to read scores and how to prepare your child.">
+  <meta property="og:url"         content="https://www.edualist.com/tr/blog/cat4-sinavi-nedir/">
+  <meta property="og:image"       content="https://www.edualist.com/assets/blog/thumb-cat4-sinavi-nedir.webp">
+  <meta property="article:published_time" content="2026-09-10">
+  <meta property="article:modified_time" content="2026-12-07">
+  <meta property="article:author" content="Özlem Çimen">
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="CAT4 Test Dubai: What It Is, How Schools Use It and How to Prepare">
+  <meta name="twitter:description" content="CAT4 explained: the 4 batteries, SAS scores, how Dubai schools use results, and 5 evidence-based preparation strategies.">
+  <meta name="twitter:image"       content="https://www.edualist.com/assets/blog/thumb-cat4-sinavi-nedir.webp">
+
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "CAT4 Test Dubai: What It Is, How Schools Use It and How to Prepare",
+  "description": "The CAT4 Cognitive Abilities Test is used by most Dubai international schools. This guide explains the four batteries, score interpretation, and evidence-based preparation strategies for families.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.edualist.com/#ozlem-cimen",
+    "name": "Özlem Çimen",
+    "jobTitle": "Uluslararası Eğitim Danışmanı",
+    "url": "https://www.edualist.com/hakkimda/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.edualist.com/#organization",
+    "name": "Edualist",
+    "url": "https://www.edualist.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.edualist.com/assets/favicon.svg"
+    }
+  },
+  "datePublished": "2026-09-10T00:00:00+00:00",
+  "dateModified": "2026-11-13T00:00:00+00:00",
+  "wordCount": 1800,
+  "inLanguage": "en",
+  "url": "https://www.edualist.com/tr/blog/cat4-sinavi-nedir/",
+  "image": "https://www.edualist.com/assets/blog/thumb-cat4-sinavi-nedir.webp",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".blog-summary",
+      ".faq-q",
+      ".faq-a"
+    ]
+  },
+  "keywords": [
+    "CAT4 sınavı",
+    "Dubai okul kaydı",
+    "Dubai uluslararası okul",
+    "Edualist",
+    "bilişsel yetenek testi",
+    "uluslararası okul"
+  ]
+}</script>
+
+
+  <link rel="preload" as="image" href="../../assets/hero-bg.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="style" href="../../styles.css?v=16">
+  <link rel="stylesheet" href="../../styles.css?v=16" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../../styles.css?v=16"></noscript>
+  <style>body{background:hsl(35,40%,98%);margin:0}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('../../assets/hero-bg.webp') no-repeat center center/cover}</style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.edualist.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.edualist.com/tr/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "CAT4 Sınavı Nedir? Dubai'de Hazırlık Rehberi", "item": "https://www.edualist.com/tr/blog/cat4-sinavi-nedir/" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the CAT4 test?",
+        "acceptedAnswer": { "@type": "Answer", "text": "CAT4 (Cognitive Abilities Test, 4th edition) is a standardised assessment published by GL Assessment that measures a student's potential to learn across four cognitive batteries: Verbal Reasoning, Quantitative Reasoning, Non-Verbal Reasoning and Spatial Ability. It is widely used in Dubai and UK schools for admissions, year-group placement and identifying learning support needs." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you prepare for the CAT4 test?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The CAT4 is designed to assess underlying cognitive ability rather than acquired knowledge, so traditional academic revision won't help. However, familiarising your child with the question formats, timing and test environment significantly reduces test anxiety and performance interference. Working through practice papers in each battery and improving time management are the most evidence-backed preparation strategies." }
+      },
+      {
+        "@type": "Question",
+        "name": "What is a good CAT4 score?",
+        "acceptedAnswer": { "@type": "Answer", "text": "CAT4 results are reported as a Standard Age Score (SAS) with a mean of 100 and standard deviation of 15. A score of 85–115 falls within the average range (about 68% of students). Scores above 120 are considered high ability; scores above 130 are very high ability. Schools also report stanine bands (1–9) and national percentile ranks. Importantly, schools look at the profile across all four batteries, not just the total — significant discrepancies between batteries often identify specific learning needs or support." }
+      },
+      {
+        "@type": "Question",
+        "name": "Which Dubai schools use the CAT4?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Most British curriculum and many IB schools in Dubai use the CAT4 as part of their assessment and admissions process. Schools including GEMS Wellington, Repton Dubai, Dubai British School, JESS and many others administer CAT4 at entry points and periodically thereafter for learning profiling. American curriculum schools (using NWEA MAP or Stanford 10) are less likely to use CAT4." }
+      },
+      {
+        "@type": "Question",
+        "name": "How are CAT4 results used by Dubai schools?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Dubai schools use CAT4 results for three main purposes: (1) admissions decisions and year-group placement; (2) setting or streaming — identifying which students would benefit from extension or support programmes; (3) identifying gaps between cognitive potential and academic achievement, which can indicate learning support needs, EAL barriers, or motivational factors." }
+      },
+      {
+        "@type": "Question",
+        "name": "CAT4 sınavında kaç puan almak gerekiyor?",
+        "acceptedAnswer": { "@type": "Answer", "text": "KHDA Outstanding puanlı Dubai okulları genellikle SAS 108–125 aralığında sonuç bekler. SAS 100 yaş ortalamasını temsil eder; 130 ve üzeri küresel nüfusun üst yüzde 2'sine karşılık gelir ve üstün yetenekli sınıf değerlendirmesini tetikler." }
+      },
+      {
+        "@type": "Question",
+        "name": "CAT4'e hazırlanmak için ne kadar süre gerekir?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Dil bariyeri olan çocuklar için Edualist 6 haftalık hazırlık programı önerir: ilk 2 hafta test formatını tanıma, 3-4. hafta pil bazlı pratik, 5-6. hafta zaman yönetimi ve sahte sınav koşulları. Bilişsel yetenek testinin mantığını anlamak, yalnızca içerik bilgisinden daha belirleyicidir." }
+      },
+      {
+        "@type": "Question",
+        "name": "CAT4 sonucu okul yerleşimini nasıl etkiler?",
+        "acceptedAnswer": { "@type": "Answer", "text": "CAT4 sonuçları sınıf seviyesi yerleşimini, EAL/destek hizmetlerini ve üstün yetenekli programlara alımı doğrudan etkiler. SAS 115+ olan çocuklar genellikle standart sınıfa, 85 ve altı olanlar ise ek destek gruplarına yönlendirilir. Puan aynı zamanda velilere başvuru listesini daraltmak için nesnel bir veri sağlar." }
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "CAT4 Sınavına Nasıl Hazırlanılır ve Sonuçlar Nasıl Değerlendirilir?",
+    "description": "Dubai uluslararası okullarında uygulanan CAT4 bilişsel yetenek testine hazırlanma, sonuçları yorumlama ve sonrasında atılacak adımlar.",
+    "inLanguage": "tr",
+    "url": "https://www.edualist.com/tr/blog/cat4-sinavi-nedir/",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "CAT4 Nedir, Ne Ölçer?",
+        "text": "4 pili (Sözel, Sayısal, Uzamsal, Sözel Olmayan) ve her birinin çocuğun öğrenme profilindeki anlamını öğrenin."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "Sonuçları Yorumlayın",
+        "text": "Standart puan (SAS) aralıklarını, SAS 100 ortalamasını ve okul yerleşim kararlarında nasıl kullanıldığını anlayın."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "Kanıta Dayalı Hazırlık Yapın",
+        "text": "Pratik testleri tanıma, zaman yönetimi, sözel akıl yürütme alıştırmaları ve sayısal örüntü çalışmaları uygulayın."
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "Sonuçları Aldıktan Sonra Harekete Geçin",
+        "text": "Zayıf pil sonuçlarını öğrenme desteğiyle güçlendirin; güçlü pilleri okul programı seçiminde kullanın."
+      }
+    ]
+  }
+  </script>
+  <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="header-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="/tr/" class="logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/tr/dubai/">Dubai'de Okul</a></li>
+        <li><a href="/tr/#services">Hizmetler</a></li>
+        <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+        <li><a href="/tr/blog/" class="nav-blog-highlight">Blog</a></li>
+        <li><a href="/tr/hakkimda/">Hakkımızda</a></li>
+        <li><a href="/tr/uluslararasi-okul-danismanligi/">İletişim</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="lang-toggle" role="group">
+          <button class="lang-btn" id="langTR" onclick="setLang('tr')">🇹🇷 TR</button>
+          <button class="lang-btn" id="langEN" onclick="setLang('en')">🇬🇧 EN</button>
+        </div>
+        <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="padding:0.45rem 1rem;font-size:0.85rem">Görüşme Planla</a>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Menüyü aç">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="blog-post-hero">
+      <div class="container">
+        <div class="blog-post-hero-inner">
+          <div class="blog-post-meta">
+            <a href="/tr/blog/" class="blog-back-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+          <span>Blog'a Dön</span>
+        </a>
+            <span>10 Eylül 2026</span>
+            <span><a href="../../hakkimda/" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(219,175,46,0.4)">Özlem Çimen</a></span>
+            <span>8 dakika okuma</span>
+          <span>Güncellendi: 13 Kasım 2026</span>
+          </div>
+
+          <div class="blog-summary">
+            <strong><span>Özet</span></strong>
+            <p>CAT4 (Bilişsel Yetenek Testi), Dubai'deki çoğu İngiliz müfredatlı ve IB okulunun kayıt ve sınıf yerleştirme sürecinde kullandığı standart bir değerlendirme aracıdır. Sözel, Sayısal, Sözel Olmayan ve Mekansal olmak üzere 4 pil içerir; akademik bilgiyi değil bilişsel potansiyeli ölçer. Bu rehber testin yapısını, sonuç yorumunu ve 5 kanıta dayalı hazırlık stratejisini açıklıyor.</p>
+          </div>
+
+          <div class="blog-hero-img">
+            <img src="../../assets/blog/thumb-cat4-sinavi-nedir.webp" alt="CAT4 Test Dubai Hazırlık Rehberi" width="800" height="450" loading="eager" fetchpriority="high">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <article class="blog-post-article">
+
+        <div>
+          <h1 class="blog-post-title">CAT4 Sınavı Nedir? Dubai Okullarında Başvuru ve Hazırlık Rehberi</h1>
+          <div class="blog-post-body">
+
+            <p>Dubai'deki pek çok <a href="../international-school-nedir/">uluslararası okula</a> başvuru yaparken karşılaştığınız terimlerden biri: <strong>CAT4</strong>. "Bilişsel yetenek testi" olarak açıklanan bu değerlendirme, okulların başvuru sürecinde, sınıf yerleştirmede ve öğrenci destek planlamasında kullandığı standart bir araç. Peki CAT4 tam olarak ne ölçüyor? Sonuçlar nasıl yorumlanıyor? Ve çocuğunuzu nasıl hazırlayabilirsiniz? CAT4'ün ölçtüğü dört bilişsel alanı anlamak için önce <a href="/tr/blog/cocugunuzun-guclu-yonleri/" style="color:var(--accent)">çocuğunuzun akademik profilini nasıl okuyacağınızı</a> öğrenmek, ayrıca CAT4 ile aynı IRT metodolojisini kullanan <a href="/tr/blog/eduentry-uluslararasi-akademik-degerlendirme-nedir/" style="color:var(--accent)">Eduentry'nin ücretsiz uluslararası değerlendirmesini</a> incelemek faydalı olacaktır.</p>
+
+            <div class="blog-personal-note">
+              <strong>Özlem Çimen — Koçtan Not</strong>
+              <p>Yıllar içinde CAT4 sonuçlarını onlarca aileyle birlikte inceledim. En sık yapılan hata: düşük bir skoru başarısızlık olarak okumak. CAT4, ne kadar çok bildiğinizi değil, nasıl düşündüğünüzü ölçüyor. Bu farkı kavramak hem sınav öncesinde hem de sonrasında çok şeyi değiştiriyor.</p>
+            </div>
+          <!-- EDUENTRY BASELINE CTA -->
+          <div style="display:flex;align-items:flex-start;gap:1rem;padding:1.25rem 1.5rem;background:hsla(43,60%,52%,.1);border:1px solid hsla(43,60%,52%,.35);border-radius:12px;margin:1.5rem 0 2rem;flex-wrap:wrap">
+            <div style="flex:1;min-width:200px">
+              <p style="margin:0 0 .3rem;font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;color:var(--accent,#DBAF2E);font-weight:700">Önce başlangıç noktasını belirleyin</p>
+              <p style="margin:0 0 .6rem;font-size:.97rem;font-weight:600;color:var(--primary,#0b213a);line-height:1.4">Hazırlığa başlamadan önce ücretsiz CAT4 tarzı Sözel ve Sözel Olmayan Muhakeme testini yapın</p>
+              <p style="margin:0;font-size:.87rem;color:var(--text-muted,#2a3a4e);line-height:1.65">Eduentry'nin ücretsiz adaptif testi, Sözel Muhakeme ve Sözel Olmayan Muhakeme'yi CAT4 ile aynı IRT metodolojisini kullanarak ölçer. Hazırlık zamanınızı nereye harcamanız gerektiğini önceden öğrenin. Evde 60–90 dakikada tamamlanır, ücretsiz kayıt.</p>
+            </div>
+            <a href="https://eduentry.com/auth/register" target="_blank" rel="noopener noreferrer" onclick="if(typeof gtag==='function'){gtag('event','eduentry_cta_click',{event_category:'engagement',event_label:'CAT4 Guide CTA TR'});}" style="display:inline-flex;align-items:center;gap:.4rem;background:var(--accent,#DBAF2E);color:var(--primary,#0b213a);font-weight:700;padding:.65rem 1.25rem;border-radius:8px;white-space:nowrap;font-size:.9rem;text-decoration:none;align-self:flex-start;margin-top:.25rem">Ücretsiz Baseline Test →</a>
+          </div>
+
+
+            <h2>CAT4 Nedir?</h2>
+            <p>CAT4 (Cognitive Abilities Test, 4th Edition), GL Assessment tarafından yayımlanan standardize bir bilişsel değerlendirme aracıdır. Edinilmiş akademik bilgiyi değil, öğrenme potansiyelini — yani bir çocuğun nasıl düşündüğünü ve yeni bilgileri nasıl işlediğini — ölçer.</p>
+            <p><a href="../dubai-egitim-sistemi/">Dubai'deki KHDA</a> Outstanding ve Good dereceli okulların büyük çoğunluğu — özellikle İngiliz müfredatlı okullar — CAT4'ü şu amaçlarla kullanır:</p>
+            <ul>
+              <li>Kayıt ve sınıf yerleştirme kararları</li>
+              <li>Üstün yetenekli veya öğrenme desteği gerektiren öğrencilerin belirlenmesi</li>
+              <li>Akademik performans ile bilişsel potansiyel arasındaki boşlukların tespit edilmesi</li>
+            </ul>
+
+            <div class="blog-callout">
+              <strong>Hangi okullar CAT4 kullanır?</strong> Dubai'de GEMS Wellington, Repton, Dubai British School, JESS, Kings School ve daha pek çok İngiliz müfredatlı okul CAT4 uygular. Amerikan müfredatlı okullar genellikle NWEA MAP veya Stanford 10 tercih eder. <a href="../ib-alevel-amerikan-mufredat-karsilastirma/">IB, A-Level ve Amerikan müfredatı arasındaki fark için →</a>
+            </div>
+
+            <h2>4 Pil: CAT4 Neyi Ölçüyor?</h2>
+            <table class="blog-cost-table">
+              <thead><tr><th>Pil</th><th>Ölçülen Beceri</th><th>Örnek Soru Türü</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Sözel Akıl Yürütme</strong></td><td>Dil anlama, analoji, kelime ilişkileri</td><td>"Büyük : Küçük = Hızlı : ___"</td></tr>
+                <tr><td><strong>Sayısal Akıl Yürütme</strong></td><td>Sayı örüntüleri, matematiksel ilişkiler</td><td>"2, 4, 8, 16, ___"</td></tr>
+                <tr><td><strong>Sözel Olmayan Akıl Yürütme</strong></td><td>Şekil örüntüleri, soyut düşünme</td><td>Eksik şekli tamamlama</td></tr>
+                <tr><td><strong>Mekansal Yetenek</strong></td><td>Zihinsel döndürme, 2D/3D görselleştirme</td><td>3D şekli düz yüzeyde tanıma</td></tr>
+              </tbody>
+            </table>
+
+            <p>Her pil bağımsız olarak puanlanır. Okullar yalnızca toplam puanı değil, dört pil arasındaki profili inceler. Piller arasında büyük fark, belirli öğrenme ihtiyaçlarına veya EAL (ek dil olarak İngilizce) engellerine işaret edebilir.</p>
+
+            <h2>Sonuçlar Nasıl Yorumlanır?</h2>
+            <p>CAT4 sonuçları üç farklı biçimde raporlanır:</p>
+
+            <table class="blog-cost-table">
+              <thead><tr><th>Ölçek</th><th>Ortalama</th><th>Nasıl Okunur</th></tr></thead>
+              <tbody>
+                <tr><td><strong>SAS (Standart Yaş Puanı)</strong></td><td>100 (SS = 15)</td><td>85–115 = ortalama aralık (öğrencilerin ~%68'i)</td></tr>
+                <tr><td><strong>Stanine</strong></td><td>5</td><td>1–9 arası bant; 4–6 ortalama, 7–9 yüksek</td></tr>
+                <tr><td><strong>Ulusal Yüzdelik</strong></td><td>50</td><td>Yaş grubunun yüzde kaçının önünde</td></tr>
+              </tbody>
+            </table>
+
+            <div class="blog-callout">
+              <strong>Önemli:</strong> 100 puan "orta" değil, "ortalama" demektir — öğrencilerin yarısından iyi performans. SAS 120+ yüksek yetenek, 130+ çok yüksek yetenek kabul edilir. Okullar genellikle SAS 85 altını öğrenme desteği için işaretler.
+            </div>
+
+            <h2>CAT4 İçin Hazırlanmak Mümkün Mü?</h2>
+            <p>Bu sorunun yanıtı nüanslıdır. GL Assessment, CAT4'ün geleneksel sınav hazırlığına yanıt vermeyecek şekilde tasarlandığını belirtir — çünkü test edinilmiş bilgiyi değil bilişsel potansiyeli ölçer. "Ezberleme" işe yaramaz.</p>
+            <p>Ancak şu gerçek de önemli: <strong>test formatına aşinalık ve <a href="../cocugum-sinav-kaygisi-yasiyor/" title="Çocuğum sınav kaygısı yaşıyor — rehber">sınav kaygıs</a>ının azaltılması, performansı anlamlı biçimde etkiler.</strong> Araştırmalar, daha önce benzer format görmüş öğrencilerin gerçek yeteneği yansıtan sonuçlar ürettiğini gösteriyor — format sürprizi olmadan.</p>
+
+            <h2>5 Kanıta Dayalı Hazırlık Stratejisi</h2>
+            <ol>
+              <li><strong>Format tanıma alıştırması yapın</strong> — Her dört pilin örnek sorularını çözün. Hedef, soru tipine aşina olmaktır — bilgi ezberlemek değil. GL Assessment'ın resmi pratik materyalleri ve IntelliGam, Bond, CGP gibi yayıncıların alıştırma kitapları bu amaç için uygundur.</li>
+              <li><strong>Zaman yönetimi pratiği</strong> — CAT4 zamanla sınırlıdır. Her pil farklı süreye sahiptir. Çocuğunuzu zaman baskısı altında çalışmaya alıştırın — bu, gerçek bilişsel performansı örtbas eden <a href="../cocugum-sinav-kaygisi-yasiyor/" title="Çocuğum sınav kaygısı yaşıyor — rehber">sınav kaygıs</a>ını önemli ölçüde azaltır.</li>
+              <li><strong>Sözel olmayan ve mekansal becerilere odaklanın</strong> — Bu piller, Türk eğitim sisteminden gelen öğrenciler için en az alışılmış olanlardır. Bulmacalar, tangram, maket yapımı ve görsel örüntü oyunları mekansal düşünmeyi güçlendirir.</li>
+              <li><strong>İngilizce dilsel maruziyeti artırın</strong> — Sözel pil dil anlama içerir. İngilizce okuma alışkanlığı, sözcük dağarcığı ve analoji becerisini birlikte geliştirir. Çocuğun seviyesine uygun İngilizce kitaplar, sesli kitaplar ve dokümanterler bu çalışmanın doğal bir parçası olabilir.</li>
+              <li><strong>Sınav gününü prova edin</strong> — Sabah rutini, oturma süresi, ekran başında konsantrasyon — bunları test gününden önce bir kez tam simüle edin. Çocuğun sınav ortamına fiziksel ve zihinsel olarak alışması performansı gerçekçi kılar.</li>
+            </ol>
+
+            <div class="blog-callout">
+              <strong>EduEntry ile profesyonel CAT4 hazırlığı:</strong> Çocuğunuzun bilişsel profiline özgü CAT4 hazırlık programları için <a href="https://eduentry.com" target="_blank" rel="noopener noreferrer" style="color:var(--accent,#DBAF2E)">EduEntry →</a> ile görüşün. Uzman eğitmenler her pilin zayıf noktalarını tespit ederek kişiselleştirilmiş bir çalışma planı hazırlar.
+            </div>
+
+            <h2>CAT4 Sonuçlarını Aldıktan Sonra Ne Yapmalı?</h2>
+            <p>Sonuçlar elinize geçtiğinde:</p>
+            <ul>
+              <li><strong>Profili bütün olarak okuyun</strong> — Dört pil arasında 15+ puan fark varsa okulla görüşün. Bu farklılık öğrenme desteği, <a href="../eal-nedir/" title="EAL nedir — Dubai uluslararası okullarında İngilizce dil desteği">EAL program</a>ı veya üst grup yerleştirmesi anlamına gelebilir.</li>
+              <li><strong>Akademik performansla karşılaştırın</strong> — Yüksek CAT4 ama düşük not ortalaması: motivasyon, dil bariyeri veya öğrenme güçlüğü sinyali olabilir. Tam tersi: sınav kaygısı veya öğrenme ortamı sorunu.</li>
+              <li><strong>Sonuçları etiket gibi kullanmayın</strong> — CAT4 bir potansiyel ölçüsüdür, alın yazısı değil. Puanlar değişir. İlk sınav kaygısı, dil bariyeri veya format yabancılığı sonuçları geçici olarak baskılayabilir.</li>
+            </ul>
+
+          <div style="margin:2.5rem 0;padding:2rem;background:var(--primary);border-radius:var(--radius-md);color:var(--text-light)">
+              <span style="display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);background:rgba(219,175,46,.12);padding:.3rem .8rem;border-radius:999px;border:1px solid rgba(219,175,46,.3);margin-bottom:.9rem">Kapsamlı Paket — 7.000 AED</span>
+              <p style="font-family:var(--font-serif);font-size:1.45rem;font-weight:700;color:var(--text-light);margin:0 0 .75rem;line-height:1.3">CAT4 Sonuçlarını Yorumladıktan Sonra: Mülakat Desteği</p>
+              <p style="font-size:.95rem;color:rgba(255,255,255,.8);margin:0 0 1.2rem;line-height:1.65">CAT4 skoru tek başına kabul kararı vermez — sonrasında gelen mülakat ve başvuru sürecinin profesyonel yönetimi belirleyicidir.</p>
+              <ul style="list-style:none;padding:0;margin:0 0 1.5rem;display:flex;flex-direction:column;gap:.5rem">
+                <li style="display:flex;align-items:flex-start;gap:.6rem;font-size:.9rem;color:rgba(255,255,255,.85)"><span style="color:var(--accent);font-size:1rem;flex-shrink:0;margin-top:.05rem">✓</span><span><strong style="color:var(--text-light)">Geri bildirimli mülakat simülasyonu</strong> — Gerçek admissions görüşmesi formatında yapılandırılmış, detaylı geri bildirim</span></li>
+                <li style="display:flex;align-items:flex-start;gap:.6rem;font-size:.9rem;color:rgba(255,255,255,.85)"><span style="color:var(--accent);font-size:1rem;flex-shrink:0;margin-top:.05rem">✓</span><span><strong style="color:var(--text-light)">3 online mülakat desteği</strong> — Mülakat öncesi, mülakat sonrası ve kritik anlarda uzman yanınızda</span></li>
+                <li style="display:flex;align-items:flex-start;gap:.6rem;font-size:.9rem;color:rgba(255,255,255,.85)"><span style="color:var(--accent);font-size:1rem;flex-shrink:0;margin-top:.05rem">✓</span><span><strong style="color:var(--text-light)">6 okul önerisi + doğrudan okul yazışması</strong> — Başvurudan kabule her adımı birlikte yönetiyoruz</span></li>
+              </ul>
+              <a href="/tr/uluslararasi-okul-danismanligi/" style="display:inline-flex;align-items:center;gap:.4rem;padding:.8rem 1.75rem;background:var(--accent);color:var(--primary);font-weight:700;font-size:.95rem;border-radius:var(--radius-md);text-decoration:none">Kapsamlı Paket Detayları →</a>
+            </div>
+
+            <h2>BCAT Nedir? CAT4 ile Farkı Ne?</h2>
+            <p>Dubai'deki bazı British müfredatlı okullarda CAT4'ün yanı sıra <strong>BCAT (British Cognitive Abilities Test)</strong> adıyla bilinen alternatif bir değerlendirme de kullanılmaktadır. BCAT, Bilişsel Yetenek Testi'nin daha eski bir versiyonuna dayanır ve benzer pil yapısına sahiptir: Sözel Akıl Yürütme, Sayısal Akıl Yürütme ve Sözel Olmayan Akıl Yürütme.</p>
+
+            <div class="blog-callout">
+              <strong>CAT4 mü, BCAT mı?</strong> Dubai'deki çoğu okul artık GL Assessment'ın güncel versiyonu olan CAT4'ü kullanmaktadır. BCAT ifadesine hâlâ rastlıyorsanız — eski okul belgelerinde veya bazı okulların başvuru formlarında — bu, CAT4 ile aynı yapıda bir bilişsel yetenek testine işaret eder. Hangi testin uygulandığını başvurduğunuz okulla teyit edin.
+            </div>
+
+            <table class="blog-cost-table">
+              <thead><tr><th>Özellik</th><th>CAT4</th><th>BCAT</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Yayımcı</strong></td><td>GL Assessment</td><td>NFER / eski CAT versiyonu</td></tr>
+                <tr><td><strong>Pil Sayısı</strong></td><td>4 pil</td><td>3 pil (Mekansal dahil değil)</td></tr>
+                <tr><td><strong>Dubai'de Kullanım</strong></td><td>Standart — geniş benimseme</td><td>Azalan kullanım</td></tr>
+                <tr><td><strong>Hazırlık Stratejisi</strong></td><td>4 pil pratik + format aşinalığı</td><td>3 pil pratik + format aşinalığı</td></tr>
+              </tbody>
+            </table>
+
+            <p>Her iki test için hazırlık stratejisi temelde aynıdır: bilgi ezberleme değil, format tanıma, zaman yönetimi ve sınav kaygısını azaltma. Okul başvurusunda hangi testin kullanıldığını öğrendikten sonra ilgili materyallerle pratik yapabilirsiniz.</p>
+
+            <h2>Sıkça Sorulan Sorular</h2>
+        <div style="margin:2rem 0;padding:1.25rem 1.5rem;border-radius:10px;background:hsla(142,50%,96%,0.8);border:1px solid hsla(142,40%,75%,0.5);display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="#25D366" style="flex-shrink:0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <div style="flex:1;min-width:200px">
+            <p style="margin:0 0 .2rem;font-weight:700;font-size:.95rem;color:var(--primary,#0b213a)">Dubai okul g&#xFC;ncellemelerini WhatsApp&#x27;tan takip edin</p>
+            <p style="margin:0;font-size:.85rem;color:var(--text-muted)">Yeni okul incelemeleri, &#xFC;cret de&#x11F;i&#x15F;iklikleri, kay&#x131;t tarihleri &#x2014; do&#x11F;rudan WhatsApp&#x27;&#x131;n&#x131;za gelsin.</p>
+          </div>
+          <a href="https://api.whatsapp.com/send?phone=971502709379&amp;text=Merhaba%2C%20Dubai%20okul%20g%C3%BCncellemelerini%20almak%20istiyorum" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:.5rem;padding:.65rem 1.25rem;background:#25D366;color:#fff;font-weight:600;font-size:.88rem;border-radius:8px;text-decoration:none;flex-shrink:0">Abone Ol &#x2192;</a>
+        </div>
+        <aside class="blog-author-box" style="display:flex;gap:1.1rem;align-items:flex-start;margin:2.5rem 0;padding:1.4rem 1.5rem;border:1px solid var(--border-card,rgba(11,33,58,.08));border-left:3px solid var(--accent,#DBAF2E);border-radius:10px;background:var(--bg-card,rgba(11,33,58,.02))">
+          <picture>
+            <source srcset="/assets/founder-avatar-160.webp" type="image/webp">
+            <img src="/assets/founder-avatar-160.webp" alt="Özlem Çimen" width="72" height="72" loading="lazy" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;flex-shrink:0;border:2px solid var(--accent,#DBAF2E)">
+          </picture>
+          <div>
+            <p style="margin:0;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Yazar</p>
+            <p style="margin:.15rem 0 .4rem;font-size:1.1rem;font-weight:700"><a href="/tr/hakkimda/" style="color:var(--primary,#0b213a);text-decoration:none">Özlem Çimen</a></p>
+            <p style="margin:0;font-size:.95rem;line-height:1.7">Uluslararası eğitim danışmanı ve Edualist'in kurucusu. 20 yılı aşkın süre TED İstanbul Koleji, ENKA Okulları ve IICS'te öğretmen, bölüm başkanı ve yönetici olarak çalıştı; çocuklarını 5 ülkede uluslararası okullarda büyüttü.</p>
+            <p style="margin:.5rem 0 0;font-size:.9rem"><a href="/tr/hakkimda/" style="color:var(--accent-hover,#b8921f);font-weight:600">Özlem Çimen hakkında →</a></p>
+          </div>
+        </aside>
+        <aside class="blog-cluster-box" style="margin:2rem 0;padding:1.4rem 1.5rem;border-radius:10px;background:var(--bg-warm-secondary,#f3efe8)">
+          <p style="margin:0 0 .8rem;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Bu konudaki tüm rehberler</p>
+          <p style="margin:0 0 .9rem;font-size:1.15rem;font-weight:700;color:var(--primary,#0b213a)">Dubai'de Okul</p>
+          <ul style="margin:0;padding-left:1.1rem;columns:2 260px;column-gap:2rem;line-height:1.6">
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-egitim-sistemi/" style="color:var(--primary,#0b213a)">Dubai'de Eğitim Sistemi Nasıl İşler? KHDA 2026</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-turk-aileler-okul-rehberi/" style="color:var(--primary,#0b213a)">Dubai'deki Türk Aileler İçin Okul Rehberi 2026</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-en-iyi-uluslararasi-okullar/" style="color:var(--primary,#0b213a)">Dubai'de En İyi Okullar 2026: KHDA Outstanding</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/khda-notu-nedir/" style="color:var(--primary,#0b213a)">KHDA Notu Nedir? Outstanding, Very Good, Good</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-ib-okul-secimi/" style="color:var(--primary,#0b213a)">Dubai'de IB Okulu Nasıl Seçilir? Aile Rehberi</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-ozel-okul-mu-devlet-okulu-mu/" style="color:var(--primary,#0b213a)">Dubai'de Özel Okul mu, Devlet Okulu mu?</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">Dubai Okul Kaydı 2026: Adım Adım ve Belgeler</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-okul-kayit-sezonu-ne-zaman-baslar/" style="color:var(--primary,#0b213a)">Dubai Okul Kayıt Sezonu: 2026–2027 Takvimi</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-okul-basvuru-nasil-yapilir/" style="color:var(--primary,#0b213a)">Dubai'de Okul Başvurusu Nasıl Yapılır? 2026</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-okul-bekleme-listesi/" style="color:var(--primary,#0b213a)">Dubai Okul Bekleme Listesi: Ne Zaman Başvurmalı?</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-okul-tatil-tarihleri/" style="color:var(--primary,#0b213a)">Dubai Okul Tatil Tarihleri 2026–2027</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-turk-okulu-var-mi/" style="color:var(--primary,#0b213a)">Dubai'de Türk Okulu Var Mı? (2026 Güncel Rehber)</a></li>
+          </ul>
+        </aside>
+            <div class="blog-faq">
+              <div class="faq-item">
+                <h3>CAT4 hangi yaşlar için uygulanır?</h3>
+                <p>CAT4, 6.5 ile 17.5 yaş arasındaki öğrenciler için 10 farklı seviyede (6A'dan Seviye G+'ya kadar) uygulanır. Dubai okullarında en yaygın uygulama noktaları Year 3 (7-8 yaş), Year 7 (11-12 yaş) ve Year 9'dur (13-14 yaş). Bazı okullar her yıl uygularken diğerleri yalnızca kilit geçiş noktalarında kullanır.</p>
+              </div>
+              <div class="faq-item">
+                <h3>CAT4 IQ testi midir?</h3>
+                <p>CAT4 teknik olarak bir IQ testi değildir — ama benzer bilişsel süreçleri ölçer. IQ testlerinden farkı: okul ortamında uygulanmak üzere tasarlanmıştır ve sonuçlar öğrencinin yaş grubuyla karşılaştırılır. Akademik potansiyeli tahmin etmede güçlü bir araç olmakla birlikte tek başına kullanılmaması tavsiye edilir.</p>
+              </div>
+              <div class="faq-item">
+                <h3>Çocuğum CAT4'te düşük skor aldı — ne yapmalıyım?</h3>
+                <p>Önce bağlamı değerlendirin: İngilizce anadili mi? Daha önce bu tür bir test yapmış mı? Sınav kaygısı yüksek mi? Bu faktörlerin herhangi biri varsa sonuç, gerçek bilişsel kapasiteyi yansıtmıyor olabilir. Okulla görüşerek yeniden değerlendirme talep edebilir veya EduEntry gibi uzman bir hazırlık programıyla tekrar girebilirsiniz.</p>
+              </div>
+              <div class="faq-item">
+                <h3>Hangi pilin skoru en önemli?</h3>
+                <p>Okula ve program türüne göre değişir. Genel akademik yerleştirme için bütün profil önemlidir. Sayısal ağırlıklı programlar için sayısal pil; dil ve edebiyat programları için sözel pil daha belirleyici olabilir. Öğrenme desteği kararlarında ise piller arası profil (tutarsızlık) en önemli göstergedir.</p>
+              </div>
+              <div class="faq-item">
+                <h3>CAT4 hazırlığı için ne kadar süre gerekir?</h3>
+                <p>Test formatı tanıma için 4–6 haftalık düzenli çalışma (haftada 3–4 seans, 30–45 dakika) çoğu öğrenci için yeterlidir. Bu süre bilgi öğrenmek için değil, format aşinalığı ve sınav kaygısını azaltmak için kullanılmalıdır. Spesifik zayıf piller için hedefli çalışma bu süreyi uzatabilir.</p>
+              </div>
+              <div class="faq-item">
+                <h3>CAT4 sınavında kaç puan almak gerekiyor?</h3>
+                <p>KHDA Outstanding puanlı Dubai okulları genellikle SAS (Standart Yaş Puanı) 108–125 aralığında sonuç bekler. SAS 100 yaş ortalamasını temsil eder; 130 ve üzeri küresel nüfusun üst yüzde 2'sine karşılık gelir ve üstün yetenekli sınıf değerlendirmesini tetikler. Kaynak: Edualist, Dubai okul başvuru süreci araştırması 2024-26.</p>
+              </div>
+              <div class="faq-item">
+                <h3>CAT4'e hazırlanmak için ne kadar süre gerekir?</h3>
+                <p>Dil bariyeri olan çocuklar için Edualist 6 haftalık hazırlık programı önerir: ilk 2 hafta test formatını tanıma, 3-4. hafta pil bazlı pratik, 5-6. hafta zaman yönetimi ve sahte sınav koşulları. Yalnızca içerik bilgisi değil, bilişsel yetenek testinin mantığını anlamak sonucu belirler.</p>
+              </div>
+              <div class="faq-item">
+                <h3>CAT4 sonucu okul yerleşimini nasıl etkiler?</h3>
+                <p>CAT4 sonuçları okul yerleşimini (sınıf seviyesi), EAL/destek hizmetlerini ve üstün yetenekli programlara alımı doğrudan etkiler. SAS 115+ olan çocuklar genellikle standart sınıfa, 85 ve altı olanlar ise ek destek gruplarına yönlendirilir. Puan aynı zamanda velilere başvuru listesini daraltmak için nesnel bir veri sağlar.</p>
+              </div>
+            </div>
+
+            <div class="blog-callout" style="margin-top:2rem">
+              <strong>İlgili rehberler:</strong><br>
+              <a href="../cat4-hazirligi-dubai/" style="color:var(--accent,#DBAF2E);font-weight:500;">CAT4 Sınavına Nasıl Hazırlanılır? 6 Haftalık Plan →</a><br>
+              <a href="../dubai-okul-kayit-rehberi/" style="color:var(--accent,#DBAF2E);font-weight:500;">Dubai Okul Kaydı: Adım Adım Rehber →</a><br>
+              <a href="../uluslararasi-okul-mulakat-sorulari/" style="color:var(--accent,#DBAF2E);font-weight:500;">Dubai Okul Mülakatı: 15 Olası Soru ve Hazırlık →</a><br>
+              <a href="../dubai-en-iyi-uluslararasi-okullar/" style="color:var(--accent,#DBAF2E);font-weight:500;">Dubai'de En İyi 23 KHDA Outstanding Okul →</a>
+            </div>
+
+            <div class="blog-post-cta glass">
+              <h3>CAT4 hazırlığı için profesyonel destek alın</h3>
+              <p>Bu test, çocukların akademik ve bilişsel alanlardaki güçlü ve zayıf yönlerini doğrudan ortaya çıkaran detaylı bir zihinsel profil sunar. Sözel ve sözel olmayan akıl yürütme ile temel akademik becerileri analiz eden platform, kişiselleştirilmiş bir sonuç raporu ile gelişim alanlarını net bir şekilde listeler.</p>
+              <a href="https://eduentry.com/tr#akademik" target="_blank" rel="noopener noreferrer" class="btn btn-primary">EduEntry ile Hazırlık →</a>
+              <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="margin-left:0.75rem">Özlem ile Görüş</a>
+            </div>
+
+          </div>
+        </div>
+
+
+      </article>
+    </div>
+
+    <div class="container" style="padding:0 0 2rem;">
+      <p style="margin:0;padding:1rem 1.25rem;background:hsla(43,60%,92%,0.7);border-left:3px solid var(--accent,#DBAF2E);border-radius:0 6px 6px 0;font-size:0.95rem;line-height:1.8;">
+        <strong>İlgili Rehberler:</strong><br>
+        <a href="/tr/blog/dubai-okul-kayit-rehberi/" style="color:var(--accent,#DBAF2E);font-weight:500;">Dubai Okul Kaydı Rehberi</a> ·
+        <a href="/tr/blog/dubai-en-iyi-uluslararasi-okullar/" style="color:var(--accent,#DBAF2E);font-weight:500;">KHDA Outstanding Okullar</a> ·
+        <a href="/tr/blog/uluslararasi-okul-mulakat-sorulari/" style="color:var(--accent,#DBAF2E);font-weight:500;">Mülakat Soruları</a>
+      </p>
+    </div>
+  </main>
+
+  <!-- RELATED POSTS -->
+    <section class="blog-related-section">
+    <div class="container">
+      <h2 class="blog-related-title">İlgili Rehberler</h2>
+      <div class="blog-related-grid">
+        <a href="/tr/blog/cat4-ornek-sorular/" class="blog-related-card">
+          <img src="/assets/blog/thumb-cat4-sinavi-nedir.webp" alt="CAT4 Örnek Sorular" width="800" height="450" loading="lazy" decoding="async">
+          <div class="blog-related-card-body"><p class="blog-related-card-title">CAT4 Örnek Sorular 2027</p><p class="blog-related-card-meta">Her pil için soru tipleri ve hazırlık stratejisi</p></div>
+        </a>
+        <a href="/tr/blog/cocugum-sinav-kaygisi-yasiyor/" class="blog-related-card">
+          <img src="/assets/blog/thumb-cocugum-sinav-kaygisi-yasiyor.webp" alt="Çocuğum Sınav Kaygısı Yaşıyor" width="800" height="450" loading="lazy" decoding="async">
+          <div class="blog-related-card-body"><p class="blog-related-card-title">Çocuğum Sınav Kaygısı Yaşıyor</p><p class="blog-related-card-meta">Anlamak ve yönetmek için rehber</p></div>
+        </a>
+        <a href="/tr/blog/dubai-expat-cocuk-akademik-destek/" class="blog-related-card">
+          <img src="/assets/blog/thumb-dubai-expat-cocuk-akademik-destek.webp" alt="Dubai Expat Çocuk Akademik Destek" width="800" height="450" loading="lazy" decoding="async">
+          <div class="blog-related-card-body"><p class="blog-related-card-title">Expat Çocuklar için Akademik Destek</p><p class="blog-related-card-meta">Dubai'de aileler için tam rehber</p></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Özlem Çimen, 20 yılı aşkın eğitim deneyimiyle uluslararası okul seçimi ve akademik koçluk hizmetlerinde ailelere rehberlik etmektedir.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Hızlı Linkler</h4>
+          <ul class="footer-links">
+            <li><a href="/tr/neden-biz/">Neden Biz?</a></li>
+            <li><a href="/tr/hakkimda/">Hakkımda</a></li>
+            <li><a href="/tr/uluslararasi-okul-danismanligi/">Görüşme Planla</a></li>
+            <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+            <li><a href="/tr/blog/">Blog <span class="nav-count-badge">92</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>İletişim</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div><span>Dubai, Birleşik Arap Emirlikleri</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <div><a href="https://www.linkedin.com/company/myedualist/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. Tüm hakları saklıdır. / All Rights Reserved.</div>
+        <div><a href="/tr/gizlilik-politikasi/" style="color:inherit;opacity:0.7">Gizlilik Politikası</a></div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    
+    const toggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      toggle.classList.toggle('active', open);
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+<script>
+  window.setLang = function (l) {
+    if (l === document.documentElement.lang) return;
+    try { localStorage.setItem('edualist_lang', l); } catch (e) {}
+    document.cookie = 'edualist_lang=' + l + ';path=/;max-age=31536000;samesite=lax';
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    location.href = alt ? new URL(alt.getAttribute('href'), location.href).pathname : '/' + l + '/';
+  };
+  document.querySelectorAll('.lang-btn').forEach(function (b) {
+    var l = b.getAttribute('data-lang') || (b.id === 'langEN' ? 'en' : b.id === 'langTR' ? 'tr' : '');
+    b.classList.toggle('active', l === document.documentElement.lang);
+    if (b.hasAttribute('data-lang')) b.addEventListener('click', function () { setLang(l); });
+  });
+</script>
+  <button class="chatbot-btn" id="chatbot-btn" aria-label="EduBot">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <span class="chatbot-btn-label">EduBot</span>
+  </button>
+  <div class="chatbot-popup" id="chatbot-popup" hidden>
+    <div class="chatbot-popup-header">
+      <span>EduBot</span>
+      <button class="chatbot-popup-close" id="chatbot-close" aria-label="Close">✕</button>
+    </div>
+    <iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe>
+  </div>
+</body>
+</html>

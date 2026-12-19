@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Google Analytics -->
+  <script>
+    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5KG3GY4CNJ';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
+  </script>
+  <meta charset="UTF-8">
+  <!-- Self-hosted fonts (Latin + Turkish subset): no third-party round trip -->
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.section{padding:4rem 0;position:relative}.section-bg-alt{background-color:var(--bg-warm-secondary)}.section-title-wrapper{text-align:center;margin-bottom:4rem;max-width:700px;margin-left:auto;margin-right:auto}.section-subtitle{font-size:1rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-weight:600;margin-bottom:.75rem;display:block}.section-title{font-size:3rem;margin-bottom:1.5rem;font-weight:600}.section-desc{font-size:1.15rem;color:var(--text-muted)}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.glass-dark{background:rgba(11,33,58,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.08);color:var(--text-light)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-accent{background-color:var(--accent);color:var(--primary);box-shadow:var(--shadow-sm);font-weight:600}.btn-accent:hover{background-color:var(--accent-hover);color:var(--text-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-outline{background-color:transparent;color:var(--primary);border-color:var(--primary)}.btn-outline:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.btn-outline-white{background-color:transparent;color:var(--text-light);border-color:var(--text-light)}.btn-outline-white:hover{background-color:var(--text-light);color:var(--primary);transform:translateY(-2px)}.btn-text{padding:.5rem 0;background:0 0;border:none;color:var(--primary);font-weight:600;cursor:pointer;position:relative;display:inline-flex;align-items:center;gap:.35rem}.btn-text::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .3s ease}.btn-text:hover{color:var(--accent)}.btn-text:hover::after{transform:scaleX(1);transform-origin:left}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a.active,.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a.active::after,.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight:hover{background:rgba(219,175,46,.2)}.nav-links a.nav-blog-highlight::after{display:none}.hero-blog-preview{padding:1.5rem 1.75rem}.hero-blog-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem}.hero-blog-label{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}.hero-blog-all{font-size:.8rem;color:var(--text-muted);text-decoration:none;transition:color .2s}.hero-blog-all:hover{color:var(--accent)}.hero-blog-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0}.hero-blog-item{border-top:1px solid var(--border);padding:.85rem 0}.hero-blog-item:first-child{border-top:none;padding-top:0}.hero-blog-item a{font-size:.92rem;font-weight:500;color:var(--text-primary);text-decoration:none;line-height:1.4;display:block;transition:color .2s}.hero-blog-item a:hover{color:var(--accent)}.hero-blog-item-meta{font-size:.75rem;color:var(--text-muted);margin-top:.2rem}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07);border-color:rgba(11,33,58,.3)}html[lang=tr] .lang-btn[data-lang=tr]{display:none!important}html[lang=en] .lang-btn[data-lang=en]{display:none!important}.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media (prefers-reduced-motion:no-preference){@supports ((animation-timeline:view()) and (animation-range:entry)){@keyframes revealUp{from{opacity:0;transform:translateY(40px)}}.scroll-reveal{animation:revealUp auto linear both;animation-timeline:view();animation-range:entry 10% cover 40%;will-change:transform,opacity}}}.reveal-init{opacity:0;transform:translateY(30px);will-change:transform,opacity;transition:opacity .8s cubic-bezier(.25, 1, .5, 1),transform .8s cubic-bezier(.25, 1, .5, 1)}.reveal-active{opacity:1;transform:translateY(0)}@media (max-width:1024px){.hero h1{font-size:3.2rem}.services-grid{grid-template-columns:1fr 1fr}.service-card:last-child{grid-column:span 2}.booking-grid,.webinar-grid{grid-template-columns:1fr;gap:3rem}.footer-grid{grid-template-columns:1fr 1fr;gap:3rem}.footer-bio-col{grid-column:span 2}}@media (max-width:768px){.section{padding:2.5rem 0}.section-title{font-size:2.25rem}.hero{min-height:auto;padding:140px 0 60px 0}.hero-grid{grid-template-columns:1fr;gap:3rem}.hero h1{font-size:2.5rem}.hero-visual{justify-content:center}.why-grid{grid-template-columns:1fr;gap:3rem}.about-grid{grid-template-columns:1fr;gap:3rem}.about-image{height:350px}.services-grid{grid-template-columns:1fr}.service-card:last-child{grid-column:span 1}.form-group-grid{grid-template-columns:1fr}.form-group.full-width{grid-column:span 1}.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}@media (max-width:480px){.hero-ctas{flex-direction:column;align-items:stretch}.why-badge-list{grid-template-columns:1fr;gap:1rem}.booking-form-wrap{padding:1.5rem}.footer-grid{grid-template-columns:1fr}.footer-bio-col{grid-column:span 1}.footer-bottom{flex-direction:column;gap:1rem;text-align:center}}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('/assets/hero-bg.webp') no-repeat center center/cover}.blog-back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);font-size:.875rem;font-weight:600;text-decoration:none;margin-bottom:2rem}.blog-post-main{padding:3.5rem 0 1.5rem}.blog-post-article{max-width:760px;margin:0 auto}.blog-post-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--text-muted);margin-bottom:1rem}.blog-post-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem, 4vw, 2.8rem);font-weight:700;color:var(--primary);line-height:1.25;margin-bottom:2.5rem}.blog-post-body{font-size:1.05rem;line-height:1.85;color:var(--text-dark)}.blog-summary{background:rgba(11,33,58,.04);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1rem 1.25rem;margin:1.25rem 0 1.75rem;font-size:.95rem;line-height:1.65;color:var(--text-dark)}.blog-callout{background:hsla(43,60%,95%,.85);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:.95rem;line-height:1.7;color:var(--text-dark)}.blog-post-body p{margin-bottom:1.25rem}.blog-post-body h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;font-weight:700;color:var(--primary);margin:2.5rem 0 .9rem;padding-bottom:.4rem;border-bottom:2px solid hsla(43,60%,52%,.25)}.blog-post-body h3{font-size:1.15rem;font-weight:600;color:var(--primary);margin:1.75rem 0 .6rem}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Türkiye Eğitim Sistemi Neden Yetmiyor? | Edualist</title>
+  <meta name="description" content="PISA verileri, ezber odaklı müfredat ve 17 sistem değişikliği: Türkiye eğitim neden yetmiyor? Bir göçmen anne ve eğitim danışmanı gözünden analiz.">
+  <meta name="keywords" content="Türkiye eğitim sistemi eksikleri, PISA Türkiye sonuçları, uluslararası okul farkları, Türk aileler yurt dışı eğitim, ezber eğitim sistemi, göçmen Türk çocuklar eğitim, MEB müfredat değişikliği, EF İngilizce Yeterlilik Endeksi, Türkiye eğitim sistemi sorunları, Türkiye PISA sıralaması, Türk okul müfredatı eleştiri, Türk çocuk yurt dışı okul neden, MEB müfredat 2024, Türkiye eğitim reformu, eleştirel düşünme eğitim türkiye, turkey education system problems, pisa turkey results 2022, turkish school curriculum issues, why turkish education system fails, turkish children international school, turkey pisa ranking, critical thinking turkish education, turkish expat education abroad">
+  <meta name="author" content="Özlem Çimen – Edualist">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/tr/blog/turkiye-egitim-sistemi-neden-yetmiyor/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/tr/blog/turkiye-egitim-sistemi-neden-yetmiyor/">
+  <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/blog/why-turkish-education-falls-short/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/tr/blog/turkiye-egitim-sistemi-neden-yetmiyor/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type"        content="article">
+  <meta property="og:locale"       content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title"       content="Türkiye Eğitim Sistemi Neden Yetmiyor?">
+  <meta property="og:description" content="PISA rakamları, ezber müfredatı, 17 sistem değişikliği ve İngilizce yetkinlik açığı. Yurt dışına taşınan ailelerin bilmesi gerekenler. Özlem Çimen – Edualist.">
+  <meta property="og:url"         content="https://www.edualist.com/tr/blog/turkiye-egitim-sistemi-neden-yetmiyor/">
+  <meta property="og:image"       content="https://www.edualist.com/assets/blog/thumb-turkiye-egitim.webp">
+  <meta property="article:published_time" content="2026-06-12">
+  <meta property="article:modified_time" content="2026-06-16">
+  <meta property="article:author" content="Özlem Çimen">
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Türkiye Eğitim Sistemi Neden Yetmiyor?">
+  <meta name="twitter:description" content="PISA rakamları, ezber müfredatı, 17 sistem değişikliği ve İngilizce yetkinlik açığı. Yurt dışına taşınan ailelerin bilmesi gerekenler. Özlem Çimen – Edualist.">
+  <meta name="twitter:image"       content="https://www.edualist.com/assets/blog/thumb-turkiye-egitim.webp">
+
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Türkiye Eğitim Sistemi Neden Yetmiyor?",
+  "description": "PISA verileri, ezber odaklı müfredat, 17 kez değişen sistem ve İngilizce yetkinlik açığı üzerinden Türkiye eğitiminin uluslararası standartlarla karşılaştırması.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.edualist.com/#ozlem-cimen",
+    "name": "Özlem Çimen",
+    "jobTitle": "Uluslararası Eğitim Danışmanı",
+    "url": "https://www.edualist.com/hakkimda/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.edualist.com/#organization",
+    "name": "Edualist",
+    "url": "https://www.edualist.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.edualist.com/assets/favicon.svg"
+    }
+  },
+  "datePublished": "2026-06-12T00:00:00+00:00",
+  "dateModified": "2026-11-13T00:00:00+00:00",
+  "wordCount": 2900,
+  "inLanguage": "tr",
+  "url": "https://www.edualist.com/tr/blog/turkiye-egitim-sistemi-neden-yetmiyor/",
+  "image": "https://www.edualist.com/assets/blog/thumb-turkiye-egitim.webp",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-summary",
+      ".blog-post-title"
+    ]
+  },
+  "keywords": [
+    "Dubai uluslararası okul",
+    "Edualist",
+    "Eğitim",
+    "Neden",
+    "Sistemi",
+    "Türkiye"
+  ]
+}</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.edualist.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.edualist.com/tr/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "Türkiye Eğitim Sistemi Neden Yetmiyor?", "item": "https://www.edualist.com/tr/blog/turkiye-egitim-sistemi-neden-yetmiyor/" }
+    ]
+  }
+  </script>
+
+
+  <link rel="preload" as="image" href="../../assets/hero-bg.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="style" href="../../styles.css?v=16">
+  <link rel="stylesheet" href="../../styles.css?v=16" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../../styles.css?v=16"></noscript>
+  <style>body{background:hsl(35,40%,98%);margin:0}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('../../assets/hero-bg.webp') no-repeat center center/cover}</style>
+
+  <!-- FAQ Schema -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Türkiye PISA sıralamalarında nerede yer alıyor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Türkiye 2022 PISA değerlendirmesinde matematik ve okuma okuryazarlığında OECD ortalamasının belirgin biçimde altında kalmaktadır. Bu durum, Türkiye eğitim sisteminin uluslararası standartlara göre yapısal açıdan zayıf kaldığını göstermektedir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "MEB müfredatı son 20 yılda kaç kez değişti?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Milli Eğitim Bakanlığı müfredatı 2000'li yıllardan bu yana 17'den fazla kez köklü değişikliğe uğramıştır. Bu sık değişimler hem öğrencilerde hem öğretmenlerde istikrarsızlık yaratmakta ve uzun vadeli eğitim planlamasını zorlaştırmaktadır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Türk eğitim sisteminden uluslararası okula geçiş zor mu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Türk ulusal müfredatından IB veya İngiliz sistemine geçiş, özellikle akademik İngilizce, eleştirel düşünme ve proje tabanlı öğrenme alışkanlıkları açısından ciddi uyum gerektirmektedir. Profesyonel danışmanlık bu geçişi önemli ölçüde kolaylaştırır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Türkiye'de aldığı eğitimle uluslararası üniversiteye gidebilir mi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yalnızca Türkiye lise diplomasıyla uluslararası üniversite başvurusu oldukça kısıtlıdır. Çoğu hedef üniversite SAT/ACT, A-Level veya IB gibi uluslararası standart bir sınav sonucu talep etmektedir."
+      }
+    }
+  ]
+}
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
+  </script>
+  <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+    <nav class="header-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="/tr/" class="logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/tr/dubai/">Dubai'de Okul</a></li>
+        <li><a href="/tr/#services">Hizmetler</a></li>
+        <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+        <li><a href="/tr/blog/" class="nav-blog-highlight">Blog</a></li>
+        <li><a href="/tr/hakkimda/">Hakkımızda</a></li>
+        <li><a href="/tr/uluslararasi-okul-danismanligi/">İletişim</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="lang-toggle" role="group">
+          <button class="lang-btn" id="langTR" onclick="setLang('tr')">🇹🇷 TR</button>
+          <button class="lang-btn" id="langEN" onclick="setLang('en')">🇬🇧 EN</button>
+        </div>
+        <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="padding:0.45rem 1rem;font-size:0.85rem">Görüşme Planla</a>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Menüyü aç">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- POST HERO -->
+  <section class="blog-post-hero">
+    <div class="container">
+      <a href="/tr/blog/" class="blog-back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        <span>Blog'a Dön</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- POST CONTENT -->
+  <main class="blog-post-main">
+    <div class="container">
+      <article class="blog-post-article">
+
+        <div class="blog-post-meta">
+          <span>12 Haziran 2026</span>
+          <span><a href="../../hakkimda/" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(219,175,46,0.4)">Özlem Çimen</a></span>
+          <span>10 dakika okuma</span>
+          <span>Güncellendi: 13 Kasım 2026</span>
+        </div>
+
+
+        <div class="blog-summary">
+          <strong><span>Özet</span></strong>
+          <p>PISA verileri, ezber odaklı müfredat, sık değişen sistem yapısı ve İngilizce açığı gibi somut kanıtlara dayanan Türkiye eğitim sisteminin neden yeterli olmadığını irdeleyen analitik yazı.</p>
+        </div>
+        <!-- TR -->
+        <div class="blog-post-body">
+          <h1 class="blog-post-title">Türkiye Eğitim Sistemi Neden Yetmiyor?</h1>
+
+          <div class="blog-seo-tags">
+            <span class="blog-seo-tag">Türkiye eğitim sistemi</span>
+            <span class="blog-seo-tag">PISA Türkiye sonuçları</span>
+            <span class="blog-seo-tag">uluslararası okul farkı</span>
+            <span class="blog-seo-tag">göçmen Türk eğitim</span>
+            <span class="blog-seo-tag">ezber eğitim sistemi</span>
+          </div>
+
+          <p>Birlikte çalıştığım bir annenin kızı, Amerika'daki uluslararası okuluna ilk gittiği gün öğretmeninden şu soruyu duydu: <em>"Sen bu konuda ne düşünüyorsun?"</em></p>
+
+          <p>Çocuk donup kaldı.</p>
+
+          <p>Türkiye'de yıllarca öğrenci olmuş, her sınıfta en doğru cevabı bulmaya çalışmıştı. Ama "ne düşünüyorsun?" sorusu farklıydı. Bu soru onu hazırlıksız yakalamıştı. Çünkü Türkiye eğitim sisteminde bu soruyu duymak oldukça nadir.</p>
+
+          <p>O anneyle konuştuğumuzda ikimiz de aynı şeyi fark ettik: çocuğunu iyi yetiştirdiğini düşünüyordu, ama aslında onu yanlış bir yarışa hazırlamıştı.</p>
+
+          <p>Bu hikayeyi defalarca duydum. Farklı şehirler, farklı okullar — Dubai'den de, Londra'dan da, Singapur'dan da. Ama aynı şok, aynı an.</p>
+
+          <p>Bugün bu şokun neden yaşandığını, ve Türkiye eğitim sisteminin neden uluslararası standartların gerisinde kaldığını — duygusal değil, veriyle konuşacağım. Bu çerçeveyi LGS hazırlığıyla birleştirmek istiyorsanız <a href="/tr/blog/lgs-surecinde-ders-calis-savaslari/" style="color:var(--accent)">LGS sürecinde evdeki ders çalışma savaşlarını nasıl bitireceğinizi</a> anlatan yazımıza bakın; Türkiye sisteminin başarılı öğrencileri IB'de nasıl hazırlıksız bıraktığını görmek için de <a href="/tr/blog/basarili-ogrenciler-ib-de-neden-zorlanir/" style="color:var(--accent)">başarılı öğrencilerin IB'de neden zorlandığını</a> ele aldık.</p>
+
+          <h2>PISA Rakamları Neyi Söylüyor?</h2>
+
+          <p>Türkiye, 2003'ten bu yana OECD'nin PISA sınavlarına düzenli olarak katılıyor. Ve 2003'ten bu yana hiçbir değerlendirme döneminde OECD ortalamasını yakalayamadı. Matematik, fen bilimleri ve okuma okuryazarlığı — üç temel alanda da sürekli ortalamanın altında.</p>
+
+          <p>2022 PISA sonuçlarına göre Türkiye, 81 ülke arasında matematik alanında 40'ın altında bir sıralamaya düşüyor. Daha somut bir istatistik: Türkiye'deki 15 yaş öğrencilerinin önemli bir bölümü matematik okuryazarlığında asgari yetkinlik düzeyini bile gösteremiyor. Bu yalnızca bir sınav başarısı meselesi değil — çocukların gerçek hayata ne kadar hazırlandığının nesnel göstergesi.</p>
+
+          <p>Peki bu tablo neden böyle? Beş temel neden var.</p>
+
+          <h2>1. Ezber Üzerine Kurulu Müfredat</h2>
+
+          <p>Türkiye'de eğitimin merkezinde hâlâ ezber var. Doğru cevabı bulmak, o cevabı nasıl bulduğunu anlamaktan çok daha değerli görülüyor. Sınıf içi tartışma, eleştirel sorgulama, "bence şöyle" diyebilmek — bunlar müfredatın tasarımında değil, öğretmenin kişisel tercihinde kalıyor.</p>
+
+          <p>Uluslararası eğitim sistemlerinde ise yaklaşım köklü biçimde farklı. Amerika'da öğrenciler <strong>somuttan görsele, görselden soyuta</strong> doğru ilerleten bir yöntemle karşılaşıyor. Az konu, derinlemesine anlama. Çocuk "bu formülü ezberle" değil, "bu problemi nasıl çözersin ve neden?" sorusuyla yüz yüze geliyor.</p>
+
+          <p>IB (<a href="../ib-alevel-amerikan-mufredat-karsilastirma/" title="IB, A-Level ve AP müfredat karşılaştırması">Uluslararası Bakalorya</a>) müfredatı ise bunu daha da ileri götürüyor. Araştırma, yansıtma ve etik sorgulama — bunlar ek aktivite değil, müfredatın çekirdeği.</p>
+
+          <div class="blog-personal-note">
+            <picture>
+              <source srcset="../../assets/founder-avatar-104.webp" type="image/webp">
+              <img src="../../assets/founder-avatar-104.webp" alt="Özlem Çimen" class="blog-personal-note-img" width="52" height="52" loading="lazy" decoding="async">
+            </picture>
+            <div class="blog-personal-note-body">
+              <span class="blog-personal-note-name">Özlem Çimen — Sahadan Bir Not</span>
+              <p>Birlikte çalıştığım bir ailenin çocuğu, Amerika'daki okulunda ilk kez bir matematik problemini kendi yöntemiyle çözüp sınıfa sunduğunda öğretmeni "harika bir yaklaşım" dedi — cevap yanlış olmasına rağmen. Anne bana şaşkınlıkla anlattı: "Türkiye'de o cevap için not kırılırdı."</p>
+            </div>
+          </div>
+
+          <h2>2. 20 Yılda 17 Sistem Değişikliği</h2>
+
+          <p>Türkiye'de eğitim sistemi son 20 yılda tam <strong>17 kez</strong> köklü değişikliğe uğradı. 9 farklı Milli Eğitim Bakanı geldi geçti. Her bakan yeni bir model, yeni bir sınav, yeni bir müfredat getirdi.</p>
+
+          <p>Bu istikrarsızlık sadece velileri değil, öğretmenleri de derinden etkiliyor. Bir yıl öğrettiğin konu başlıkları ertesi yıl müfredattan çıkıyor. Beş yıl önce hazırladığın ders planları bugün geçersiz. Öğretmen motivasyonu, mesleki güven ve uzun vadeli öğrenme planlaması — hepsi bu sarsıntıdan nasibini alıyor.</p>
+
+          <p>Karşılaştırmak için Finlandiya'ya bakalım. Finlandiya eğitim sistemi, PISA'da sürekli en üst sıralarda yer alıyor. Buradaki öğretmenler yüksek lisans mezunu, mesleki özerkliğe sahip ve sisteme güveniyor. Değişim yavaş, düşünülmüş ve tutarlı. Finlandiya'da eğitim reformu tartışması bile on yılı kapsayan bir süreçte yürütülüyor.</p>
+
+          <div class="blog-callout">
+            Yurt dışına taşınan Türk aileler bunu çok net görüyor. Hepsinin söylediği benzer: "Buradaki okullar 10 yıl sonrasını planlıyor. Türkiye'deki sistem bazen önümüzdeki seneyi bile planlamıyor."
+          </div>
+
+          <h2>3. Sınav Baskısı Her Şeyin Önüne Geçiyor</h2>
+
+          <p>Türkiye'de bir çocuğun öğrenim hayatı belirli sınavlar etrafında dönüyor: LGS, YKS. Bu sınavlara hazırlık için Türkiye genelinde özel dershane ve kurs harcamaları milyarlarca lirayı buluyor. TÜİK verilerine göre Türk ailelerin eğitim harcamaları içinde özel ders ve dershane kalemi en hızlı büyüyen kalem olmayı sürdürüyor.</p>
+
+          <p>Peki sonuç? Çocuklar hafta sonlarını tüketiyor, uyku düzenleri bozuluyor, merakları törpüleniyor. Öğrenmek için değil, sınav geçmek için okula gidiyorlar.</p>
+
+          <p>Oysa modern eğitim yaklaşımlarında sınav bir araç, amaç değil. Finlandiya'da standartlaştırılmış testler yok. Değerlendirme, öğrencinin gelişimini izlemek için kullanılıyor — onu sıralamak için değil. Sonuç? Fin öğrenciler daha az stresle, daha yüksek öğrenme motivasyonuyla büyüyor ve PISA'da yıllardır en üst kümeyi oluşturuyor.</p>
+
+          <div class="blog-callout">
+            Dubai ve Londra'daki uluslararası okullarda gördüğüm tabloda da aynı fark çarpıcı. "Sınava çalışmak" yerine "projeyi tamamlamak" isteyen çocuklar var karşımda. Eğitime katılım biçimi köklü biçimde farklı.
+          </div>
+
+          <h2>4. İngilizce ve Küresel Yetkinlik Açığı</h2>
+
+          <p>Yurt dışına taşınan Türk ailelerle yaptığım görüşmelerde en sık duyduğum şok şu: <em>"Çocuğumun İngilizcesi sandığımdan çok daha gerideydi."</em></p>
+
+          <p>Türkiye'de İngilizce öğretimi var — ama büyük ölçüde pasif. Gramer kurallarını bilmek, o dilde düşünmekten ve konuşmaktan çok farklı. Türkiye'de ortalama bir lise mezununun aktif İngilizce kullanım becerisi, EF İngilizce Yeterlilik Endeksi'ne göre Avrupa'nın oldukça gerisinde kalıyor. Türkiye bu endekste "düşük yeterlilik" kategorisinde yer alıyor.</p>
+
+          <p>Uluslararası okullarda İngilizce bir ders değil — düşünmenin, yazmanın ve var olmanın dili. Birlikte çalıştığım ailelerin çocukları yurt dışına geldiklerinde İngilizce biliyorlar ama <a href="../oglumun-ingilizcesi-iyiydi/">İngilizce düşünemiyorlar</a>. İngilizce bir denklem kurabiliyorlar ama İngilizce bir fikri savunamıyorlar. Bu farkı kapatmak zaman alıyor — ve doğru destekle çok daha hızlı oluyor.</p>
+
+          <p>En kritik akademik İngilizce becerileri şunlar:</p>
+
+          <ul>
+            <li><strong>Akademik metin yazımı</strong></li>
+            <li><strong>Argüman geliştirme</strong></li>
+            <li><strong>Kaynak değerlendirme</strong></li>
+          </ul>
+
+          <p>Türkiye müfredatında bunların hiçbiri sistematik olarak öğretilmiyor.</p>
+
+          <h2>5. Sosyoekonomik Uçurum Eğitimi İkiye Bölüyor</h2>
+
+          <p>Türkiye'de hangi okula gittiğin büyük ölçüde ailenin gelir düzeyiyle belirleniyor. Devlet okulu ile iyi bir özel okul arasındaki fark uçurum boyutunda — hem fiziksel altyapıda hem öğretmen kalitesinde hem de öğrencilere sunulan fırsatlar açısından.</p>
+
+          <p>OECD verileri bunu rakamla ortaya koyuyor: Türkiye'de sosyoekonomik durum, öğrenci başarısını OECD ortalamasının çok üzerinde bir oranda etkiliyor. Yani Türkiye'de hangi aileye doğduğun, ne öğrendiğini belirliyor. Bu eğitim adaleti sorunu, aynı zamanda küresel rekabet sorunu.</p>
+
+          <p>Modern eğitim sistemlerinde — Finlandiya'da, Kanada'da, Yeni Zelanda'da — bu uçurum çok daha dar. Devlet okulları gerçekten rekabetçi; özel okul avantajı bu kadar belirleyici değil.</p>
+
+          <h2>Yalnızca Türkiye Değil</h2>
+
+          <p>Burada önemli bir nüansı vurgulamak istiyorum. Türkiye eğitim sistemini eleştirmek, sistemi ezip geçmek demek değil. Türkiye'de gerçekten iyi öğretmenler, gerçekten güçlü okullar var. Ve sistem 2003'ten bu yana PISA'da kayda değer bir ilerleme kaydetti — başlangıç noktası çok daha aşağıdaydı.</p>
+
+          <p>Ama ilerleme hızı yeterli değil. <a href="../turkiye-yilda-46000-cocugunu-yurt-disina-gonderiyor/">Türkiye'nin her yıl 46.000 çocuğunu yurt dışına göndermesi</a> bu farkın aile kararlarına ne kadar yansıdığını gösteriyor. Ve yurt dışına taşınan ya da çocuğu için küresel bir eğitim hedefleyen aileler açısından mesele şu: uluslararası sistemle aradaki fark hâlâ büyük.</p>
+
+          <p>Bu farkı bilmek, kabul etmek ve buna göre hazırlık yapmak — işte bu, geçişi başarıya taşıyan şey.</p>
+
+          <h2>"Ne Düşünüyorsun?" Sorusuna Hazır Olmak</h2>
+
+          <p>O annenin kızı bugün aynı okulun en başarılı öğrencilerinden biri. Fark eden şey ne miydi? Geçiş sürecini doğru yönetmek. Doğru okul, doğru <a href="../dubai-expat-cocuk-akademik-destek/" title="Dubai'de expat çocuklar için akademik destek rehberi">akademik destek</a>, doğru adaptasyon rehberliği.</p>
+
+          <p>Türkiye eğitiminden uluslararası sisteme geçiş — özellikle IB, A-Level veya Amerikan müfredatına — ciddi bir hazırlık gerektiriyor. Bu hazırlığı yapmadan "iyi bir okul bulayım, gerisini çocuk halleder" diye düşünmek, o donup kalan çocuk gibi olmak demek.</p>
+
+          <p>Ama doğru destekle <a href="../turk-egitim-sisteminden-uluslararasi-okula-gecis/">bu geçiş</a> çok daha yumuşak ve çok daha hızlı oluyor. Onlarca aileyle bunu defalarca gördüm. Türkiye'nin en pahalı özel okulları ile Dubai'nin KHDA Outstanding okullarını fiyat, müfredat ve üniversite çıktısı açısından karşılaştırmak isterseniz <a href="../turkiye-dubai-okul-ucreti-karsilastirma/">Türkiye mi, Dubai mi? 2026 Ücret Karşılaştırması</a> yazımıza bakın.</p>
+
+          <p style="margin-top:2rem;">
+            👉 Yurt dışına taşınmayı planlıyor veya çocuğunuz için en uygun okulu arıyorsanız, <a href="/tr/uluslararasi-okul-danismanligi/" style="color:var(--accent);font-weight:600;">ücretsiz bir görüşme için benimle iletişime geçebilirsiniz.</a>
+          </p>
+
+          <p><strong>Kapsamlı rehber:</strong> <a href="/tr/cocugunuzun-potansiyeli/">Çocuğunuzun Akademik Gelişimi: Kapsamlı Rehber →</a></p>
+
+        </div>
+
+        <!-- EN -->
+
+        <aside class="blog-author-box" style="display:flex;gap:1.1rem;align-items:flex-start;margin:2.5rem 0;padding:1.4rem 1.5rem;border:1px solid var(--border-card,rgba(11,33,58,.08));border-left:3px solid var(--accent,#DBAF2E);border-radius:10px;background:var(--bg-card,rgba(11,33,58,.02))">
+          <picture>
+            <source srcset="/assets/founder-avatar-160.webp" type="image/webp">
+            <img src="/assets/founder-avatar-160.webp" alt="Özlem Çimen" width="72" height="72" loading="lazy" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;flex-shrink:0;border:2px solid var(--accent,#DBAF2E)">
+          </picture>
+          <div>
+            <p style="margin:0;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Yazar</p>
+            <p style="margin:.15rem 0 .4rem;font-size:1.1rem;font-weight:700"><a href="/tr/hakkimda/" style="color:var(--primary,#0b213a);text-decoration:none">Özlem Çimen</a></p>
+            <p style="margin:0;font-size:.95rem;line-height:1.7">Uluslararası eğitim danışmanı ve Edualist'in kurucusu. 20 yılı aşkın süre TED İstanbul Koleji, ENKA Okulları ve IICS'te öğretmen, bölüm başkanı ve yönetici olarak çalıştı; çocuklarını 5 ülkede uluslararası okullarda büyüttü.</p>
+            <p style="margin:.5rem 0 0;font-size:.9rem"><a href="/tr/hakkimda/" style="color:var(--accent-hover,#b8921f);font-weight:600">Özlem Çimen hakkında →</a></p>
+          </div>
+        </aside>
+        <aside class="blog-cluster-box" style="margin:2rem 0;padding:1.4rem 1.5rem;border-radius:10px;background:var(--bg-warm-secondary,#f3efe8)">
+          <p style="margin:0 0 .8rem;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Bu konudaki tüm rehberler</p>
+          <p style="margin:0 0 .9rem;font-size:1.15rem;font-weight:700;color:var(--primary,#0b213a)">PISA ve Geleceğin Becerileri</p>
+          <ul style="margin:0;padding-left:1.1rem;columns:2 260px;column-gap:2rem;line-height:1.6">
+            <li style="break-inside:avoid"><a href="/tr/blog/yapay-zekaya-direncli-meslekler/" style="color:var(--primary,#0b213a)">Çocuğumu Geleceğe Nasıl Hazırlarım? 4 Beceri</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/gelecegin-meslekleri-ebeveyn-sorulari/" style="color:var(--primary,#0b213a)">Geleceğin Meslekleri 2030: 8 Soru, 8 Net Yanıt</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/gelecekte-hangi-meslekler-onem-kazanacak/" style="color:var(--primary,#0b213a)">Gelecekte Hangi Meslekler Önem Kazanacak?</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/yapay-zekaya-direncli-meslekler/" style="color:var(--primary,#0b213a)">Yapay Zekadan Etkilenmeyen 65 Meslek</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/pisa-nedir/" style="color:var(--primary,#0b213a)">PISA Nedir? Puan Hesaplama ve 2025 Sonuçları</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/pisa-2025-turkiye-sonuclari/" style="color:var(--primary,#0b213a)">PISA 2025 Türkiye Sonuçları: Türkiye Kaçıncı?</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/pisa-2025-erken-is-deneyimi/" style="color:var(--primary,#0b213a)">PISA 2025 ve Erken İş Deneyimi: Eksik Halka</a></li>
+          </ul>
+        </aside>
+        <!-- FAQ -->
+        <div class="blog-faq">
+          <h2>Türk Ailelerden Gelen En Sık Sorular</h2>
+
+          <div class="faq-item">
+            <h3 class="faq-q">Türkiye PISA'da kaçıncı sırada?</h3>
+            <p class="faq-a">2022 değerlendirmesinde Türkiye, matematik ve okuma okuryazarlığında 81 ülke arasında OECD ortalamasının belirgin biçimde altında yer aldı.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q">MEB müfredatı kaç kez değişti?</h3>
+            <p class="faq-a">Son 20 yılda 17'den fazla kez köklü değişikliğe uğradı. Bu sık değişimler hem öğrencilerde hem öğretmenlerde ciddi bir istikrarsızlık yaratıyor.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q">Türk eğitiminden uluslararası okula geçiş zor mu?</h3>
+            <p class="faq-a">Özellikle akademik İngilizce, eleştirel düşünme ve proje tabanlı öğrenme açısından ciddi uyum gerektiriyor. Profesyonel danışmanlık bu geçişi önemli ölçüde kolaylaştırıyor.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q">Türkiye lise diplomasıyla yurt dışı üniversiteye gidilebilir mi?</h3>
+            <p class="faq-a">Çoğu hedef üniversite SAT/ACT, A-Level veya IB gibi uluslararası standart bir sınav sonucu talep ediyor. Yalnızca Türkiye diplomasıyla başvuru seçenekleri oldukça kısıtlı.</p>
+          </div>
+        </div>
+
+
+        <div class="blog-summary" style="margin-top:2rem;">
+          <p>Özlem Çimen, uluslararası eğitim danışmanı ve Edualist'in kurucusudur. Dubai merkezli çalışmakla birlikte dünyanın her yerindeki Türk expatriat ailelerle çocukları için en uygun okul, müfredat ve eğitim yolu kararlarını birlikte vermektedir.</p>
+        </div>
+
+        </article>
+    </div>
+
+    <div class="container" style="padding:0 0 2rem;">
+      <p style="margin:0;padding:1rem 1.25rem;background:hsla(43,60%,92%,0.7);border-left:3px solid var(--accent,#DBAF2E);border-radius:0 6px 6px 0;font-size:0.95rem;line-height:1.8;">
+        <strong>İlgili Rehberler:</strong><br>
+        <a href="/tr/blog/dubai-en-iyi-uluslararasi-okullar/" style="color:var(--accent,#DBAF2E);font-weight:500;">Dubai'de En İyi 23 KHDA Outstanding Okul</a>
+        <a href="/tr/blog/turkiye-dubai-okul-ucreti-karsilastirma/" style="color:var(--accent,#DBAF2E);font-weight:500;">Türkiye vs Dubai Okul Ücreti Karşılaştırması</a>
+        <a href="/tr/blog/turk-egitim-sisteminden-uluslararasi-okula-gecis/" style="color:var(--accent,#DBAF2E);font-weight:500;">Türk Eğitiminden Uluslararası Okula Geçiş</a>
+        <a href="/tr/dubai/" style="color:var(--accent,#DBAF2E);font-weight:500;">Dubai Okul Danışmanlığı</a>
+      </p>
+    </div>
+  </main>
+
+  <!-- RELATED POSTS -->
+  <section class="blog-related-section">
+    <div class="container">
+      <h2>İlgili Yazılar</h2>
+      <div class="blog-related-grid">
+        <a href="../turk-egitim-sisteminden-uluslararasi-okula-gecis/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-gecis.webp" alt="Türk Eğitim Sisteminden Uluslararası Okula Geçiş" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>Türk Eğitim Sisteminden Uluslararası Okula Geçiş</span>
+            </div>
+            <div class="blog-related-card-meta">9 Haziran 2026 · 10 dk</div>
+          </div>
+        </a>
+        <a href="../ib-alevel-amerikan-mufredat-karsilastirma/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-mufredat.webp" alt="IB, A-Level ve Amerikan Müfredatı Karşılaştırma" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>IB, A-Level ve Amerikan Müfredatı: Karşılaştırma</span>
+            </div>
+            <div class="blog-related-card-meta">7 Haziran 2026 · 11 dk</div>
+          </div>
+        </a>
+        <a href="../cocugumu-yurtdisinda-okutmali-miyim/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-karar.webp" alt="Çocuğumu Yurt Dışında Okutmalı Mıyım?" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>Çocuğumu Yurt Dışında Okutmalı Mıyım?</span>
+            </div>
+            <div class="blog-related-card-meta">7 Haziran 2026 · 9 dk</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Özlem Çimen, 20 yılı aşkın eğitim deneyimiyle uluslararası okul seçimi ve akademik koçluk hizmetlerinde ailelere rehberlik etmektedir.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Hızlı Linkler</h4>
+          <ul class="footer-links">
+            <li><a href="/tr/neden-biz/">Neden Biz?</a></li>
+            <li><a href="/tr/hakkimda/">Hakkımda</a></li>
+            <li><a href="/tr/uluslararasi-okul-danismanligi/">Görüşme Planla</a></li>
+            <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+            <li><a href="/tr/blog/">Blog <span class="nav-count-badge">92</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>İletişim</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div><span>Dubai, Birleşik Arap Emirlikleri</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <div><a href="https://www.linkedin.com/company/myedualist/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. Tüm hakları saklıdır. / All Rights Reserved.</div>
+        <div><a href="/tr/gizlilik-politikasi/" style="color:inherit;opacity:0.7">Gizlilik Politikası</a></div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky WhatsApp -->
+  <a href="https://api.whatsapp.com/send?phone=971502709379&text=Merhaba,%20Daha%20fazla%20bilgi%20almak%20istiyorum" target="_blank" rel="noopener noreferrer"
+     class="whatsapp-sticky" aria-label="Chat on WhatsApp" onclick="if(typeof gtag==='function'){gtag('event','whatsapp_click',{event_category:'engagement',event_label:'WhatsApp Sticky'});gtag('event','conversion',{send_to:'AW-18221941570/UASSCN7p18QcEMKG8_BD'});}">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.553 4.122 1.523 5.854L.057 23.57a.5.5 0 0 0 .611.611l5.718-1.466A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.9a9.9 9.9 0 0 1-5.042-1.377l-.361-.214-3.741.98.999-3.648-.235-.374A9.86 9.86 0 0 1 2.1 12C2.1 6.533 6.533 2.1 12 2.1S21.9 6.533 21.9 12 17.467 21.9 12 21.9z"/>
+    </svg>
+    <span class="whatsapp-sticky-label">WhatsApp</span>
+  </a>
+
+  <!-- AI Chatbot Button -->
+  <button class="chatbot-btn" id="chatbot-btn" aria-label="EduBot">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <span class="chatbot-btn-label">EduBot</span>
+  </button>
+
+  <!-- AI Chatbot Popup -->
+  <div class="chatbot-popup" id="chatbot-popup" hidden>
+    <div class="chatbot-popup-header">
+      <span>EduBot</span>
+      <button class="chatbot-popup-close" id="chatbot-close" aria-label="Kapat">✕</button>
+    </div>
+    <iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe>
+  </div>
+
+    <script>
+    
+    const toggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      toggle.classList.toggle('active', open);
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+<script>
+  window.setLang = function (l) {
+    if (l === document.documentElement.lang) return;
+    try { localStorage.setItem('edualist_lang', l); } catch (e) {}
+    document.cookie = 'edualist_lang=' + l + ';path=/;max-age=31536000;samesite=lax';
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    location.href = alt ? new URL(alt.getAttribute('href'), location.href).pathname : '/' + l + '/';
+  };
+  document.querySelectorAll('.lang-btn').forEach(function (b) {
+    var l = b.getAttribute('data-lang') || (b.id === 'langEN' ? 'en' : b.id === 'langTR' ? 'tr' : '');
+    b.classList.toggle('active', l === document.documentElement.lang);
+    if (b.hasAttribute('data-lang')) b.addEventListener('click', function () { setLang(l); });
+  });
+</script>
+</body>
+</html>

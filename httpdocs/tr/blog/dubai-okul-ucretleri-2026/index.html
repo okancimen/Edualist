@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <script>
+    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5KG3GY4CNJ';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
+  </script>
+  <meta charset="UTF-8">
+  <!-- Self-hosted fonts (Latin + Turkish subset): no third-party round trip -->
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/assets/hero-bg.webp" fetchpriority="high">
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.section{padding:4rem 0;position:relative}.section-bg-alt{background-color:var(--bg-warm-secondary)}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-secondary{background:0 0;color:var(--primary);border:1.5px solid var(--primary)}.btn-secondary:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a.active,.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a.active::after,.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight:hover{background:rgba(219,175,46,.2)}.nav-links a.nav-blog-highlight::after{display:none}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07);border-color:rgba(11,33,58,.3)}html[lang=tr] .lang-btn[data-lang=tr]{display:none!important}html[lang=en] .lang-btn[data-lang=en]{display:none!important}.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media (prefers-reduced-motion:no-preference){@supports ((animation-timeline:view()) and (animation-range:entry)){@keyframes revealUp{from{opacity:0;transform:translateY(40px)}}.scroll-reveal{animation:revealUp auto linear both;animation-timeline:view();animation-range:entry 10% cover 40%;will-change:transform,opacity}}}.reveal-init{opacity:0;transform:translateY(30px);will-change:transform,opacity;transition:opacity .8s cubic-bezier(.25, 1, .5, 1),transform .8s cubic-bezier(.25, 1, .5, 1)}.reveal-active{opacity:1;transform:translateY(0)}@media (max-width:768px){.section{padding:2.5rem 0}.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('../../assets/hero-bg.webp') no-repeat center center/cover}.blog-back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);font-size:.875rem;font-weight:600;text-decoration:none;margin-bottom:2rem}.blog-post-main{padding:3.5rem 0 1.5rem}.blog-post-article{max-width:760px;margin:0 auto}.blog-post-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--text-muted);margin-bottom:1rem}.blog-post-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem, 4vw, 2.8rem);font-weight:700;color:var(--primary);line-height:1.25;margin-bottom:2.5rem}.blog-post-body{font-size:1.05rem;line-height:1.85;color:var(--text-dark)}.blog-summary{background:rgba(11,33,58,.04);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1rem 1.25rem;margin:1.25rem 0 1.75rem;font-size:.95rem;line-height:1.65;color:var(--text-dark)}.blog-callout{background:hsla(43,60%,95%,.85);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:.95rem;line-height:1.7;color:var(--text-dark)}.blog-post-body p{margin-bottom:1.25rem}.blog-post-body h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;font-weight:700;color:var(--primary);margin:2.5rem 0 .9rem;padding-bottom:.4rem;border-bottom:2px solid hsla(43,60%,52%,.25)}.blog-post-body h3{font-size:1.15rem;font-weight:600;color:var(--primary);margin:1.75rem 0 .6rem}.blog-seo-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.75rem}.blog-seo-tag{background:hsla(43,60%,52%,.1);color:var(--primary);font-size:.78rem;font-weight:500;padding:.25rem .7rem;border-radius:50px;border:1px solid hsla(43,60%,52%,.2)}.blog-verdict{background:hsla(212,66%,13%,.03);border:1px solid hsla(212,66%,13%,.08);border-radius:var(--radius-md);padding:1.5rem;margin:1.75rem 0}.blog-verdict h3{font-size:1rem;font-weight:700;margin-bottom:1rem;color:var(--primary)}.blog-verdict-row{display:flex;gap:1rem;padding:.6rem 0;border-bottom:1px solid hsla(212,66%,13%,.06);font-size:.92rem;align-items:flex-start}.blog-verdict-row:last-child{border-bottom:none}.blog-verdict-label{font-weight:600;min-width:200px;flex-shrink:0;color:var(--primary)}.blog-verdict-val{color:var(--text-muted)}.blog-verdict-dot{width:8px;height:8px;background:var(--accent);border-radius:50%;margin-top:.45rem;flex-shrink:0}.blog-faq{margin:2.5rem 0}.blog-faq h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;margin-bottom:1.5rem}.faq-item{border-bottom:1px solid hsla(212,66%,13%,.08);padding:1.1rem 0}.faq-q{font-size:1rem;font-weight:600;color:var(--primary);margin-bottom:.5rem}.faq-a{font-size:.93rem;color:var(--text-muted);line-height:1.7}.blog-post-cta{padding:2rem 2.5rem;border-radius:var(--radius-lg);margin:2.5rem 0}.blog-post-cta h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;font-weight:700;color:var(--primary);margin-bottom:.6rem}.blog-post-cta p{color:var(--text-muted);margin-bottom:1.25rem;font-size:.97rem}.blog-related-section{padding:3rem 0 4rem;background:var(--bg-warm-secondary)}.blog-related-section h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:2rem;color:var(--primary);margin-bottom:2rem;text-align:center}.blog-related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}@media (max-width:900px){.blog-related-grid{grid-template-columns:1fr 1fr}}@media (max-width:600px){.blog-related-grid{grid-template-columns:1fr}.blog-verdict-row{flex-direction:column;gap:.3rem}.blog-verdict-label{min-width:unset}}.blog-related-card{display:block;border-radius:var(--radius-md);overflow:hidden;background:#fff;box-shadow:var(--shadow-sm);transition:var(--transition-smooth)}.blog-related-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}.blog-related-card img{width:100%;height:160px;object-fit:cover}.blog-related-card-body{padding:1rem}.blog-related-card-title{font-size:.95rem;font-weight:600;color:var(--primary);line-height:1.4;margin-bottom:.4rem}.blog-related-card-meta{font-size:.78rem;color:var(--text-muted)}.fee-table{width:100%;border-collapse:collapse;font-size:.92rem;margin:1.5rem 0}.fee-table th{background:var(--primary);color:#fff;padding:.75rem 1rem;text-align:left;font-weight:600;font-size:.85rem}.fee-table td{padding:.65rem 1rem;border-bottom:1px solid hsla(212,66%,13%,.08)}.fee-table tr:nth-child(even) td{background:hsla(212,66%,13%,.02)}.fee-table tr:hover td{background:hsla(43,60%,52%,.08)}.fee-table td:first-child{font-weight:600;color:var(--primary)}.footer{background:var(--primary);color:var(--text-light);padding:4rem 0 2rem}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;margin-bottom:3rem}@media (max-width:768px){.footer-grid{grid-template-columns:1fr;gap:2rem}}.footer-bio-col h3{font-family:var(--font-serif);font-size:1.6rem;font-weight:600;margin-bottom:1rem;color:var(--text-light)}.footer-bio-text{font-size:.92rem;color:rgba(255,255,255,.7);line-height:1.7}.footer-links-col h4,.footer-contact-col h4{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;font-weight:600;color:var(--accent);margin-bottom:1rem}.footer-links{list-style:none;display:flex;flex-direction:column;gap:.6rem}.footer-links a{font-size:.9rem;color:rgba(255,255,255,.75);transition:color .2s}.footer-links a:hover{color:var(--accent)}.footer-contact-list{list-style:none;display:flex;flex-direction:column;gap:.75rem}.footer-contact-item{display:flex;align-items:flex-start;gap:.75rem;font-size:.9rem;color:rgba(255,255,255,.75)}.footer-contact-item svg{flex-shrink:0;stroke:var(--accent);margin-top:.1rem}.footer-contact-item a{color:rgba(255,255,255,.75);transition:color .2s}.footer-contact-item a:hover{color:var(--accent)}.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:rgba(255,255,255,.5);flex-wrap:wrap;gap:.75rem}.whatsapp-sticky{position:fixed;bottom:1.5rem;right:1.5rem;width:56px;height:56px;background:#25d366;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;box-shadow:0 4px 16px rgba(37,211,102,.4);z-index:900;transition:transform .2s,box-shadow .2s}.whatsapp-sticky:hover{transform:scale(1.08)}.whatsapp-sticky-label{position:absolute;right:64px;background:#25d366;color:#fff;font-size:.8rem;font-weight:600;padding:.3rem .75rem;border-radius:50px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}.whatsapp-sticky:hover .whatsapp-sticky-label{opacity:1}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dubai Okul Fiyatları 2027-28: Tam Ücret Tablosu | Edualist</title>
+  <meta name="description" content="Dubai okul ücretleri: ilkokul 400k–1,2M TL, lise 800k–2,5M TL/yıl. Müfredat bazlı tam ücret tablosu ve Türkiye özel okul karşılaştırması.">
+  <meta name="keywords" content="dubai okul ücretleri, dubai okul fiyatları, dubai uluslararası okul ücreti 2026, dubai özel okul fiyatı, KHDA okul ücretleri, IB okul ücreti dubai, british okul ücreti dubai">
+  <meta name="author" content="Özlem Çimen – Edualist">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/tr/blog/dubai-okul-ucretleri-2026/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/tr/blog/dubai-okul-ucretleri-2026/">
+  <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/blog/dubai-school-fees-2026/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/tr/blog/dubai-okul-ucretleri-2026/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Dubai Okul Ücretleri 2027–28: Türkiye Karşılaştırması + Tam Tablo">
+  <meta property="og:description" content="İstanbul, İzmir ve Ankara'dan Dubai'ye taşınan aileler için: Outstanding 65k–100k AED, müfredatlara göre tam fiyat tablosu, Türkiye özel okul karşılaştırması.">
+  <meta property="og:url" content="https://www.edualist.com/tr/blog/dubai-okul-ucretleri-2026/">
+  <meta property="og:image" content="https://www.edualist.com/assets/blog/thumb-dubai-okul-ucretleri-2026.webp">
+  <meta property="article:published_time" content="2026-09-27">
+  <meta property="article:modified_time"  content="2026-12-07">
+  <meta property="article:author" content="Özlem Çimen">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dubai International School Fees 2027–2028: Full Price Table by KHDA Grade">
+  <meta name="twitter:description" content="Dubai school fees 2026-27: Outstanding schools 65k–100k AED, Good schools 25k–50k AED. Fee table by curriculum and KHDA grade.">
+  <meta name="twitter:image" content="https://www.edualist.com/assets/blog/thumb-dubai-okul-ucretleri-2026.webp">
+
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Dubai Okul Ücretleri 2026–2027: KHDA ve Müfredada Göre Fiyat Tablosu",
+  "description": "Dubai uluslararası okul ücretleri 2026-27: KHDA Outstanding, Very Good ve Good okulların yıllık ücret aralıkları, müfredatlara göre karşılaştırma ve gizli masraflar.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.edualist.com/#ozlem-cimen",
+    "name": "Özlem Çimen",
+    "jobTitle": "Uluslararası Eğitim Danışmanı",
+    "url": "https://www.edualist.com/hakkimda/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.edualist.com/#organization",
+    "name": "Edualist",
+    "url": "https://www.edualist.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.edualist.com/assets/favicon.svg"
+    }
+  },
+  "datePublished": "2026-09-27T00:00:00+00:00",
+  "dateModified": "2026-11-13T00:00:00+00:00",
+  "wordCount": 3200,
+  "url": "https://www.edualist.com/tr/blog/dubai-okul-ucretleri-2026/",
+  "inLanguage": "tr",
+  "image": "https://www.edualist.com/assets/blog/thumb-dubai-okul-ucretleri-2026.webp",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".blog-summary",
+      ".faq-q",
+      ".faq-a"
+    ]
+  },
+  "keywords": [
+    "Dubai okul ücretleri",
+    "Dubai uluslararası okul",
+    "Edualist",
+    "KHDA okul maliyetleri",
+    "uluslararası okul eğitim ücreti"
+  ]
+}</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Dubai'de okul ücreti ne kadar?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Dubai'de uluslararası okul ücretleri 2026-27'de yıllık 25.000–100.000 AED arasında değişir. KHDA Outstanding okullarda 65.000–100.000 AED, Very Good okullarda 40.000–65.000 AED, Good okullarda 25.000–45.000 AED'dir. Servis, üniformalar ve aktiviteler bu fiyatlara dahil değildir."}
+      },
+      {
+        "@type": "Question",
+        "name": "Dubai'de IB okul ücreti ne kadar?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Dubai'de IB müfredatlı okulların yıllık ücreti 60.000–100.000 AED arasındadır. KHDA Outstanding IB okulları (Dubai International Academy, GEMS World Academy, Nord Anglia) 75.000–100.000 AED bandındadır. Orta segment IB okulları 55.000–70.000 AED aralığında yer alır."}
+      },
+      {
+        "@type": "Question",
+        "name": "Dubai okul ücretleri her yıl ne kadar artıyor?",
+        "acceptedAnswer": {"@type": "Answer", "text": "KHDA, Dubai'deki özel okulların yıllık ücret artışını denetler ve sınırlar. Okul performansına göre artış oranı belirlenir: Outstanding okullar daha yüksek artış oranı alabilirken Good okullar daha sınırlı artış yapabilir. Bu sistem Türkiye'deki gibi sınırsız yıllık artışların önüne geçer."}
+      },
+      {
+        "@type": "Question",
+        "name": "Dubai'de okul ücretlerine neler dahil değil?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Dubai'de okul ücretine genellikle şunlar dahil değildir: okul servisi (yıllık 6.000–9.000 AED), üniformalar (800–1.500 AED), ders kitapları ve malzemeleri (1.000–2.500 AED), kulüp ve aktivite ücretleri (3.000–6.000 AED), okul gezileri (1.500–4.000 AED). Toplam ek maliyet yıllık ücretin %20–30'u kadar olabilir."}
+      },
+      {
+        "@type": "Question",
+        "name": "Dubai'de en ucuz uluslararası okul hangisi?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Dubai'de uygun fiyatlı uluslararası okullar arasında CBSE müfredatlı GEMS Modern Academy (18.000–27.000 AED/yıl) ve Delhi Private School (15.000–22.000 AED/yıl) öne çıkar. British müfredatlı okullar arasında Horizon English School (25.000–40.000 AED) ve GEMS FirstPoint School (30.000–48.000 AED) nispeten erişilebilir seçeneklerdir. Bu okulların büyük bölümü KHDA Good notuna sahip olup kalite şeffaf biçimde denetlenmektedir."}
+      },
+      {
+        "@type": "Question",
+        "name": "KHDA ücret izni nedir ve nasıl okunur?",
+        "acceptedAnswer": {"@type": "Answer", "text": "KHDA ücret izni (fee permit), Dubai'deki her özel okulun bir sonraki akademik yıl için tahsil edebileceği maksimum ücreti gösteren resmi belgedir. KHDA web sitesindeki School Search aracından her okul için bu belgeye ulaşabilirsiniz. Belgede sınıf bazında azami tutar yer alır; okullar bu tutarın altında veya tam olarak fiyatlandırma yapabilir, üstüne çıkamazlar. Bir okulun ücretini doğrulamak için mutlaka güncel KHDA ücret iznini kontrol edin."}
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.edualist.com/"},
+      {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.edualist.com/tr/blog/"},
+      {"@type": "ListItem", "position": 3, "name": "Dubai Okul Ücretleri 2026–2027", "item": "https://www.edualist.com/tr/blog/dubai-okul-ucretleri-2026/"}
+    ]
+  }
+  </script>
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
+  </script>
+  <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+</head>
+<body>
+
+  <nav class="header-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="/tr/" class="logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/tr/dubai/">Dubai'de Okul</a></li>
+        <li><a href="/tr/#services">Hizmetler</a></li>
+        <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+        <li><a href="/tr/blog/" class="nav-blog-highlight">Blog</a></li>
+        <li><a href="/tr/hakkimda/">Hakkımızda</a></li>
+        <li><a href="/tr/uluslararasi-okul-danismanligi/">İletişim</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="lang-toggle" role="group" aria-label="Dil seçimi">
+          <button class="lang-btn" id="langTR" onclick="setLang('tr')" aria-label="Türkçe">🇹🇷 TR</button>
+          <button class="lang-btn" id="langEN" onclick="setLang('en')" aria-label="English">🇬🇧 EN</button>
+        </div>
+        <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="padding:0.45rem 1rem;font-size:0.85rem">Görüşme Planla</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç/kapat" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="blog-post-hero">
+    <div class="container">
+      <a href="/tr/blog/" class="blog-back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        <span>Blog'a Dön</span>
+      </a>
+      <div class="blog-post-meta">
+        <span>💰 <span>27 Eylül 2026</span></span>
+        <span>✍️ <a href="/tr/hakkimda/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Özlem Çimen</a></span>
+        <span>⏱ <span>8 dk okuma</span></span>
+        <span>🏷️ <span>Dubai · Okul Ücretleri</span></span>
+        <span>Güncellendi: 13 Kasım 2026</span>
+      </div>
+      <h1 class="blog-post-title">
+        <span>Dubai Okul Ücretleri 2027–2028:<br>KHDA ve Müfredada Göre Fiyat Tablosu</span>
+      </h1>
+    </div>
+  </section>
+
+  <main class="blog-post-main">
+    <div class="container">
+      <article class="blog-post-article">
+
+        <div class="blog-seo-tags">
+          <span class="blog-seo-tag">Dubai okul ücretleri 2026</span>
+          <span class="blog-seo-tag">Dubai okul fiyatları</span>
+          <span class="blog-seo-tag">KHDA okul ücretleri</span>
+          <span class="blog-seo-tag">IB okul ücreti Dubai</span>
+        </div>
+
+        <div class="blog-post-body">
+
+          <h2>Dubai Okul Ücretleri 2027–2028: KHDA Notuna Göre</h2>
+
+          <p>Dubai'de uluslararası okul ücretleri 2026–27'de yıllık <strong>25.000–100.000 AED</strong> aralığında değişir. KHDA Outstanding okullarda 65.000–100.000 AED, Very Good okullarda 40.000–65.000 AED, Good okullarda 25.000–45.000 AED'dir. Bu rakamlar yalnızca öğrenim ücretini kapsar; servis, üniformalar ve aktiviteler hariçtir.</p>
+
+          <div class="blog-summary">
+            <strong>Bu yazıda:</strong> KHDA notuna göre ücret bantları · müfredatlara göre fiyat tablosu · okul bazında örnekler · gizli masraflar · KHDA ücret artış kuralı · Türkiye ile karşılaştırma
+          </div>
+
+          <h2>KHDA Notuna Göre Ücret Bantları</h2>
+
+          <p>Dubai'deki okul ücretlerini anlamanın en güvenilir yolu KHDA denetim sisteminden geçer. Okul kalitesi ile fiyat doğrudan bağlantılıdır. Güncel okul ücretleri ve notlarına <a href="https://www.khda.gov.ae/en/schools" target="_blank" rel="noopener noreferrer">KHDA ücret veritabanından</a> ulaşabilirsiniz.</p>
+
+          <table class="fee-table">
+            <thead>
+              <tr>
+                <th><a href="../dubai-khda-okul-dereceleri-ucret-karsilastirmasi/" title="Dubai okul KHDA notları ve ücret karşılaştırması">KHDA Notu</a></th>
+                <th>Okul Sayısı</th>
+                <th>Yıllık Ücret Aralığı</th>
+                <th>TL Karşılığı (~13,65 TL)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Outstanding ⭐⭐⭐</td>
+                <td>~23 okul</td>
+                <td>65.000–100.000 AED</td>
+                <td>822.000–1.265.000 TL</td>
+              </tr>
+              <tr>
+                <td>Very Good ⭐⭐</td>
+                <td>~72 okul</td>
+                <td>40.000–65.000 AED</td>
+                <td>506.000–822.000 TL</td>
+              </tr>
+              <tr>
+                <td>Good ⭐</td>
+                <td>~64 okul</td>
+                <td>25.000–45.000 AED</td>
+                <td>316.000–569.000 TL</td>
+              </tr>
+              <tr>
+                <td>Acceptable</td>
+                <td>~30 okul</td>
+                <td>15.000–30.000 AED</td>
+                <td>190.000–379.000 TL</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="blog-callout">
+            <strong>KHDA ücret artış kuralı:</strong> KHDA, her okulun yıllık ücret artışını denetler ve sınırlar. Okul performans puanına göre belirlenen artış oranı, Türkiye'deki gibi %40–70 sürpriz artışların önüne geçer. Bu, Dubai'yi bütçe planlaması açısından daha öngörülür kılan en önemli faktördür.
+          </div>
+
+          <h2>Müfredatlara Göre Dubai Okul Ücretleri 2027</h2>
+
+          <table class="fee-table">
+            <thead>
+              <tr>
+                <th>Müfredat</th>
+                <th>Yıllık Ücret Aralığı</th>
+                <th>Örnek Okullar</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>IB (Diploma + MYP + PYP)</td>
+                <td>60.000–100.000 AED</td>
+                <td>Dubai International Academy, GEMS World Academy, Nord Anglia</td>
+              </tr>
+              <tr>
+                <td>British (IGCSE / A-Level)</td>
+                <td>45.000–95.000 AED</td>
+                <td>JESS, Repton, GEMS Wellington, Kings School, Safa British</td>
+              </tr>
+              <tr>
+                <td>Amerikan (AP / Common Core)</td>
+                <td>50.000–85.000 AED</td>
+                <td>GEMS Dubai American Academy (DAA)</td>
+              </tr>
+              <tr>
+                <td>British (orta segment)</td>
+                <td>25.000–50.000 AED</td>
+                <td>DESS, DESC, Dubai British School, Horizon</td>
+              </tr>
+              <tr>
+                <td>Hint (CBSE / ICSE)</td>
+                <td>10.000–25.000 AED</td>
+                <td>Indian High School, GEMS Modern Academy</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h2>Popüler Okullarda 2027–28 Ücret Örnekleri</h2>
+
+          <div style="overflow-x:auto;margin:2rem 0">
+          <table style="width:100%;border-collapse:collapse;font-size:.9rem">
+            <thead>
+              <tr style="background:var(--accent,#DBAF2E);color:#fff">
+                <th style="padding:.6rem .8rem;text-align:left">Okul Adı</th>
+                <th style="padding:.6rem .8rem;text-align:left">Müfredat</th>
+                <th style="padding:.6rem .8rem;text-align:left">KHDA Derecesi</th>
+                <th style="padding:.6rem .8rem;text-align:left">Tahmini Yıllık Ücret Aralığı (AED)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600;color:var(--primary)">Dubai College</td>
+                <td style="padding:.6rem .8rem">İngiliz (British)</td>
+                <td style="padding:.6rem .8rem">Outstanding</td>
+                <td style="padding:.6rem .8rem">68.000 – 102.000</td>
+              </tr>
+              <tr style="background:var(--surface-alt,hsl(35,30%,96%));border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600;color:var(--primary)">NLCS Dubai (North London Collegiate)</td>
+                <td style="padding:.6rem .8rem">IB / İngiliz</td>
+                <td style="padding:.6rem .8rem">Outstanding</td>
+                <td style="padding:.6rem .8rem">85.000 – 140.000</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600;color:var(--primary)">Jumeirah English Speaking School (JESS)</td>
+                <td style="padding:.6rem .8rem">İngiliz / IB</td>
+                <td style="padding:.6rem .8rem">Outstanding</td>
+                <td style="padding:.6rem .8rem">52.000 – 100.000</td>
+              </tr>
+              <tr style="background:var(--surface-alt,hsl(35,30%,96%));border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600;color:var(--primary)">GEMS Wellington International School</td>
+                <td style="padding:.6rem .8rem">İngiliz / IB</td>
+                <td style="padding:.6rem .8rem">Outstanding</td>
+                <td style="padding:.6rem .8rem">48.000 – 100.000</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600;color:var(--primary)">Dubai British School (Emirates Hills)</td>
+                <td style="padding:.6rem .8rem">İngiliz (British)</td>
+                <td style="padding:.6rem .8rem">Outstanding</td>
+                <td style="padding:.6rem .8rem">50.000 – 78.000</td>
+              </tr>
+              <tr style="background:var(--surface-alt,hsl(35,30%,96%));border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600;color:var(--primary)">American School of Dubai (ASD)</td>
+                <td style="padding:.6rem .8rem">Amerikan</td>
+                <td style="padding:.6rem .8rem">Very Good / Outstanding</td>
+                <td style="padding:.6rem .8rem">62.000 – 92.000</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600;color:var(--primary)">GEMS World Academy</td>
+                <td style="padding:.6rem .8rem">IB (Full IB)</td>
+                <td style="padding:.6rem .8rem">Very Good</td>
+                <td style="padding:.6rem .8rem">68.000 – 120.000</td>
+              </tr>
+              <tr style="background:var(--surface-alt,hsl(35,30%,96%));border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600;color:var(--primary)">Dubai Heights Academy</td>
+                <td style="padding:.6rem .8rem">İngiliz (British)</td>
+                <td style="padding:.6rem .8rem">Good / Very Good</td>
+                <td style="padding:.6rem .8rem">38.000 – 68.000</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600;color:var(--primary)">King's School Al Barsha</td>
+                <td style="padding:.6rem .8rem">İngiliz (British)</td>
+                <td style="padding:.6rem .8rem">Outstanding</td>
+                <td style="padding:.6rem .8rem">56.000 – 108.000</td>
+              </tr>
+              <tr style="background:var(--surface-alt,hsl(35,30%,96%));border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600;color:var(--primary)">Dubai International Academy (DIA Emirates Hills)</td>
+                <td style="padding:.6rem .8rem">IB (Full IB)</td>
+                <td style="padding:.6rem .8rem">Outstanding</td>
+                <td style="padding:.6rem .8rem">43.000 – 78.000</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600;color:var(--primary)">Horizon English School (Jumeirah)</td>
+                <td style="padding:.6rem .8rem">İngiliz (Primary)</td>
+                <td style="padding:.6rem .8rem">Outstanding</td>
+                <td style="padding:.6rem .8rem">42.000 – 58.000</td>
+              </tr>
+              <tr style="background:var(--surface-alt,hsl(35,30%,96%));border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600;color:var(--primary)">GEMS Jumeirah Primary School</td>
+                <td style="padding:.6rem .8rem">İngiliz (Primary)</td>
+                <td style="padding:.6rem .8rem">Outstanding</td>
+                <td style="padding:.6rem .8rem">42.000 – 52.000</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600;color:var(--primary)">Dubai British School (Jumeirah Park)</td>
+                <td style="padding:.6rem .8rem">İngiliz (British)</td>
+                <td style="padding:.6rem .8rem">Very Good / Outstanding</td>
+                <td style="padding:.6rem .8rem">55.000 – 80.000</td>
+              </tr>
+              <tr style="background:var(--surface-alt,hsl(35,30%,96%));border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600;color:var(--primary)">Safa Community School</td>
+                <td style="padding:.6rem .8rem">İngiliz (British)</td>
+                <td style="padding:.6rem .8rem">Very Good / Outstanding</td>
+                <td style="padding:.6rem .8rem">51.000 – 84.000</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600;color:var(--primary)">Raffles World Academy</td>
+                <td style="padding:.6rem .8rem">IB (Full IB)</td>
+                <td style="padding:.6rem .8rem">Very Good</td>
+                <td style="padding:.6rem .8rem">32.000 – 65.000</td>
+              </tr>
+              <tr style="background:var(--surface-alt,hsl(35,30%,96%));border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600;color:var(--primary)">GEMS Dubai American Academy (DAA)</td>
+                <td style="padding:.6rem .8rem">Amerikan / IB</td>
+                <td style="padding:.6rem .8rem">Outstanding</td>
+                <td style="padding:.6rem .8rem">63.000 – 90.000</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600;color:var(--primary)">Repton School Dubai</td>
+                <td style="padding:.6rem .8rem">İngiliz / IB</td>
+                <td style="padding:.6rem .8rem">Outstanding</td>
+                <td style="padding:.6rem .8rem">54.000 – 97.000</td>
+              </tr>
+              <tr style="background:var(--surface-alt,hsl(35,30%,96%));border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600;color:var(--primary)">Kent College Dubai</td>
+                <td style="padding:.6rem .8rem">İngiliz (British)</td>
+                <td style="padding:.6rem .8rem">Very Good</td>
+                <td style="padding:.6rem .8rem">56.000 – 98.000</td>
+              </tr>
+            </tbody>
+          </table>
+          </div>
+          <p style="font-size:.8rem;color:var(--text-muted,#888);margin-top:.5rem">*Okul ücretleri sınıf seviyesine (Primary / Secondary / Sixth Form) göre değişiklik göstermektedir.</p>
+
+          <!-- EduBot mid-page CTA -->
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:1.25rem;flex-wrap:wrap;margin:2rem 0;padding:1.25rem 1.5rem;background:var(--primary,hsl(212,66%,13%));border-radius:12px;color:#fff">
+            <div style="flex:1;min-width:200px">
+              <p style="margin:0 0 .3rem;font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--accent,#DBAF2E);font-weight:700">Bütçenize en uygun okullar hangileri?</p>
+              <p style="margin:0;font-size:1rem;font-weight:600;line-height:1.4">Bölgenizi ve bütçenizi girin — EduBot sizi anında filtrelesin.</p>
+            </div>
+            <button id="edubot-cta-fees" onclick="(function(){var popup=document.getElementById('chatbot-popup');var iframe=popup.querySelector('iframe');if(iframe.dataset.src){iframe.src=iframe.dataset.src;delete iframe.dataset.src;}popup.hidden=false;document.getElementById('chatbot-btn').classList.add('active');})()" style="display:inline-flex;align-items:center;gap:.4rem;background:var(--accent,#DBAF2E);color:var(--primary,hsl(212,66%,13%));font-weight:700;padding:.75rem 1.5rem;border-radius:8px;white-space:nowrap;font-size:.95rem;border:none;cursor:pointer">EduBot'u Aç →</button>
+          </div>
+
+          <div class="blog-post-cta glass">
+            <h3>Hangi okul bütçenize ve çocuğunuzun profiline uyuyor?</h3>
+            <p>Ücret bantları önemli ama tek kriter değil. Müfredat geçmişi, bekleme listesi durumu ve şirket eğitim ödeneğine göre gerçekten ulaşılabilir okulları birlikte değerlendirelim.</p>
+            <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary">Ücretsiz Görüşme Planla</a>
+          </div>
+
+          <h2>Müfredatlara Göre Ücret Karşılaştırması: IB vs British vs Amerikan vs Hint</h2>
+
+          <p>Müfredat seçimi, okul ücretini belirleyen en kritik faktörlerden biridir. Aşağıda her müfredatın tipik fiyat bandı, avantajları ve örnek okullar özetlenmiştir.</p>
+
+          <h3>IB (<a href="../ib-alevel-amerikan-mufredat-karsilastirma/" title="IB, A-Level ve AP müfredat karşılaştırması">Uluslararası Bakalorya</a>) Okulları</h3>
+          <p>Dubai'deki IB okulları, genellikle ücret skalasının en üstünde yer alır. Bunun başlıca nedenleri: öğretmen başına düşen düşük öğrenci sayısı, kapsamlı program geliştirme maliyetleri ve uluslararası akreditasyon ücretleridir. Tipik yıllık ücret: <strong>65.000–110.000 AED</strong>. Tam IB kontinuumu sunan okullar (PYP + MYP + Diploma Programme) —DIA ve GEMS World Academy gibi— en yüksek bandı temsil eder. IB Diploma almak isteyen öğrenciler için bu seçenek küresel üniversite kabul süreçlerinde güçlü bir referans sağlar.</p>
+
+          <h3>British (IGCSE / A-Level) Okulları</h3>
+          <p>British müfredatlı okullar Dubai'de en geniş ücret yelpazesine sahiptir: <strong>25.000–95.000 AED</strong>. Bu aralığın alt ucunda Horizon English School ve GEMS FirstPoint gibi KHDA Good okullar, üst ucunda ise GEMS Wellington, Nord Anglia ve Repton gibi Outstanding okullar yer alır. İngiliz müfredatı, hem İngiltere hem de uluslararası üniversitelere sağlam zemin hazırlar. Sınıf atlama açısından standart bir sistem olduğundan Türkiye'den geçiş yapan öğrenciler için adaptasyon genellikle daha kolaydır.</p>
+
+          <h3>Amerikan (AP / Common Core) Okulları</h3>
+          <p>Dubai'de Amerikan müfredatlı okul sayısı kısıtlıdır. Dubai American Academy ve American School of Dubai bu kategorinin başlıca temsilcileridir. Yıllık ücret: <strong>55.000–85.000 AED</strong>. AP (Advanced Placement) programı, ABD üniversitelerine hazırlıkta tanınan bir standart; aynı zamanda çoğu global üniversite tarafından kabul edilmektedir.</p>
+
+          <h3>Hint (CBSE / ICSE) Okulları</h3>
+          <p>Dubai'de Hint nüfusunun büyüklüğü nedeniyle CBSE ve ICSE müfredatlı çok sayıda okul mevcuttur. Bu okullar ücret skalasının alt ucunda konumlanır: <strong>10.000–27.000 AED</strong>. GEMS Modern Academy gibi bazı CBSE okulları KHDA Outstanding notuna sahip olup bütçe dostu alternatiflerin arasında ciddi bir kalite seçeneği sunar. Türk aileler için önemli not: CBSE müfredatı Türkiye'deki okul sisteminden belirgin biçimde farklıdır; geçiş sürecinde akademik koçluk tavsiye edilir.</p>
+
+          <h2>Dubai Okul Masrafları ve Ekstra Maliyetler: Ulaşım, Üniforma ve Aktivite Ücretleri</h2>
+
+          <p>Dubai'de <strong>okul ücretleri</strong> tabloda yazan rakamla bitmez. Ulaşım, üniforma ve aktivite ücretleri gibi zorunlu ya da yarı-zorunlu harcamalar eklediğinde gerçek maliyet bültenin gösterdiğinden %20–30 daha fazladır. Aşağıdakiler çoğunlukla okul ücretine dahil değildir:</p>
+
+          <div class="blog-verdict">
+            <div class="blog-verdict-row">
+              <div class="blog-verdict-dot"></div>
+              <div class="blog-verdict-label">Okul servisi</div>
+              <div class="blog-verdict-val">6.000–9.000 AED/yıl — neredeyse zorunlu (trafik yoğun)</div>
+            </div>
+            <div class="blog-verdict-row">
+              <div class="blog-verdict-dot"></div>
+              <div class="blog-verdict-label">Üniformalar</div>
+              <div class="blog-verdict-val">800–1.500 AED/yıl</div>
+            </div>
+            <div class="blog-verdict-row">
+              <div class="blog-verdict-dot"></div>
+              <div class="blog-verdict-label">Ders kitapları ve malzemeleri</div>
+              <div class="blog-verdict-val">1.000–2.500 AED/yıl (IB'de daha yüksek)</div>
+            </div>
+            <div class="blog-verdict-row">
+              <div class="blog-verdict-dot"></div>
+              <div class="blog-verdict-label">Kulüp ve aktiviteler</div>
+              <div class="blog-verdict-val">3.000–6.000 AED/yıl</div>
+            </div>
+            <div class="blog-verdict-row">
+              <div class="blog-verdict-dot"></div>
+              <div class="blog-verdict-label">Okul gezileri</div>
+              <div class="blog-verdict-val">1.500–4.000 AED/yıl</div>
+            </div>
+            <div class="blog-verdict-row">
+              <div class="blog-verdict-dot"></div>
+              <div class="blog-verdict-label">Kayıt ücreti (tek seferlik)</div>
+              <div class="blog-verdict-val">500–1.500 AED — genellikle iade edilmez</div>
+            </div>
+          </div>
+
+          <p>Aşağıdaki tablo, ek masrafların tam döküm ve tahmini yıllık aralıklarını göstermektedir:</p>
+
+          <div style="overflow-x:auto;margin:1.5rem 0">
+          <table style="width:100%;border-collapse:collapse;font-size:.9rem">
+            <thead>
+              <tr style="background:var(--accent,#DBAF2E);color:#fff">
+                <th style="padding:.6rem .8rem;text-align:left">Gider Kalemi</th>
+                <th style="padding:.6rem .8rem;text-align:left">Yıllık Tutar (AED)</th>
+                <th style="padding:.6rem .8rem;text-align:left">Notlar</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600">Okul servisi (otobüs)</td>
+                <td style="padding:.6rem .8rem">6.000–9.000</td>
+                <td style="padding:.6rem .8rem">Dubai trafiği nedeniyle neredeyse zorunlu</td>
+              </tr>
+              <tr style="background:var(--surface-alt,hsl(35,30%,96%));border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600">Üniformalar</td>
+                <td style="padding:.6rem .8rem">800–1.500</td>
+                <td style="padding:.6rem .8rem">Her okul kendi mağazasından satış yapar</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600">Ders kitapları ve malzemeleri</td>
+                <td style="padding:.6rem .8rem">1.000–2.500</td>
+                <td style="padding:.6rem .8rem">IB'de ve üst sınıflarda daha yüksek</td>
+              </tr>
+              <tr style="background:var(--surface-alt,hsl(35,30%,96%));border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600">Kulüp ve aktiviteler</td>
+                <td style="padding:.6rem .8rem">3.000–6.000</td>
+                <td style="padding:.6rem .8rem">Spor, müzik, drama kulüpleri dahil</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600">Okul gezileri</td>
+                <td style="padding:.6rem .8rem">1.500–4.000</td>
+                <td style="padding:.6rem .8rem">Günübirlik + yurt dışı geziler</td>
+              </tr>
+              <tr style="background:var(--surface-alt,hsl(35,30%,96%));border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600">Kayıt ücreti (tek seferlik)</td>
+                <td style="padding:.6rem .8rem">500–1.500</td>
+                <td style="padding:.6rem .8rem">Genellikle iade edilmez</td>
+              </tr>
+              <tr style="font-weight:700;background:rgba(219,175,46,0.1);border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem">Toplam Ek Gider</td>
+                <td style="padding:.6rem .8rem">12.800–24.500 AED/yıl</td>
+                <td style="padding:.6rem .8rem">Yıllık ücretin yakl. %20–30'u</td>
+              </tr>
+            </tbody>
+          </table>
+          </div>
+
+          <p>Outstanding okul için <strong>gerçek yıllık toplam</strong>: 80.000–115.000 AED (~3,04 milyon–4,37 milyon TL @ 38 TL/AED). Good okul için: 30.000–55.000 AED (~1.140.000–2.090.000 TL).</p>
+
+          <h2>KHDA Ücret Artış Sistemi: Yıllık Artış Ne Kadar?</h2>
+
+          <p>Dubai'de okul ücret artışlarını anlamak, 5 yıllık bütçe planlaması yapacak aileler için kritik öneme sahiptir. KHDA, her akademik yıl öncesinde okulların uygulayabileceği azami artış oranını belirler ve kamuoyuyla paylaşır.</p>
+
+          <h3>Artış Oranı Nasıl Belirleniyor?</h3>
+          <p>KHDA, ücret artışına izin verilip verilmeyeceğini ve izin verildiyse ne kadar artış yapılabileceğini okul denetim puanına (School Inspection Score) bağlar. Puanlama şeması her yıl açıklanır; tipik örüntü şöyledir:</p>
+
+          <div style="overflow-x:auto;margin:1.5rem 0">
+          <table style="width:100%;border-collapse:collapse;font-size:.9rem">
+            <thead>
+              <tr style="background:var(--accent,#DBAF2E);color:#fff">
+                <th style="padding:.6rem .8rem;text-align:left"><a href="../dubai-khda-okul-dereceleri-ucret-karsilastirmasi/" title="Dubai okul KHDA notları ve ücret karşılaştırması">KHDA Notu</a></th>
+                <th style="padding:.6rem .8rem;text-align:left">Tipik İzin Verilen Artış</th>
+                <th style="padding:.6rem .8rem;text-align:left">Açıklama</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600">Outstanding</td>
+                <td style="padding:.6rem .8rem">%3–5 (KHDA'nın açıkladığı yıllık formüle bağlı)</td>
+                <td style="padding:.6rem .8rem">Yüksek performans, daha yüksek artış hakkı</td>
+              </tr>
+              <tr style="background:var(--surface-alt,hsl(35,30%,96%));border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600">Very Good</td>
+                <td style="padding:.6rem .8rem">%2–4</td>
+                <td style="padding:.6rem .8rem">İyi performans, ılımlı artış hakkı</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600">Good</td>
+                <td style="padding:.6rem .8rem">%0–2</td>
+                <td style="padding:.6rem .8rem">Sınırlı artış veya artış yok</td>
+              </tr>
+              <tr style="background:var(--surface-alt,hsl(35,30%,96%));border-bottom:1px solid var(--border,#e8e0d0)">
+                <td style="padding:.6rem .8rem;font-weight:600">Acceptable / Weak</td>
+                <td style="padding:.6rem .8rem">Artış yapılamaz / indirim zorunlu olabilir</td>
+                <td style="padding:.6rem .8rem">Düşük performans, ücret dondurulur</td>
+              </tr>
+            </tbody>
+          </table>
+          </div>
+
+          <div class="blog-callout">
+            <strong>Türkiye ile fark:</strong> Türkiye'de özel okul ücretleri son üç yılda yıllık %40–70 oranında artmıştır ve bu artışlar önceden tahmin edilemez. Dubai'de KHDA'nın bu sınırlama sistemi, ailelere 5 yıl önceden bütçe yapma imkânı sağlar — bu, taşınma kararı verirken göz ardı edilmemesi gereken yapısal bir avantajdır.
+          </div>
+
+          <h2>KHDA Ücret İznini Nasıl Okursunuz?</h2>
+
+          <p>KHDA ücret izni (fee permit), Dubai'deki her özel okulun bir sonraki akademik yıl için tahsil edebileceği maksimum ücreti sınıf bazında gösteren resmi bir belgedir. Bir okulu değerlendirirken bu belgeyi incelemek, size gerçek ve güncel ücret bilgisi verir — okulun web sitesindeki fiyatlar zaman zaman güncel olmayabilir.</p>
+
+          <h3>Ücret İznine Nereden Ulaşılır?</h3>
+          <p>KHDA'nın resmi web sitesinde (khda.gov.ae) bulunan <em>School Search</em> aracına gidin. Aramak istediğiniz okulu seçin ve "Fees" sekmesine tıklayın. Her sınıf seviyesi için azami yıllık ücret görünür. Bu belge akademik yılın başında güncellenir.</p>
+
+          <h3>Belgede Nelere Bakmalısınız?</h3>
+          <ul style="margin:0.75rem 0 1.25rem 1.5rem;line-height:2">
+            <li><strong>Grade bazında ücret:</strong> Foundation (KG1), Year 1–6, Year 7–9, Year 10–13 gibi kademelerde ücret değişir — çocuğunuzun hangi sınıfta başlayacağına dikkat edin.</li>
+            <li><strong>Azami tutar:</strong> Bu rakam okulun uygulayabileceği tavanı gösterir. Okul bu miktarın altında fiyatlandırabilir, üstüne çıkamaz.</li>
+            <li><strong>Önceki yıl ücreti:</strong> Geçen yılın izin belgesiyle karşılaştırarak fiili artış oranını hesaplayabilirsiniz.</li>
+            <li><strong>Ek ücretler:</strong> Bazı okullar ücret izninde yer almayan ek kalemler (aktivite ücreti, lab ücreti) uygulayabilir; bunları okulla teyit edin.</li>
+          </ul>
+
+          <!-- CTA 1 -->
+          <div class="blog-post-cta glass">
+            <h3>Bütçenize göre hangi okul uygun?</h3>
+            <p>Ücret bantları önemli ama tek kriter değil. Çocuğunuzun profili, müfredat geçmişi ve bekleme listesi durumuna göre hangi okulların gerçekten ulaşılabilir olduğunu birlikte değerlendirelim.</p>
+            <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary">Ücretsiz Görüşme Planla</a>
+          </div>
+
+          <h2>Dubai ile Türkiye Özel Okulu Karşılaştırması</h2>
+
+          <p>Türkiye'nin büyük şehirlerinden Dubai'ye taşınan aileler için okul bütçesi planlaması, göç sürecinin en kritik adımlarından biri. İstanbul özel okul fiyatları ile Dubai okul ücretleri karşılaştırması ilk bakışta şaşırtıcı bir tablo ortaya çıkarıyor: İstanbul'un önde gelen okullarında (Robert Koleji, Koç Okulu) 2026–27 yıllık ücretler 2–2,5 milyon TL'yi aştı. Dolar bazına çevrildiğinde bu rakam, KHDA Outstanding bir Dubai okulu için gereken bütçeyle neredeyse örtüşüyor — üstelik Dubai'de ücret artışları KHDA tarafından denetlenip sınırlandırıldığından yıllık bütçe öngörülebilirliği çok daha yüksek.</p>
+
+          <p>İzmir ve Ankara'dan Dubai'ye göç eden aileler için tablo farklı. Bu şehirlerdeki özel okullar İstanbul'a kıyasla daha düşük bir fiyat bandında hareket ettiğinden, Dubai'nin Outstanding segmentine geçiş ilk yıl bütçede gerçek bir sıçrama anlamına gelebilir. Türkiye'den Dubai'ye taşınırken okul bütçesi planlaması yapılırken sadece öğrenim ücreti değil; şirket eğitim yardımı (educational allowance: genellikle 80.000–120.000 AED), TL–AED kur riski ve Türkiye'deki enflasyon baskısından çıkışın sağladığı uzun vadeli istikrar birlikte hesaba katılmalı. Aşağıdaki tablo 2026–27 rakamlarıyla bu karşılaştırmayı somutlaştırıyor.</p>
+
+          <table class="fee-table">
+            <thead>
+              <tr>
+                <th>Okul</th>
+                <th>Yıllık Ücret</th>
+                <th>Müfredat</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Robert Koleji (TR)</td>
+                <td>2.488.200 TL</td>
+                <td>IB Diploma</td>
+              </tr>
+              <tr>
+                <td>Koç Okulu (TR)</td>
+                <td>1.930.107 TL</td>
+                <td>IB Diploma</td>
+              </tr>
+              <tr>
+                <td>Dubai International Academy (KHDA Outstanding, IB)</td>
+                <td>~1.012.000–1.202.000 TL</td>
+                <td>Tam IB (PYP+MYP+Diploma)</td>
+              </tr>
+              <tr>
+                <td>GEMS Wellington (KHDA Outstanding, British)</td>
+                <td>~860.000–1.075.000 TL</td>
+                <td>IGCSE / A-Level</td>
+              </tr>
+              <tr>
+                <td>Safa Community School (KHDA Outstanding, British)</td>
+                <td>~570.000–784.000 TL</td>
+                <td>IGCSE / A-Level</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="blog-callout">
+            <strong>Önemli fark:</strong> Türkiye'deki okul ücretleri TL bazlı ve enflasyonla bağlantılı — son 3 yılda yıllık %40–70 artış. Dubai'de KHDA ücret artışlarını denetler ve sınırlar. 5 yıllık bütçe planlaması yapılacaksa bu istikrar ciddi bir avantaj.
+          </div>
+
+          <p>Detaylı Türkiye–Dubai karşılaştırması için: <a href="../turkiye-dubai-okul-ucreti-karsilastirma/" style="color:var(--accent);font-weight:600">Türkiye vs Dubai Okul Ücreti Karşılaştırması</a> yazımıza bakabilirsiniz.</p>
+
+          <h2>Dubai'de Okul Ücretlerini Düşürmenin 5 Yolu</h2>
+
+          <h3>1. KHDA Very Good Okul Seçin</h3>
+          <p>Outstanding ile Very Good arasındaki fiyat farkı %20–35. Eğer Outstanding olmak zorunda değilseniz, KHDA Very Good notlu bir okul benzer eğitim kalitesini çok daha uygun fiyata sunar.</p>
+
+          <h3>2. Burslara Başvurun</h3>
+          <p>Birçok Dubai okulu akademik başarı, spor veya sanat bursu sunar. Sibling (kardeş) indirimi de yaygın. Başvurmadan önce her okulu araştırın. Detaylar için: <a href="../dubai-okul-burs-imkanlari/" style="color:var(--accent);font-weight:600">Dubai Okul Bursu İmkânları</a>.</p>
+
+          <h3>3. Şirket Eğitim Yardımından Yararlanın</h3>
+          <p>Dubai'deki pek çok şirket expat çalışanlarına okul yardımı sağlar. İşe başlamadan önce bu kalemi net olarak müzakere edin — yıllık 30.000–60.000 AED fark yaratabilir.</p>
+
+          <h3>4. Öğrencinin Seviyesine Uygun Okul Seçin</h3>
+          <p>Outstanding okul, her çocuk için en doğru ortam değil. Küçük sınıf büyüklüğü ve güçlü <a href="../eal-nedir/" title="EAL nedir — Dubai uluslararası okullarında İngilizce dil desteği">EAL program</a>ı olan Good/Very Good okul, bazı çocuklar için çok daha uygun başlangıç noktasıdır.</p>
+
+          <h3>5. Erken Başvurun</h3>
+          <p>Bekleme listesine geç girip ikinci tercih okulda ödeme yapmak yerine, 12–18 ay önceden planlama yapın. İstediğiniz okula kabul şansı artar, müzakere gücünüz de.</p>
+
+        <div style="margin:2rem 0;padding:1.25rem 1.5rem;border-radius:10px;background:hsla(142,50%,96%,0.8);border:1px solid hsla(142,40%,75%,0.5);display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="#25D366" style="flex-shrink:0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <div style="flex:1;min-width:200px">
+            <p style="margin:0 0 .2rem;font-weight:700;font-size:.95rem;color:var(--primary,#0b213a)">Dubai okul g&#xFC;ncellemelerini WhatsApp&#x27;tan takip edin</p>
+            <p style="margin:0;font-size:.85rem;color:var(--text-muted)">Yeni okul incelemeleri, &#xFC;cret de&#x11F;i&#x15F;iklikleri, kay&#x131;t tarihleri &#x2014; do&#x11F;rudan WhatsApp&#x27;&#x131;n&#x131;za gelsin.</p>
+          </div>
+          <a href="https://api.whatsapp.com/send?phone=971502709379&amp;text=Merhaba%2C%20Dubai%20okul%20g%C3%BCncellemelerini%20almak%20istiyorum" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:.5rem;padding:.65rem 1.25rem;background:#25D366;color:#fff;font-weight:600;font-size:.88rem;border-radius:8px;text-decoration:none;flex-shrink:0">Abone Ol &#x2192;</a>
+        </div>
+        <aside class="blog-author-box" style="display:flex;gap:1.1rem;align-items:flex-start;margin:2.5rem 0;padding:1.4rem 1.5rem;border:1px solid var(--border-card,rgba(11,33,58,.08));border-left:3px solid var(--accent,#DBAF2E);border-radius:10px;background:var(--bg-card,rgba(11,33,58,.02))">
+          <picture>
+            <source srcset="/assets/founder-avatar-160.webp" type="image/webp">
+            <img src="/assets/founder-avatar-160.webp" alt="Özlem Çimen" width="72" height="72" loading="lazy" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;flex-shrink:0;border:2px solid var(--accent,#DBAF2E)">
+          </picture>
+          <div>
+            <p style="margin:0;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Yazar</p>
+            <p style="margin:.15rem 0 .4rem;font-size:1.1rem;font-weight:700"><a href="/tr/hakkimda/" style="color:var(--primary,#0b213a);text-decoration:none">Özlem Çimen</a></p>
+            <p style="margin:0;font-size:.95rem;line-height:1.7">Uluslararası eğitim danışmanı ve Edualist'in kurucusu. 20 yılı aşkın süre TED İstanbul Koleji, ENKA Okulları ve IICS'te öğretmen, bölüm başkanı ve yönetici olarak çalıştı; çocuklarını 5 ülkede uluslararası okullarda büyüttü.</p>
+            <p style="margin:.5rem 0 0;font-size:.9rem"><a href="/tr/hakkimda/" style="color:var(--accent-hover,#b8921f);font-weight:600">Özlem Çimen hakkında →</a></p>
+          </div>
+        </aside>
+        <aside class="blog-cluster-box" style="margin:2rem 0;padding:1.4rem 1.5rem;border-radius:10px;background:var(--bg-warm-secondary,#f3efe8)">
+          <p style="margin:0 0 .8rem;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Bu konudaki tüm rehberler</p>
+          <p style="margin:0 0 .9rem;font-size:1.15rem;font-weight:700;color:var(--primary,#0b213a)">Okul Ücretleri ve Maliyetler</p>
+          <ul style="margin:0;padding-left:1.1rem;columns:2 260px;column-gap:2rem;line-height:1.6">
+            <li style="break-inside:avoid"><a href="/tr/blog/turkiye-dubai-okul-ucreti-karsilastirma/" style="color:var(--primary,#0b213a)">Türkiye vs Dubai Okul Ücretleri 2026</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/robert-kolej-ucreti-2026/" style="color:var(--primary,#0b213a)">Robert Koleji Ücreti 2026-27: 2.488.200 TL</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/yurtdisi-egitim-maliyet-karsilastirma/" style="color:var(--primary,#0b213a)">Yurt Dışı Eğitim Maliyeti 2026: 6 Ülke Kıyası</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-okul-burs-imkanlari/" style="color:var(--primary,#0b213a)">Dubai'de Okul Bursu Var mı? 2026 Burs Rehberi</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-yasam-maliyeti-2026/" style="color:var(--primary,#0b213a)">Dubai Yaşam Maliyeti 2026: Gerçek Rakamlar</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-khda-okul-dereceleri-ucret-karsilastirmasi/" style="color:var(--primary,#0b213a)">KHDA Dereceleri + 18 Okulun 2026 Ücret Karşılaştırması</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-top-10-okullari/" style="color:var(--primary,#0b213a)">Dubai'de En İyi 10 Okul 2026: KHDA Rehberi</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/dubai-maaslar-finans-muhasebe-hukuk/" style="color:var(--primary,#0b213a)">Dubai Maaşları 2026: Finans, Muhasebe ve Hukuk</a></li>
+          </ul>
+        </aside>
+          <!-- FAQ -->
+          <div class="blog-faq">
+            <h2>Sıkça Sorulan Sorular</h2>
+
+            <div class="faq-item">
+              <p class="faq-q">Dubai'de okul ücreti ne kadar?</p>
+              <p class="faq-a">2026–27'de yıllık 25.000–100.000 AED (yaklaşık 316.000–1.265.000 TL). KHDA Outstanding okullarda 65.000–100.000 AED, Good okullarda 25.000–45.000 AED. Servis, ünifroma ve aktiviteler ekstra.</p>
+            </div>
+
+            <div class="faq-item">
+              <p class="faq-q">Dubai'de IB okul ücreti ne kadar?</p>
+              <p class="faq-a">Dubai'de IB müfredatlı okulların yıllık ücreti 60.000–100.000 AED arasındadır. KHDA Outstanding IB okulları (DIA, GEMS World Academy, Nord Anglia) 75.000–100.000 AED bandındadır.</p>
+            </div>
+
+            <div class="faq-item">
+              <p class="faq-q">Dubai'de okul ücretleri her yıl ne kadar artıyor?</p>
+              <p class="faq-a">KHDA, her okulun yıllık ücret artışını denetler. Artış oranı okul performansına göre belirlenir ve duyurulur. Türkiye'deki %40–70 sürpriz artışların aksine Dubai'de öngörülebilir bir bant içinde kalır.</p>
+            </div>
+
+            <div class="faq-item">
+              <p class="faq-q">Dubai'de okul ücretlerine neler dahil değil?</p>
+              <p class="faq-a">Servis (6.000–9.000 AED/yıl), üniformalar (800–1.500 AED), ders kitapları (1.000–2.500 AED), aktiviteler (3.000–6.000 AED) ve okul gezileri genellikle okul ücretine dahil değildir. Gerçek toplam maliyet, headline ücretin %20–30 üzerindedir.</p>
+            </div>
+
+            <div class="faq-item">
+              <p class="faq-q">Dubai'de en ucuz uluslararası okul hangisi?</p>
+              <p class="faq-a">Dubai'de uygun fiyatlı uluslararası okul seçenekleri arasında Delhi Private School (15.000–22.000 AED/yıl, CBSE), GEMS Modern Academy (18.000–27.000 AED/yıl, CBSE, Outstanding), Horizon English School (25.000–40.000 AED, British) ve GEMS FirstPoint School (30.000–48.000 AED, British) sayılabilir. Bu okullar ücretin düşük olmasına rağmen KHDA denetimine tabi olduğundan eğitim kalitesi şeffaf biçimde takip edilmektedir.</p>
+            </div>
+
+            <div class="faq-item">
+              <p class="faq-q">KHDA ücret iznini nasıl kontrol ederim?</p>
+              <p class="faq-a">KHDA'nın resmi sitesi khda.gov.ae üzerinden School Search aracına girin, okulu seçin ve Fees sekmesini açın. Burada sınıf bazında azami yıllık ücret görünür. Bu belge, okulun web sitesindeki fiyattan daha güvenilirdir çünkü KHDA tarafından onaylanan resmi tavan fiyatı gösterir. Kayıt öncesinde mutlaka güncel ücret iznini inceleyin.</p>
+            </div>
+          </div>
+
+          <!-- CTA 2 -->
+          <div class="blog-post-cta glass">
+            <h3>Hangi okul bütçenize gerçekten giriyor?</h3>
+            <p>KHDA notu, müfredat ve çocuğunuzun profiline göre gerçekçi bir okul listesi çıkaralım. Bekleme listesi durumunu da dahil ederek planlayalım.</p>
+            <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary">Ücretsiz Görüşme Planla</a>
+          </div>
+
+        </div>
+
+      </article>
+    </div>
+
+    <div class="container" style="padding:0 0 2rem;">
+      <p style="margin:0;padding:1rem 1.25rem;background:hsla(43,60%,92%,0.7);border-left:3px solid var(--accent,#DBAF2E);border-radius:0 6px 6px 0;font-size:0.95rem;line-height:1.8;">
+        <strong>İlgili Rehberler:</strong><br>
+        <a href="/tr/cocugunuzun-potansiyeli/" style="color:var(--accent,#DBAF2E);font-weight:500;">Çocuğunuzun Potansiyeli: Tam Rehber</a>
+      </p>
+    </div>
+  </main>
+
+  <section class="blog-related-section">
+    <div class="container">
+      <h2>İlgili Rehberler</h2>
+      <div class="blog-related-grid">
+        <a href="/tr/blog/dubai-en-iyi-uluslararasi-okullar/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-dubai-okul.webp" alt="Dubai en iyi uluslararası okullar" width="400" height="160" loading="lazy">
+          <div class="blog-related-card-body">
+            <p class="blog-related-card-title">Dubai'nin En İyi 23 Uluslararası Okulu</p>
+            <p class="blog-related-card-meta">KHDA Outstanding tam liste</p>
+          </div>
+        </a>
+        <a href="/tr/blog/turkiye-dubai-okul-ucreti-karsilastirma/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-turkiye-dubai-okul.webp" alt="Türkiye Dubai okul ücreti karşılaştırma" width="400" height="160" loading="lazy">
+          <div class="blog-related-card-body">
+            <p class="blog-related-card-title">Türkiye vs Dubai Okul Ücretleri</p>
+            <p class="blog-related-card-meta">Robert Kolej, Koç Okulu vs DIA</p>
+          </div>
+        </a>
+        <a href="/tr/blog/khda-notu-nedir/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-khda-notu-nedir.webp" alt="KHDA notu nedir" width="400" height="160" loading="lazy">
+          <div class="blog-related-card-body">
+            <p class="blog-related-card-title">KHDA Notu Nedir? Outstanding, Very Good, Good Farkı</p>
+            <p class="blog-related-card-meta">Denetim sistemi ve not skalası</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Özlem Çimen, 20 yılı aşkın eğitim deneyimiyle uluslararası okul seçimi ve akademik koçluk hizmetlerinde ailelere rehberlik etmektedir.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Hızlı Linkler</h4>
+          <ul class="footer-links">
+            <li><a href="/tr/neden-biz/">Neden Biz?</a></li>
+            <li><a href="/tr/hakkimda/">Hakkımda</a></li>
+            <li><a href="/tr/uluslararasi-okul-danismanligi/">Görüşme Planla</a></li>
+            <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+            <li><a href="/tr/blog/">Blog <span class="nav-count-badge">92</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>İletişim</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div><span>Dubai, Birleşik Arap Emirlikleri</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <div><a href="https://www.linkedin.com/company/myedualist/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. Tüm hakları saklıdır. / All Rights Reserved.</div>
+        <div><a href="/tr/gizlilik-politikasi/" style="color:inherit;opacity:0.7">Gizlilik Politikası</a></div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://api.whatsapp.com/send?phone=971502709379" target="_blank" rel="noopener noreferrer" class="whatsapp-sticky" aria-label="WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.124 1.526 5.857L.057 23.215a.75.75 0 0 0 .916.916l5.357-1.469A11.946 11.946 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.75 9.75 0 0 1-4.984-1.371l-.355-.213-3.683 1.01 1.01-3.684-.213-.354A9.75 9.75 0 1 1 12 21.75z"/></svg>
+    <span class="whatsapp-sticky-label">WhatsApp</span>
+  </a>
+
+  <script>
+    
+    const toggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      toggle.classList.toggle('active', open);
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+<script>
+  window.setLang = function (l) {
+    if (l === document.documentElement.lang) return;
+    try { localStorage.setItem('edualist_lang', l); } catch (e) {}
+    document.cookie = 'edualist_lang=' + l + ';path=/;max-age=31536000;samesite=lax';
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    location.href = alt ? new URL(alt.getAttribute('href'), location.href).pathname : '/' + l + '/';
+  };
+  document.querySelectorAll('.lang-btn').forEach(function (b) {
+    var l = b.getAttribute('data-lang') || (b.id === 'langEN' ? 'en' : b.id === 'langTR' ? 'tr' : '');
+    b.classList.toggle('active', l === document.documentElement.lang);
+    if (b.hasAttribute('data-lang')) b.addEventListener('click', function () { setLang(l); });
+  });
+</script>
+  <button class="chatbot-btn" id="chatbot-btn" aria-label="EduBot">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <span class="chatbot-btn-label">EduBot</span>
+  </button>
+  <div class="chatbot-popup" id="chatbot-popup" hidden>
+    <div class="chatbot-popup-header">
+      <span>EduBot</span>
+      <button class="chatbot-popup-close" id="chatbot-close" aria-label="Close">✕</button>
+    </div>
+    <iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe>
+  </div>
+</body>
+</html>

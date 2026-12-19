@@ -222,7 +222,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     // Blog CTA tracking (TR: /blog/slug/, EN: /en/blog/slug/)
-    const blogMatch = window.location.pathname.match(/\/(?:en\/)?blog\/([^/]+)\//);
+    const blogMatch = window.location.pathname.match(/\/(?:en\/|tr\/)?blog\/([^/]+)\//);
     if (blogMatch) {
       const slug = blogMatch[1];
 

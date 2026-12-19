@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Google Analytics -->
+  <script>
+    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5KG3GY4CNJ';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
+  </script>
+  <meta charset="UTF-8">
+  <!-- Self-hosted fonts (Latin + Turkish subset): no third-party round trip -->
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.section{padding:4rem 0;position:relative}.section-bg-alt{background-color:var(--bg-warm-secondary)}.section-title-wrapper{text-align:center;margin-bottom:4rem;max-width:700px;margin-left:auto;margin-right:auto}.section-subtitle{font-size:1rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-weight:600;margin-bottom:.75rem;display:block}.section-title{font-size:3rem;margin-bottom:1.5rem;font-weight:600}.section-desc{font-size:1.15rem;color:var(--text-muted)}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.glass-dark{background:rgba(11,33,58,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.08);color:var(--text-light)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-accent{background-color:var(--accent);color:var(--primary);box-shadow:var(--shadow-sm);font-weight:600}.btn-accent:hover{background-color:var(--accent-hover);color:var(--text-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-outline{background-color:transparent;color:var(--primary);border-color:var(--primary)}.btn-outline:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.btn-outline-white{background-color:transparent;color:var(--text-light);border-color:var(--text-light)}.btn-outline-white:hover{background-color:var(--text-light);color:var(--primary);transform:translateY(-2px)}.btn-text{padding:.5rem 0;background:0 0;border:none;color:var(--primary);font-weight:600;cursor:pointer;position:relative;display:inline-flex;align-items:center;gap:.35rem}.btn-text::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .3s ease}.btn-text:hover{color:var(--accent)}.btn-text:hover::after{transform:scaleX(1);transform-origin:left}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a.active,.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a.active::after,.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight:hover{background:rgba(219,175,46,.2)}.nav-links a.nav-blog-highlight::after{display:none}.hero-blog-preview{padding:1.5rem 1.75rem}.hero-blog-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem}.hero-blog-label{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}.hero-blog-all{font-size:.8rem;color:var(--text-muted);text-decoration:none;transition:color .2s}.hero-blog-all:hover{color:var(--accent)}.hero-blog-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0}.hero-blog-item{border-top:1px solid var(--border);padding:.85rem 0}.hero-blog-item:first-child{border-top:none;padding-top:0}.hero-blog-item a{font-size:.92rem;font-weight:500;color:var(--text-primary);text-decoration:none;line-height:1.4;display:block;transition:color .2s}.hero-blog-item a:hover{color:var(--accent)}.hero-blog-item-meta{font-size:.75rem;color:var(--text-muted);margin-top:.2rem}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07);border-color:rgba(11,33,58,.3)}html[lang=tr] .lang-btn[data-lang=tr]{display:none!important}html[lang=en] .lang-btn[data-lang=en]{display:none!important}.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media (prefers-reduced-motion:no-preference){@supports ((animation-timeline:view()) and (animation-range:entry)){@keyframes revealUp{from{opacity:0;transform:translateY(40px)}}.scroll-reveal{animation:revealUp auto linear both;animation-timeline:view();animation-range:entry 10% cover 40%;will-change:transform,opacity}}}.reveal-init{opacity:0;transform:translateY(30px);will-change:transform,opacity;transition:opacity .8s cubic-bezier(.25, 1, .5, 1),transform .8s cubic-bezier(.25, 1, .5, 1)}.reveal-active{opacity:1;transform:translateY(0)}@media (max-width:1024px){.hero h1{font-size:3.2rem}.services-grid{grid-template-columns:1fr 1fr}.service-card:last-child{grid-column:span 2}.booking-grid,.webinar-grid{grid-template-columns:1fr;gap:3rem}.footer-grid{grid-template-columns:1fr 1fr;gap:3rem}.footer-bio-col{grid-column:span 2}}@media (max-width:768px){.section{padding:2.5rem 0}.section-title{font-size:2.25rem}.hero{min-height:auto;padding:140px 0 60px 0}.hero-grid{grid-template-columns:1fr;gap:3rem}.hero h1{font-size:2.5rem}.hero-visual{justify-content:center}.why-grid{grid-template-columns:1fr;gap:3rem}.about-grid{grid-template-columns:1fr;gap:3rem}.about-image{height:350px}.services-grid{grid-template-columns:1fr}.service-card:last-child{grid-column:span 1}.form-group-grid{grid-template-columns:1fr}.form-group.full-width{grid-column:span 1}.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}@media (max-width:480px){.hero-ctas{flex-direction:column;align-items:stretch}.why-badge-list{grid-template-columns:1fr;gap:1rem}.booking-form-wrap{padding:1.5rem}.footer-grid{grid-template-columns:1fr}.footer-bio-col{grid-column:span 1}.footer-bottom{flex-direction:column;gap:1rem;text-align:center}}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('/assets/hero-bg.webp') no-repeat center center/cover}.blog-back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);font-size:.875rem;font-weight:600;text-decoration:none;margin-bottom:2rem}.blog-post-main{padding:3.5rem 0 1.5rem}.blog-post-article{max-width:760px;margin:0 auto}.blog-post-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--text-muted);margin-bottom:1rem}.blog-post-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem, 4vw, 2.8rem);font-weight:700;color:var(--primary);line-height:1.25;margin-bottom:2.5rem}.blog-post-body{font-size:1.05rem;line-height:1.85;color:var(--text-dark)}.blog-summary{background:rgba(11,33,58,.04);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1rem 1.25rem;margin:1.25rem 0 1.75rem;font-size:.95rem;line-height:1.65;color:var(--text-dark)}.blog-callout{background:hsla(43,60%,95%,.85);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:.95rem;line-height:1.7;color:var(--text-dark)}.blog-post-body p{margin-bottom:1.25rem}.blog-post-body h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;font-weight:700;color:var(--primary);margin:2.5rem 0 .9rem;padding-bottom:.4rem;border-bottom:2px solid hsla(43,60%,52%,.25)}.blog-post-body h3{font-size:1.15rem;font-weight:600;color:var(--primary);margin:1.75rem 0 .6rem}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İspanya Uluslararası Okul Rehberi 2027 | Edualist</title>
+  <meta name="description" content="İspanya'da uluslararası okul: Madrid, Barselona ve Costa del Sol için British ve IB seçenekleri, apostil süreci ve gerçek maliyet rehberi.">
+  <meta name="keywords" content="ispanya okul kayıt, ispanya uluslararası okul, madrid okul, barselona okul, british school spain, ib okul ispanya, türk aileler ispanya, colegio internacional">
+  <meta name="author" content="Özlem Çimen – Edualist">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/tr/blog/ispanya-okul-kayit-rehberi/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/tr/blog/ispanya-okul-kayit-rehberi/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/tr/blog/ispanya-okul-kayit-rehberi/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type"        content="article">
+  <meta property="og:locale"       content="tr_TR">
+  <meta property="og:title"       content="İspanya'da Uluslararası Okul: Madrid ve Barselona 2027">
+  <meta property="og:description" content="British, IB ve Amerikan müfredatı seçenekleri, ücretler ve başvuru rehberi.">
+  <meta property="og:url"         content="https://www.edualist.com/tr/blog/ispanya-okul-kayit-rehberi/">
+  <meta property="og:image"       content="https://www.edualist.com/assets/blog/thumb-ispanya.webp">
+  <meta property="article:published_time" content="2026-06-23">
+  <meta property="article:modified_time" content="2026-11-17">
+  <meta property="article:author" content="Özlem Çimen">
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="İspanya'da Uluslararası Okul: Madrid ve Barselona Rehberi 2027">
+  <meta name="twitter:description" content="British, IB ve Amerikan müfredatı seçenekleri, ücretler ve başvuru rehberi.">
+  <meta name="twitter:image"       content="https://www.edualist.com/assets/blog/thumb-ispanya.webp">
+
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "İspanya'da Uluslararası Okul: Madrid ve Barselona Rehberi 2026",
+  "description": "İspanya'da uluslararası okul kaydı: Madrid, Barselona ve Costa del Sol'da British, IB ve Amerikan müfredatı seçenekleri, ücretler ve başvuru süreci.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.edualist.com/#ozlem-cimen",
+    "name": "Özlem Çimen",
+    "jobTitle": "Uluslararası Eğitim Danışmanı",
+    "url": "https://www.edualist.com/hakkimda/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.edualist.com/#organization",
+    "name": "Edualist",
+    "url": "https://www.edualist.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.edualist.com/assets/favicon.svg"
+    }
+  },
+  "datePublished": "2026-06-23T00:00:00+00:00",
+  "dateModified": "2026-11-13T00:00:00+00:00",
+  "wordCount": 2600,
+  "inLanguage": "tr",
+  "url": "https://www.edualist.com/tr/blog/ispanya-okul-kayit-rehberi/",
+  "image": "https://www.edualist.com/assets/blog/thumb-ispanya.webp",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-summary",
+      ".blog-post-title"
+    ]
+  },
+  "keywords": [
+    "Dubai okul kaydı",
+    "Dubai uluslararası okul",
+    "Edualist",
+    "okul başvurusu",
+    "uluslararası okul kayıt"
+  ]
+}</script>
+
+
+  <link rel="preload" as="image" href="../../assets/hero-bg.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="style" href="../../styles.css?v=16">
+  <link rel="stylesheet" href="../../styles.css?v=16" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../../styles.css?v=16"></noscript>
+  <style>body{background:hsl(35,40%,98%);margin:0}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('../../assets/hero-bg.webp') no-repeat center center/cover}</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.edualist.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.edualist.com/tr/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "İspanya'da Uluslararası Okul Rehberi 2026", "item": "https://www.edualist.com/tr/blog/ispanya-okul-kayit-rehberi/" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "İspanya'da Uluslararası Okul Kaydı Nasıl Yapılır?",
+    "description": "İspanya'ya taşınan Türk aileler için okul türü seçimi, müfredat kararı ve kayıt sürecini adım adım anlatan rehber.",
+    "step": [
+      { "@type": "HowToStep", "position": "1", "name": "Şehir ve Bölge Seçin", "text": "Madrid, Barselona veya Costa del Sol gibi yerleşeceğiniz bölge okul seçeneklerini doğrudan belirler. Her bölgede farklı yoğunlukta uluslararası okul bulunur." },
+      { "@type": "HowToStep", "position": "2", "name": "Okul Tipine Karar Verin", "text": "Devlet (colegio público), yarı devlet (concertado), özel (privado) veya uluslararası okul. Türk aileler için en kolay geçiş uluslararası okullardır." },
+      { "@type": "HowToStep", "position": "3", "name": "Müfredatı Belirleyin", "text": "British GCSE/A-Level, IB Diploma ya da Amerikan AP — ileride hangi ülkede üniversite okunacağına göre karar verin." },
+      { "@type": "HowToStep", "position": "4", "name": "Okullara Başvurun", "text": "Uluslararası okullar doğrudan kendi web portalleri üzerinden başvuru alır. Ekim–Şubat dönemi en yoğun başvuru dönemidir." },
+      { "@type": "HowToStep", "position": "5", "name": "Belgeleri Hazırlayın", "text": "Pasaport, NIE numarası, İngilizce onaylı transkript, aşı kartı, ikamet belgesi. İspanyolca belgeler gerekebilir." },
+      { "@type": "HowToStep", "position": "6", "name": "Değerlendirme ve Kaydı Tamamlayın", "text": "Uluslararası okulların çoğu giriş değerlendirmesi yapar. Kabul sonrası deposit ve kayıt ücreti ödenerek yer garanti edilir." }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "İspanya'da devlet okulu ücretsiz mi?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Evet, İspanya'daki devlet okulları (colegio público) AB vatandaşları ve oturma iznine sahip yabancı uyruklu aileler için ücretsizdir. Ancak eğitim dili İspanyolca ve/veya bölgesel dil (Katalanca, Baskça) olduğundan İngilizce eğitim arayan aileler genellikle özel veya uluslararası okulları tercih eder." }
+      },
+      {
+        "@type": "Question",
+        "name": "İspanya'da en iyi uluslararası okullar hangileri?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Madrid'de BSS (British School of Madrid), King's College Madrid ve Runnymede College öne çıkıyor. Barselona'da ISB (International School of Barcelona), BFIS ve Agora International School tercih edilen okullardandır. Costa del Sol'da ise Laude Lucena International College ve British College of Benalmádena dikkat çekiyor." }
+      },
+      {
+        "@type": "Question",
+        "name": "İspanya'da uluslararası okul ücretleri ne kadar?",
+        "acceptedAnswer": { "@type": "Answer", "text": "İspanya'daki uluslararası okul ücretleri yıllık 12.000–28.000 Euro arasında değişmektedir. Madrid ve Barselona'daki prestijli British ve IB okullarında ücretler daha yüksek seyrederken, bölgesel şehirlerdeki okullarda daha uygun seçenekler bulunmaktadır. Bu rakamlara üniforma, kitap ve ekstra aktiviteler dahil değildir." }
+      },
+      {
+        "@type": "Question",
+        "name": "İspanya'da okul için İspanyolca bilmek şart mı?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Uluslararası okullarda eğitim dili İngilizce olduğundan başlangıçta İspanyolca zorunlu değildir. Ancak İspanyolca dersler müfredata dahildir ve sosyal entegrasyon için İspanyolca öğrenmek büyük avantaj sağlar. Devlet okullarında ise İspanyolca birincil dil olduğundan güçlü dil desteğine ihtiyaç duyulur." }
+      },
+      {
+        "@type": "Question",
+        "name": "İspanya'da NIE numarası ne zaman gerekli?",
+        "acceptedAnswer": { "@type": "Answer", "text": "NIE (Número de Identidad de Extranjero), İspanya'da yaşayan yabancı uyruklu kişilere verilen kimlik numarasıdır. Okul kaydı, kira sözleşmesi ve banka hesabı için gereklidir. Türk vatandaşları için İspanya'ya varıştan sonra yerel emniyet müdürlüğüne başvurarak alınabilir." }
+      }
+    ]
+  }
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
+  </script>
+  <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+    <nav class="header-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="/tr/" class="logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/tr/dubai/">Dubai'de Okul</a></li>
+        <li><a href="/tr/#services">Hizmetler</a></li>
+        <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+        <li><a href="/tr/blog/" class="nav-blog-highlight">Blog</a></li>
+        <li><a href="/tr/hakkimda/">Hakkımızda</a></li>
+        <li><a href="/tr/uluslararasi-okul-danismanligi/">İletişim</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="lang-toggle" role="group">
+          <button class="lang-btn" id="langTR" onclick="setLang('tr')">🇹🇷 TR</button>
+          <button class="lang-btn" id="langEN" onclick="setLang('en')">🇬🇧 EN</button>
+        </div>
+        <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="padding:0.45rem 1rem;font-size:0.85rem">Görüşme Planla</a>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Menüyü aç">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- POST HERO -->
+  <section class="blog-post-hero">
+    <div class="container">
+      <a href="/tr/blog/" class="blog-back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        <span>Blog'a Dön</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- POST CONTENT -->
+  <main class="blog-post-main">
+    <div class="container">
+      <article class="blog-post-article">
+
+        <div class="blog-post-meta">
+          <span>23 Haziran 2026</span>
+          <span><a href="../../hakkimda/" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(219,175,46,0.4)">Özlem Çimen</a></span>
+          <span>10 dakika okuma</span>
+          <span>Güncellendi: 13 Kasım 2026</span>
+        </div>
+
+        <div class="blog-summary">
+          <strong><span>Özet</span></strong>
+          <p>İspanya'da devlet, özel ve uluslararası okul sistemleri, Madrid ve Barselona okul önerileri, ücret aralıkları ve Türk aileler için adım adım kayıt rehberi.</p>
+        </div>
+
+        <!-- TR -->
+        <div>
+          <h1 class="blog-post-title">İspanya'da Uluslararası Okul: Madrid, Barselona ve Costa del Sol Rehberi 2027</h1>
+
+          <div class="blog-seo-tags">
+            <span class="blog-seo-tag">İspanya okul kayıt</span>
+            <span class="blog-seo-tag">Madrid uluslararası okul</span>
+            <span class="blog-seo-tag">Barselona okul</span>
+            <span class="blog-seo-tag">British school Spain</span>
+            <span class="blog-seo-tag">IB okul İspanya</span>
+            <span class="blog-seo-tag">colegio internacional</span>
+          </div>
+
+          <div class="blog-post-body">
+
+            <p>İspanya, güneş, yaşam kalitesi ve görece düşük <a href="../yurtdisi-egitim-maliyet-karsilastirma/" title="Yurt dışı eğitim maliyet karşılaştırması">yaşam maliyeti</a>yle yurt dışına taşınan Türk aileler arasında giderek daha popüler bir destinasyon haline geliyor. Ama okul meselesine gelince, tablo biraz karmaşık: İspanya'da eğitim sistemi hem bölgeden bölgeye hem de seçilen okul tipine göre ciddi farklılıklar gösteriyor. Bu rehberde, İspanya'ya taşınan veya taşınmayı düşünen Türk aileler için okul sistemini, şehir bazında okul önerilerini ve kayıt sürecini anlatıyorum.</p>
+
+            <div class="blog-personal-note">
+              <picture>
+                <source srcset="../../assets/founder-avatar-104.webp" type="image/webp">
+                <img src="../../assets/founder-avatar-104.webp" alt="Özlem Çimen" class="blog-personal-note-img" width="52" height="52" loading="lazy" decoding="async">
+              </picture>
+              <div class="blog-personal-note-body">
+                <span class="blog-personal-note-name">Özlem Çimen — Koçtan not</span>
+                <p>İspanya'ya taşınan Türk ailelerle çalışırken fark ettiğim en yaygın yanılgı şu: "İspanyolca öğrenmeden devlet okuluna gidebiliriz." Pratikte bu çok zorlu bir süreç. Bir geçiş planı olmadan yapılan okul tercihleri, çocuğu aylarca sınıfta dil bariyeriyle başbaşa bırakabiliyor. Doğru başlangıç noktası kritik.</p>
+              </div>
+            </div>
+
+            <h2>İspanya Okul Sistemi: 4 Temel Kategori</h2>
+
+            <p>İspanya'da okullar dört ana kategoriye ayrılıyor:</p>
+
+            <div class="blog-school-types">
+              <div class="blog-school-card">
+                <span class="blog-school-badge badge-free">Ücretsiz</span>
+                <h4>Colegio Público (Devlet Okulu)</h4>
+                <p>İspanyolca ve bölgesel dil eğitimi. Ücretsiz, ancak dil bariyeri ilk yıllarda ciddi zorluk yaratır. Türk aileler için zorunlu olmadıkça önerilmez.</p>
+              </div>
+              <div class="blog-school-card">
+                <span class="blog-school-badge badge-free">Yarı Destekli</span>
+                <h4>Colegio Concertado</h4>
+                <p>Devlet destekli özel okul. Ücretlerin büyük bölümünü devlet karşılar. İspanyolca eğitim, bazılarında İngilizce bölüm. Başvurusu yerel idare üzerinden.</p>
+              </div>
+              <div class="blog-school-card featured">
+                <span class="blog-school-badge badge-popular">Çok Tercih Edilir</span>
+                <h4>Colegio Privado (Özel Okul)</h4>
+                <p>Tam özel, İspanyolca veya ikidilli eğitim. Yıllık 8.000–18.000 Euro. Kalite yüksek, uluslararası öğrencilere kısmen açık.</p>
+              </div>
+              <div class="blog-school-card">
+                <span class="blog-school-badge badge-paid">Önerilen</span>
+                <h4>Colegio Internacional</h4>
+                <p>British, IB veya Amerikan müfredatı. İngilizce birincil dil. Türk aileler için en kolay geçiş. Yıllık 12.000–28.000 Euro.</p>
+              </div>
+            </div>
+
+            <div class="blog-callout">
+              <strong>Türk aileler için öneri:</strong> Özellikle ilk iki yılda İngilizce eğitim veren uluslararası okulu seçmek, çocuğun hem akademik hem de sosyal uyumunu çok daha hızlı sağlıyor. İspanyolca zamanla gelişiyor; ama eğitim diline uyum gecikirse akademik kayıp telafisi güçleşiyor.
+            </div>
+
+            <div class="blog-personal-note">
+              <picture>
+                <source srcset="../../assets/founder-avatar-104.webp" type="image/webp">
+                <img src="../../assets/founder-avatar-104.webp" alt="Özlem Çimen" class="blog-personal-note-img" width="52" height="52" loading="lazy" decoding="async">
+              </picture>
+              <div class="blog-personal-note-body">
+                <span class="blog-personal-note-name">Özlem Çimen — Gözlemden</span>
+                <p>TED İstanbul Koleji veya ENKA'dan gelen çocuklarla İspanya geçişinde sıkça şunu görüyorum: İngilizce seviyesi sanıldığı kadar engel değil. Asıl geçiş şoku, "ödevleri bitirmek" yerine "araştırın, sunun" formatının gelmesi. Türkiye'den gelen çocukların matematik altyapısı güçlü — bu açıdan özgüven korunuyor. Sözlü sunum, grup dinamiği ve kendi yorumunu savunma ise yeni öğrenilmesi gereken beceriler. Bu ayrımı bilerek hazırlık yapan aileler, ilk yarıyılı çok daha sakin geçiriyor.</p>
+              </div>
+            </div>
+
+            <h2>Müfredat Seçimi: British, IB mi, Amerikan mı?</h2>
+
+            <p>İspanya'daki uluslararası okulların büyük çoğunluğu üç müfredattan birini sunuyor:</p>
+
+            <p><strong>British müfredatı (GCSE / A-Level):</strong> İspanya'daki en yaygın uluslararası müfredat. İngiltere ve diğer İngilizce konuşulan ülkelerdeki üniversiteler için güçlü bir zemin. Madrid ve Barselona'da en geniş seçenek yelpazesi bu kategoride.</p>
+
+            <p><strong>IB (<a href="../ib-alevel-amerikan-mufredat-karsilastirma/" title="IB, A-Level and AP curriculum comparison">International Baccalaureate</a>):</strong> Dünyanın herhangi bir ülkesindeki üniversitelere başvurulabilecek en esnek müfredat. İspanya'da özellikle Barselona ve Madrid'de güçlü IB okulları mevcut. PYP, MYP ve Diploma Programme olarak ilkokuldan liseye entegre bir yol sunuyor.</p>
+
+            <p><strong>Amerikan müfredatı (AP / SAT):</strong> ABD üniversitelerini hedefleyen aileler için en uygun seçenek. İspanya'da Amerikan müfredatı sunan okul sayısı İngilizce müfredatlı okullardan az, ancak Madrid ve Barselona'da seçenekler mevcut.</p>
+
+            <div class="blog-callout">
+              <strong>Hangi müfredatı seçmelisiniz?</strong> Çocuğunuzun ileride hangi ülkede üniversite okuyacağını bilmiyorsanız IB en güvenli seçenek. İngiltere kesinse British, ABD kesinse Amerikan müfredatı önceliklendirilebilir. Bu kararı birlikte vermek için <a href="/tr/uluslararasi-okul-danismanligi/">bir görüşme planlayalım</a>.
+            </div>
+
+            <h2>Madrid'deki Uluslararası Okullar</h2>
+
+            <p>Madrid, İspanya'nın en geniş uluslararası okul ağına sahip şehri. Hem British hem IB hem de Amerikan müfredatı sunan onlarca seçenek var.</p>
+
+            <p><strong>British School of Madrid (BSS):</strong> Madrid'in en köklü British okullarından biri. Cambridge IGCSE ve A-Level müfredatı. 3 kampüsü var: Pozuelo de Alarcón, Boadilla del Monte ve Aravaca. İngiliz müfredatı arayan aileler için birinci tercih. Yıllık yaklaşık 14.000–22.000 Euro.</p>
+
+            <p><strong>King's College Madrid:</strong> British curriculum, güçlü akademik performans ve üniversite yerleştirme sonuçları. Soto de Viñuelas kampüsü geniş spor alanlarıyla öne çıkıyor. GCSE ve A-Level. Yıllık 17.000–24.000 Euro.</p>
+
+            <p><strong>Runnymede College Madrid:</strong> British müfredatı, Pozuelo de Alarcón'da. Küçük bir okul — sınıf mevcutları düşük, öğrenci-öğretmen ilişkisi yakın. IB ve A-Level. Yıllık 14.000–20.000 Euro.</p>
+
+            <p><strong>SEK International School:</strong> Madrid çevresinde birden fazla kampüs (El Castillo, Les Alzines). <a href="../ib-alevel-amerikan-mufredat-karsilastirma/" title="IB, A-Level ve AP müfredat karşılaştırması">IB müfredatı</a>, PYP'dan Diploma'ya tam süreklilik. Özellikle primary yaşta başlayan aileler için güçlü bir seçenek.</p>
+
+            <p><strong>Montessori Palau de Plegamans / Everest:</strong> Bütçe dostu seçenekler arayan aileler için. Kalite kabul edilebilir düzeyde, ücretler önemli ölçüde daha düşük (10.000–14.000 Euro).</p>
+
+            <h2>Barselona'daki Uluslararası Okullar</h2>
+
+            <p>Barselona'nın kendine özgü bir durumu var: eğitim dili Katalanca. Devlet okullarında Katalanca ve İspanyolca birlikte kullanılıyor. Bu nedenle uluslararası okul tercihi Barselona'da özellikle önemli.</p>
+
+            <p><strong>International School of Barcelona (ISB):</strong> <a href="../ib-alevel-amerikan-mufredat-karsilastirma/" title="IB, A-Level ve AP müfredat karşılaştırması">IB müfredatı</a>, PYP'dan Diploma'ya tam program. Güçlü üniversite yerleştirme sicili, çok uluslu öğrenci kitlesi. Yıllık 16.000–25.000 Euro.</p>
+
+            <p><strong>Benjamin Franklin International School:</strong> Amerikan müfredatı, AP programı. ABD üniversitelerini hedefleyen aileler için Barselona'nın en güçlü seçeneği. Yıllık 15.000–22.000 Euro.</p>
+
+            <p><strong>BFIS (British School of Barcelona):</strong> British National Curriculum, GCSE ve A-Level. Barselona merkezine yakın konumuyla öne çıkıyor. Yıllık 14.000–20.000 Euro.</p>
+
+            <p><strong>Agora International School Barcelona:</strong> IB ve British müfredatı sunan büyük okul grubu. Birden fazla kampüs. Uygun fiyat aralığında kaliteli seçenek arayan aileler için. Yıllık 12.000–18.000 Euro.</p>
+
+            <div class="blog-personal-note">
+              <picture>
+                <source srcset="../../assets/founder-avatar-104.webp" type="image/webp">
+                <img src="../../assets/founder-avatar-104.webp" alt="Özlem Çimen" class="blog-personal-note-img" width="52" height="52" loading="lazy" decoding="async">
+              </picture>
+              <div class="blog-personal-note-body">
+                <span class="blog-personal-note-name">Özlem Çimen — Barselona gözlemi</span>
+                <p>Barselona'yı seçen Türk ailelerden en sık duyduğum endişe: "Çocuğumuz Katalancayı da mı öğrenmek zorunda?" Uluslararası okuldaysanız hayır — eğitim dili tamamen İngilizce, okul içinde Katalancaya ihtiyaç yok. Sosyal çevrede Katalanca konuşulsa da çocuklar bunu zaten doğal akışta alıyor. Pratikte en büyük fark şu: Barselona Madrid'e göre yaklaşık %15–20 daha pahalı. Ama Akdeniz atmosferi, yürüme mesafesinde deniz ve güçlü expat topluluğu nedeniyle geçiş zorluğunu daha az hissettiriyor — en azından bu benim gözlemim.</p>
+              </div>
+            </div>
+
+            <h2>Costa del Sol ve Endülüs</h2>
+
+            <p>Marbella, Málaga ve Nerja gibi kıyı bölgeleri uzaktan çalışan veya yaşam tarzı göçmeni Türk aileler arasında giderek popülerleşiyor. Bu bölgede uluslararası okul seçenekleri Madrid ve Barselona'ya göre daha sınırlı, ancak mevcut okullar kaliteli.</p>
+
+            <p><strong>Laude Lucena International College:</strong> Costa del Sol'un en saygın uluslararası okulu. British GCSE ve A-Level müfredatı, geniş kampüs alanı, yatılı ve gündüzlü seçenekler. Marbella bölgesinden kolayca ulaşılabiliyor.</p>
+
+            <p><strong>British College of Benalmádena:</strong> Benalmádena'da, Málaga'ya yakın. British müfredatı, makul fiyat aralığı (12.000–16.000 Euro). Kıyı bölgesinde yaşayan aileler için güçlü bir tercih.</p>
+
+            <p><strong>Aloha College:</strong> Nueva Andalucía / Marbella yakınında. British müfredatı, GCSE ve A-Level. Özellikle lise çağındaki öğrenciler için bölgenin en tanınan okulu.</p>
+
+            <h2>Kayıt Süreci: 6 Adım</h2>
+
+            <ol class="blog-steps">
+              <li>
+                <span class="blog-step-num">1</span>
+                <div><strong>Şehir ve bölge kararı verin</strong> — Yerleşeceğiniz şehir ve semt, okul seçeneklerinizi doğrudan belirliyor. Madrid, Barselona ve Costa del Sol'un her birinde farklı okul yoğunluğu ve ücret aralıkları mevcut.</div>
+              </li>
+              <li>
+                <span class="blog-step-num">2</span>
+                <div><strong>Müfredatı belirleyin</strong> — British, IB veya Amerikan müfredatı — ileride hangi ülkede üniversite okunacağını göz önünde bulundurarak karar verin. İki veya üç okul shortlist oluşturun.</div>
+              </li>
+              <li>
+                <span class="blog-step-num">3</span>
+                <div><strong>Open day ve okul ziyaretleri planlayın</strong> — Uluslararası okullar genellikle Ekim–Kasım aylarında açık gün düzenler. Mümkünse yerinde ziyaret; atmosfer ve dil ortamı okul kararında belirleyici oluyor.</div>
+              </li>
+              <li>
+                <span class="blog-step-num">4</span>
+                <div><strong>Başvuru formunu doldurun</strong> — Uluslararası okullar kendi web portalları üzerinden başvuru alır. Ekim–Şubat dönemi en yoğun başvuru dönemi; kontenjanlar hızlı dolabiliyor.</div>
+              </li>
+              <li>
+                <span class="blog-step-num">5</span>
+                <div><strong>Belgeleri hazırlayın</strong> — Pasaport kopyaları, NIE başvurusu veya belgesi, noter onaylı İngilizce transkript, tavsiye mektubu, aşı kartı ve ikamet belgesi. Bazı okullar ek form veya sağlık belgesi talep edebilir.</div>
+              </li>
+              <li>
+                <span class="blog-step-num">6</span>
+                <div><strong>Değerlendirme ve kaydı tamamlayın</strong> — Çoğu uluslararası okul İngilizce ve matematik giriş değerlendirmesi yapar. Kabul sonrası deposit (kayıt güvencesi) ödemesi yapılarak yer kesinleştirilir.</div>
+              </li>
+            </ol>
+
+            <h2>Türk Belgelerini Hazırlamak: Apostil ve Yeminli Tercüme</h2>
+
+            <p>İspanya'daki uluslararası okullara başvururken Türkiye'den alınan belgeler doğrudan kabul edilmiyor. Bu adımı atlayan aileler İspanya'ya geldikten sonra haftalarca bürokratik gecikmeyle karşılaşıyor.</p>
+
+            <div class="blog-callout">
+              <strong>Türkiye'den ayrılmadan önce hazırlayın:</strong> Okul transkriptleri için <strong>Apostil şerhi</strong> (Apostille) almanız gerekiyor. İl Milli Eğitim Müdürlükleri üzerinden yapılan bu işlem 2–4 hafta sürebiliyor. <strong>Yeminli tercüme</strong> (İngilizce veya İspanyolca) ise noter onaylı olarak teslim edilmeli. Taşınma tarihinden en az 6 hafta önce başlatın — İspanya'ya geldikten sonra bu işlemleri Türkiye'den yürütmek çok daha yavaş ve stresli.
+            </div>
+
+            <div style="overflow-x:auto">
+              <table class="blog-docs-table">
+                <thead>
+                  <tr><th>Belge</th><th>Yapılacak İşlem</th><th>Tahmini Süre</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Okul transkripti</td><td>Apostil şerhi + yeminli İngilizce çeviri</td><td>2–4 hafta (Türkiye'de)</td></tr>
+                  <tr><td>Doğum belgesi</td><td>Apostil şerhi + noter onaylı çeviri</td><td>1–2 hafta</td></tr>
+                  <tr><td>Aşı kartı</td><td>İngilizce çeviri (noter şart değil)</td><td>3–5 gün</td></tr>
+                  <tr><td>Pasaport</td><td>Ek işlem gerekmez, kopyası yeterli</td><td>—</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="blog-personal-note">
+              <picture>
+                <source srcset="../../assets/founder-avatar-104.webp" type="image/webp">
+                <img src="../../assets/founder-avatar-104.webp" alt="Özlem Çimen" class="blog-personal-note-img" width="52" height="52" loading="lazy" decoding="async">
+              </picture>
+              <div class="blog-personal-note-body">
+                <span class="blog-personal-note-name">Özlem Çimen — Uyarı</span>
+                <p>Beraber çalıştığım aileler içinde en sık yaşanan gecikme sebebi belge apostillemesi. "Türkiye'ye dönüşte hallederiz" diyenler, okul kaydını 4–6 hafta geciktirdi. Birkaçı yeni eğitim döneminin başlangıcını kaçırdı. Öte yandan İstanbul'da yeminli tercümanlarla çalışma deneyimim var — isterseniz iyi bir tercüman önerim olabilir, görüşme sırasında paylaşırım.</p>
+              </div>
+            </div>
+
+            <h2>Gerekli Belgeler</h2>
+
+            <table class="blog-docs-table">
+              <thead>
+                <tr><th>Belge</th><th>Açıklama</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Pasaport</td><td>Öğrenci ve başvuran ebeveynin geçerli pasaportu</td></tr>
+                <tr><td>NIE Numarası</td><td>İspanya'da yaşayan yabancılar için kimlik numarası; okullar çoğunlukla ister</td></tr>
+                <tr><td>Okul Transkripti</td><td>Son 2 yılın resmi notu, İngilizce noter onaylı çeviri</td></tr>
+                <tr><td>Tavsiye Mektubu</td><td>Önceki okuldan İngilizce referans; bazı okullarda zorunlu</td></tr>
+                <tr><td>Aşı Kartı</td><td>İspanya'nın aşı takvimiyle uyumlu kayıt</td></tr>
+                <tr><td>İkametgah Belgesi</td><td>Kira sözleşmesi veya empadronamiento belgesi</td></tr>
+              </tbody>
+            </table>
+
+            <h2>Ücretler: Gerçekçi Beklentiler</h2>
+
+            <p>İspanya'da eğitim maliyetleri, Dubai veya İsviçre'ye kıyasla daha makul olsa da yanlış karşılaştırmalar hayal kırıklığına yol açabiliyor. Genel tabloya bakalım:</p>
+
+            <div class="blog-cost-table" style="overflow-x:auto">
+              <table>
+                <thead><tr><th>Okul Tipi</th><th>Yıllık Ücret (Euro)</th><th>Dil</th></tr></thead>
+                <tbody>
+                  <tr><td>Colegio Público (Devlet)</td><td>Ücretsiz</td><td>İspanyolca / Bölgesel dil</td></tr>
+                  <tr><td>Colegio Concertado</td><td>1.000–5.000</td><td>İspanyolca / İkidilli</td></tr>
+                  <tr><td>Colegio Privado (Özel)</td><td>8.000–18.000</td><td>İspanyolca / İkidilli</td></tr>
+                  <tr><td>Colegio Internacional (British/IB)</td><td>12.000–28.000</td><td>İngilizce</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="blog-callout">
+              <strong>Burs ve indirimler:</strong> Bazı uluslararası okullar akademik burs, kardeş indirimi veya erken kayıt indirimi sunuyor. Başvuru sırasında mutlaka admissions ofisiyle görüşün — bazı burslarda ücretin %30'una kadar indirim mümkün.
+            </div>
+
+            <h2>İspanyolca: Ne Zaman, Nasıl?</h2>
+
+            <p>Uluslararası okulda eğitim görse bile, İspanya'da yaşayan çocuğun sosyal hayatında İspanyolca kaçınılmaz. Okul müfredatına dahil İspanyolca dersleri başlangıç için yeterli, ancak sosyal çevreyle kurulan iletişim dili gelişimi en hızlandıran etken. Bu nedenle:</p>
+
+            <p>İlk yılda haftada 2–3 saat bireysel İspanyolca dersi, sosyal entegrasyon sürecini önemli ölçüde kısaltıyor. Mahalledeki arkadaş grupları, spor kulüpleri ve okul dışı aktiviteler dil gelişiminde akademik dersten çok daha etkili oluyor.</p>
+
+            <p>İspanya'ya taşınmadan önce çocuğunuzun dil geçiş planını oluşturmak istiyorsanız bu konuyu <a href="/tr/uluslararasi-okul-danismanligi/">birlikte değerlendirebiliriz</a>.</p>
+
+            <h2>Valencia: Büyüyen Bir Alternatif</h2>
+
+            <p>Valencia, son yıllarda Türk aileler arasında İspanya'nın gözden kaçan destinasyonu haline geldi. Akdeniz iklimi, denize yakınlığı ve Madrid ile Barselona'ya kıyasla %20–30 daha düşük <a href="../yurtdisi-egitim-maliyet-karsilastirma/" title="Yurt dışı eğitim maliyet karşılaştırması">yaşam maliyeti</a>yle öne çıkıyor.</p>
+
+            <p><strong>The British School of Valencia</strong> ve <strong>International College Spain (ICS)</strong> şehrin öne çıkan uluslararası okul seçenekleri. ICS özellikle IB müfredatıyla güçlü bir akademik profil sunuyor. Yıllık ücretler 10.000–16.000 € aralığında — İspanya'daki en uygun fiyatlı uluslararası okul seçenekleri arasında.</p>
+
+            <p>Valencia'da Türk expat topluluğu Madrid ve Barselona'ya kıyasla küçük ama büyüyor; Russafa ve Benimaclet semtlerinde giderek daha fazla Türk aile yerleşiyor. Şehrin sakin temposu ve denize yakınlığı, özellikle erken yaştaki çocuklar için rahat bir adaptasyon ortamı sunuyor.</p>
+
+            <h2>Hangi Şehir Size Uygun? Kısa Karşılaştırma</h2>
+
+            <div style="overflow-x:auto">
+              <table class="blog-docs-table">
+                <thead>
+                  <tr><th>Şehir</th><th>Uluslararası Okul Çeşidi</th><th>Yıllık Ücret Aralığı</th><th>Türk Expat Topluluğu</th><th>Yaşam Maliyeti</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Madrid</strong></td><td>En geniş (20+ okul)</td><td>14.000–24.000 €</td><td>Orta-Büyük, büyüyor</td><td>Orta-Yüksek</td></tr>
+                  <tr><td><strong>Barselona</strong></td><td>Geniş (15+ okul)</td><td>14.000–25.000 €</td><td>Orta, büyüyor</td><td>Yüksek</td></tr>
+                  <tr><td><strong>Valencia</strong></td><td>Sınırlı (5–6 okul)</td><td>10.000–16.000 €</td><td>Küçük, hızlı büyüyor</td><td>Düşük-Orta</td></tr>
+                  <tr><td><strong>Costa del Sol</strong></td><td>Orta (8–10 okul)</td><td>12.000–20.000 €</td><td>Büyük, en aktif</td><td>Orta</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="blog-callout">
+              <strong>Kişisel tercih kriterleri:</strong> Okul çeşitliliği önceliğinizse Madrid, Türkçe konuşan bir topluluk içinde olmak istiyorsanız Costa del Sol açık ara öne çıkıyor. Bütçe kısıtı varsa Valencia gerçekten dikkat çekici — ama okul seçenekleri sınırlı olduğundan yerleşim öncesi kesin okul başvurusu almanızı öneririm.
+            </div>
+
+            <h2>Türk Çocuklar İçin: İspanya'da Okul Geçişi</h2>
+
+            <p>Türkiye'den İspanya'ya taşınan çocuklar için okul geçişi üç katmanlı bir uyum süreci gerektiriyor: yeni bir öğretim dili (İngilizce), sosyal çevrede ikinci bir dil (İspanyolca) ve yeni bir müfredat anlayışı.</p>
+
+            <p><strong>Dil katmanları:</strong> Uluslararası okullarda eğitim dili İngilizce. Aynı zamanda okul müfredatına dahil İspanyolca dersleri ve günlük sosyal hayatta İspanyolca çevre var. Bu çok katmanlı dil ortamı başta zorlayıcı görünse de çocuklar genellikle 6–12 ay içinde her iki dilde temel iletişim kurmaya başlıyor.</p>
+
+            <p><strong>Müfredat farkları:</strong> Türk eğitim sistemindeki sınav odaklı yapı, IB veya British müfredatında yerini proje tabanlı, analitik düşünce odaklı bir modele bırakıyor. Özellikle 10 yaş üzeri çocuklar için bu geçiş bilinçli bir uyum çabası gerektiriyor. İyi haber: Türkiye'den gelen çocukların matematik ve fen altyapısı genellikle güçlü — bu avantajı dil öğrenme süreciyle paralel tutmak özgüveni koruyor.</p>
+
+            <p><strong>Barselona'da ekstra not — Katalanca:</strong> Devlet ve concertado okullarında eğitim Katalancayla başlıyor. Uluslararası okullarda bu sorun yok, eğitim dili İngilizce. Ancak sosyal hayatta Katalanca çevre var. Türk çocuklar için bu pratikte büyük bir engel değil — okul dışında İspanyolca yeterli.</p>
+
+            <p><strong>Sosyal entegrasyon:</strong> Büyük şehirlerdeki uluslararası okullar çok uluslu öğrenci kitlesine sahip. Madrid ve Barselona'daki Türk expat sayısı artıyor; bu okullarda Türkçe konuşan bir-iki öğrenci bulmak artık olağan hale geliyor. Okul kulüpleri ve grup projeleri, ilk sosyal bağ kurmada en hızlı köprü.</p>
+
+            <div class="blog-callout">
+              <strong>Pratik öneri:</strong> İspanya'ya taşınmadan 3–4 ay önce İngilizce okuma ve yazma çalışmalarına başlayın. İspanyolca için ise ilk yıl haftada 2–3 saat bireysel ders, sosyal entegrasyonu akademik takvimden çok daha hızlı ilerletiyor — ve çocuğun günlük hayatı çok daha rahat hissettiriyor.
+            </div>
+
+            <h2>Türk Ebeveynler İçin: İspanya'da Pratik Uyarılar</h2>
+
+            <p>İspanya bürokratik süreçleri Türkiye'den farklı ve zaman zaman karmaşık görünebiliyor. Önceden hazırlıklı olmak taşınma sürecini çok daha az stresli hale getiriyor.</p>
+
+            <p><strong>NIE numarasını hemen başlatın:</strong> Okul kaydı, kira sözleşmesi ve banka hesabı için <strong>NIE (Número de Identidad de Extranjero)</strong> şart. Türk vatandaşları için İspanya'ya varıştan sonra yerel Policía Nacional'a başvurarak alınabiliyor. Süreç 2–6 hafta sürebiliyor — İspanya'ya ayak basar basmaz başlatın. NIE olmadan çoğu uluslararası okul tam kaydı tamamlamıyor.</p>
+
+            <p><strong>Empadronamiento (ikamet tescili):</strong> Belediyeye ikamet tescili yaptırmak hem NIE başvurusu hem de devlet sağlık hizmetlerine erişim için gerekli. Kira sözleşmesini aldıktan sonraki ilk hafta içinde yerel belediyeye (ayuntamiento) başvurun.</p>
+
+            <p><strong>Şehir bazında Türk toplulukları:</strong> Madrid'de Türk expat aileler ağırlıklı olarak Pozuelo de Alarcón ve Majadahonda semtlerinde yoğunlaşıyor — bu ilçeler aynı zamanda BSS ve King's College kampüslerine yakın. Barselona'da Gràcia ve Sarrià-Sant Gervasi semtlerinde Türk aileler görünür hale geldi. Costa del Sol ve Marbella çevresinde ise son yıllarda hızla büyüyen bir Türk expat ağı oluştu — bölgede Türkçe konuşan doktor, diş hekimi ve avukat bulmak artık oldukça mümkün.</p>
+
+            <p><strong>Türkçe <a href="../dubai-expat-cocuk-akademik-destek/" title="Dubai'de expat çocuklar için akademik destek rehberi">akademik destek</a>:</strong> İspanya'da Türkçe konuşan özel öğretmen bulmak Hollanda'ya kıyasla daha zor, ancak imkânsız değil. Madrid ve Barselona'da Türkçe matematik ve fen dersi veren öğretmenler çevrimiçi platformlar üzerinden erişilebilir. İlk yılda bu desteği sağlamak, çocuğun özgüvenini ve motivasyonunu korumanın en pratik yolu.</p>
+
+            <p><strong>İspanya'da okul seçim danışmanlığı:</strong> Admissions süreçleri, müfredat kararı ve şehir seçimi konusunda kişisel rehberlik almak istiyorsanız <a href="/tr/uluslararasi-okul-danismanligi/">Özlem Çimen'le bir görüşme planlayabilirsiniz</a>.</p>
+
+        <aside class="blog-author-box" style="display:flex;gap:1.1rem;align-items:flex-start;margin:2.5rem 0;padding:1.4rem 1.5rem;border:1px solid var(--border-card,rgba(11,33,58,.08));border-left:3px solid var(--accent,#DBAF2E);border-radius:10px;background:var(--bg-card,rgba(11,33,58,.02))">
+          <picture>
+            <source srcset="/assets/founder-avatar-160.webp" type="image/webp">
+            <img src="/assets/founder-avatar-160.webp" alt="Özlem Çimen" width="72" height="72" loading="lazy" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;flex-shrink:0;border:2px solid var(--accent,#DBAF2E)">
+          </picture>
+          <div>
+            <p style="margin:0;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Yazar</p>
+            <p style="margin:.15rem 0 .4rem;font-size:1.1rem;font-weight:700"><a href="/tr/hakkimda/" style="color:var(--primary,#0b213a);text-decoration:none">Özlem Çimen</a></p>
+            <p style="margin:0;font-size:.95rem;line-height:1.7">Uluslararası eğitim danışmanı ve Edualist'in kurucusu. 20 yılı aşkın süre TED İstanbul Koleji, ENKA Okulları ve IICS'te öğretmen, bölüm başkanı ve yönetici olarak çalıştı; çocuklarını 5 ülkede uluslararası okullarda büyüttü.</p>
+            <p style="margin:.5rem 0 0;font-size:.9rem"><a href="/tr/hakkimda/" style="color:var(--accent-hover,#b8921f);font-weight:600">Özlem Çimen hakkında →</a></p>
+          </div>
+        </aside>
+        <aside class="blog-cluster-box" style="margin:2rem 0;padding:1.4rem 1.5rem;border-radius:10px;background:var(--bg-warm-secondary,#f3efe8)">
+          <p style="margin:0 0 .8rem;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Bu konudaki tüm rehberler</p>
+          <p style="margin:0 0 .9rem;font-size:1.15rem;font-weight:700;color:var(--primary,#0b213a)">Ülke Ülke Okul Rehberleri</p>
+          <ul style="margin:0;padding-left:1.1rem;columns:2 260px;column-gap:2rem;line-height:1.6">
+            <li style="break-inside:avoid"><a href="/tr/blog/almanya-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">Almanya'da Okul Kaydı 2026: Gymnasium ve ISK</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/almanyada-turk-okulu-var-mi/" style="color:var(--primary,#0b213a)">Almanya'da Türk Okulu ve Türkçe Eğitim Var mı?</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/ingiltere-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">İngiltere Okul Kayıt Rehberi: UK Okul Sistemi</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/ingiltere-devlet-ozel-okul/" style="color:var(--primary,#0b213a)">İngiltere'de Devlet Okulu mu, Özel Okul mu?</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/fransa-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">Fransa'da Okul Kaydı: Türk Aileler İçin Rehber</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/hollanda-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">Hollanda'da Okul Kaydı ve Müfredat Rehberi</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/italya-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">İtalya'da Okul Kaydı: Türk Aileler İçin Rehber</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/kanada-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">Kanada'da Okul Kaydı: Türk Aileler İçin Rehber</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/katar-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">Katar'da Uluslararası Okul Kaydı 2026: Doha</a></li>
+          </ul>
+        </aside>
+            <h2>Türk Ailelerden Gerçek Sorular</h2>
+
+            <p>Aşağıdakiler danışmanlık görüşmelerinde en sık karşılaştığım, ancak tipik "SSS" listelerinde gördüğüm yanıtlarla genellikle tatmin olmayan sorular. Dürüst cevap vermeye çalıştım.</p>
+
+            <div class="blog-callout">
+              <p><strong>"8 yaşındaki kızım İngilizce bilmiyor. British okula alırlar mı?"</strong></p>
+              <p>Çoğu British okul primary bölümde İngilizce sıfır başlangıç kabul eder — EAL (English as an Additional Language) desteği bu okulların standart hizmeti. Ama dikkat etmeniz gereken bir şey var: Eylül başında değil de Ocak döneminde ya da Nisan'da okula girmek, sosyal entegrasyonu önemli ölçüde zorlaştırıyor. Mümkünse eğitim yılının başında başlayacak şekilde taşınma takvimini planlayın.</p>
+            </div>
+
+            <div class="blog-callout">
+              <p><strong>"Türk pasaportunla çocuğum AB okuluna gidebilir mi?"</strong></p>
+              <p>Evet, kesinlikle. Uluslararası okullar her milletten öğrenci kabul eder; AB vatandaşlığı gerekmez. NIE numarası ve standart belgeler yeterli. Bazı aileler bu konuda gereksiz endişe yaşıyor — Türk pasaportu hiçbir uluslararası okulda engel oluşturmuyor.</p>
+            </div>
+
+            <div class="blog-callout">
+              <p><strong>"Yıllık okul ücretinin dışında ne kadar ek masraf çıkıyor?"</strong></p>
+              <p>Genellikle: kayıt/registration fee (500–2.000€ bir kerelik), üniforma (200–400€/yıl), aktivite ve kulüp ücretleri (500–1.500€/yıl), ders kitapları (200–500€/yıl), okul servisi isteğe bağlı (1.000–2.500€/yıl). Toplam gerçek maliyet, brüt okul ücretine kıyasla %20–35 daha yüksek çıkıyor. Bütçe planlamasını buna göre yapın — "liste fiyatı" her zaman gerçek yıllık maliyeti yansıtmıyor.</p>
+            </div>
+
+            <div class="blog-callout">
+              <p><strong>"İspanya'daki okul, Türkiye'deki özel okula benziyor mu?"</strong></p>
+              <p>Pedagoji olarak önemli farklılıklar var. TED, ENKA, Bahçeşehir gibi okullar sınav ve not odaklı. İspanya'daki IB ve British okullar proje tabanlı, sözlü katılım ağırlıklı. Türkiye'den gelen çocuklar matematik ve fen altyapısıyla öne çıkıyor — bu büyük avantaj. Ama sözlü sunum, eleştirel tartışma ve ödev formatı farklı. Adaptasyon süreci genellikle 3–6 ay. İngilizce yeterliyse çok daha hızlı.</p>
+            </div>
+
+            <div class="blog-callout">
+              <p><strong>"İspanya'dan başka bir ülkeye tekrar taşınırsak ne olur?"</strong></p>
+              <p>IB müfredatı bu açıdan en güvenli seçenek — dünya genelinde 5.000+ üniversite tarafından tanınıyor, neredeyse her ülkedeki okul geçişi sorunsuz. British müfredatı GCSE/A-Level ile özellikle İngiltere ve Commonwealth ülkelerine geçişte avantaj sağlıyor. Taşınma olasılığı yüksekse bunu baştan göz önünde bulundurarak müfredat kararı alın.</p>
+            </div>
+
+            <div class="blog-faq">
+          <h2>Türk Ailelerin En Çok Sorduğu Sorular</h2>
+
+            <div class="faq-item">
+            <h3 class="faq-q">İspanya'da devlet okulu ücretsiz mi?</h3>
+            <p class="faq-a">Evet, ancak eğitim dili İspanyolca ve bölgesel dil. Dil desteği olmadan hızlı adapte olmak zor. Türk aileler için geçiş döneminde uluslararası okul daha sağlıklı bir başlangıç noktası.</p>
+          </div>
+
+            <div class="faq-item">
+            <h3 class="faq-q">NIE numarası olmadan okula kayıt olunabilir mi?</h3>
+            <p class="faq-a">Çoğu uluslararası okul kayıt sürecini başlatmanıza izin verir, ancak tam kaydı tamamlamak için NIE gerekmektedir. İspanya'ya varıştan sonra en kısa sürede NIE sürecini başlatın.</p>
+          </div>
+
+            <div class="faq-item">
+            <h3 class="faq-q">İspanya'da en iyi hangi şehirde okul var?</h3>
+            <p class="faq-a">Madrid en geniş uluslararası okul yelpazesine sahip. Barselona ikinci. Ancak Costa del Sol ve Marbella bölgesinde de kaliteli okul seçenekleri mevcut — yaşayacağınız yere göre öncelik vermeniz daha mantıklı.</p>
+          </div>
+
+            <div class="faq-item">
+            <h3 class="faq-q">İspanya'dan başka bir ülkeye taşınınca müfredat uyumu nasıl olur?</h3>
+            <p class="faq-a">IB müfredatı bu açıdan en esnek seçenek: neredeyse her ülkede tanınıyor. British müfredatı İngiltere'ye dönüş planı olanlar için, Amerikan ise ABD hedefleyenler için avantajlı.</p>
+          </div>
+
+                    </div>
+</div>
+
+          <!-- CTA -->
+          <div class="blog-post-cta glass">
+            <h3>Aileniz için doğru adımı birlikte planlayalım</h3>
+            <p>Özlem Çimen ile ilk görüşmenizde çocuğunuzun profilini, İspanya'daki okul seçeneklerini ve başvuru takvimini birlikte ele alabilirsiniz.</p>
+            <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="display:inline-flex">Ücretsiz Görüşme Planla</a>
+          </div>
+        </div>
+
+        <!-- EN fallback -->
+
+      </article>
+    </div>
+
+    <div class="container" style="padding:0 0 2rem;">
+      <p style="margin:0;padding:1rem 1.25rem;background:hsla(43,60%,92%,0.7);border-left:3px solid var(--accent,#DBAF2E);border-radius:0 6px 6px 0;font-size:0.95rem;line-height:1.8;">
+        <strong>İlgili Rehberler:</strong><br>
+        <a href="/tr/blog/ib-alevel-amerikan-mufredat-karsilastirma/" style="color:var(--accent,#DBAF2E);font-weight:500;">IB, A-Level, Amerikan Müfredat Karşılaştırması</a>
+        <a href="/tr/blog/dubai-en-iyi-uluslararasi-okullar/" style="color:var(--accent,#DBAF2E);font-weight:500;">Dubai'de En İyi 23 KHDA Outstanding Okul</a>
+      </p>
+    </div>
+  </main>
+
+  <!-- RELATED POSTS -->
+  <section class="blog-related-section">
+    <div class="container">
+      <h2>İlgili Yazılar</h2>
+      <div class="blog-related-grid">
+        <a href="../ingiltere-okul-kayit-rehberi/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-ingiltere.webp" alt="İngiltere'de Okul Kayıt Rehberi" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>İngiltere'de Okul Kayıt Rehberi</span>
+            </div>
+            <div class="blog-related-card-meta">7 Haziran 2026 · 9 dk</div>
+          </div>
+        </a>
+        <a href="../almanya-okul-kayit-rehberi/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-almanya.webp" alt="Almanya'da Okul Kayıt Rehberi" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>Almanya'da Okul Kayıt Rehberi</span>
+            </div>
+            <div class="blog-related-card-meta">7 Haziran 2026 · 10 dk</div>
+          </div>
+        </a>
+        <a href="../yurtdisi-egitim-maliyet-karsilastirma/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-maliyet.webp" alt="Yurt Dışı Eğitim Maliyet Karşılaştırması" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>Yurt Dışı Eğitim Maliyet Karşılaştırması</span>
+            </div>
+            <div class="blog-related-card-meta">10 Haziran 2026 · 8 dk</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Özlem Çimen, 20 yılı aşkın eğitim deneyimiyle uluslararası okul seçimi ve akademik koçluk hizmetlerinde ailelere rehberlik etmektedir.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Hızlı Linkler</h4>
+          <ul class="footer-links">
+            <li><a href="/tr/neden-biz/">Neden Biz?</a></li>
+            <li><a href="/tr/hakkimda/">Hakkımda</a></li>
+            <li><a href="/tr/uluslararasi-okul-danismanligi/">Görüşme Planla</a></li>
+            <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+            <li><a href="/tr/blog/">Blog <span class="nav-count-badge">92</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>İletişim</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div><span>Dubai, Birleşik Arap Emirlikleri</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <div><a href="https://www.linkedin.com/company/myedualist/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. Tüm hakları saklıdır. / All Rights Reserved.</div>
+        <div><a href="/tr/gizlilik-politikasi/" style="color:inherit;opacity:0.7">Gizlilik Politikası</a></div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+    <script>
+    
+    const toggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      toggle.classList.toggle('active', open);
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+<script>
+  window.setLang = function (l) {
+    if (l === document.documentElement.lang) return;
+    try { localStorage.setItem('edualist_lang', l); } catch (e) {}
+    document.cookie = 'edualist_lang=' + l + ';path=/;max-age=31536000;samesite=lax';
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    location.href = alt ? new URL(alt.getAttribute('href'), location.href).pathname : '/' + l + '/';
+  };
+  document.querySelectorAll('.lang-btn').forEach(function (b) {
+    var l = b.getAttribute('data-lang') || (b.id === 'langEN' ? 'en' : b.id === 'langTR' ? 'tr' : '');
+    b.classList.toggle('active', l === document.documentElement.lang);
+    if (b.hasAttribute('data-lang')) b.addEventListener('click', function () { setLang(l); });
+  });
+</script>
+  <button class="chatbot-btn" id="chatbot-btn" aria-label="EduBot">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <span class="chatbot-btn-label">EduBot</span>
+  </button>
+  <div class="chatbot-popup" id="chatbot-popup" hidden>
+    <div class="chatbot-popup-header">
+      <span>EduBot</span>
+      <button class="chatbot-popup-close" id="chatbot-close" aria-label="Close">✕</button>
+    </div>
+    <iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe>
+  </div>
+</body>
+</html>

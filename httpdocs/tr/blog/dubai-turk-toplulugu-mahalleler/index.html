@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Google Analytics -->
+  <script>
+    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5KG3GY4CNJ';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
+  </script>
+  <meta charset="UTF-8">
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.section{padding:4rem 0;position:relative}.section-bg-alt{background-color:var(--bg-warm-secondary)}.section-title-wrapper{text-align:center;margin-bottom:4rem;max-width:700px;margin-left:auto;margin-right:auto}.section-subtitle{font-size:1rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-weight:600;margin-bottom:.75rem;display:block}.section-title{font-size:3rem;margin-bottom:1.5rem;font-weight:600}.section-desc{font-size:1.15rem;color:var(--text-muted)}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.glass-dark{background:rgba(11,33,58,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.08);color:var(--text-light)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-accent{background-color:var(--accent);color:var(--primary);box-shadow:var(--shadow-sm);font-weight:600}.btn-accent:hover{background-color:var(--accent-hover);color:var(--text-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-outline{background-color:transparent;color:var(--primary);border-color:var(--primary)}.btn-outline:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.btn-outline-white{background-color:transparent;color:var(--text-light);border-color:var(--text-light)}.btn-outline-white:hover{background-color:var(--text-light);color:var(--primary);transform:translateY(-2px)}.btn-text{padding:.5rem 0;background:0 0;border:none;color:var(--primary);font-weight:600;cursor:pointer;position:relative;display:inline-flex;align-items:center;gap:.35rem}.btn-text::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .3s ease}.btn-text:hover{color:var(--accent)}.btn-text:hover::after{transform:scaleX(1);transform-origin:left}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a.active,.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a.active::after,.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight:hover{background:rgba(219,175,46,.2)}.nav-links a.nav-blog-highlight::after{display:none}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07);border-color:rgba(11,33,58,.3)}html[lang=tr] .lang-btn[data-lang=tr]{display:none!important}html[lang=en] .lang-btn[data-lang=en]{display:none!important}.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media (prefers-reduced-motion:no-preference){@supports ((animation-timeline:view()) and (animation-range:entry)){@keyframes revealUp{from{opacity:0;transform:translateY(40px)}}.scroll-reveal{animation:revealUp auto linear both;animation-timeline:view();animation-range:entry 10% cover 40%;will-change:transform,opacity}}}.reveal-init{opacity:0;transform:translateY(30px);will-change:transform,opacity;transition:opacity .8s cubic-bezier(.25, 1, .5, 1),transform .8s cubic-bezier(.25, 1, .5, 1)}.reveal-active{opacity:1;transform:translateY(0)}@media (max-width:1024px){.hero h1{font-size:3.2rem}.services-grid{grid-template-columns:1fr 1fr}.service-card:last-child{grid-column:span 2}.booking-grid,.webinar-grid{grid-template-columns:1fr;gap:3rem}.footer-grid{grid-template-columns:1fr 1fr;gap:3rem}.footer-bio-col{grid-column:span 2}}@media (max-width:768px){.section{padding:2.5rem 0}.section-title{font-size:2.25rem}.hero{min-height:auto;padding:140px 0 60px 0}.hero-grid{grid-template-columns:1fr;gap:3rem}.hero h1{font-size:2.5rem}.hero-visual{justify-content:center}.why-grid{grid-template-columns:1fr;gap:3rem}.about-grid{grid-template-columns:1fr;gap:3rem}.about-image{height:350px}.services-grid{grid-template-columns:1fr}.service-card:last-child{grid-column:span 1}.form-group-grid{grid-template-columns:1fr}.form-group.full-width{grid-column:span 1}.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}@media (max-width:480px){.hero-ctas{flex-direction:column;align-items:stretch}.why-badge-list{grid-template-columns:1fr;gap:1rem}.booking-form-wrap{padding:1.5rem}.footer-grid{grid-template-columns:1fr}.footer-bio-col{grid-column:span 1}.footer-bottom{flex-direction:column;gap:1rem;text-align:center}}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('/assets/hero-bg.webp') no-repeat center center/cover}.blog-back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);font-size:.875rem;font-weight:600;text-decoration:none;margin-bottom:2rem}.blog-post-main{padding:3.5rem 0 1.5rem}.blog-post-article{max-width:760px;margin:0 auto}.blog-post-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--text-muted);margin-bottom:1rem}.blog-post-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem, 4vw, 2.8rem);font-weight:700;color:var(--primary);line-height:1.25;margin-bottom:2.5rem}.blog-post-body{font-size:1.05rem;line-height:1.85;color:var(--text-dark)}.blog-summary{background:rgba(11,33,58,.04);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1rem 1.25rem;margin:1.25rem 0 1.75rem;font-size:.95rem;line-height:1.65;color:var(--text-dark)}.blog-callout{background:hsla(43,60%,95%,.85);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:.95rem;line-height:1.7;color:var(--text-dark)}.blog-post-body p{margin-bottom:1.25rem}.blog-post-body h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;font-weight:700;color:var(--primary);margin:2.5rem 0 .9rem;padding-bottom:.4rem;border-bottom:2px solid hsla(43,60%,52%,.25)}.blog-post-body h3{font-size:1.15rem;font-weight:600;color:var(--primary);margin:1.75rem 0 .6rem}.mistake-hook{margin:1rem 0 0;padding:.65rem 1rem;background:hsla(212,66%,13%,.04);border-radius:var(--radius-sm);font-size:.88rem;color:var(--text-muted);border-left:2px solid rgba(219,175,46,.5)}.mistake-hook a{color:var(--accent-hover);font-weight:600;text-decoration:underline;text-underline-offset:2px}.neighborhood-card{margin:1.5rem 0 2rem;padding:1.5rem 1.75rem;background:rgba(255,255,255,.8);border-radius:var(--radius-md);border:1px solid var(--border-card);box-shadow:var(--shadow-sm)}.neighborhood-card h3{margin-top:0;margin-bottom:.75rem;font-size:1.25rem}.neighborhood-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}.neighborhood-badge{font-size:.78rem;font-weight:600;padding:.25rem .7rem;border-radius:999px;background:hsla(43,60%,52%,.12);color:var(--primary);border:1px solid hsla(43,60%,52%,.25)}.neighborhood-badge.green{background:hsla(140,50%,50%,.1);border-color:hsla(140,50%,50%,.25)}.neighborhood-badge.red{background:hsla(0,70%,55%,.08);border-color:hsla(0,70%,55%,.2)}.pros-cons{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:.75rem}@media(max-width:500px){.pros-cons{grid-template-columns:1fr}}.pros-cons-col p{font-size:.88rem;font-weight:600;margin-bottom:.35rem;text-transform:uppercase;letter-spacing:.08em}.pros-cons-col ul{padding-left:1.1rem;font-size:.9rem;line-height:1.9}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dubai'de Türk Aileler Hangi Semtte Oturuyor? 2027 Mahalle ve Okul Rehberi | Edualist</title>
+  <meta name="description" content="Dubai'deki Türk aileler en çok JVC, JLT, Discovery Gardens ve Motor City'de yaşıyor. Her semtin okul seçenekleri, kira fiyatları (AED+TL) ve Türk topluluğuna yakınlığı: pratik mahalle rehberi.">
+  <meta name="keywords" content="Dubai Türk aileler mahalle, Dubai Türk topluluk, JVC Türk aileler, Discovery Gardens Dubai Türkler, Dubai semt rehberi Türkçe, Dubai kira fiyatları TL, Dubai Türk expat semt, Dubai uluslararası okul mahalle">
+  <meta name="author" content="Özlem Çimen – Edualist">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/tr/blog/dubai-turk-toplulugu-mahalleler/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/tr/blog/dubai-turk-toplulugu-mahalleler/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/tr/blog/dubai-turk-toplulugu-mahalleler/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type"        content="article">
+  <meta property="og:locale"      content="tr_TR">
+  <meta property="og:title"       content="Dubai'de Türk Aileler Hangi Semtte Oturuyor? 2027 Mahalle ve Okul Rehberi">
+  <meta property="og:description" content="Dubai'deki Türk aileler en çok JVC, JLT, Discovery Gardens ve Motor City'de yaşıyor. Her semtin okul seçenekleri, kira fiyatları (AED+TL) ve Türk topluluğuna yakınlığı: pratik mahalle rehberi.">
+  <meta property="og:url"         content="https://www.edualist.com/tr/blog/dubai-turk-toplulugu-mahalleler/">
+  <meta property="og:image"       content="https://www.edualist.com/assets/blog/thumb-dubai.webp">
+  <meta property="article:published_time" content="2026-12-18">
+  <meta property="article:modified_time" content="2026-12-18">
+  <meta property="article:author" content="Özlem Çimen">
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Dubai'de Türk Aileler Hangi Semtte Oturuyor? 2027 Mahalle Rehberi">
+  <meta name="twitter:description" content="JVC, JLT, Discovery Gardens ve Motor City'de Türk ailelerin yoğunluğu, okul seçenekleri ve kira fiyatları (AED+TL). Pratik Dubai mahalle rehberi.">
+  <meta name="twitter:image"       content="https://www.edualist.com/assets/blog/thumb-dubai.webp">
+
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Dubai'de Türk Aileler Hangi Semtte Oturuyor? Mahalle ve Okul Rehberi 2027",
+  "description": "Dubai'deki Türk expatlar için semt rehberi: JVC, JLT, Discovery Gardens, Motor City, Arabian Ranches ve Mirdif'in okul seçenekleri, kira fiyatları ve Türk topluluk yoğunluğu.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.edualist.com/#ozlem-cimen",
+    "name": "Özlem Çimen",
+    "jobTitle": "Uluslararası Eğitim Danışmanı",
+    "url": "https://www.edualist.com/hakkimda/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.edualist.com/#organization",
+    "name": "Edualist",
+    "url": "https://www.edualist.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.edualist.com/assets/favicon.svg"
+    }
+  },
+  "datePublished": "2026-12-18T00:00:00+00:00",
+  "dateModified": "2026-12-18T00:00:00+00:00",
+  "wordCount": 2300,
+  "inLanguage": "tr",
+  "url": "https://www.edualist.com/tr/blog/dubai-turk-toplulugu-mahalleler/",
+  "image": "https://www.edualist.com/assets/blog/thumb-dubai.webp",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [".blog-summary", ".blog-post-title"]
+  },
+  "keywords": ["Dubai Türk aileler", "Dubai semt rehberi", "JVC okul seçimi", "Discovery Gardens Dubai", "Dubai kira fiyatları"]
+}</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.edualist.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.edualist.com/tr/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "Dubai'de Türk Aileler Hangi Semtte Oturuyor?", "item": "https://www.edualist.com/tr/blog/dubai-turk-toplulugu-mahalleler/" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Dubai'de en çok Türk ailenin yaşadığı semtler hangileridir?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "2027 itibarıyla Dubai'deki Türk expatlar en yoğun olarak Discovery Gardens, JVC (Jumeirah Village Circle) ve JLT (Jumeirah Lakes Towers) bölgelerinde yaşıyor. Discovery Gardens özellikle orta gelir grubundaki Türk aileler için en kalabalık topluluk merkezi konumunda. Daha yüksek gelir grubundaki aileler ise Arabian Ranches veya The Springs'i tercih ediyor."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "JVC'de ailelere uygun iyi okullar var mı?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "JVC ve çevresinde JSS International School (IB programı), Sunmarke School ve Ladybird Nursery & School bulunuyor. Sunmarke KHDA Outstanding notu almış olup hem IB Primary Years hem de British National Curriculum sunuyor. JVC'den bu okullara erişim oldukça kolay, ortalama yol süresi 5–15 dakika."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Discovery Gardens'da kira fiyatları ne kadar?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "2027 itibarıyla Discovery Gardens'da 2 yatak odalı daire yıllık 65.000–80.000 AED arasında; bu 13,65 AED/TL kuruyla yaklaşık 887.000–1.092.000 TL'ye denk geliyor. Dubai ortalamalarının altında olan bu fiyatlar, bölgeyi Türk aileler arasında popüler kılan başlıca etkenlerden biri. Binalarin yaşı biraz daha yüksek olduğunu not etmek gerekir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Dubai'de önce okul mu seçilmeli yoksa semt mi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Kesinlikle önce okul seçilmeli, ardından o okula yakın semtler araştırılmalı. Dubai'nin trafiği düşünüldüğünde yanlış semt seçimi çocuğunuz için günlük 60–90 dakika ekstra yolculuk anlamına gelebilir. Önce 3–5 okul kısa listesi çıkarın, ardından bu okulların konumuna göre semt seçin."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Dubai'deki Türk topluluk etkinliklerine nasıl katılabilirim?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Dubai'deki Türk topluluk ağırlıklı olarak WhatsApp grupları ve Instagram üzerinden örgütleniyor. 'Dubai Türkler', 'Dubai Türk Anneler' ve 'Dubai Türk Aileler' gibi isimlerle arama yaparak bu gruplara ulaşabilirsiniz. Bunların yanında Türk restoranları ve kafeler de topluluk buluşma noktaları olarak işlev görüyor; özellikle JLT ve Karama bölgesindeki Türk işletmeleri bu rolü üstleniyor."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
+  </script>
+
+  <link rel="preload" as="image" href="../../assets/hero-bg.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="style" href="../../styles.css?v=16">
+  <link rel="stylesheet" href="../../styles.css?v=16" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../../styles.css?v=16"></noscript>
+  <style>body{background:hsl(35,40%,98%);margin:0}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('../../assets/hero-bg.webp') no-repeat center center/cover}</style>
+  <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="header-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="/tr/" class="logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/tr/dubai/">Dubai'de Okul</a></li>
+        <li><a href="/tr/#services">Hizmetler</a></li>
+        <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+        <li><a href="/tr/blog/" class="nav-blog-highlight">Blog</a></li>
+        <li><a href="/tr/hakkimda/">Hakkımızda</a></li>
+        <li><a href="/tr/uluslararasi-okul-danismanligi/">İletişim</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="lang-toggle" role="group">
+          <button class="lang-btn active" id="langTR" onclick="setLang('tr')">🇹🇷 TR</button>
+          <button class="lang-btn" id="langEN" onclick="setLang('en')">🇬🇧 EN</button>
+        </div>
+        <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="padding:0.45rem 1rem;font-size:0.85rem">Görüşme Planla</a>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Menüyü aç">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- POST HERO -->
+  <section class="blog-post-hero">
+    <div class="container">
+      <a href="/tr/blog/" class="blog-back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        <span>Blog'a Dön</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- POST CONTENT -->
+  <main class="blog-post-main">
+    <div class="container">
+      <article class="blog-post-article">
+
+        <div class="blog-post-meta">
+          <span>18 Aralık 2026</span>
+          <span><a href="../../hakkimda/" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(219,175,46,0.4)">Özlem Çimen</a></span>
+          <span>11 dakika okuma</span>
+        </div>
+
+        <div class="blog-summary">
+          <strong>Özet</strong>
+          <p>Doğru semt seçimi, doğru okul seçimi kadar kritik — ama pek çok aile bunu Dubai'ye geldikten sonra fark ediyor. Bu rehberde Türk expatlar arasında en popüler 6 semti ele aldık: Türk topluluk yoğunluğu, okul seçenekleri, kira fiyatları (AED ve TL cinsinden) ve her semtin artılarını/eksilerini karşılaştırdık.</p>
+        </div>
+
+        <div class="blog-post-body">
+          <h1 class="blog-post-title">Dubai'de Türk Aileler Hangi Semtte Oturuyor? <br>Mahalle ve Okul Rehberi 2027</h1>
+
+          <div class="blog-seo-tags">
+            <span class="blog-seo-tag">Dubai Türk aileler semt</span>
+            <span class="blog-seo-tag">JVC okul seçimi</span>
+            <span class="blog-seo-tag">Discovery Gardens Türkler</span>
+            <span class="blog-seo-tag">Dubai kira fiyatları TL</span>
+            <span class="blog-seo-tag">Dubai mahalle rehberi</span>
+          </div>
+
+          <p>Dubai'ye taşınmayı planlayan ailelerle yaptığım görüşmelerde sıkça karşılaştığım bir senaryo var: Okul seçimi yapılıyor, başvuru yapılıyor, hatta kabul alınıyor — ama ev arandığında okulun ne kadar uzakta olduğu ilk kez fark ediliyor. Dubai trafiğiyle günlük 70–90 dakika yol, çocuk için ve ebeveyn için ciddi bir yük.</p>
+
+          <p>Bu rehberi iki amaçla yazdım: Birincisi, Dubai'deki Türk expatların gerçekte hangi semtlerde yoğunlaştığını anlatmak. İkincisi, her semtin okul seçeneklerini, kira fiyatlarını ve pratik artı/eksilerini somut verilerle aktarmak. Böylece semt ve okul kararını birlikte verebilirsiniz.</p>
+
+          <h2>Semt Seçimi Neden Bu Kadar Önemli?</h2>
+
+          <p>Dubai şehir merkezinin çevresi çok geniş bir alana yayılmış onlarca planlı yerleşim bölgesinden oluşuyor. Bu yerleşim bölgelerinin her biri farklı bir karakter taşıyor: kimileri daha uygun fiyatlı dairelerle dolu, kimileri villalar ve yeşil alanlarla çevrili, kimileri metro bağlantısıyla öne çıkıyor.</p>
+
+          <p>Türk aileler için semt seçiminde genellikle şu dört kriter belirleyici oluyor: okula yakınlık, Türk topluluk yoğunluğu, kira uygunluğu ve günlük yaşam konforu (süpermarketler, parklar, restoranlar). Bu dört faktörü denge içinde değerlendirdiğinizde birkaç semt sürekli öne çıkıyor.</p>
+
+          <div class="blog-callout">
+            <strong>Önce okul, sonra semt:</strong> Hangi okula başvurduğunuzu bilmeden semt araştırması yapmak zamanınızı boşa harcatır. Önce <a href="/tr/dubai-okul-bulucu-edubot/" title="EduBot – Dubai okul bulucu">EduBot okul bulucuyla</a> çocuğunuza uygun 3–5 okul kısa listesi oluşturun, sonra bu rehberle o okullara yakın semtleri değerlendirin.
+          </div>
+
+          <h2>Türk Ailelerin Favori 6 Semti</h2>
+
+          <!-- JVC -->
+          <div class="neighborhood-card">
+            <h3>JVC — Jumeirah Village Circle</h3>
+            <div class="neighborhood-badges">
+              <span class="neighborhood-badge">Türk Yoğunluğu: Orta-Yüksek</span>
+              <span class="neighborhood-badge">2 BR Kira: 70–90k AED/yıl</span>
+              <span class="neighborhood-badge">≈ 955k–1.228k TL/yıl</span>
+            </div>
+            <p>JVC, Dubai'nin son 10 yılda en hızlı gelişen aile semtlerinden biri. Türk aileler bu bölgeyi özellikle uygun fiyat, merkezi konum ve giderek büyüyen altyapısı nedeniyle tercih ediyor. Parklar ve yeşil alanlar Türk aileler için büyük artı.</p>
+            <p><strong>Yakın okullar:</strong> JSS International School (IB, 10 dk), Sunmarke School (Outstanding, 8 dk), Ladybird Early Learning Centre (okul öncesi).</p>
+            <div class="pros-cons">
+              <div class="pros-cons-col">
+                <p style="color:green">Artılar</p>
+                <ul>
+                  <li>Makul kira, geniş daireler</li>
+                  <li>Merkezi konum</li>
+                  <li>Parklar ve peyzaj</li>
+                  <li>Türk topluluk büyüyor</li>
+                </ul>
+              </div>
+              <div class="pros-cons-col">
+                <p style="color:#c0392b">Eksiler</p>
+                <ul>
+                  <li>Yoğun trafik</li>
+                  <li>Plajlardan uzak</li>
+                  <li>Metro yok</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- JLT -->
+          <div class="neighborhood-card">
+            <h3>JLT — Jumeirah Lakes Towers</h3>
+            <div class="neighborhood-badges">
+              <span class="neighborhood-badge">Türk Yoğunluğu: Orta</span>
+              <span class="neighborhood-badge">1 BR: 65–80k AED/yıl</span>
+              <span class="neighborhood-badge">2 BR: 90–110k AED/yıl</span>
+            </div>
+            <p>JLT, Dubai Marina'ya komşu, metro erişimi olan ve iş dünyasına yakın bir bölge. Özellikle Dubai'de çalışmaya yeni başlayan çift çalışan Türk aileler için pratik bir tercih. Göl manzaralı kafeler ve Türk restoranları da bu bölgenin çekiciliğine katkıda bulunuyor.</p>
+            <p><strong>Yakın okullar:</strong> JLT'de doğrudan okul sayısı sınırlı ama arabaya 15–20 dakika mesafede GEMS Wellington Al Khail (IB), Kings School Al Barsha gibi seçenekler var.</p>
+            <div class="pros-cons">
+              <div class="pros-cons-col">
+                <p style="color:green">Artılar</p>
+                <ul>
+                  <li>Metro erişimi (2 durak)</li>
+                  <li>Türk restoranlar mevcut</li>
+                  <li>Göl manzarası</li>
+                  <li>Marina'ya yürüme mesafesi</li>
+                </ul>
+              </div>
+              <div class="pros-cons-col">
+                <p style="color:#c0392b">Eksiler</p>
+                <ul>
+                  <li>Küçük daireler</li>
+                  <li>Okula servis şart</li>
+                  <li>Okul yok içinde</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Discovery Gardens -->
+          <div class="neighborhood-card">
+            <h3>Discovery Gardens</h3>
+            <div class="neighborhood-badges">
+              <span class="neighborhood-badge">Türk Yoğunluğu: Yüksek</span>
+              <span class="neighborhood-badge">2 BR: 65–80k AED/yıl</span>
+              <span class="neighborhood-badge">≈ 887k–1.092k TL/yıl</span>
+            </div>
+            <p>Discovery Gardens, Dubai'deki Türk expatlar arasında belki de en çok konuşulan semt. Neden? Çünkü fiyat/yaşam kalitesi dengesi birçok ailenin bütçesine uyuyor ve buradaki Türk nüfusu orantısız biçimde yoğun. IBN Battuta Mall'un hemen yanı başında olması alışveriş açısından avantaj.</p>
+            <p><strong>Yakın okullar:</strong> Greenfield International School (IB, 10 dk), Emirates National School Al Khail (15 dk), Discovery Garden kendi içinde küçük okullar barındırıyor.</p>
+            <div class="pros-cons">
+              <div class="pros-cons-col">
+                <p style="color:green">Artılar</p>
+                <ul>
+                  <li>En uygun kira bantlarından biri</li>
+                  <li>Güçlü Türk topluluk</li>
+                  <li>IBN Battuta Mall yakın</li>
+                  <li>Metro erişimi</li>
+                </ul>
+              </div>
+              <div class="pros-cons-col">
+                <p style="color:#c0392b">Eksiler</p>
+                <ul>
+                  <li>Eski yapı stoku</li>
+                  <li>Yoğun trafik</li>
+                  <li>Sınırlı yeşil alan</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Motor City / Sports City -->
+          <div class="neighborhood-card">
+            <h3>Motor City / Sports City</h3>
+            <div class="neighborhood-badges">
+              <span class="neighborhood-badge">Türk Yoğunluğu: Orta</span>
+              <span class="neighborhood-badge">2 BR Villa: 130–180k AED/yıl</span>
+              <span class="neighborhood-badge">≈ 1.774k–2.457k TL/yıl</span>
+            </div>
+            <p>Villa yaşamını seven, çocuklarının daha sakin bir ortamda büyümesini isteyen Türk aileler Motor City ve bitişiğindeki Sports City'yi tercih ediyor. Geniş villalar, özel bahçeler ve spor tesisleri bu bölgenin en belirgin özellikleri. Şehir merkezine uzak olması en büyük dezavantaj.</p>
+            <p><strong>Yakın okullar:</strong> GEMS Founders School (5 dk), Sunmarke School (10 dk), Bradenton Preparatory Academy (12 dk).</p>
+            <div class="pros-cons">
+              <div class="pros-cons-col">
+                <p style="color:green">Artılar</p>
+                <ul>
+                  <li>Villa yaşamı</li>
+                  <li>Yeşil alanlar</li>
+                  <li>Sakin ortam</li>
+                  <li>Okula yakın</li>
+                </ul>
+              </div>
+              <div class="pros-cons-col">
+                <p style="color:#c0392b">Eksiler</p>
+                <ul>
+                  <li>Şehirden uzak</li>
+                  <li>Metro yok</li>
+                  <li>Sınırlı dükkan</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Arabian Ranches -->
+          <div class="neighborhood-card">
+            <h3>Arabian Ranches / The Springs</h3>
+            <div class="neighborhood-badges">
+              <span class="neighborhood-badge">Türk Yoğunluğu: Düşük-Orta</span>
+              <span class="neighborhood-badge">Villa: 180–280k AED/yıl</span>
+              <span class="neighborhood-badge">≈ 2.457k–3.822k TL/yıl</span>
+            </div>
+            <p>Üst orta ve üst gelir grubundaki Türk aileler için Arabian Ranches ve The Springs prestijli tercihler arasında. Güvenlikli site yaşamı, bakımlı sokaklar ve köklü okul altyapısı bu bölgeyi öne çıkarıyor. Kira fiyatları Dubai ortalamasının oldukça üzerinde.</p>
+            <p><strong>Yakın okullar:</strong> JESS Arabian Ranches (Outstanding, 5 dk), Jumeirah English Speaking School Umm Suqeim (20 dk).</p>
+            <div class="pros-cons">
+              <div class="pros-cons-col">
+                <p style="color:green">Artılar</p>
+                <ul>
+                  <li>Güvenlik, huzurlu ortam</li>
+                  <li>JESS kapı komşusu</li>
+                  <li>Aile topluluğu</li>
+                </ul>
+              </div>
+              <div class="pros-cons-col">
+                <p style="color:#c0392b">Eksiler</p>
+                <ul>
+                  <li>Yüksek kira</li>
+                  <li>Metro yok</li>
+                  <li>Türk topluluğu az</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mirdif -->
+          <div class="neighborhood-card">
+            <h3>Mirdif / Rashidiya</h3>
+            <div class="neighborhood-badges">
+              <span class="neighborhood-badge">Türk Yoğunluğu: Orta</span>
+              <span class="neighborhood-badge">2 BR: 75–95k AED/yıl</span>
+              <span class="neighborhood-badge">≈ 1.024k–1.297k TL/yıl</span>
+            </div>
+            <p>Mirdif ve Rashidiya, Eski Dubai'nin kokusunu taşıyan, uluslararası havalimanına yakın, orta fiyat bandında güzel bir seçenek. Özellikle Türkiye'ye sık uçmayı planlayan aileler bu bölgeyi havalimanına yakınlığı nedeniyle seviyor. Mirdif City Centre alışveriş imkânları da oldukça zengin.</p>
+            <p><strong>Yakın okullar:</strong> GEMS Winchester School (Outstanding, 10 dk), Mirdif Private School (10 dk), Uptown School (8 dk).</p>
+            <div class="pros-cons">
+              <div class="pros-cons-col">
+                <p style="color:green">Artılar</p>
+                <ul>
+                  <li>Havalimanına yakın</li>
+                  <li>Makul kira</li>
+                  <li>Alışveriş merkezi</li>
+                  <li>Sakin mahalle hissi</li>
+                </ul>
+              </div>
+              <div class="pros-cons-col">
+                <p style="color:#c0392b">Eksiler</p>
+                <ul>
+                  <li>Şehir merkezine uzak</li>
+                  <li>Metro bağlantısı zayıf</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- MID-ARTICLE CTA -->
+          <div style="margin:2.5rem 0;padding:1.75rem 2rem;background:var(--primary);border-radius:var(--radius-md);color:var(--text-light)">
+            <p style="font-size:1rem;font-weight:600;margin-bottom:.5rem;color:var(--accent)">Çocuğunuza uygun okulu bulmak ister misiniz?</p>
+            <p style="font-size:.95rem;opacity:.85;margin-bottom:1.25rem;line-height:1.7">EduBot ile çocuğunuzun yaşı, dil seviyesi ve öğrenme profiline göre Dubai'deki en uygun okulları anında keşfedin. Ücretsiz ve dakikalar içinde.</p>
+            <a href="/tr/dubai-okul-bulucu-edubot/" style="display:inline-block;padding:.75rem 1.5rem;background:var(--accent);color:var(--primary);font-weight:700;border-radius:var(--radius-sm);font-size:.95rem">EduBot'u Kullan →</a>
+          </div>
+
+          <h2>Dubai'de Türkçe Konuşulan Mekanlar</h2>
+
+          <p>Dubai'ye yeni gelen aileler için "Türkçe nerede konuşulur?" sorusu önemli. Şehirde birkaç Türk restoranı ve kafe yaygın toplantı noktaları haline gelmiş. Karama ve Deira bölgesinde Türk bakkalları ve kasapları bulmak mümkün. JLT'de, Dubai Marina'da ve Jumeirah'ta birkaç Türk restoranı aktif şekilde hizmet veriyor.</p>
+
+          <p>Türk marketler söz konusu olduğunda Carrefour ve LuLu Hypermarket Türk ürün yelpazesini son yıllarda genişletti: Ülker, Bizim, Önem ve diğer Türk markaları büyük hipermarketlerde bulunuyor. Ancak özel Türk marketlerinin sayısı İstanbul veya Londra'ya kıyasla çok düşük — bu konuda beklentileri gerçekçi tutmak önemli.</p>
+
+          <h2>Türk Topluluğu Nerede Toplanıyor?</h2>
+
+          <p>Dubai'deki Türk expatlar çoğunlukla WhatsApp ve Instagram grupları üzerinden organize oluyor. "Dubai Türkler", "Dubai Türk Aileler" ve "Dubai Türk Anneler" gibi isimlerle arama yaparak bu gruplara katılabilirsiniz. Bu gruplar okul tavsiyelerinden kira ilanlarına, ikinci el eşyadan etkinlik duyurularına kadar pek çok konuda aktif bilgi akışı sağlıyor.</p>
+
+          <p>Fiziksel buluşma noktaları ise daha organik şekilde oluşuyor: okul kapıları, çocuk parkları, Türk kafeler ve Türkiye Cumhuriyeti Başkonsolosluğu etkinlikleri. Özellikle Discovery Gardens, JVC ve JLT'de bu tür organik toplantı noktaları daha sık görülüyor.</p>
+
+          <h2>Okul-Önce mi, Semt-Önce mi?</h2>
+
+          <p>Bu soruyu her danışmanlık görüşmesinde tartışıyorum ve cevabım her zaman aynı: <strong>Önce okul, sonra semt.</strong></p>
+
+          <p>Neden? Çünkü Dubai'de yaşayabileceğiniz onlarca semt var ama gerçekten iyi ve çocuğunuza uygun düzinelerce okul yok. Okul arzı semtten çok daha kısıtlı. Dolayısıyla önce çocuğunuzun profiline ve bütçenize uyan 3–5 okul kısa listesi oluşturun. Ardından bu okullara 15–20 dakika mesafedeki semtlere bakın. Bu yaklaşım hem okul memnuniyetini hem de günlük yaşam kalitesini optimize ediyor.</p>
+
+          <p class="mistake-hook">Okul seçimi rehberine ihtiyaç duyuyorsanız: <a href="../dubai-okul-seciminde-5-hata/">Dubai'de okul seçiminde yapılan 5 hata →</a></p>
+
+          <aside class="blog-cluster-box" style="margin:2rem 0;padding:1.4rem 1.5rem;border-radius:10px;background:var(--bg-warm-secondary,#f3efe8)">
+            <p style="margin:0 0 .8rem;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Bu konudaki tüm rehberler</p>
+            <p style="margin:0 0 .9rem;font-size:1.15rem;font-weight:700;color:var(--primary,#0b213a)">Dubai'de Yaşam ve Okul</p>
+            <ul style="margin:0;padding-left:1.1rem;columns:2 260px;column-gap:2rem;line-height:1.6">
+              <li style="break-inside:avoid"><a href="/tr/blog/dubai-semt-rehberi/" style="color:var(--primary,#0b213a)">Hangi Semtte Hangi Okul? 2026 Haritası</a></li>
+              <li style="break-inside:avoid"><a href="/tr/blog/dubai-okul-seciminde-5-hata/" style="color:var(--primary,#0b213a)">Dubai'de Okul Seçiminde 5 Hata</a></li>
+              <li style="break-inside:avoid"><a href="/tr/blog/dubai-turk-aileler-okul-rehberi/" style="color:var(--primary,#0b213a)">Türk Aileler için Dubai Okul Rehberi</a></li>
+              <li style="break-inside:avoid"><a href="/tr/blog/dubai-okul-ucretleri-tl/" style="color:var(--primary,#0b213a)">Dubai Okul Ücretleri Kaç TL?</a></li>
+              <li style="break-inside:avoid"><a href="/tr/dubai/" style="color:var(--primary,#0b213a)">Dubai'de Uluslararası Okul Rehberi</a></li>
+              <li style="break-inside:avoid"><a href="/tr/dubai-okul-bulucu-edubot/" style="color:var(--primary,#0b213a)">EduBot: Okul Bulucu</a></li>
+            </ul>
+          </aside>
+
+          <div class="blog-faq">
+            <h2>Sık Sorulan Sorular</h2>
+
+            <div class="faq-item">
+              <h3 class="faq-q">Dubai'de en çok Türk ailenin yaşadığı semtler hangileridir?</h3>
+              <p class="faq-a">2027 itibarıyla Discovery Gardens, JVC ve JLT en yüksek Türk expat yoğunluğuna sahip semtler. Discovery Gardens özellikle orta gelir grubundaki Türk aileler için en kalabalık topluluk merkezi. Daha yüksek gelir grubundaki aileler ise Arabian Ranches veya The Springs'i tercih ediyor.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-q">JVC'de ailelere uygun iyi okullar var mı?</h3>
+              <p class="faq-a">JVC ve çevresinde JSS International School (IB programı), Sunmarke School (KHDA Outstanding) ve Ladybird bulunuyor. JVC'den bu okullara erişim oldukça kolay, ortalama yol süresi 5–15 dakika.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-q">Discovery Gardens'da kira fiyatları ne kadar?</h3>
+              <p class="faq-a">2027 itibarıyla Discovery Gardens'da 2 yatak odalı daire yıllık 65.000–80.000 AED arasında; bu 13,65 AED/TL kuruyla yaklaşık 887.000–1.092.000 TL'ye denk geliyor. Dubai ortalamalarının altında olan bu fiyatlar bölgeyi Türk aileler arasında popüler kılıyor.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-q">Dubai'de önce okul mu seçilmeli yoksa semt mi?</h3>
+              <p class="faq-a">Kesinlikle önce okul. Dubai'nin trafiği düşünüldüğünde yanlış semt seçimi çocuğunuz için günlük 60–90 dakika ekstra yolculuk anlamına gelebilir. Önce okul kısa listesi çıkarın, sonra bu okullara yakın semtleri değerlendirin.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-q">Dubai'deki Türk topluluk etkinliklerine nasıl katılabilirim?</h3>
+              <p class="faq-a">Dubai'deki Türk topluluk ağırlıklı olarak WhatsApp grupları ve Instagram üzerinden örgütleniyor. "Dubai Türkler", "Dubai Türk Anneler" gibi isimlerle arama yaparak bu gruplara ulaşabilirsiniz. JLT ve Karama'daki Türk işletmeleri de buluşma noktaları olarak işlev görüyor.</p>
+            </div>
+          </div>
+
+          <!-- END CTA -->
+          <div style="margin:2.5rem 0 1rem;padding:1.75rem 2rem;background:hsla(43,60%,92%,0.6);border-radius:var(--radius-md);border:1px solid hsla(43,60%,52%,.25)">
+            <p style="font-size:1rem;font-weight:700;margin-bottom:.5rem;color:var(--primary)">Semt ve okul kararını birlikte verelim</p>
+            <p style="font-size:.93rem;color:var(--text-muted);margin-bottom:1.25rem;line-height:1.7">Çocuğunuzun profiline, ailenizin bütçesine ve tercih ettiğiniz semte göre en uygun okul kısa listesini birlikte hazırlayalım. İlk 30 dakika ücretsiz görüşme.</p>
+            <a href="/tr/uluslararasi-okul-danismanligi/#booking" style="display:inline-block;padding:.75rem 1.5rem;background:var(--primary);color:var(--text-light);font-weight:600;border-radius:var(--radius-sm);font-size:.95rem">Ücretsiz Keşif Görüşmesi Talep Et →</a>
+          </div>
+
+        </div>
+
+      </article>
+    </div>
+
+    <div class="container" style="padding:0 0 2rem;">
+      <p style="margin:0;padding:1rem 1.25rem;background:hsla(43,60%,92%,0.7);border-left:3px solid var(--accent,#DBAF2E);border-radius:0 6px 6px 0;font-size:0.95rem;line-height:1.8;">
+        Bu yazı hakkında görüş veya soru için: <a href="mailto:ozlem@edualist.com" style="color:var(--accent-hover,#b8921f);font-weight:600">ozlem@edualist.com</a>
+      </p>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <section class="blog-related-section">
+    <div class="container">
+      <h2>İlgili Rehberler</h2>
+      <div class="blog-related-grid">
+        <a href="/tr/blog/dubai-semt-rehberi/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-dubai.webp" alt="Hangi Semtte Hangi Okul? Dubai Semt Rehberi" width="800" height="450" loading="lazy" decoding="async">
+          <div class="blog-related-card-body">
+            <p class="blog-related-card-title">Hangi Semtte Hangi Okul? Dubai Semt Rehberi</p>
+            <p class="blog-related-card-meta">Okul-semt haritası</p>
+          </div>
+        </a>
+        <a href="/tr/blog/dubai-okul-seciminde-5-hata/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-dubai-okul-seciminde-5-hata.webp" alt="Dubai'de Okul Seçiminde 5 Hata" width="800" height="450" loading="lazy" decoding="async">
+          <div class="blog-related-card-body">
+            <p class="blog-related-card-title">Dubai'de Okul Seçiminde 5 Hata</p>
+            <p class="blog-related-card-meta">Koçtan gerçek uyarılar</p>
+          </div>
+        </a>
+        <a href="/tr/blog/dubai-turk-aileler-okul-rehberi/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-dubai.webp" alt="Türk Aileler için Dubai Okul Rehberi" width="800" height="450" loading="lazy" decoding="async">
+          <div class="blog-related-card-body">
+            <p class="blog-related-card-title">Türk Aileler için Dubai Okul Rehberi</p>
+            <p class="blog-related-card-meta">Özel tavsiyeler ve sık sorulanlar</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Özlem Çimen, 20 yılı aşkın eğitim deneyimiyle uluslararası okul seçimi ve akademik koçluk hizmetlerinde ailelere rehberlik etmektedir.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Hızlı Linkler</h4>
+          <ul class="footer-links">
+            <li><a href="/tr/neden-biz/">Neden Biz?</a></li>
+            <li><a href="/tr/hakkimda/">Hakkımda</a></li>
+            <li><a href="/tr/uluslararasi-okul-danismanligi/">Görüşme Planla</a></li>
+            <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+            <li><a href="/tr/blog/">Blog <span class="nav-count-badge">95</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>İletişim</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div><span>Dubai, Birleşik Arap Emirlikleri</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <div><a href="https://www.linkedin.com/company/myedualist/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. Tüm hakları saklıdır. / All Rights Reserved.</div>
+        <div><a href="/tr/gizlilik-politikasi/" style="color:inherit;opacity:0.7">Gizlilik Politikası</a></div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Sticky -->
+  <a href="https://api.whatsapp.com/send?phone=971502709379?text=Merhaba%2C%20Dubai%27de%20semt%20ve%20okul%20se%C3%A7imi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."
+     target="_blank" rel="noopener"
+     class="whatsapp-sticky" aria-label="WhatsApp ile yazın"
+     onclick="if(typeof gtag==='function'){gtag('event','whatsapp_click',{event_category:'engagement',event_label:'WhatsApp Sticky'});gtag('event','conversion',{send_to:'AW-18221941570/UASSCN7p18QcEMKG8_BD'});}"></a>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.getElementById('langTR').classList.toggle('active', lang === 'tr');
+      document.getElementById('langEN').classList.toggle('active', lang === 'en');
+    }
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    if (menuToggle) {
+      menuToggle.addEventListener('click', function() {
+        this.classList.toggle('active');
+        navLinks.classList.toggle('open');
+        this.setAttribute('aria-expanded', navLinks.classList.contains('open'));
+      });
+    }
+    const nav = document.getElementById('mainNav');
+    window.addEventListener('scroll', function() {
+      nav.classList.toggle('header-scrolled', window.scrollY > 50);
+    }, {passive: true});
+  </script>
+
+  <button class="chatbot-btn" id="chatbot-btn" aria-label="EduBot">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <span class="chatbot-btn-label">EduBot</span>
+  </button>
+  <div class="chatbot-popup" id="chatbot-popup" hidden>
+    <div class="chatbot-popup-header">
+      <span>EduBot</span>
+      <button class="chatbot-popup-close" id="chatbot-close" aria-label="Close">✕</button>
+    </div>
+    <iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe>
+  </div>
+  <script>
+    document.getElementById('chatbot-btn').addEventListener('click', () => {
+      const popup = document.getElementById('chatbot-popup');
+      const iframe = popup.querySelector('iframe');
+      if (iframe.dataset.src) { iframe.src = iframe.dataset.src; delete iframe.dataset.src; }
+      popup.hidden = !popup.hidden;
+    });
+    document.getElementById('chatbot-close').addEventListener('click', () => {
+      document.getElementById('chatbot-popup').hidden = true;
+    });
+  </script>
+</body>
+</html>

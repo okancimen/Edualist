@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Google Analytics -->
+  <script>
+    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5KG3GY4CNJ';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
+  </script>
+  <meta charset="UTF-8">
+  <!-- Self-hosted fonts (Latin + Turkish subset): no third-party round trip -->
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.section{padding:4rem 0;position:relative}.section-bg-alt{background-color:var(--bg-warm-secondary)}.section-title-wrapper{text-align:center;margin-bottom:4rem;max-width:700px;margin-left:auto;margin-right:auto}.section-subtitle{font-size:1rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-weight:600;margin-bottom:.75rem;display:block}.section-title{font-size:3rem;margin-bottom:1.5rem;font-weight:600}.section-desc{font-size:1.15rem;color:var(--text-muted)}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.glass-dark{background:rgba(11,33,58,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.08);color:var(--text-light)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-accent{background-color:var(--accent);color:var(--primary);box-shadow:var(--shadow-sm);font-weight:600}.btn-accent:hover{background-color:var(--accent-hover);color:var(--text-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-outline{background-color:transparent;color:var(--primary);border-color:var(--primary)}.btn-outline:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.btn-outline-white{background-color:transparent;color:var(--text-light);border-color:var(--text-light)}.btn-outline-white:hover{background-color:var(--text-light);color:var(--primary);transform:translateY(-2px)}.btn-text{padding:.5rem 0;background:0 0;border:none;color:var(--primary);font-weight:600;cursor:pointer;position:relative;display:inline-flex;align-items:center;gap:.35rem}.btn-text::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .3s ease}.btn-text:hover{color:var(--accent)}.btn-text:hover::after{transform:scaleX(1);transform-origin:left}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a.active,.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a.active::after,.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight:hover{background:rgba(219,175,46,.2)}.nav-links a.nav-blog-highlight::after{display:none}.hero-blog-preview{padding:1.5rem 1.75rem}.hero-blog-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem}.hero-blog-label{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}.hero-blog-all{font-size:.8rem;color:var(--text-muted);text-decoration:none;transition:color .2s}.hero-blog-all:hover{color:var(--accent)}.hero-blog-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0}.hero-blog-item{border-top:1px solid var(--border);padding:.85rem 0}.hero-blog-item:first-child{border-top:none;padding-top:0}.hero-blog-item a{font-size:.92rem;font-weight:500;color:var(--text-primary);text-decoration:none;line-height:1.4;display:block;transition:color .2s}.hero-blog-item a:hover{color:var(--accent)}.hero-blog-item-meta{font-size:.75rem;color:var(--text-muted);margin-top:.2rem}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07);border-color:rgba(11,33,58,.3)}html[lang=tr] .lang-btn[data-lang=tr]{display:none!important}html[lang=en] .lang-btn[data-lang=en]{display:none!important}.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media (prefers-reduced-motion:no-preference){@supports ((animation-timeline:view()) and (animation-range:entry)){@keyframes revealUp{from{opacity:0;transform:translateY(40px)}}.scroll-reveal{animation:revealUp auto linear both;animation-timeline:view();animation-range:entry 10% cover 40%;will-change:transform,opacity}}}.reveal-init{opacity:0;transform:translateY(30px);will-change:transform,opacity;transition:opacity .8s cubic-bezier(.25, 1, .5, 1),transform .8s cubic-bezier(.25, 1, .5, 1)}.reveal-active{opacity:1;transform:translateY(0)}@media (max-width:1024px){.hero h1{font-size:3.2rem}.services-grid{grid-template-columns:1fr 1fr}.service-card:last-child{grid-column:span 2}.booking-grid,.webinar-grid{grid-template-columns:1fr;gap:3rem}.footer-grid{grid-template-columns:1fr 1fr;gap:3rem}.footer-bio-col{grid-column:span 2}}@media (max-width:768px){.section{padding:2.5rem 0}.section-title{font-size:2.25rem}.hero{min-height:auto;padding:140px 0 60px 0}.hero-grid{grid-template-columns:1fr;gap:3rem}.hero h1{font-size:2.5rem}.hero-visual{justify-content:center}.why-grid{grid-template-columns:1fr;gap:3rem}.about-grid{grid-template-columns:1fr;gap:3rem}.about-image{height:350px}.services-grid{grid-template-columns:1fr}.service-card:last-child{grid-column:span 1}.form-group-grid{grid-template-columns:1fr}.form-group.full-width{grid-column:span 1}.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}@media (max-width:480px){.hero-ctas{flex-direction:column;align-items:stretch}.why-badge-list{grid-template-columns:1fr;gap:1rem}.booking-form-wrap{padding:1.5rem}.footer-grid{grid-template-columns:1fr}.footer-bio-col{grid-column:span 1}.footer-bottom{flex-direction:column;gap:1rem;text-align:center}}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('/assets/hero-bg.webp') no-repeat center center/cover}.blog-back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);font-size:.875rem;font-weight:600;text-decoration:none;margin-bottom:2rem}.blog-post-main{padding:3.5rem 0 1.5rem}.blog-post-article{max-width:760px;margin:0 auto}.blog-post-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--text-muted);margin-bottom:1rem}.blog-post-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem, 4vw, 2.8rem);font-weight:700;color:var(--primary);line-height:1.25;margin-bottom:2.5rem}.blog-post-body{font-size:1.05rem;line-height:1.85;color:var(--text-dark)}.blog-summary{background:rgba(11,33,58,.04);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1rem 1.25rem;margin:1.25rem 0 1.75rem;font-size:.95rem;line-height:1.65;color:var(--text-dark)}.blog-callout{background:hsla(43,60%,95%,.85);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:.95rem;line-height:1.7;color:var(--text-dark)}.blog-post-body p{margin-bottom:1.25rem}.blog-post-body h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;font-weight:700;color:var(--primary);margin:2.5rem 0 .9rem;padding-bottom:.4rem;border-bottom:2px solid hsla(43,60%,52%,.25)}.blog-post-body h3{font-size:1.15rem;font-weight:600;color:var(--primary);margin:1.75rem 0 .6rem}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hollanda'da Okul Kaydı 2027: VWO, HAVO ve ISK Rehberi</title>
+  <meta name="description" content="Hollanda'da okul kaydı: VWO/HAVO/VMBO sistemi, ISK dil sınıfı, apostil belgeleri ve Amsterdam, Rotterdam, Den Haag için şehir rehberi. Expat aileler için.">
+  <meta name="keywords" content="hollanda'da lise okumak, hollanda lise eğitimi, Hollanda okul kayıt, Hollanda'da Türkler, Rotterdam Türk toplumu, ISK programı, VWO HAVO VMBO, uluslararası okul Hollanda, Türk aileler Hollanda, Hollanda okul belgeleri apostil, Hollandaca öğrenmek, expat eğitim Hollanda">
+  <meta name="author" content="Özlem Çimen – Edualist">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/tr/blog/hollanda-okul-kayit-rehberi/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/tr/blog/hollanda-okul-kayit-rehberi/">
+  <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/blog/school-enrolment-netherlands/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/tr/blog/hollanda-okul-kayit-rehberi/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type"        content="article">
+  <meta property="og:locale"       content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title"       content="Hollanda'da Okul Kaydı 2027: VWO, HAVO ve ISK Rehberi">
+  <meta property="og:description" content="Hollanda'da okul kaydı: VWO/HAVO/VMBO sistemi, ISK dil sınıfı, apostil belgeleri ve Amsterdam, Rotterdam, Den Haag için şehir rehberi. Expat aileler için.">
+  <meta property="og:url"         content="https://www.edualist.com/tr/blog/hollanda-okul-kayit-rehberi/">
+  <meta property="og:image"       content="https://www.edualist.com/assets/blog/thumb-hollanda.webp">
+  <meta property="article:published_time" content="2026-06-07">
+  <meta property="article:modified_time" content="2026-11-17">
+  <meta property="article:author" content="Özlem Çimen">
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Hollanda'da Okul Kaydı 2027: VWO, HAVO ve ISK Rehberi">
+  <meta name="twitter:description" content="Hollanda'da okul kaydı: VWO/HAVO/VMBO sistemi, ISK dil sınıfı, apostil belgeleri ve Amsterdam, Rotterdam, Den Haag için şehir rehberi. Expat aileler için.">
+  <meta name="twitter:image"       content="https://www.edualist.com/assets/blog/thumb-hollanda.webp">
+
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Hollanda'da Okul Kayıt Süreci: Türk Aileler İçin Adım Adım Rehber",
+  "description": "Hollanda'da okul kaydı nasıl yapılır? VWO, HAVO, uluslararası okul seçimi ve dil hazırlığı hakkında kapsamlı rehber.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.edualist.com/#ozlem-cimen",
+    "name": "Özlem Çimen",
+    "jobTitle": "Uluslararası Eğitim Danışmanı",
+    "url": "https://www.edualist.com/hakkimda/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.edualist.com/#organization",
+    "name": "Edualist",
+    "url": "https://www.edualist.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.edualist.com/assets/favicon.svg"
+    }
+  },
+  "datePublished": "2026-06-07T00:00:00+00:00",
+  "dateModified": "2026-11-13T00:00:00+00:00",
+  "wordCount": 3500,
+  "inLanguage": "tr",
+  "url": "https://www.edualist.com/tr/blog/hollanda-okul-kayit-rehberi/",
+  "image": "https://www.edualist.com/assets/blog/thumb-hollanda.webp",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-summary",
+      ".blog-post-title"
+    ]
+  },
+  "keywords": [
+    "Dubai okul kaydı",
+    "Dubai uluslararası okul",
+    "Edualist",
+    "okul başvurusu",
+    "uluslararası okul kayıt"
+  ]
+}</script>
+
+
+  <link rel="preload" as="image" href="../../assets/hero-bg.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="style" href="../../styles.css?v=16">
+  <link rel="stylesheet" href="../../styles.css?v=16" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../../styles.css?v=16"></noscript>
+  <style>body{background:hsl(35,40%,98%);margin:0}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('../../assets/hero-bg.webp') no-repeat center center/cover}</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.edualist.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.edualist.com/tr/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "Hollanda'da Okul Kayıt Süreci: Türk Aileler İçin Rehber", "item": "https://www.edualist.com/tr/blog/hollanda-okul-kayit-rehberi/" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Hollanda'da Okul Kaydı Nasıl Yapılır?",
+  "description": "Hollanda'ya taşınan Türk aileler için Hollanda okul sistemi, CITO sınavı ve uluslararası okul seçeneklerini anlatan rehber.",
+  "author": {
+    "@type": "Person",
+    "name": "Özlem Çimen",
+    "url": "https://www.edualist.com/hakkimda/"
+  },
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Hollanda Okul Sistemini Anlayın",
+      "text": "4–12 yaş arası Basisschool (8 yıl). CITO testi sonucuna göre VMBO, HAVO veya VWO (üniversiteye hazırlık) yönlendirmesi yapılır."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "CITO Testinin Önemini Kavrayın",
+      "text": "8. sınıftaki CITO testi ortaokul türünü belirler. Bu geçiş için çocuğun hazırlanması kritiktir; expat aileler için özel danışmanlık önerilir."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Dil Seçimi: Hollandaca mı, İngilizce mi?",
+      "text": "Amsterdam, Lahey gibi şehirlerde çok sayıda İngilizce uluslararası okul mevcuttur. Uzun vadeli kalış planı varsa Hollandaca ağırlıklı okul düşünülebilir."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Belediyeye Kayıt Yaptırın (BRP)",
+      "text": "Önce BRP (Basisregistratie Personen) kaydı zorunludur. Ardından yaşanılan bölgedeki okul yetkilileriyle iletişime geçin."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Gerekli Belgeleri Hazırlayın",
+      "text": "Pasaport, BSN numarası, ikamet belgesi, aşı kayıtları, önceki okul transkriptleri (İngilizce veya Hollandaca tercümeli)."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Başvuru Takvimini Takip Edin",
+      "text": "Eylül başlangıcı için Ocak–Mart arası başvuru idealdir. Uluslararası okullar için çok daha erken davranmak gerekir."
+    }
+  ]
+}
+  </script>
+
+  <!-- FAQ Schema -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hollanda'da VWO, HAVO ve VMBO arasındaki fark nedir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "VWO (6 yıl) üniversiteye hazırlayan en akademik izdir; HAVO (5 yıl) mesleki yükseköğretime hazırlarken VMBO (4 yıl) mesleki eğitime yönlendirir. Türk öğrenciler bu izkuruma genellikle 7. sınıfta CITO testi ve öğretmen görüşüyle yönlendirilir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hollanda'da yabancı öğrenciler için ISK programı nedir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ISK (Internationale Schakelklas – Uluslararası Geçiş Sınıfı), yeni gelen yabancı öğrencilerin Hollandacayı öğrenmesi ve Hollanda okul sistemine hazırlanması için tasarlanmış 1-2 yıllık bir geçiş programıdır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hollanda'da okul kaydı için hangi belgeler gerekli?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hollanda'da devlet okulu kaydı için pasaport, BSN numarası, ikamet adresi kanıtı ve önceki okul belgelerinin resmi çevirisi talep edilmektedir. BSN numarası almak için Gemeente'ye kayıt yaptırılması gerekmektedir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hollanda'da uluslararası okul mu, yoksa Hollandaca okul mu tercih edilmeli?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kısa vadeli planınız varsa uluslararası okullar daha az stresli bir geçiş sağlar. Uzun vadede Hollanda'da kalmayı planlıyorsanız Hollandaca eğitim veren devlet okulları dil entegrasyonu açısından çok daha avantajlıdır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hollanda'da okul başlama yaşı nedir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hollanda'da çocuklar 4 yaşında okula başlayabilir; 5 yaşında ise devam zorunlu hâle gelir. Bu, Türkiye'ye kıyasla 1-2 yıl erken bir başlangıçtır ve sosyal entegrasyon açısından önemli bir avantaj sağlayabilir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hollanda'da lise okumak istiyorum, nereden başlamalıyım?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hollanda'da lise eğitimi üç izde gerçekleşir: VWO (üniversiteye hazırlık, 6 yıl), HAVO (yükseköğretime hazırlık, 5 yıl) ve VMBO (mesleki, 4 yıl). Yeni gelen yabancı öğrenciler önce ISK (Uluslararası Geçiş Sınıfı) programına dahil edilir, burada Hollandaca öğrenilir ve uygun lise izine yönlendirilir. İlk adım olarak çocuğunuzun yaşadığı bölgedeki Gemeente'ye kayıt yaptırmanız ve ISK programına başvurmanız gerekir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hollanda'da Türkçe öğretmeni ya da Türk okulu var mı?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hollanda'da resmî 'Türk okulu' mevcut değil, ancak Rotterdam ve Amsterdam'da Türk kültür dernekleri hafta sonu Türkçe kursları düzenliyor. Online Türkçe özel öğretmeni bugün en yaygın ve pratik seçenek — haftada 2–3 saatlik ders, çocuğun Türkçe okuma-yazmasını korumak için yeterli."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Türkiye'den getirilen okul belgeleri Hollanda'da geçerli mi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Evet — apostil onaylı ve yeminli İngilizce çevirisi yapılmış Türkiye okul belgeleri Hollanda devlet okulları ve uluslararası okullar tarafından kabul ediliyor. Süreç: ilçe MEB onayı → Kaymakamlık apostil (ücretsiz) → yeminli tercüman + noter → Hollanda DUO (duo.nl) onayı."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Rotterdam mu, Amsterdam mu — Türk aileler için hangisi daha uygun?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rotterdam ~80.000–100.000 kişilik Türk topluluğuyla Türkçe konuşan doktor, öğretmen ve avukat bulmayı en kolaylaştıran şehir; yaşam maliyeti Amsterdam'dan düşük. Amsterdam iş olanakları ve uluslararası okul çeşitliliği açısından öne çıkıyor. Teknoloji sektöründe çalışıyorsanız Eindhoven bütçe dostu ve kaliteli okul seçenekleri sunuyor."
+      }
+    }
+  ]
+}
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
+  </script>
+  <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+</head>
+<body>
+
+    <nav class="header-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="/tr/" class="logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/tr/dubai/">Dubai'de Okul</a></li>
+        <li><a href="/tr/#services">Hizmetler</a></li>
+        <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+        <li><a href="/tr/blog/" class="nav-blog-highlight">Blog</a></li>
+        <li><a href="/tr/hakkimda/">Hakkımızda</a></li>
+        <li><a href="/tr/uluslararasi-okul-danismanligi/">İletişim</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="lang-toggle" role="group">
+          <button class="lang-btn" id="langTR" onclick="setLang('tr')">🇹🇷 TR</button>
+          <button class="lang-btn" id="langEN" onclick="setLang('en')">🇬🇧 EN</button>
+        </div>
+        <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="padding:0.45rem 1rem;font-size:0.85rem">Görüşme Planla</a>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Menüyü aç">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="blog-post-hero">
+    <div class="container">
+      <div>
+        <div class="blog-post-meta">
+          <span><a href="../../hakkimda/" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(219,175,46,0.4)">Özlem Çimen</a></span><span>·</span><span>7 Haziran 2026</span><span>·</span><span>9 dk okuma</span>
+          <span>Güncellendi: 13 Kasım 2026</span>
+        </div>
+        <h1 class="blog-post-title">Hollanda'da Okul Kayıt Süreci:<br>Türk Aileler İçin Adım Adım Rehber</h1>
+        <div class="blog-seo-tags">
+          <span class="blog-seo-tag">Hollanda okul kayıt</span>
+          <span class="blog-seo-tag">Amsterdam okul</span>
+          <span class="blog-seo-tag">VWO HAVO Hollanda</span>
+          <span class="blog-seo-tag">uluslararası okul Hollanda</span>
+          <span class="blog-seo-tag">expat eğitim Hollanda</span>
+          <span class="blog-seo-tag">IB okul Netherlands</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="blog-post-main">
+    <div class="container">
+      <article class="blog-post-article">
+
+        <a href="/tr/blog/" class="blog-back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        <span>Blog'a Dön</span>
+      </a>
+
+
+        <div class="blog-summary">
+          <strong><span>Özet</span></strong>
+          <p>Hollanda'nın expat dostu eğitim ortamını, basisschool sistemini ve ortaokul yönlendirmesinde kritik rol oynayan CITO sınavını Türk aileler için açıklayan kapsamlı rehber.</p>
+        </div>
+        <div class="blog-post-body">
+
+          <p>Hollanda, Avrupa'ya taşınan expat aileler arasında en çok tercih edilen ülkelerden biri — ve bunun birkaç güçlü nedeni var. Hollandalıların %90'ından fazlası akıcı İngilizce konuşur, ülke genelinde geniş bir uluslararası okul ağı mevcuttur ve eğitim sistemi yüksek kalitesiyle tanınır. Bu rehberde Hollanda'nın okul yapısını ve Türk aileler için kayıt sürecini adım adım anlatıyorum.</p>
+
+          <div class="blog-personal-note">
+            <picture>
+              <source srcset="../../assets/founder-avatar-104.webp" type="image/webp">
+              <img src="../../assets/founder-avatar-104.webp" alt="Özlem Çimen" class="blog-personal-note-img" width="52" height="52" loading="lazy" decoding="async">
+            </picture>
+            <div class="blog-personal-note-body">
+              <span class="blog-personal-note-name">Özlem Çimen — Koçtan not</span>
+              <p>Hollanda ile tanışmam, Amsterdam'a yerleşen bir aileyle uzun süreli çalışırken oldu. CITO testini ilk duyduğumda inanamamıştım: 12 yaşında tek bir sınav, çocuğun ortaöğretim yolunu bu kadar belirliyor. Ama sistemin mantığını anladıktan sonra onu ailelerime çok daha erken anlatmaya başladım. Şimdi sizi de erken uyarıyorum.</p>
+            </div>
+          </div>
+
+
+          <div class="blog-callout">
+            <strong>Hollanda'nın Büyük Avantajı:</strong> Pek çok devlet okulu İngilizce eğitim bölümü (TTO — Tweetalig Onderwijs) sunar. Bu, dil bariyerini önemli ölçüde azaltır ve çocuğunuzun geçiş sürecini kolaylaştırır.
+          </div>
+
+          <h2>Hollanda Okul Sistemi: Üç Ana Yol</h2>
+
+          <p>Hollanda'da ilkokul (Basisschool) 8 yıl sürer ve 4–12 yaş arasını kapsar. Son yılda yapılan CITO testi, çocuğun ortaokul türünü belirler. Bu geçiş noktası çok kritiktir ve aileler buna hazırlıklı olmalıdır.</p>
+
+          <div class="blog-school-types">
+            <div class="blog-school-card">
+              <span class="blog-school-badge badge-academic">Okul Yolu</span>
+              <h4>VWO</h4>
+              <p>6 yıllık en akademik program. Okulye (HBO/WO) doğrudan kapı açar. Gymnasium VWO'da Latince ve Yunanca da öğretilir. Yüksek akademik beklenti.</p>
+            </div>
+            <div class="blog-school-card">
+              <span class="blog-school-badge badge-paid">Yüksekokul Yolu</span>
+              <h4>HAVO</h4>
+              <p>5 yıllık program. Uygulamalı yükseköğretime (HBO) kapı açar. VWO'ya kıyasla biraz daha esnek. Orta-üst akademik seviye için ideal.</p>
+            </div>
+            <div class="blog-school-card">
+              <span class="blog-school-badge badge-free">Mesleki Yol</span>
+              <h4>VMBO</h4>
+              <p>4 yıllık program. Mesleki eğitime (MBO) yönlendirir. Pratik ve uygulamalı odak. Hollanda'da mesleki eğitim çok güçlü ve değerlidir.</p>
+            </div>
+            <div class="blog-school-card">
+              <span class="blog-school-badge badge-purple">Expat Aileler</span>
+              <h4>Uluslararası Okul</h4>
+              <p>IB, British veya American müfredatı. Amsterdam, Den Haag, Rotterdam'da çok sayıda seçenek. Hollandaca bilgisi gerekmez. Yıllık 10.000–25.000 €.</p>
+            </div>
+          </div>
+
+          <div class="blog-track-visual">
+            <h4>Okul Türü Karşılaştırması</h4>
+            <div class="blog-track-row">
+              <span class="blog-track-label">VWO</span>
+              <div class="blog-track-bar bar-high" style="width:100%">6 yıl — Okul</div>
+              <span class="blog-track-desc">En yüksek akademik seviye</span>
+            </div>
+            <div class="blog-track-row">
+              <span class="blog-track-label">HAVO</span>
+              <div class="blog-track-bar bar-mid" style="width:85%">5 yıl — HBO</div>
+              <span class="blog-track-desc">Orta-üst akademik seviye</span>
+            </div>
+            <div class="blog-track-row">
+              <span class="blog-track-label">VMBO</span>
+              <div class="blog-track-bar bar-low" style="width:70%">4 yıl — MBO</div>
+              <span class="blog-track-desc">Pratik / mesleki odak</span>
+            </div>
+          </div>
+
+          <h2>CITO Testi: En Kritik Nokta</h2>
+
+          <p>Hollanda'da ilkokulun son yılında (groep 8, 12 yaş) yapılan CITO testi, çocuğun hangi ortaokul türüne yönlendirileceğini belirler. Yeni gelen çocuklar için bu test büyük bir stres kaynağı olabilir — özellikle Hollandaca dil hazırlığı tam değilse.</p>
+
+          <div class="blog-callout blog-callout-blue">
+            <strong>Tavsiye:</strong> Hollanda'ya CITO testinden 1 yıldan kısa süre önce taşınıyorsanız, uluslararası okuldan başlamanızı veya testi erteleme seçeneklerini araştırmanızı tavsiye ediyorum. Çocuğunuzun haksız dezavantajla karşılaşmaması için bu sürecin dikkatlice planlanması gerekir.
+          </div>
+
+          <h2>Hollandaca mı, İngilizce mi?</h2>
+
+          <p>Hollanda, dil açısından expat aileler için en avantajlı Avrupa ülkelerinden biridir. Pek çok devlet okulu TTO (İkidilli Eğitim) bölümü sunar ve bu bölümlerde eğitimin yarısı İngilizce yapılır. Uluslararası okullar ise tamamen İngilizce eğitim verir.</p>
+
+          <div class="blog-pro-tip">
+            <span class="blog-pro-tip-icon">💡</span>
+            <div class="blog-pro-tip-text">
+              <h4>Pratik İpucu: ISK (Internationale Schakelklas)</h4>
+              <p>Hollanda'da yeni gelen yabancı öğrenciler için ISK (Uluslararası Geçiş Sınıfı) programları mevcuttur. Bu programlar çocuğun Hollandacayı öğrenmesini ve ana akım okula hazırlanmasını sağlar. 1 yıl sürer ve büyük şehirlerde yaygındır.</p>
+            </div>
+          </div>
+
+          <h2>ISK Programı: Yeni Gelen Öğrenciler İçin Dil Köprüsü</h2>
+
+          <p>ISK (Internationale Schakelklas — Uluslararası Geçiş Sınıfı), Hollandaca bilmeyen yabancı öğrenciler için devlet okul sistemi bünyesinde sunulan ücretsiz bir geçiş programıdır. Rotterdam, Amsterdam, Den Haag, Eindhoven ve Utrecht başta olmak üzere tüm büyük şehirlerde erişilebilir.</p>
+
+          <h3>ISK Nasıl Çalışır?</h3>
+          <p>Program genellikle 1 yıl sürer; akademik açıdan güçlü ya da Hollandacayı hızlı öğrenen öğrenciler için 6–8 ayda da tamamlanabilir. ISK boyunca yoğun Hollandaca öğretiminin yanı sıra temel matematik, fen ve sosyal bilgiler verilir. Öğretmenler ağırlıklı olarak İngilizce üzerinden açıklama yapar — bu, Türk ailelerin en çok değer verdiği pratik özellik.</p>
+
+          <p>ISK'ın gizli işlevi bir değerlendirme dönemi olmasıdır: program sonunda öğretmenler çocuğun VMBO, HAVO veya VWO'ya mı yönlendirileceğine karar verir. Matematik ve fen başarısı bu kararı doğrudan etkiler. Türkiye'den gelen çocuklar genellikle bu iki alanda akranlarının önünde başlar — dil geçiş döneminde önemli bir özgüven kaynağı.</p>
+
+          <div class="blog-callout">
+            <strong>ISK'ta dikkat edilmesi gereken bir şey:</strong> Programın kalitesi okula göre önemli ölçüde farklılaşıyor. Başvurmadan önce şunu sorun: "ISK mezunlarınızın kaçı VWO veya HAVO'ya yerleştiriliyor?" Bu tek soru bile okulun ISK kalitesi hakkında çok şey söyler.
+          </div>
+
+          <h3>ISK'a Kimler Başvurabilir?</h3>
+          <p>6–18 yaş arasında, Hollandaca bilmeyen ve Hollanda'ya yeni taşınmış tüm yabancı öğrenciler ISK'a başvurabilir. Başvuru Gemeente kaydı tamamlandıktan sonra bölgedeki okul ya da belediyenin eğitim birimi aracılığıyla yapılır. Türk ailelerin büyük çoğunluğu ISK'ı çocuklarının Hollanda eğitim yolculuğuna başlamak için en mantıklı ilk adım olarak değerlendiriyor.</p>
+
+          <h2>Kayıt Süreci: 7 Adım</h2>
+
+          <ol class="blog-steps">
+            <li>
+              <span class="blog-step-num">1</span>
+              <div><strong>BSN (Burgerservicenummer) alın</strong> — Hollanda'da tüm resmi işlemler için Vatandaşlık Hizmet Numarası (BSN) zorunludur. Belediyeye (Gemeente) kayıt yaptırarak alınır.</div>
+            </li>
+            <li>
+              <span class="blog-step-num">2</span>
+              <div><strong>Gemeente'ye ikamet kaydı yaptırın</strong> — Hollanda'ya taşındıktan sonra 5 gün içinde yerel belediyeye kayıt yaptırmanız zorunludur (inschrijving). Bu, okul kaydı için şarttır.</div>
+            </li>
+            <li>
+              <span class="blog-step-num">3</span>
+              <div><strong>Okul türüne karar verin</strong> — Uluslararası okul mu, TTO programlı devlet okulu mu, yoksa ISK programı mı? Çocuğun yaşı, dil seviyesi ve akademik profili bu kararı belirler.</div>
+            </li>
+            <li>
+              <span class="blog-step-num">4</span>
+              <div><strong>Okula doğrudan başvurun</strong> — Hollanda'da merkezi bir kayıt sistemi yoktur; her okula ayrı ayrı başvurulur. Popüler uluslararası okullar için bekleme listesi uzun olabilir.</div>
+            </li>
+            <li>
+              <span class="blog-step-num">5</span>
+              <div><strong>Seviye değerlendirmesi</strong> — Okul, çocuğun akademik seviyesini ve dil yeterliliğini değerlendirir. CITO sonucu varsa bu da göz önünde bulundurulur.</div>
+            </li>
+            <li>
+              <span class="blog-step-num">6</span>
+              <div><strong>Belgeleri hazırlayın ve teslim edin</strong> — Gerekli belgeler okula teslim edilir. Tercüme gerektiren belgeler için yetkili çevirmen kullanın.</div>
+            </li>
+            <li>
+              <span class="blog-step-num">7</span>
+              <div><strong>ISK veya dil desteği planlayın</strong> — Hollandacaya geçiş planı oluşturun. Dil kursları ve ISK programları uyum sürecini önemli ölçüde hızlandırır.</div>
+            </li>
+          </ol>
+
+          <h2>Başvuru Takvimi</h2>
+
+          <div class="blog-timeline">
+            <div class="blog-tl-item">
+              <div class="blog-tl-month">Eki–Kas</div>
+              <div class="blog-tl-label">Araştırma &amp; okul ziyaretleri</div>
+            </div>
+            <div class="blog-tl-item active">
+              <div class="blog-tl-month">Ara–Şub</div>
+              <div class="blog-tl-label">Başvurular</div>
+            </div>
+            <div class="blog-tl-item">
+              <div class="blog-tl-month">Mar–Nis</div>
+              <div class="blog-tl-label">Değerlendirme &amp; kabul</div>
+            </div>
+            <div class="blog-tl-item">
+              <div class="blog-tl-month">May–Tem</div>
+              <div class="blog-tl-label">Dil hazırlığı</div>
+            </div>
+            <div class="blog-tl-item">
+              <div class="blog-tl-month">Ağustos</div>
+              <div class="blog-tl-label">Okul başlangıcı</div>
+            </div>
+          </div>
+
+          <h2>Gerekli Belgeler</h2>
+
+          <table class="blog-docs-table">
+            <thead><tr><th>Belge</th><th>Açıklama</th></tr></thead>
+            <tbody>
+              <tr><td>BSN Belgesi</td><td>Vatandaşlık Hizmet Numarası — zorunlu</td></tr>
+              <tr><td>Inschrijvingsbewijs</td><td>Gemeente ikamet tescil belgesi</td></tr>
+              <tr><td>Verblijfsvergunning</td><td>Oturma izni veya vize belgesi</td></tr>
+              <tr><td>Schoolrapport</td><td>Önceki okul karnesi — Hollandaca/İngilizce tercümeli</td></tr>
+              <tr><td>Vaccinatiebewijs</td><td>Aşı kartı</td></tr>
+              <tr><td>CITO Sonucu</td><td>Varsa — ortaokul türü için referans</td></tr>
+            </tbody>
+          </table>
+
+          <h2>Hangi Şehir?</h2>
+          <p><strong>Hollanda'daki dört büyük şehirin tamamında İngilizce müfredat sunan uluslararası okul var.</strong> Şehir seçimini çoğunlukla iş yeri belirler: Amsterdam finansal merkez, Rotterdam liman ve lojistik sektörü, Den Haag uluslararası kurumlar ve hukuk, Eindhoven teknoloji şirketleri.</p>
+
+          <h3>Amsterdam</h3>
+          <p>Hollanda'nın en büyük ve kozmopolit şehri. <a href="../yurtdisi-egitim-maliyet-karsilastirma/" title="Yurt dışı eğitim maliyet karşılaştırması">Yaşam maliyeti</a> yüksek, konut bulmak zorlu olabilir. İngilizce eğitim sunan uluslararası okullar: <strong>Amsterdam International Community School (AICS)</strong>, <strong>British School of Amsterdam</strong> ve <strong>Amity International School Amsterdam</strong>. Yıllık ücretler 14.000–22.000 €. Türk aileler ağırlıklı olarak Oud-West, Slotervaart ve Nieuw-West semtlerinde yaşıyor; bu mahallelerde Türkçe konuşan eczane, doktor ve özel öğretmene ulaşmak oldukça kolay. AICS'in çok uluslu yapısı yeni gelen Türk çocuklar için hızlı sosyal uyum imkânı sunuyor.</p>
+
+          <h3>Den Haag</h3>
+          <p>Uluslararası kuruluşların merkezi; diplomatik ve teknoloji ailelerinin en yoğun tercih ettiği şehir. <strong>International School of The Hague (ISH)</strong> 70+ ülkeden öğrencisiyle Hollanda'nın en köklü uluslararası okuludur. <strong>American School of The Hague</strong> ABD müfredatıyla öne çıkıyor. Yıllık ücretler 17.000–24.000 €. Bazı programlarda bekleme listesi uygulanıyor. Shell, Siemens ve KPMG gibi büyük şirketlerde çalışan Türk expat aileler ağırlıklı olarak Scheveningen, Rijswijk ve Voorburg semtlerini tercih ediyor. ISH'ın 70+ ülkeden öğrenci kitlesi, Türk çocuklar için sosyal izolasyon riskini minimuma indiriyor.</p>
+
+          <h3>Rotterdam</h3>
+          <p>Modern ve çok kültürlü; Amsterdam'a kıyasla daha uygun <a href="../yurtdisi-egitim-maliyet-karsilastirma/" title="Yurt dışı eğitim maliyet karşılaştırması">yaşam maliyeti</a>. <strong>International School Rotterdam (IRIS)</strong> ortaokul ve lise düzeyinde tam İngilizce eğitim sunuyor; <strong>Rotterdam International Secondary School (RISS)</strong> da iyi bilinen bir seçenek. Yıllık ücretler 12.000–18.000 €. Rotterdam, Hollanda'nın en büyük Türk topluluğuna ev sahipliği yapıyor — Feijenoord, Delfshaven ve Charlois başta olmak üzere şehrin pek çok mahallesinde Türkçe hizmetler, Türk marketler ve kültür dernekleri mevcut. Türkçe konuşan matematik ya da fen özel öğretmeni bulmak en kolay şehir; geçiş döneminde çok işe yarayan bir destek.</p>
+
+          <h3>Eindhoven</h3>
+          <p>ASML, NXP ve Philips gibi teknoloji şirketlerinin merkezi olması nedeniyle Türk mühendis ve araştırmacı aileler için giderek popülerleşiyor. <strong>International School Eindhoven (ISE)</strong> IB ve British müfredatını harmanlıyor; küçük sınıf yapısıyla aile dostu ortam sunuyor. Yıllık ücretler 11.000–17.000 €. ISE'nin küçük ölçeği, yeni gelen ailelerin okul yönetimiyle yakın iletişim kurmasını kolaylaştırıyor — dil geçiş planı veya ek <a href="../dubai-expat-cocuk-akademik-destek/" title="Dubai'de expat çocuklar için akademik destek rehberi">akademik destek</a> için müdürle bireysel görüşme talep etmek burada çok daha doğal bir şey.</p>
+
+          <h3>Utrecht</h3>
+          <p>Amsterdam ile Den Haag arasındaki merkezi konumuyla son yıllarda artan sayıda Türk expat ailenin tercihi haline geldi. Her iki şehre de trenle 30 dakikadan az mesafede. <strong>International School Utrecht (ISU)</strong> ve <strong>De Breul International</strong> şehrin öne çıkan seçenekleri. <a href="../yurtdisi-egitim-maliyet-karsilastirma/" title="Yurt dışı eğitim maliyet karşılaştırması">Yaşam maliyeti</a> Amsterdam'a kıyasla %15–20 daha düşük — bu durum okul bütçesini dengelemek isteyen aileler için mantıklı bir denklem. Yıllık ücretler 13.000–19.000 €.</p>
+
+          <h2>Hollanda'da İngilizce Uluslararası Okullar: Şehir ve Maliyet</h2>
+
+          <p>Devlet okulları Hollanda'da ücretsizdir (yalnızca küçük materyal katkıları beklenir). Uluslararası okullar ise expat ailelerin büyük çoğunluğunun tercih ettiği İngilizce eğitim sunar. Aşağıda şehir başına temel seçenekler ve 2025-26 ücret aralıkları:</p>
+
+          <table class="blog-docs-table">
+            <thead>
+              <tr>
+                <th>Okul</th>
+                <th>Şehir</th>
+                <th>Müfredat</th>
+                <th>Yıllık Ücret (€)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>International School of The Hague (ISH)</td><td>Den Haag</td><td>IB</td><td>17.000–24.000</td></tr>
+              <tr><td>American School of The Hague</td><td>Den Haag</td><td>Amerikan / IB</td><td>17.000–24.000</td></tr>
+              <tr><td>British School of Amsterdam</td><td>Amsterdam</td><td>British / IB</td><td>15.000–22.000</td></tr>
+              <tr><td>Amsterdam International Community School (AICS)</td><td>Amsterdam</td><td>IB</td><td>14.000–20.000</td></tr>
+              <tr><td>International School Rotterdam (IRIS)</td><td>Rotterdam</td><td>IB</td><td>12.000–18.000</td></tr>
+              <tr><td>International School Eindhoven (ISE)</td><td>Eindhoven</td><td>British / IB</td><td>11.000–17.000</td></tr>
+            </tbody>
+          </table>
+
+          <div class="blog-callout">
+            <strong>Maliyet notu:</strong> Tablo yukarıdaki rakamlar tüm okul kademeleri için genel aralıktır; lise yıllarında ücretler ilkokula kıyasla %15–25 daha yüksek olabiliyor. Den Haag ve Amsterdam'daki okullarda yüksek talep nedeniyle bekleme listesi uygulanabiliyor — başvuruyu taşınmadan 12 ay önce yapın. Avrupa dışında çok kültürlü ve İngilizce dostu bir ortam arıyorsanız, <a href="../kanada-okul-kayit-rehberi/">Kanada okul kayıt rehberi</a>ni de inceleyebilirsiniz.
+          </div>
+
+          <h2>Hollanda'daki Türk Toplumu: Rakamlar, Şehirler ve Günlük Hayat</h2>
+
+          <p>Hollanda, yaklaşık 400.000–450.000 Türk kökenli nüfusuyla Avrupa'nın en büyük Türk diaspora topluluklarından birine ev sahipliği yapıyor. 1960'lı yıllarda misafir işçi programıyla başlayan göç dalgası, bugün üçüncü ve dördüncü kuşak Türk-Hollandalılarla köklü bir topluluğa dönüştü. Hollanda'ya taşınan yeni aileler bu yerleşik ağdan ciddi ölçüde faydalanabiliyor.</p>
+
+          <h3>Şehir Şehir Türk Nüfusu</h3>
+          <p><strong>Rotterdam (~80.000–100.000):</strong> Hollanda'nın en büyük Türk topluluğuna ev sahipliği yapan şehir. Feijenoord, Delfshaven ve Charlois mahalleleri en yoğun Türk nüfusunu barındırıyor. Türkçe levhalar, Türk marketler, helalciler, kuaförler ve kültür dernekleri bu mahallelerde günlük hayatın doğal bir parçası. Türkçe konuşan eczacı, doktor ve avukat bulmak Hollanda'nın başka hiçbir şehrinde bu kadar kolay değil.</p>
+
+          <p><strong>Amsterdam (~70.000–80.000):</strong> Slotervaart, Nieuw-West ve Osdorp semtlerinde yoğunlaşan Türk topluluk. Yaşam maliyeti Rotterdam'a kıyasla yüksek, ama iş olanakları ve uluslararası okul çeşitliliği daha fazla. Türk toplum dernekleri çocuklar için hafta sonu Türkçe kursları düzenliyor.</p>
+
+          <p><strong>Den Haag (~30.000–40.000):</strong> Diplomatik şehrin Türk nüfusu daha küçük ama organize. Türkiye'nin Lahey Büyükelçiliği, Türk vatandaşlar için konsolosluk ve resmi belge hizmetleri sağlıyor — okul kayıt sürecinde bu yakınlık pratik bir avantaj.</p>
+
+          <p><strong>Eindhoven ve Utrecht:</strong> Her iki şehirde de belirgin Türk toplulukları mevcut. Özellikle Eindhoven'da ASML, Philips ve NXP gibi teknoloji şirketlerine bağlı çalışan Türk mühendis ailelerin sayısı son yıllarda hızla artıyor.</p>
+
+          <h3>Türkçe Eğitim Seçenekleri</h3>
+          <p>Hollanda'da Türkçe anadil eğitimine devlet okulları aracılığıyla erişim eskiye kıyasla azaldı — 1990'larda yaygın olan OALT (Onderwijs in Allochtone Levende Talen) programları büyük ölçüde kaldırıldı. Ama alternatifler hâlâ var:</p>
+          <ul style="margin:0.75rem 0 1.25rem;padding-left:1.4rem;line-height:1.85">
+            <li><strong>Toplum dernek kursları:</strong> Rotterdam ve Amsterdam'da Türk kültür dernekleri hafta sonu Türkçe okuma-yazma ve Türk kültürü dersleri sunuyor. Ücretsiz ya da sembolik ücretli.</li>
+            <li><strong>Online Türkçe özel öğretmen:</strong> Pandemi sonrasında online Türkçe öğretmeni ağları güçlendi. Haftada 2–3 saatlik online ders, çocuğun Türkçe okuma-yazmasını korumanın en pratik yolu.</li>
+            <li><strong>Türk İslam okulları:</strong> Hollanda'da az sayıda İslam karakterli okul Türkçeyi seçmeli ders olarak sunuyor — ancak bu okullar ulusal müfredatı tam olarak takip ediyor, ayrı bir "Türk okulu" değil.</li>
+          </ul>
+
+          <div class="blog-callout">
+            <strong>Pratik öneri:</strong> Hollanda'ya taşınmadan önce "Hollanda'da Türkler" ve "Hollanda Türk Expat Aileler" Facebook gruplarına katılın. Okul seçimi, semte taşınma, ISK deneyimleri ve Türkçe özel öğretmen tavsiyeleri için en güncel bilgi kaynakları bu gruplar.
+          </div>
+
+          <h2>Türk Çocuklar İçin: Geçiş Sürecinde Ne Beklemeli?</h2>
+
+          <p>Hollanda'ya taşınan Türk çocukların yaşadığı zorluklar yalnızca dil bariyerinden ibaret değil. Akademik uyum ve sosyal entegrasyon da dikkatli bir geçiş planı gerektiriyor.</p>
+
+          <p><strong>Dil geçiş süreci:</strong> Türk müfredatından gelen çocuklar uluslararası okullarda İngilizce üzerinden eğitim görüyor. İngilizce yeterliliği güçlü olan çocuklar 3–6 ayda akademik ritme giriyorken, dil gelişimi henüz erken olan çocuklar için bu süreç 12–18 aya uzayabiliyor. Hollandaca devlet okulunu tercih eden aileler için <strong>ISK (İnternasyonale Schakelklas)</strong> programları yapılandırılmış bir köprü sunuyor — genellikle 1 yıl süren bu programın ardından normal sınıfa geçiş yapılıyor.</p>
+
+          <p><strong>Matematik ve fen avantajı:</strong> Türkiye'den gelen çocuklar genellikle matematiksel içerik açısından Hollanda ya da İngilizce sınıflarındaki akranlarından ileride geliyor. Bu avantaj, dil geçiş döneminde çocuğun özgüvenini korumasına yardımcı oluyor: içeriği zaten takip edebildiği için yalnızca dil stresine odaklanabiliyor.</p>
+
+          <p><strong>Sosyal entegrasyon:</strong> Uluslararası okullarda pek çok milletten öğrenci olduğundan sosyal izolasyon riski devlet okullarına kıyasla çok daha düşük. Özellikle Amsterdam ve Den Haag'daki uluslararası okullarda Türk öğrenci sayısı son yıllarda belirgin biçimde arttı — ilk tanışma sürecini kolaylaştıran tanıdık bir çevre oluşuyor.</p>
+
+          <p><strong>CITO ve akademik seviye:</strong> Hollandaca devlet okulunda CITO testine hazırlanmak Hollandaca bilmeksizin mümkün değil. Taşınma yaşı 9–11 arasındaysa bu süreç özellikle kritik — okul türü (VWO/HAVO/VMBO) kararını doğrudan etkiliyor. Bu durumdaki aileler için uluslararası okul ya da ISK programıyla başlamak ve ardından Hollandaca okula geçmek daha sağlıklı bir yol.</p>
+
+          <div class="blog-callout">
+            <strong>Pratik öneri:</strong> Hollanda'ya taşınmadan 3–4 ay önce haftada 2–3 saat İngilizce yazma ve okuma çalışmalarına başlayın. Matematik terminolojisini İngilizce öğrenmek — toplama, çıkarma, kesir, denklem — sınıf içi uyumu önemli ölçüde hızlandırıyor.
+          </div>
+
+          <h2>Türk Ebeveynler İçin: Bürokratik Süreçler ve Destek Ağları</h2>
+
+          <p>Hollanda bürokratik süreçleri Türkiye'den çok farklı. Bu farkları önceden bilmek zaman ve stres tasarrufu sağlıyor.</p>
+
+          <p><strong>BSN numarası önce gelir:</strong> Okul kaydı için <strong>BSN (Burger Service Nummer)</strong> şarttır. BSN almak için önce yerel gemeente'ye ikamet tescili yaptırmanız gerekiyor. Bu süreç 2–4 hafta sürebiliyor — taşınır taşınmaz başlayın. BSN olmadan okul başvurusu tamamlanamıyor.</p>
+
+          <p><strong>Okullarla iletişim dili:</strong> Hollandaca devlet okullarında velilerle iletişim Hollandaca yürütülüyor. Uluslararası okullar İngilizce iletişim sağlıyor — dil bariyeri yaşayan Türk ebeveynler için bu kritik bir pratik avantaj. İlk başvuru görüşmesinde admissions ekibine açıkça "İngilizce iletişim tercih ediyoruz" demekten çekinmeyin.</p>
+
+          <p><strong>Türk topluluğu kaynakları:</strong> Hollanda'daki Türk toplulukları özellikle Rotterdam, Amsterdam ve Den Haag'da güçlü. Rotterdam ve Amsterdam'daki yerel Türk topluluk grupları okul seçimi, belge süreci ve yerleşim konularında somut rehberlik sunuyor. Facebook grupları ve WhatsApp ağları pratik bilgiye ulaşmanın en hızlı yolu — "Hollanda'da Türkler" ve "Hollanda Expat Türkler" grupları aktif.</p>
+
+          <p><strong>Türkçe destekli özel öğretmen:</strong> Hollanda'da Türkçe konuşan matematik ve fen özel öğretmeni bulmak mümkün — özellikle Rotterdam ve Amsterdam'da. Geçiş döneminde Türkçe açıklama yapabilen bir öğretmen, çocuğun motivasyonunu ve özgüvenini korumada somut fark yaratıyor.</p>
+
+          <p><strong>Sağlık ve okul kayıt bağlantısı:</strong> Hollanda'da huisarts (aile hekimi) kaydı okul kaydından bağımsız, ancak çocuğun sağlık geçmişine erişim için okulun isteyebileceği bazı belgeler huisarts aracılığıyla temin ediliyor. Hem gemeente kaydı hem huisarts kaydını ilk iki hafta içinde tamamlamak süreçleri kolaylaştırıyor.</p>
+
+          <h2>Türkiye Okul Belgelerini Hollanda'ya Taşımak: Onay Süreci</h2>
+
+          <p>Türkiye'den Hollanda'ya geçen ailelerin en çok zorlandığı konulardan biri, çocuğun Türkiye'deki okul belgelerini Hollanda'da resmi olarak kabul ettirmek. Süreç birkaç adımdan oluşuyor — önceden hazırlıklı olmak hem zamanı hem siniri kurtarıyor.</p>
+
+          <h3>Adım Adım Onay Zinciri</h3>
+          <ol style="margin:0.75rem 0 1.5rem;padding-left:1.4rem;line-height:2">
+            <li><strong>Okul belgelerini toplayın:</strong> Son 2 yıla ait karneler, öğrenci belgesi / transfer sertifikası (okul mühürü + müdür imzalı), aşı kartı, öğrenci fotoğraflı kimlik fotokopisi.</li>
+            <li><strong>Apostil alın:</strong> İlçe Millî Eğitim Müdürlüğü onayından sonra Kaymakamlık ya da Valilik apostil damgası vuruyor. Ücretsiz, 1–5 iş günü sürüyor.</li>
+            <li><strong>Yeminli İngilizce tercüme:</strong> Türkçe belgelerden İngilizce çeviri yapacak yeminli bir tercüman ve noter onayı şart. Hollandaca tercüme de kabul görür, ancak yeminli Hollandaca çevirmen Türkiye'de bulmak daha güç — İngilizce tercüme seçin.</li>
+            <li><strong>DUO (Hollanda) onayı:</strong> Hollanda Eğitim, Kültür ve Bilim Bakanlığı'nın yürütme kolu DUO (Dienst Uitvoering Onderwijs), yabancı okul belgelerinin tanınması için referans noktasıdır. Okul kayıt sürecinde okul müdürü sizi DUO'ya yönlendirebilir; duo.nl üzerinden çevrimiçi danışma da mevcut.</li>
+          </ol>
+
+          <div class="blog-callout blog-callout-blue">
+            <strong>Zaman planı:</strong> Apostil + tercüme süreci Türkiye'de ortalama 2–3 hafta alıyor. Hollanda'ya taşınmadan en az 6 hafta önce başlayın. Belgeler hazır olduğunda okul başvurusu çok daha hızlı ilerliyor.
+          </div>
+
+        <aside class="blog-author-box" style="display:flex;gap:1.1rem;align-items:flex-start;margin:2.5rem 0;padding:1.4rem 1.5rem;border:1px solid var(--border-card,rgba(11,33,58,.08));border-left:3px solid var(--accent,#DBAF2E);border-radius:10px;background:var(--bg-card,rgba(11,33,58,.02))">
+          <picture>
+            <source srcset="/assets/founder-avatar-160.webp" type="image/webp">
+            <img src="/assets/founder-avatar-160.webp" alt="Özlem Çimen" width="72" height="72" loading="lazy" decoding="async" style="width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;flex-shrink:0;border:2px solid var(--accent,#DBAF2E)">
+          </picture>
+          <div>
+            <p style="margin:0;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Yazar</p>
+            <p style="margin:.15rem 0 .4rem;font-size:1.1rem;font-weight:700"><a href="/tr/hakkimda/" style="color:var(--primary,#0b213a);text-decoration:none">Özlem Çimen</a></p>
+            <p style="margin:0;font-size:.95rem;line-height:1.7">Uluslararası eğitim danışmanı ve Edualist'in kurucusu. 20 yılı aşkın süre TED İstanbul Koleji, ENKA Okulları ve IICS'te öğretmen, bölüm başkanı ve yönetici olarak çalıştı; çocuklarını 5 ülkede uluslararası okullarda büyüttü.</p>
+            <p style="margin:.5rem 0 0;font-size:.9rem"><a href="/tr/hakkimda/" style="color:var(--accent-hover,#b8921f);font-weight:600">Özlem Çimen hakkında →</a></p>
+          </div>
+        </aside>
+        <aside class="blog-cluster-box" style="margin:2rem 0;padding:1.4rem 1.5rem;border-radius:10px;background:var(--bg-warm-secondary,#f3efe8)">
+          <p style="margin:0 0 .8rem;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Bu konudaki tüm rehberler</p>
+          <p style="margin:0 0 .9rem;font-size:1.15rem;font-weight:700;color:var(--primary,#0b213a)">Ülke Ülke Okul Rehberleri</p>
+          <ul style="margin:0;padding-left:1.1rem;columns:2 260px;column-gap:2rem;line-height:1.6">
+            <li style="break-inside:avoid"><a href="/tr/blog/almanya-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">Almanya'da Okul Kaydı 2026: Gymnasium ve ISK</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/almanyada-turk-okulu-var-mi/" style="color:var(--primary,#0b213a)">Almanya'da Türk Okulu ve Türkçe Eğitim Var mı?</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/ingiltere-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">İngiltere Okul Kayıt Rehberi: UK Okul Sistemi</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/ingiltere-devlet-ozel-okul/" style="color:var(--primary,#0b213a)">İngiltere'de Devlet Okulu mu, Özel Okul mu?</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/fransa-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">Fransa'da Okul Kaydı: Türk Aileler İçin Rehber</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/italya-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">İtalya'da Okul Kaydı: Türk Aileler İçin Rehber</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/ispanya-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">İspanya Uluslararası Okul Rehberi 2026</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/kanada-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">Kanada'da Okul Kaydı: Türk Aileler İçin Rehber</a></li>
+            <li style="break-inside:avoid"><a href="/tr/blog/katar-okul-kayit-rehberi/" style="color:var(--primary,#0b213a)">Katar'da Uluslararası Okul Kaydı 2026: Doha</a></li>
+          </ul>
+        </aside>
+          <div class="blog-faq">
+          <h2>Sık Sorulan Sorular</h2>
+
+          <div class="faq-item">
+            <h3 class="faq-q">Hollandaca öğrenmek zorunda mıyız?</h3>
+            <p class="faq-a">Uzun vadede Hollandaca öğrenmek entegrasyonu kolaylaştırır; ancak kısa vadede İngilizceyle çok rahat yaşayabilirsiniz. Çocuklar için Hollandaca öğrenmek sosyal entegrasyon açısından önemlidir.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-q">IB diploması Hollanda okullerinde geçerli mi?</h3>
+            <p class="faq-a">Evet, IB Diploma Hollanda okulleri tarafından tam olarak tanınmaktadır. Bazı programlar için minimum puan gereksinimlerini kontrol edin.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-q">Uluslararası okul için bekleme listesi ne kadar sürer?</h3>
+            <p class="faq-a">Popüler okullarda, özellikle Den Haag ve Amsterdam'da, bekleme listesi 1–2 yıl olabilir. Mümkün olduğunca erken başvurun.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q">Hollanda'da uluslararası okul mu, yoksa Hollandaca okul mu tercih edilmeli?</h3>
+            <p class="faq-a">Kısa vadeli planınız varsa uluslararası okullar daha az stresli bir geçiş sağlar. Uzun vadede Hollanda'da kalmayı planlıyorsanız Hollandaca eğitim veren devlet okulları dil entegrasyonu açısından çok daha avantajlıdır.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q">Hollanda'da okul başlama yaşı nedir?</h3>
+            <p class="faq-a">Hollanda'da çocuklar 4 yaşında okula başlayabilir; 5 yaşında ise devam zorunlu hâle gelir. Bu, Türkiye'ye kıyasla 1-2 yıl erken bir başlangıçtır ve sosyal entegrasyon açısından önemli bir avantaj sağlayabilir.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q">Hollanda'da Türkçe öğretmeni ya da Türk okulu var mı?</h3>
+            <p class="faq-a">Hollanda'da resmî "Türk okulu" mevcut değil, ancak Rotterdam ve Amsterdam başta olmak üzere birçok şehirde Türk kültür dernekleri hafta sonu Türkçe kursları düzenliyor. Online Türkçe özel öğretmeni bugün en yaygın ve pratik seçenek — haftada 2–3 saat, çocuğun Türkçe okuma-yazmasını korumak için yeterli.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q">Türkiye'den getirilen okul belgeleri Hollanda'da geçerli mi?</h3>
+            <p class="faq-a">Evet — apostil onaylı ve yeminli çevirisi (İngilizce veya Hollandaca) yapılmış Türkiye okul belgeleri Hollanda devlet okulları ve uluslararası okullar tarafından kabul ediliyor. Yükseköğretim diplomaları için DUO (duo.nl) ayrı bir tanıma süreci yürütüyor.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q">Rotterdam mu, Amsterdam mu — Türk aileler için hangisi daha uygun?</h3>
+            <p class="faq-a">Rotterdam, ~80.000–100.000 kişilik Türk topluluğuyla Türkçe konuşan doktor, öğretmen ve hukuk danışmanı bulmayı en kolaylaştıran şehir; yaşam maliyeti Amsterdam'dan düşük. Amsterdam iş olanakları ve uluslararası okul çeşitliliği açısından öne çıkıyor. Teknoloji sektöründe çalışıyorsanız Eindhoven bütçe dostu ve kaliteli okul seçeneği sunuyor.</p>
+          </div>
+
+                    </div>
+<div class="blog-post-cta glass">
+            <h3>Aileniz için doğru okulu birlikte bulalım</h3>
+            <p>CITO testi, VWO/HAVO seçimi ve uluslararası okul alternatifleri hakkında Özlem Çimen'den kişisel rehberlik alın.</p>
+            <a href="/tr/uluslararasi-okul-danismanligi/" class="btn btn-primary">Ücretsiz Görüşme Planla →</a>
+          </div>
+
+
+        </div>
+
+      </article>
+    </div>
+
+    <div class="container" style="padding:0 0 2rem;">
+      <p style="margin:0;padding:1rem 1.25rem;background:hsla(43,60%,92%,0.7);border-left:3px solid var(--accent,#DBAF2E);border-radius:0 6px 6px 0;font-size:0.95rem;line-height:1.8;">
+        <strong>İlgili Rehberler:</strong><br>
+        <a href="/tr/blog/ib-alevel-amerikan-mufredat-karsilastirma/" style="color:var(--accent,#DBAF2E);font-weight:500;">IB, A-Level, Amerikan Müfredat Karşılaştırması</a>
+        <a href="/tr/blog/dubai-en-iyi-uluslararasi-okullar/" style="color:var(--accent,#DBAF2E);font-weight:500;">Dubai'de En İyi 23 KHDA Outstanding Okul</a>
+      </p>
+    </div>
+  </main>
+
+
+  <!-- RELATED POSTS -->
+  <section class="blog-related-section">
+    <div class="container">
+      <h2>İlgili Yazılar</h2>
+      <div class="blog-related-grid">
+        <a href="../ingiltere-okul-kayit-rehberi/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-ingiltere.webp" alt="İngiltere'de Okul Kayıt Rehberi" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>İngiltere'de Okul Kayıt Rehberi</span>
+            </div>
+            <div class="blog-related-card-meta">7 Haziran 2026 · 10 dk</div>
+          </div>
+        </a>
+        <a href="../almanya-okul-kayit-rehberi/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-almanya.webp" alt="Almanya'da Okul Kayıt Rehberi" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>Almanya'da Okul Kayıt Rehberi</span>
+            </div>
+            <div class="blog-related-card-meta">7 Haziran 2026 · 10 dk</div>
+          </div>
+        </a>
+        <a href="../fransa-okul-kayit-rehberi/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-fransa.webp" alt="Fransa'da Okul Kayıt Rehberi" loading="lazy" decoding="async" width="800" height="450">
+          <div class="blog-related-card-body">
+            <div class="blog-related-card-title">
+              <span>Fransa'da Okul Kaydı Rehberi</span>
+            </div>
+            <div class="blog-related-card-meta">7 Haziran 2026 · 10 dk</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Özlem Çimen, 20 yılı aşkın eğitim deneyimiyle uluslararası okul seçimi ve akademik koçluk hizmetlerinde ailelere rehberlik etmektedir.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Hızlı Linkler</h4>
+          <ul class="footer-links">
+            <li><a href="/tr/neden-biz/">Neden Biz?</a></li>
+            <li><a href="/tr/hakkimda/">Hakkımda</a></li>
+            <li><a href="/tr/uluslararasi-okul-danismanligi/">Görüşme Planla</a></li>
+            <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+            <li><a href="/tr/blog/">Blog <span class="nav-count-badge">92</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>İletişim</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div><span>Dubai, Birleşik Arap Emirlikleri</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <div><a href="https://www.linkedin.com/company/myedualist/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. Tüm hakları saklıdır. / All Rights Reserved.</div>
+        <div><a href="/tr/gizlilik-politikasi/" style="color:inherit;opacity:0.7">Gizlilik Politikası</a></div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://api.whatsapp.com/send?phone=971502709379&text=Merhaba,%20Daha%20fazla%20bilgi%20almak%20istiyorum" target="_blank" rel="noopener noreferrer" class="whatsapp-sticky" aria-label="Chat on WhatsApp" onclick="if(typeof gtag==='function'){gtag('event','whatsapp_click',{event_category:'engagement',event_label:'WhatsApp Sticky'});gtag('event','conversion',{send_to:'AW-18221941570/UASSCN7p18QcEMKG8_BD'});}">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.553 4.122 1.523 5.854L.057 23.57a.5.5 0 0 0 .611.611l5.718-1.466A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.9a9.9 9.9 0 0 1-5.042-1.377l-.361-.214-3.741.98.999-3.648-.235-.374A9.86 9.86 0 0 1 2.1 12C2.1 6.533 6.533 2.1 12 2.1S21.9 6.533 21.9 12 17.467 21.9 12 21.9z"/>
+    </svg>
+    <span class="whatsapp-sticky-label">WhatsApp</span>
+  </a>
+
+  <button class="chatbot-btn" id="chatbot-btn" aria-label="EduBot">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <span class="chatbot-btn-label">EduBot</span>
+  </button>
+  <div class="chatbot-popup" id="chatbot-popup" hidden>
+    <div class="chatbot-popup-header">
+      <span>EduBot</span>
+      <button class="chatbot-popup-close" id="chatbot-close" aria-label="Close">✕</button>
+    </div>
+    <iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe>
+  </div>
+
+    <script>
+    
+    const toggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      toggle.classList.toggle('active', open);
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+<script>
+  window.setLang = function (l) {
+    if (l === document.documentElement.lang) return;
+    try { localStorage.setItem('edualist_lang', l); } catch (e) {}
+    document.cookie = 'edualist_lang=' + l + ';path=/;max-age=31536000;samesite=lax';
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    location.href = alt ? new URL(alt.getAttribute('href'), location.href).pathname : '/' + l + '/';
+  };
+  document.querySelectorAll('.lang-btn').forEach(function (b) {
+    var l = b.getAttribute('data-lang') || (b.id === 'langEN' ? 'en' : b.id === 'langTR' ? 'tr' : '');
+    b.classList.toggle('active', l === document.documentElement.lang);
+    if (b.hasAttribute('data-lang')) b.addEventListener('click', function () { setLang(l); });
+  });
+</script>
+</body>
+</html>
