@@ -35,6 +35,11 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 19 Aralık 2026 — alternateName Ozlem Cimen; /en/ title→Expat Families; root title fix; /tr/ desc→real queries
+    "https://www.edualist.com/hakkimda/",
+    "https://www.edualist.com/en/",
+    "https://www.edualist.com/",
+    "https://www.edualist.com/tr/",
     # 19 Aralık 2026 — CTR fix: okul-ucretleri-karsilastirma description now includes %147 stat and country list
     "https://www.edualist.com/okul-ucretleri-karsilastirma/",
     # 19 Aralık 2026 — CTR fix x4: ogretmen desc truncation fix; ai-proof-jobs 2026-27; insaat add işçi; maaslar-2026 broaden title
