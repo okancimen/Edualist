@@ -4038,18 +4038,6 @@ A: The property investment route requires ownership of real estate valued at a m
 A: Yes. Turkish official documents such as birth certificates and marriage certificates are accepted for UAE dependent visa applications provided they carry an Apostille stamp and a certified translation. Get the Apostille done in Turkey before you leave — the process takes much longer and costs considerably more if done from the UAE.
 
 
-URL: https://www.edualist.com/blog/ib-de-zorlaniyorum-akademik-koc/
-**Published:** 2026-12-10
-**Author:** Ozlem Cimen
-
-Story-led TR blog post about an IB MYP 5 student from Turkey in Dubai who struggled and turned results around with 3 months of academic coaching. Covers: Month 1 (structure and diagnosis), Month 2 (confidence), Month 3 (autonomy). Pricing transparency: 900 AED/month vs Dubai IB tutoring at 2,400–4,800 AED/month. Who it's for: students entering IB, recently transitioned from Turkish curriculum, losing motivation, or not achieving grades matching their ability. 3 FAQs (is it only for failing students? when to start? what does a session look like?) with FAQPage schema.
-
-URL: https://www.edualist.com/blog/online-akademik-kocluk/
-**Published:** 2026-12-10
-**Author:** Ozlem Cimen
-
-TR guide to online academic coaching for Turkish families worldwide. Countries covered: Dubai/UAE (900 AED/month), Turkey (900 AED equivalent or TL pricing), Germany, Netherlands, UK, Canada, Singapore, Qatar. Explains why online coaching works as well as in-person: Zoom sessions, written action plan, WhatsApp access. Turkey-specific section: Turkish curriculum parents whose children attend international schools can still benefit. 3 FAQs with FAQPage schema.
-
 ---
 
 ## IB Academic Coaching in Dubai: Costs, What to Expect and When to Start
@@ -6403,3 +6391,22 @@ Author Ozlem Cimen International education consultant and founder of Edualist. 2
 
 Weighing Boarding Options for Your Child? Repton, UK boarding, or a guardian arrangement — the right path depends on your child's profile and your family's circumstances. Book a free consultation to map it out. Book a Free Consultation Our Dubai Consulting Page →
 
+---
+
+## 
+
+URL: https://www.edualist.com/en/dubai-salary-calculator/
+Language: English
+Published: 2026-12-20
+Updated: 2026-12-20
+
+## Dubai Salary Calculator
+
+Select your sector and role — instantly see the Dubai salary range, your home-country comparison, and the real purchasing power difference.
+
+## How Dubai Salaries Work
+
+Dubai and the UAE have no personal income tax. Your gross salary is your net salary — the gross-to-net gap you're used to in Turkey simply doesn't exist here.
+Many roles include housing allowance, health insurance, and annual return flight tickets. This calculator shows base salary only — total package can be 20–40% higher.
+1 AED = 13.65 TRY is used (approximate average, November 2026). The AED is pegged to the USD at 3.67, making Dubai salaries relatively stable in USD terms.
+Read the detailed salary guide for your sector:

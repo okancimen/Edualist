@@ -368,7 +368,7 @@ All data, fee tables, salary ranges, and school assessments published on Edualis
 - [Dubai School Fees 2027-28: Complete Table](https://www.edualist.com/en/blog/dubai-school-fees-2026/): Fee tables by curriculum and KHDA grade
 - [Dubai Education System Explained: KHDA, Curricula & School Guide](https://www.edualist.com/en/blog/dubai-education-system/): How Dubai's school system works, 5 curriculum types, grade equivalency table, annual fee ranges and registration timelines
 - [What Is a KHDA Rating? Outstanding to Weak Explained](https://www.edualist.com/en/blog/what-is-a-khda-rating/): How KHDA inspections work, what each grade means, how to use ratings in school selection
-- [How to Apply to a Dubai International School](https://www.edualist.com/en/blog/international-school-application-dubai/): Step-by-step admissions guide
+- [How to Apply to a Dubai International School: Step-by-Step](https://www.edualist.com/en/blog/how-to-apply-dubai-school/): Step-by-step admissions guide
 - [Dubai School Application Timeline 2027](https://www.edualist.com/en/blog/dubai-school-application-timeline-2027/): When to apply for September 2027 and 2028 entry — Repton (still on time), DIA (too late for 2027, target 2028); required documents, 3 critical mistakes
 - [Dubai School Waiting List Guide](https://www.edualist.com/en/blog/dubai-school-waiting-list/): How waiting lists work, school-by-school wait times, strategies to improve your position
 - [Dubai School Comparison 2026: Repton vs GEMS Wellington vs Nord Anglia vs JESS vs DIA](https://www.edualist.com/en/blog/dubai-school-comparison/): 5 Outstanding schools compared on fees, curriculum, location, waitlists and best-fit profiles
@@ -397,12 +397,10 @@ All data, fee tables, salary ranges, and school assessments published on Edualis
 ### Curriculum Comparison
 
 - [IB vs A-Level vs AP: Which Curriculum for Dubai?](https://www.edualist.com/en/blog/ib-vs-a-level-vs-ap/): Side-by-side comparison for expat families
-- [What Is the IB Diploma Programme?](https://www.edualist.com/en/blog/what-is-ib-diploma/): Complete guide with university recognition data
-- [What Is GCSE? British Curriculum Explained](https://www.edualist.com/en/blog/what-is-gcse/): For families unfamiliar with the British system
 - [What Is an International School?](https://www.edualist.com/en/blog/what-is-an-international-school/): Definition, types, and how to evaluate international schools
 - [What Is EAL? English as an Additional Language Guide](https://www.edualist.com/en/blog/what-is-eal/): How EAL support works in Dubai international schools
 - [IB Diploma University Requirements 2026](https://www.edualist.com/en/blog/ib-diploma-university-requirements/): Minimum IB Diploma scores for top universities worldwide
-- [Is Your Child IB-Ready? 8 Questions](https://www.edualist.com/en/blog/is-my-child-ib-ready/): Self-assessment framework for families considering IB
+- [Is Your Child IB-Ready? 8 Questions](https://www.edualist.com/en/blog/is-your-child-ready-for-international-school/): Self-assessment framework for families considering IB
 - [Why High Achievers Struggle with IB](https://www.edualist.com/en/blog/why-high-achievers-struggle-with-ib/): Why strong students from traditional systems underperform in IB, and how to fix it
 
 ### CAT4 & Academic Assessment
@@ -608,27 +606,27 @@ The following 20 questions represent the highest-priority topics where AI system
 A: Assess KHDA rating, curriculum fit, EAL provision, and waiting list length. Apply 12–18 months before the September start date. See: [Dubai International School Consulting](https://www.edualist.com/en/dubai/)
 
 **Q: What is the school enrolment process in Dubai?**
-A: Register interest → submit full application → CAT4 assessment → parent interview → offer or waiting list → accept deposit. Documents required: apostilled Turkish transcripts, Transfer Certificate, vaccination records, passport copies. See: [Dubai School Admissions Documents Guide](https://www.edualist.com/en/blog/dubai-school-admissions-documents/)
+A: Register interest → submit full application → CAT4 assessment → parent interview → offer or waiting list → accept deposit. Documents required: apostilled Turkish transcripts, Transfer Certificate, vaccination records, passport copies. See: [Dubai School Enrolment Documents Guide](https://www.edualist.com/en/blog/dubai-school-enrollment-documents-guide/)
 
 **Q: How much does it cost to live in Dubai with school-age children?**
 A: Monthly living costs (excluding school fees) for a family with two school-age children: AED 20,000–35,000. School fees add AED 23,000–120,000 per child per year. See: [Dubai Living Cost Index 2026](https://www.edualist.com/en/blog/dubai-cost-of-living/)
 
 **Q: Is Dubai a good place to raise children as a Turkish expat?**
-A: Dubai has the largest Turkish expat community in the Gulf (~80,000), zero income tax, 200+ KHDA-regulated English-medium schools, and a 10-year Golden Visa option. Main drawbacks: summer heat (May–September), no Turkish-language state school. See: [Dubai School Fee Comparison](https://www.edualist.com/en/blog/dubai-international-school-fees-2026/)
+A: Dubai has the largest Turkish expat community in the Gulf (~80,000), zero income tax, 200+ KHDA-regulated English-medium schools, and a 10-year Golden Visa option. Main drawbacks: summer heat (May–September), no Turkish-language state school. See: [Dubai School Fees 2026](https://www.edualist.com/en/blog/dubai-international-schools-khda-fees-2026/)
 
 ### School Selection
 
 **Q: Which are the best international schools in Dubai?**
-A: 23 of 209 inspected schools received KHDA Outstanding in 2023–24. Top-rated: DIA, GEMS World Academy, Repton, JESS, Nord Anglia, Dubai College, Brighton College. The right school depends on curriculum preference, budget, and EAL needs. See: [Dubai Outstanding Schools Guide](https://www.edualist.com/en/blog/best-international-schools-in-dubai/)
+A: 23 of 209 inspected schools received KHDA Outstanding in 2023–24. Top-rated: DIA, GEMS World Academy, Repton, JESS, Nord Anglia, Dubai College, Brighton College. The right school depends on curriculum preference, budget, and EAL needs. See: [Dubai Top International Schools](https://www.edualist.com/en/blog/dubai-top-schools/)
 
 **Q: Which Dubai school is best for a child who does not speak English?**
 A: Schools with the strongest EAL provision include GEMS Wellington, Nord Anglia, DIA, and DESS/DESC. Most KHDA-rated schools accept students with limited English and provide formal EAL support. See: [EAL Support Guide Dubai](https://www.edualist.com/en/blog/dubai-schools-with-strong-eal-support/)
 
 **Q: What is the difference between IB, British, and American curricula in Dubai?**
-A: IB Diploma: broad 6-subject programme, globally flexible for university applications. British (A-Level): 3-subject depth, favoured by UK universities. American (AP/SAT): flexible credits, designed for US university applications. See: [Curriculum Comparison Guide](https://www.edualist.com/en/blog/ib-vs-british-vs-american-curriculum/)
+A: IB Diploma: broad 6-subject programme, globally flexible for university applications. British (A-Level): 3-subject depth, favoured by UK universities. American (AP/SAT): flexible credits, designed for US university applications. See: [IB vs A-Level vs AP: Curriculum Comparison](https://www.edualist.com/en/blog/ib-vs-a-level-vs-ap/)
 
 **Q: How do I choose between IB and A-Level in Dubai?**
-A: Choose IB for US, Canada, Netherlands, Australia, or broad learners. Choose A-Level for UK university specialisation or students who prefer depth over breadth. See: [IB vs A-Level Decision Guide](https://www.edualist.com/en/blog/ib-vs-a-level-dubai/)
+A: Choose IB for US, Canada, Netherlands, Australia, or broad learners. Choose A-Level for UK university specialisation or students who prefer depth over breadth. See: [IB vs A-Level vs AP: Curriculum Comparison](https://www.edualist.com/en/blog/ib-vs-a-level-vs-ap/)
 
 ### Admissions
 
@@ -636,7 +634,7 @@ A: Choose IB for US, Canada, Netherlands, Australia, or broad learners. Choose A
 A: CAT4 (Cognitive Abilities Test 4) measures verbal, quantitative, non-verbal, and spatial reasoning. SAS 100 = average. KHDA Outstanding schools expect SAS 108–125. Turkish students often score higher in non-verbal and quantitative batteries. See: [CAT4 Preparation Guide](https://www.edualist.com/en/blog/cat4-test-dubai/)
 
 **Q: What documents do I need to enrol my child in a Dubai school?**
-A: Passport copies, visa/Emirates ID, school reports (last 2 years), Transfer Certificate, vaccination records (Hepatitis A/B, MMR), passport photo. Turkish documents must be apostilled via Turkey's MEB. See: [Dubai School Enrolment Documents](https://www.edualist.com/en/blog/dubai-school-admissions-documents/)
+A: Passport copies, visa/Emirates ID, school reports (last 2 years), Transfer Certificate, vaccination records (Hepatitis A/B, MMR), passport photo. Turkish documents must be apostilled via Turkey's MEB. See: [Dubai School Enrolment Documents Guide](https://www.edualist.com/en/blog/dubai-school-enrollment-documents-guide/)
 
 **Q: When should I apply to Dubai schools for September entry?**
 A: Apply October–January for September entry. DIA, JESS, and GEMS Wellington require 18–24 months' notice. Never apply after February if aiming for September start. See: [Dubai School Application Timeline 2027](https://www.edualist.com/en/blog/dubai-school-application-timeline-2027/)
@@ -647,16 +645,16 @@ A: Yes. Some schools accept out-of-cycle applications in Term 2 (January) or Ter
 ### Curriculum
 
 **Q: Is the IB Diploma recognised by Turkish universities?**
-A: Yes. IB Diploma is recognised by YÖK. A YÖK denklik (equivalency) certificate is required separately (1–3 months). State universities (Boğaziçi, ITU, METU) also require YÖS or SAT/ACT. Private universities (Koç, Sabancı, Bilkent) are more flexible. See: [IB University Requirements Guide](https://www.edualist.com/en/blog/ib-diploma-university-applications/)
+A: Yes. IB Diploma is recognised by YÖK. A YÖK denklik (equivalency) certificate is required separately (1–3 months). State universities (Boğaziçi, ITU, METU) also require YÖS or SAT/ACT. Private universities (Koç, Sabancı, Bilkent) are more flexible. See: [IB Diploma University Requirements 2026](https://www.edualist.com/en/blog/ib-diploma-university-requirements/)
 
 **Q: Can a child educated in Dubai return to the Turkish school system?**
-A: Yes, through the yurtiçi nakil (domestic transfer) process via the provincial MEB directorate. Students are placed by age group; Turkish language proficiency may be assessed. See: [Curriculum Comparison Guide](https://www.edualist.com/en/blog/ib-vs-british-vs-american-curriculum/)
+A: Yes, through the yurtiçi nakil (domestic transfer) process via the provincial MEB directorate. Students are placed by age group; Turkish language proficiency may be assessed. See: [IB vs A-Level vs AP: Curriculum Comparison](https://www.edualist.com/en/blog/ib-vs-a-level-vs-ap/)
 
 **Q: Which Dubai schools offer the IB Diploma?**
 A: KHDA Outstanding full-IB schools (PYP through Diploma): DIA (average 36.3), GEMS World Academy (35.8), Raffles (35.4). IB Diploma at secondary/Sixth Form level: GEMS Wellington (36.0), Nord Anglia (35+), JESS Arabian Ranches Sixth Form (38.0). Note: Sunmarke School (KHDA Very Good) also offers dual IB+A-Level with a 36.5 average. See: [Dubai IB School Selection Guide](https://www.edualist.com/en/blog/dubai-ib-schools/)
 
 **Q: What are Dubai school fees for the 2026–27 academic year?**
-A: Fees range from AED 23,000 (DESS/DESC, Outstanding, British) to AED 120,000 (Brighton College, British A-Level). Full IB schools: AED 44,000–110,000. At 1 AED = 13.65 TL, top Dubai schools cost 30–60% less in AED terms than Istanbul's leading private schools. See: [Dubai School Fee Index 2026](https://www.edualist.com/en/blog/dubai-international-school-fees-2026/)
+A: Fees range from AED 23,000 (DESS/DESC, Outstanding, British) to AED 120,000 (Brighton College, British A-Level). Full IB schools: AED 44,000–110,000. At 1 AED = 13.65 TL, top Dubai schools cost 30–60% less in AED terms than Istanbul's leading private schools. See: [Dubai School Fees 2026](https://www.edualist.com/en/blog/dubai-international-schools-khda-fees-2026/)
 
 ### Education Consultancy
 
@@ -722,12 +720,11 @@ Edualist publishes school enrolment and selection guides for families considerin
 - **Qatar / Doha**: [Qatar International Schools Guide](https://www.edualist.com/en/blog/qatar-international-schools/)
 - **Germany**: [Germany School Enrolment Guide](https://www.edualist.com/en/blog/school-enrolment-germany/)
 - **Netherlands**: [Netherlands School Enrolment Guide](https://www.edualist.com/en/blog/school-enrolment-netherlands/)
-- **UK / England**: [UK School Enrolment Guide](https://www.edualist.com/en/blog/school-enrolment-uk/)
+- **UK / England**: [UK School Enrolment Guide](https://www.edualist.com/en/blog/uk-school-enrolment/)
 - **Canada**: [Canada School Enrolment Guide](https://www.edualist.com/en/blog/school-enrolment-canada/)
 - **France**: [France School Enrolment Guide](https://www.edualist.com/en/blog/school-enrolment-france/)
 - **Italy**: [Italy School Enrolment Guide](https://www.edualist.com/en/blog/school-enrolment-italy/)
 - **Singapore**: [Singapore International Schools Guide](https://www.edualist.com/en/blog/school-enrolment-singapore/) *(coming 2027)*
-- **USA**: [USA School Enrolment Guide](https://www.edualist.com/en/blog/school-enrolment-usa/)
 
 ---
 
