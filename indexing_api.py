@@ -35,6 +35,10 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 19 Aralık 2026 — CTR fix: boarding-schools-guide title/meta rewrite; international-school-nedir description fix
+    "https://www.edualist.com/en/blog/dubai-boarding-schools-guide/",
+    "https://www.edualist.com/blog/international-school-nedir/",
+
     # 18 Aralık 2026 — YENİ: 3 yeni blog yazısı + EduBot CTAs + og:title/og:description düzeltmeleri
     "https://www.edualist.com/blog/dubai-okul-ucretleri-tl/",
     "https://www.edualist.com/blog/dubai-turk-toplulugu-mahalleler/",
