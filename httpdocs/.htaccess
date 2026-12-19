@@ -127,6 +127,9 @@ ErrorDocument 404 /404.html
   # Strip index.html from all URLs → canonical trailing-slash form
   RewriteRule ^(.+)/index\.html$ /$1/ [R=301,L]
 
+  # /privacy-policy/ → EN canonical (Dec 2026 — GSC 404 fix)
+  RewriteRule ^privacy-policy/?$ /en/privacy-policy/ [R=301,L]
+
   # GA traffic hitting root path instead of /blog/ path (Nov 2026 — 31 404s)
   RewriteRule ^uluslararasi-okul-mulakati-nasil-gecilir/?$ /blog/uluslararasi-okul-mulakati-nasil-gecilir/ [R=301,L]
   RewriteRule ^lise-ogrencisi-staj-is-deneyimi/?$ /blog/lise-ogrencisi-staj-is-deneyimi/ [R=301,L]
