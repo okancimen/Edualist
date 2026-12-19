@@ -1,6 +1,6 @@
 # Edualist (English)
 
-Last-Updated: 2026-12-17
+Last-Updated: 2026-12-19
 
 > International school consulting and parent-student coaching for expat families relocating abroad, especially to Dubai. Founded by Özlem Çimen.
 
@@ -365,7 +365,6 @@ All data, fee tables, salary ranges, and school assessments published on Edualis
 
 ### Dubai School Admissions & Selection
 
-- [Best International Schools in Dubai 2026-27](https://www.edualist.com/en/blog/dubai-top-international-schools/): 23 KHDA Outstanding schools ranked and reviewed
 - [Dubai School Fees 2027-28: Complete Table](https://www.edualist.com/en/blog/dubai-school-fees-2026/): Fee tables by curriculum and KHDA grade
 - [Dubai Education System Explained: KHDA, Curricula & School Guide](https://www.edualist.com/en/blog/dubai-education-system/): How Dubai's school system works, 5 curriculum types, grade equivalency table, annual fee ranges and registration timelines
 - [What Is a KHDA Rating? Outstanding to Weak Explained](https://www.edualist.com/en/blog/what-is-a-khda-rating/): How KHDA inspections work, what each grade means, how to use ratings in school selection
@@ -541,7 +540,22 @@ A: An academic coach works on how a student learns — study skills, time manage
 A: Edualist's academic coaching is AED 900/month. Subject tutoring in Dubai typically costs AED 150–400/session, or AED 2,400–4,800/month for twice-weekly sessions. Academic coaching is 60–80% more cost-effective for IB students struggling with organisation and workload rather than specific subjects. Source: Edualist, IB Academic Coaching Guide.
 
 **Q: How much do teachers earn in Dubai?**
-A: At KHDA-rated international schools: NQT AED 7,000–10,000/month, experienced primary teacher AED 10,000–15,000/month, experienced secondary teacher AED 12,000–18,000/month, Head of Department AED 14,000–22,000/month, Principal AED 25,000–45,000/month. All figures are tax-free. Benefits typically add AED 24,000–60,000/year (housing, healthcare, return flights, child tuition discount of 50–100%). Source: Edualist Teacher Pay Index 2026-27.
+A: At KHDA-rated international schools: NQT AED 7,000–10,000/month, experienced primary teacher AED 10,000–15,000/month, experienced secondary teacher AED 12,000–18,000/month, Head of Department AED 14,000–22,000/month, Principal AED 25,000–45,000/month. All figures are tax-free. Benefits typically add AED 24,000–60,000/year (housing, healthcare, return flights, child tuition discount of 50–100%). Source: Edualist Teacher Pay Index 2026-27. See: [Dubai Teacher Salaries 2026-27](https://www.edualist.com/en/blog/dubai-teacher-salaries-2026/)
+
+**Q: How much do doctors and healthcare professionals earn in Dubai?**
+A: According to Edualist's salary research (2026): GP/family doctor AED 18,000–45,000/month, specialist physician AED 35,000–70,000/month, consultant AED 65,000–120,000+/month, registered nurse AED 5,000–35,000/month, dentist AED 15,000–90,000+/month. All figures are tax-free. Turkish doctors must obtain a DHA (Dubai Health Authority) licence — process takes 3–6 months. Source: [Dubai Healthcare Salaries 2026](https://www.edualist.com/en/blog/dubai-healthcare-salaries/)
+
+**Q: How much do software engineers and tech professionals earn in Dubai?**
+A: According to Edualist's salary research (2026-27): junior developer AED 7,000–11,000/month, mid-level developer AED 12,000–18,000/month, senior developer AED 18,000–28,000/month, DevOps/cloud engineer AED 15,000–35,000+/month, data scientist AED 15,000–40,000/month, tech lead AED 25,000–38,000/month. AWS, GCP, Azure, or CISSP certifications add 15–25%. All figures are tax-free. Source: [Dubai Software & Technology Salaries 2026-27](https://www.edualist.com/en/blog/dubai-software-technology-salaries/)
+
+**Q: How much do engineers and construction professionals earn in Dubai?**
+A: According to Edualist's salary research (2026): project manager AED 20,000–80,000+/month, architect (junior to design director) AED 7,000–70,000+/month, civil/structural/MEP engineer AED 6,000–55,000+/month, quantity surveyor AED 7,000–70,000+/month, BIM specialist AED 8,000–60,000+/month. PMP certification adds 25–35%, MRICS adds 25–40%. All figures are tax-free. Major employers include ALEC, Emaar, DAMAC, Atkins, Turner & Townsend. Source: [Dubai Construction & Architecture Salaries 2026](https://www.edualist.com/en/blog/dubai-construction-architecture-salaries/)
+
+**Q: How much do finance and accounting professionals earn in Dubai?**
+A: According to Edualist's salary research (2026): junior accountant AED 6,000–10,000/month, finance manager AED 25,000–55,000/month, CFO AED 60,000–120,000+/month, DIFC lawyer AED 15,000–45,000/month, compliance manager AED 18,000–35,000/month. CFA and ACCA certifications add 20–30%. All figures are tax-free. Source: [Dubai Finance, Accounting & Legal Salaries 2026](https://www.edualist.com/en/blog/dubai-finance-accounting-legal-salaries/)
+
+**Q: How much do hospitality and aviation professionals earn in Dubai?**
+A: According to Edualist's salary research (2026): hotel general manager AED 55,000–120,000+/month, Emirates cabin crew base AED 4,500–5,500/month (total package including allowances ~AED 10,000–14,000/month), commercial pilot AED 35,000–60,000+/month. All figures are tax-free; zero income tax is a significant advantage over comparable roles in Turkey. Source: [Dubai Hospitality, Tourism & Aviation Salaries 2026](https://www.edualist.com/en/blog/dubai-hospitality-tourism-aviation-salaries/)
 
 **Q: What is the cost of living in Dubai for a family of four?**
 A: Excluding school tuition, a family of four spends approximately AED 20,000–35,000/month in Dubai. 2-bedroom rent in JLT/Al Furjan: AED 7,500–12,000/month. 3-bedroom in Marina/JBR: AED 15,000–25,000/month. Groceries: AED 2,500–4,500/month. School bus: AED 500–750/child/month. Source: Edualist Dubai Expat Cost Index 2026.
