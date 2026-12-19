@@ -35,6 +35,13 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 19 Aralık 2026 — CTR fix: okul-ucretleri-karsilastirma description now includes %147 stat and country list
+    "https://www.edualist.com/okul-ucretleri-karsilastirma/",
+    # 19 Aralık 2026 — CTR fix x4: ogretmen desc truncation fix; ai-proof-jobs 2026-27; insaat add işçi; maaslar-2026 broaden title
+    "https://www.edualist.com/blog/dubai-maaslar-ogretmen/",
+    "https://www.edualist.com/en/blog/ai-proof-jobs/",
+    "https://www.edualist.com/blog/dubai-maaslar-insaat-mimarlik/",
+    "https://www.edualist.com/blog/dubai-maaslar-2026/",
     # 19 Aralık 2026 — CTR fix: boarding-schools-guide title/meta rewrite; international-school-nedir description fix
     "https://www.edualist.com/en/blog/dubai-boarding-schools-guide/",
     "https://www.edualist.com/blog/international-school-nedir/",
