@@ -530,8 +530,10 @@ def submit_indexnow(urls: list[str]) -> None:
 
 
 if __name__ == "__main__":
-    print(f"Google Indexing API — {len(URLS)} URL gönderiliyor...\n")
-    submit_urls(URLS, KEY_FILE)
+    limit = int(sys.argv[1]) if len(sys.argv) > 1 else len(URLS)
+    urls = URLS[:limit]
+    print(f"Google Indexing API — {len(urls)} URL gönderiliyor (toplam listede {len(URLS)})...\n")
+    submit_urls(urls, KEY_FILE)
 
-    print(f"\nIndexNow — {len(URLS)} URL gönderiliyor...")
-    submit_indexnow(URLS)
+    print(f"\nIndexNow — {len(urls)} URL gönderiliyor...")
+    submit_indexnow(urls)
