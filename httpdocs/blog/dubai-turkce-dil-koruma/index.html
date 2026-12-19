@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Google Analytics -->
+  <script>
+    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-5KG3GY4CNJ';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
+  </script>
+  <meta charset="UTF-8">
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.section{padding:4rem 0;position:relative}.section-bg-alt{background-color:var(--bg-warm-secondary)}.section-title-wrapper{text-align:center;margin-bottom:4rem;max-width:700px;margin-left:auto;margin-right:auto}.section-subtitle{font-size:1rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-weight:600;margin-bottom:.75rem;display:block}.section-title{font-size:3rem;margin-bottom:1.5rem;font-weight:600}.section-desc{font-size:1.15rem;color:var(--text-muted)}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.glass-dark{background:rgba(11,33,58,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.08);color:var(--text-light)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-accent{background-color:var(--accent);color:var(--primary);box-shadow:var(--shadow-sm);font-weight:600}.btn-accent:hover{background-color:var(--accent-hover);color:var(--text-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-outline{background-color:transparent;color:var(--primary);border-color:var(--primary)}.btn-outline:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.btn-outline-white{background-color:transparent;color:var(--text-light);border-color:var(--text-light)}.btn-outline-white:hover{background-color:var(--text-light);color:var(--primary);transform:translateY(-2px)}.btn-text{padding:.5rem 0;background:0 0;border:none;color:var(--primary);font-weight:600;cursor:pointer;position:relative;display:inline-flex;align-items:center;gap:.35rem}.btn-text::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .3s ease}.btn-text:hover{color:var(--accent)}.btn-text:hover::after{transform:scaleX(1);transform-origin:left}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a.active,.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a.active::after,.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight:hover{background:rgba(219,175,46,.2)}.nav-links a.nav-blog-highlight::after{display:none}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07);border-color:rgba(11,33,58,.3)}html[lang=tr] .lang-btn[data-lang=tr]{display:none!important}html[lang=en] .lang-btn[data-lang=en]{display:none!important}.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media (prefers-reduced-motion:no-preference){@supports ((animation-timeline:view()) and (animation-range:entry)){@keyframes revealUp{from{opacity:0;transform:translateY(40px)}}.scroll-reveal{animation:revealUp auto linear both;animation-timeline:view();animation-range:entry 10% cover 40%;will-change:transform,opacity}}}.reveal-init{opacity:0;transform:translateY(30px);will-change:transform,opacity;transition:opacity .8s cubic-bezier(.25, 1, .5, 1),transform .8s cubic-bezier(.25, 1, .5, 1)}.reveal-active{opacity:1;transform:translateY(0)}@media (max-width:1024px){.hero h1{font-size:3.2rem}.services-grid{grid-template-columns:1fr 1fr}.service-card:last-child{grid-column:span 2}.booking-grid,.webinar-grid{grid-template-columns:1fr;gap:3rem}.footer-grid{grid-template-columns:1fr 1fr;gap:3rem}.footer-bio-col{grid-column:span 2}}@media (max-width:768px){.section{padding:2.5rem 0}.section-title{font-size:2.25rem}.hero{min-height:auto;padding:140px 0 60px 0}.hero-grid{grid-template-columns:1fr;gap:3rem}.hero h1{font-size:2.5rem}.hero-visual{justify-content:center}.why-grid{grid-template-columns:1fr;gap:3rem}.about-grid{grid-template-columns:1fr;gap:3rem}.about-image{height:350px}.services-grid{grid-template-columns:1fr}.service-card:last-child{grid-column:span 1}.form-group-grid{grid-template-columns:1fr}.form-group.full-width{grid-column:span 1}.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}@media (max-width:480px){.hero-ctas{flex-direction:column;align-items:stretch}.why-badge-list{grid-template-columns:1fr;gap:1rem}.booking-form-wrap{padding:1.5rem}.footer-grid{grid-template-columns:1fr}.footer-bio-col{grid-column:span 1}.footer-bottom{flex-direction:column;gap:1rem;text-align:center}}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('/assets/hero-bg.webp') no-repeat center center/cover}.blog-back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);font-size:.875rem;font-weight:600;text-decoration:none;margin-bottom:2rem}.blog-post-main{padding:3.5rem 0 1.5rem}.blog-post-article{max-width:760px;margin:0 auto}.blog-post-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--text-muted);margin-bottom:1rem}.blog-post-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem, 4vw, 2.8rem);font-weight:700;color:var(--primary);line-height:1.25;margin-bottom:2.5rem}.blog-post-body{font-size:1.05rem;line-height:1.85;color:var(--text-dark)}.blog-summary{background:rgba(11,33,58,.04);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1rem 1.25rem;margin:1.25rem 0 1.75rem;font-size:.95rem;line-height:1.65;color:var(--text-dark)}.blog-callout{background:hsla(43,60%,95%,.85);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:.95rem;line-height:1.7;color:var(--text-dark)}.blog-post-body p{margin-bottom:1.25rem}.blog-post-body h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;font-weight:700;color:var(--primary);margin:2.5rem 0 .9rem;padding-bottom:.4rem;border-bottom:2px solid hsla(43,60%,52%,.25)}.blog-post-body h3{font-size:1.15rem;font-weight:600;color:var(--primary);margin:1.75rem 0 .6rem}.mistake-hook{margin:1rem 0 0;padding:.65rem 1rem;background:hsla(212,66%,13%,.04);border-radius:var(--radius-sm);font-size:.88rem;color:var(--text-muted);border-left:2px solid rgba(219,175,46,.5)}.mistake-hook a{color:var(--accent-hover);font-weight:600;text-decoration:underline;text-underline-offset:2px}.strategy-block{counter-increment:strategy;margin:2rem 0;padding:1.5rem 1.75rem;background:rgba(255,255,255,.8);border-radius:var(--radius-md);border:1px solid var(--border-card);box-shadow:var(--shadow-sm);position:relative}.strategy-block::before{content:counter(strategy);position:absolute;top:-14px;left:1.5rem;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--primary);font-weight:700;font-size:.85rem;display:flex;align-items:center;justify-content:center;font-family:var(--font-sans)}.strategy-block h3{margin-top:.25rem;margin-bottom:.6rem;font-size:1.2rem}.strategy-counter{counter-reset:strategy}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dubai'de Türkçe Nasıl Korunur? 7 Uzman Stratejisi | Edualist</title>
+  <meta name="description" content="Dubai'de uluslararası okula giden çocukların Türkçesi zayıflar mı? 7 kanıtlı strateji: OPOL yöntemi, online Türkçe dersi, Türkçe kitap okuma alışkanlığı ve aile pratikleri. Uzman eğitimci önerileri.">
+  <meta name="keywords" content="Dubai Türkçe koruma, Dubai Türkçe öğretmek, OPOL yöntemi iki dilli çocuk, Dubai Türk çocuk anadil, uluslararası okul Türkçe kaybı, Dubai Türkçe ders online, heritage language Dubai Türkçe">
+  <meta name="author" content="Özlem Çimen – Edualist">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://www.edualist.com/blog/dubai-turkce-dil-koruma/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/blog/dubai-turkce-dil-koruma/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/blog/dubai-turkce-dil-koruma/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type"        content="article">
+  <meta property="og:locale"      content="tr_TR">
+  <meta property="og:title"       content="Dubai'de Türkçe Nasıl Korunur? 7 Uzman Stratejisi">
+  <meta property="og:description" content="Dubai'de uluslararası okula giden çocukların Türkçesi zayıflar mı? 7 kanıtlı strateji: OPOL yöntemi, online Türkçe dersi, Türkçe kitap okuma alışkanlığı ve aile pratikleri. Uzman eğitimci önerileri.">
+  <meta property="og:url"         content="https://www.edualist.com/blog/dubai-turkce-dil-koruma/">
+  <meta property="og:image"       content="https://www.edualist.com/assets/blog/thumb-dubai.webp">
+  <meta property="article:published_time" content="2026-12-18">
+  <meta property="article:modified_time" content="2026-12-18">
+  <meta property="article:author" content="Özlem Çimen">
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Dubai'de Türkçe Nasıl Korunur? 7 Uzman Stratejisi">
+  <meta name="twitter:description" content="OPOL yöntemi, online Türkçe dersi ve Türkçe ev ortamı: Dubai'de uluslararası okula giden çocuklarda Türkçeyi canlı tutmanın 7 kanıtlı yolu.">
+  <meta name="twitter:image"       content="https://www.edualist.com/assets/blog/thumb-dubai.webp">
+
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Dubai'de Türkçe Nasıl Korunur? 7 Uzman Stratejisi",
+  "description": "Dubai'deki Türk aileler için Türkçe dil koruma rehberi: OPOL yöntemi, dijital içerik rutini, online Türkçe ders ve 7 kanıtlı strateji.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.edualist.com/#ozlem-cimen",
+    "name": "Özlem Çimen",
+    "jobTitle": "Uluslararası Eğitim Danışmanı",
+    "url": "https://www.edualist.com/hakkimda/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.edualist.com/#organization",
+    "name": "Edualist",
+    "url": "https://www.edualist.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.edualist.com/assets/favicon.svg"
+    }
+  },
+  "datePublished": "2026-12-18T00:00:00+00:00",
+  "dateModified": "2026-12-18T00:00:00+00:00",
+  "wordCount": 2400,
+  "inLanguage": "tr",
+  "url": "https://www.edualist.com/blog/dubai-turkce-dil-koruma/",
+  "image": "https://www.edualist.com/assets/blog/thumb-dubai.webp",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [".blog-summary", ".blog-post-title"]
+  },
+  "keywords": ["Dubai Türkçe koruma", "OPOL yöntemi", "iki dilli çocuk", "heritage language", "Dubai uluslararası okul Türkçe"]
+}</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.edualist.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.edualist.com/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "Dubai'de Türkçe Nasıl Korunur?", "item": "https://www.edualist.com/blog/dubai-turkce-dil-koruma/" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Dubai'de uluslararası okula giden çocuklar Türkçeyi gerçekten unutuyor mu?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Bu tamamen ev ortamına bağlı. Araştırmalar, okul dışında ana dile yeterince maruz kalmayan çocuklarda 2–4 yıl içinde anadilinde belirgin gerileme yaşandığını gösteriyor. Öte yandan bilinçli ve tutarlı aile stratejileriyle iki dilli yetkinliğin sürdürülebileceği de kanıtlanmış durumda. Unutma kaçınılmaz değil — ihmal edildiğinde kaçınılmaz oluyor."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "OPOL yöntemi nedir ve Dubai'de nasıl uygulanır?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "OPOL (One Parent One Language), ebeveynlerden birinin çocukla her zaman bir dilde, diğerinin başka bir dilde konuşmasını öngören yöntem. Dubai'de uygulama genellikle şöyle şekilleniyor: anne her zaman Türkçe, baba İngilizce (veya tam tersi). Nörolojik araştırmalar bu yöntemin beyin gelişimi açısından en etkin iki dilli strateji olduğunu ortaya koyuyor. Tutarlılık burada anahtar; ebeveynlerden birinin zaman zaman dil değiştirmesi yöntemin etkinliğini düşürüyor."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Dubai'de online Türkçe ders veren platformlar var mı?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Evet. Dubai'de Türkçe öğretmeni bulmak fiziksel olarak güç olduğundan online seçenekler en pratik çözüm. Türkiye merkezli online Türkçe öğretim platformları çocuklar için video dersler sunuyor. Ayrıca özel ders vermek isteyen Türkçe öğretmenlerini Türk expat gruplarından veya özel ders borsalarından bulabilirsiniz. Haftada 1–2 otuz dakikalık ders bile etkili bir temel oluşturuyor."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Türkiye'ye yaz tatili için büyükanne büyükbabaya göndermek dil açısından gerçekten işe yarıyor mu?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Evet, en etkili dil daldırma (immersion) yöntemlerinden biri. Özellikle 6–12 yaş grubunda 6–8 haftalık Türkiye ziyareti Türkçe konuşma güven ve akıcılığında belirgin gelişme sağlıyor. Büyükanne ve büyükbabayla geçirilen zaman duygusal bağ nedeniyle dil öğrenimini de güçlendiriyor. Yaz tatilini Türkiye'de geçirmek mümkünse bunu rutin haline getirin."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Çocuğum artık Türkçe konuşmak istemiyor — ne yapabilirim?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Bu çok yaygın bir dönem; genellikle 7–10 yaşında, akranlarla tam entegrasyon sırasında yaşanıyor. Zorlama bu dönemde geri tepebilir. Bunun yerine: Türkçeyi 'özel ve güzel bir şey' olarak çerçeveleyin (sadece bizim dilimiz gibi). Türkçe konuşmanın işe yaradığı doğal bağlamlar yaratın: büyükanneler, Türk arkadaşlar, Türk filmler. Türkçe öğrenimini bir aktivite veya hobiye bağlayın. Eğer direnç 6 aydan uzun sürüyorsa bir dil gelişim uzmanına danışmanızı öneririm."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
+  </script>
+
+  <link rel="preload" as="image" href="../../assets/hero-bg.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="style" href="../../styles.css?v=16">
+  <link rel="stylesheet" href="../../styles.css?v=16" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="../../styles.css?v=16"></noscript>
+  <style>body{background:hsl(35,40%,98%);margin:0}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('../../assets/hero-bg.webp') no-repeat center center/cover}</style>
+  <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="header-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="/tr/" class="logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/dubai/">Dubai'de Okul</a></li>
+        <li><a href="/tr/#services">Hizmetler</a></li>
+        <li><a href="/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+        <li><a href="/blog/" class="nav-blog-highlight">Blog</a></li>
+        <li><a href="/hakkimda/">Hakkımızda</a></li>
+        <li><a href="/uluslararasi-okul-danismanligi/">İletişim</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="lang-toggle" role="group">
+          <button class="lang-btn active" id="langTR" onclick="setLang('tr')">🇹🇷 TR</button>
+          <button class="lang-btn" id="langEN" onclick="setLang('en')">🇬🇧 EN</button>
+        </div>
+        <a href="/uluslararasi-okul-danismanligi/" class="btn btn-primary" style="padding:0.45rem 1rem;font-size:0.85rem">Görüşme Planla</a>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Menüyü aç">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- POST HERO -->
+  <section class="blog-post-hero">
+    <div class="container">
+      <a href="/blog/" class="blog-back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        <span>Blog'a Dön</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- POST CONTENT -->
+  <main class="blog-post-main">
+    <div class="container">
+      <article class="blog-post-article">
+
+        <div class="blog-post-meta">
+          <span>18 Aralık 2026</span>
+          <span><a href="../../hakkimda/" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(219,175,46,0.4)">Özlem Çimen</a></span>
+          <span>12 dakika okuma</span>
+        </div>
+
+        <div class="blog-summary">
+          <strong>Özet</strong>
+          <p>Dubai'deki Türk aileler zaman içinde çocuklarının Türkçesinin giderek zayıfladığını fark ediyor. Uluslararası okul ortamının yarattığı İngilizce baskınlığı, akranlarla İngilizce iletişim ve Türkçe medyadan uzak kalma bu sürecin temel nedenleri. Bu yazıda anadili korumanın 7 kanıtlı stratejisini, nörobilim ve dil edinimi araştırmalarına dayanan pratik önerilerle aktarıyorum.</p>
+        </div>
+
+        <div class="blog-post-body">
+          <h1 class="blog-post-title">Dubai'de Türkçe Nasıl Korunur? <br>7 Uzman Stratejisi</h1>
+
+          <div class="blog-seo-tags">
+            <span class="blog-seo-tag">Dubai Türkçe koruma</span>
+            <span class="blog-seo-tag">iki dilli çocuk stratejisi</span>
+            <span class="blog-seo-tag">OPOL yöntemi</span>
+            <span class="blog-seo-tag">heritage language Dubai</span>
+            <span class="blog-seo-tag">uluslararası okul anadil</span>
+          </div>
+
+          <p>Geçen ay bir aile görüşmesinde bir anne şunu anlattı: "Türkiye'ye döndüğümüzde anneanne 'Bu çocuk neden benimle Türkçe konuşmuyor?' diye ağladı. Üç yıl içinde çocuğum bütün cümlelerini İngilizce kurar hale geldi."</p>
+
+          <p>Bu hikayeyi ilk kez duymuyorum. Dubai'deki Türk ailelerle yaptığım onlarca görüşmede bu kaygı tekrarlıyor: Çocuk okula başladıktan 1–2 yıl içinde Türkçe giderek pasif bir dile dönüşmeye başlıyor. Konuşuyor ama tercihi her zaman İngilizce.</p>
+
+          <p>İyi haber şu: Bu kaçınılmaz değil. Araştırmalar, bilinçli ve tutarlı aile stratejileriyle iki dilli yetkinliğin sürdürülebileceğini açıkça ortaya koyuyor. Kötü haber: "Kendiliğinden olur" veya "Zaten Türkçesini biliyordu" gibi pasif yaklaşımlar çalışmıyor.</p>
+
+          <h2>Neden Oluyor? İngilizce Baskınlığının Mekanizması</h2>
+
+          <p>Dubai'deki uluslararası okullarda eğitim tamamen İngilizce. Öğretmenler İngilizce, ders kitapları İngilizce, arkadaşlıklar çoğunlukla İngilizce kuruluyor. Çocuk için İngilizce sosyal statü ve akran kabulü anlamına geliyor; Türkçe ise eve özgü, dışarıda "işe yaramayan" bir dil haline gelebiliyor.</p>
+
+          <p>Nörobilim açısından bakıldığında beyin, en sık kullandığı dil bağlantılarını güçlendiriyor. Günde 8 saat İngilizce maruz kalan bir çocuk, akşam 2–3 saatlik Türkçe konuşmanın işlevsel olmadığını zaman içinde "öğreniyor." Dil kayıpları önce sözcük dağarcığında, sonra gramer yapılarında, en sonunda konuşma pratiğinin kendisinde ortaya çıkıyor.</p>
+
+          <div class="blog-callout">
+            <strong>Araştırma notu:</strong> Jim Cummins'in "threshold theory" çalışmaları, anadilde güçlü bir temel inşa etmenin ikinci dil öğrenimini de güçlendirdiğini gösteriyor. Türkçeyi güçlü tutmak İngilizceye engel değil — tam tersi, ikinci dil öğrenimini hızlandırıyor.
+          </div>
+
+          <h2>7 Kanıtlı Strateji</h2>
+
+          <div class="strategy-counter">
+
+          <div class="strategy-block">
+            <h3>Strateji 1: OPOL Yöntemi — One Parent One Language</h3>
+            <p>OPOL, dil bilimi literatüründe en sık araştırılan ve en güçlü kanıtlara sahip iki dilli strateji. Temel kural basit: Ebeveynlerden biri çocukla <em>her zaman</em> Türkçe konuşuyor, diğeri İngilizce (veya başka bir dil). Karışım yok, geçiş yok.</p>
+            <p>Dubai'deki pratikte bu genellikle şöyle uygulanıyor: Anne her zaman Türkçe, baba İngilizce — ya da tam tersi. Yöntemin gücü, beynin her ebeveyn için ayrı bir dil "kanal" oluşturmasından geliyor. Çocuk kimi göreceğini bildiğinde hangi dili aktive edeceğini de biliyor.</p>
+            <p>En sık yapılan hata: "Yabancılar varken İngilizce konuşmak." Bu tutarsızlık yöntemi zayıflatıyor. Diğerleri etrafında bile seçilen ebeveyn dili korunmalı.</p>
+          </div>
+
+          <div class="strategy-block">
+            <h3>Strateji 2: Türkçe Dijital İçerik Rutini</h3>
+            <p>Çocuklar zaten dijital içerik tüketiyor — soru bu zamanın ne kadarlık bölümünün Türkçe olduğu. Günde 30 dakika bile düzenli Türkçe dijital içerik tüketimi dil korumasında belirgin etki yaratıyor.</p>
+            <p>Pratik öneriler:</p>
+            <ul style="padding-left:1.4rem;margin:.75rem 0 1rem;line-height:2.1">
+              <li><strong>Küçük çocuklar (3–7 yaş):</strong> TRT Çocuk kanalı, Netflix Türkçe çizgi filmler (Peppa Domuz, Paw Patrol Türkçe seslendirme), YouTube'da Türkçe içerik</li>
+              <li><strong>Ortaokul çağı (8–12):</strong> Türkçe dublajlı veya altyazılı Netflix dizileri, TRT çocuk programları, Türkçe popüler bilim YouTube kanalları</li>
+              <li><strong>Ergenlik (13+):</strong> Türk Netflix yapımları (Lupin Türkçe, yerli diziler), Türkçe podcast'ler, Türk YouTuberlar</li>
+            </ul>
+            <p>Önemli not: Bu içerikleri çocuğunuzla birlikte izlemek ve Türkçe yorum yapmak etkinliği önemli ölçüde artırıyor.</p>
+          </div>
+
+          <div class="strategy-block">
+            <h3>Strateji 3: Türkçe Kitap Okuma Alışkanlığı</h3>
+            <p>Dil gelişimi için en güçlü araçlardan biri kitap — ve Türkçe kitap okuma alışkanlığı Dubai'de kurmak mümkün, sadece biraz planlama gerektiriyor.</p>
+            <p>Kitap temin yolları:</p>
+            <ul style="padding-left:1.4rem;margin:.75rem 0 1rem;line-height:2.1">
+              <li>Türkiye'den her ziyarette kitap bavulu — seyahat bagajının küçük bir bölümünü kitaplara ayırmak</li>
+              <li>Türkiye'deki D&R, Pandora, İdefix gibi online kitapçılardan yurt dışı kargo (DHL ile 7–10 günde geliyor)</li>
+              <li>E-kitap ve sesli kitap: Türkçe e-kitap platformları ve Storytel Türkçe içerikleri</li>
+            </ul>
+            <p>Yaşa göre kitap tipleri: 4–6 yaş resimli kitaplar, 7–10 yaş macera ve bilim kurgu, 11–14 yaş Türk edebiyatı klasikleri (Ömer Seyfettin, Refik Halit Karay).</p>
+            <p>En etkili rutin: Yatmadan önce 15 dakika Türkçe kitap — ebeveyn okurken veya çocuk kendi okurken. Bu rutin hem dili hem de Türkçeyle duygusal bağı güçlendiriyor.</p>
+          </div>
+
+          <div class="strategy-block">
+            <h3>Strateji 4: Dubai'deki Türk Topluluğuyla Aktif Sosyal Hayat</h3>
+            <p>Dil sosyal bir araç. Çocuk Türkçenin "işe yaradığını" gördüğünde onu kullanmak istiyor. Bu nedenle düzenli Türkçe sosyal ortam oluşturmak stratejilerin en güçlülerinden biri.</p>
+            <p>Nasıl uygulanır:</p>
+            <ul style="padding-left:1.4rem;margin:.75rem 0 1rem;line-height:2.1">
+              <li>Türk ailelerle düzenli playdate organizasyonu — hafta sonu piknikler, ev yemekleri</li>
+              <li>Dubai'deki Türk expatlar WhatsApp gruplarına dahil olun; bu gruplarda çocuk arkadaşlık ağları oluşturuluyor</li>
+              <li>Türk çocuklarla oyun grupları: keşfedebileceğiniz en güçlü motivasyon aracı akran etkisi</li>
+              <li>Bayramlarda ve özel günlerde Türk ailelerle buluşma geleneği oluşturmak</li>
+            </ul>
+          </div>
+
+          <div class="strategy-block">
+            <h3>Strateji 5: Online Türkçe Dersi</h3>
+            <p>Dubai'de Türkçe öğretmeni bulmak fiziksel olarak neredeyse imkansız — online ders en pratik ve etkili çözüm. Üstelik online ders çocuğun kendi yaşıtlarından Türkçe öğreten bir öğretmenle bağlantı kurmasını da sağlıyor.</p>
+            <p>Seçenekler:</p>
+            <ul style="padding-left:1.4rem;margin:.75rem 0 1rem;line-height:2.1">
+              <li>Türkiye merkezli online Türkçe öğretim platformları (çocuklar için özel programlar sunanlar)</li>
+              <li>Türk expat gruplarından özel ders alabileceğiniz Türkçe öğretmeni</li>
+              <li>Zoom üzerinden bireysel öğretmen dersi — haftada 1–2 oturum yeterli</li>
+            </ul>
+            <p>Doz önerisi: Haftada 1–2 ders, her biri 30–45 dakika. Bu yoğunluk çocuğu bunaltmadan dil yapısını güçlendiriyor. Dersleri oyunlaştıran, görev tabanlı öğretmenler tercih edin.</p>
+          </div>
+
+          <div class="strategy-block">
+            <h3>Strateji 6: Türkiye Ziyaretlerini Dil İmmersiyonuna Dönüştürmek</h3>
+            <p>Yaz tatili büyük bir fırsat. Dubai'deki Türk ailelerin çoğu Türkiye'ye yılda en az bir kez gidiyor — bu ziyaretleri bilinçli bir dil daldırma programına dönüştürmek mümkün.</p>
+            <p>Nasıl yapılır:</p>
+            <ul style="padding-left:1.4rem;margin:.75rem 0 1rem;line-height:2.1">
+              <li><strong>Büyükannede kalmak:</strong> 6–8 hafta büyükanne büyükbabayla geçirilen zaman en yoğun ve duygusal açıdan en güçlü dil daldırma ortamı. Büyükanneler genellikle İngilizce bilmiyor — bu zorunlu Türkçe pratiği yaratıyor</li>
+              <li><strong>Türkiye'deki okullara kısa dönem kayıt:</strong> Bazı aileler çocukları yaz döneminde Türkiye'deki okullara 4–6 haftalık misafir öğrenci olarak kaydettiriyor. Bu özellikle 8–14 yaş grubunda çarpıcı dil gelişimi sağlıyor</li>
+              <li><strong>Yaz kursları:</strong> Türkiye'deki dil ve sanat kursları hem dil ortamı hem de sosyal bağ sağlıyor</li>
+            </ul>
+          </div>
+
+          <div class="strategy-block">
+            <h3>Strateji 7: Türkçe Ev Ortamı Tasarlamak</h3>
+            <p>Dil ortam tarafından şekillenir. Evde Türkçenin fiziksel ve duygusal varlığını artırmak, diğer stratejilerin tamamını destekleyen bir altyapı oluşturur.</p>
+            <p>Pratik uygulamalar:</p>
+            <ul style="padding-left:1.4rem;margin:.75rem 0 1rem;line-height:2.1">
+              <li><strong>Türkçe kitap köşesi:</strong> Çocuğun odasında Türkçe kitapların erişilebilir bir rafı; "bunlar benim Türkçe kitaplarım" algısı yaratmak</li>
+              <li><strong>Türk müziği:</strong> Ev ortamında zaman zaman Türk müziği çalmak — özellikle mutfakta yemek pişirirken, araba yolculuklarında</li>
+              <li><strong>Türkçe Perşembesi:</strong> Haftada bir akşam "sadece Türkçe" kuralı. Oyun, yemek ve sohbet Türkçe. Ritüel haline getirdiğinizde çocuklar bir süre sonra bunu kendileri talep etmeye başlıyor</li>
+              <li><strong>Haftalık akraba görüşmesi:</strong> Büyükanne, büyükbaba veya amca-teyze ile düzenli video görüşmesi. Bu görüşmeleri çocuğun bizzat iletişim kurduğu, bir şeyler anlattığı aktif seanslar haline getirin — sadece ekrana bakmaları değil</li>
+              <li><strong>Türkçe yemek kültürü:</strong> Yemek adları, tarifler ve sofra sohbetleri Türkçe; "bu yemeğin adı ne?" sorusu küçük çocuklar için güçlü bir dil aktivasyonu</li>
+            </ul>
+          </div>
+
+          </div><!-- end strategy-counter -->
+
+          <!-- MID-ARTICLE CTA -->
+          <div style="margin:2.5rem 0;padding:1.75rem 2rem;background:var(--primary);border-radius:var(--radius-md);color:var(--text-light)">
+            <p style="font-size:1rem;font-weight:600;margin-bottom:.5rem;color:var(--accent)">Çocuğunuzun dil gelişimi hakkında soru mu var?</p>
+            <p style="font-size:.95rem;opacity:.85;margin-bottom:1.25rem;line-height:1.7">Akademik koçluk görüşmelerinde dil gelişimi de ele aldığım konular arasında. İki dilli çocuklarda Türkçeyi güçlü tutmanın önemi hem okul performansını hem de kimlik gelişimini etkiliyor. İlk 30 dakika ücretsiz.</p>
+            <a href="/uluslararasi-akademik-kocluk/" style="display:inline-block;padding:.75rem 1.5rem;background:var(--accent);color:var(--primary);font-weight:700;border-radius:var(--radius-sm);font-size:.95rem">Akademik Koçluk Hakkında Bilgi Al →</a>
+          </div>
+
+          <h2>Kaçınılması Gereken Hatalar</h2>
+
+          <p>Stratejilerin yanı sıra, iyi niyetle yapılan bazı yaklaşımlar dil koruma sürecini zorlaştırabiliyor:</p>
+
+          <ul style="padding-left:1.4rem;margin:.75rem 0 1.25rem;line-height:2.3">
+            <li><strong>Zorlama ve baskı:</strong> "Türkçe konuş!" emri genellikle dirençle sonuçlanıyor. Türkçeyi çekici ve ödüllendirici kılmak, baskıdan çok daha etkili.</li>
+            <li><strong>Sürekli hata düzeltme:</strong> Her gramer hatasına müdahale çocuğun Türkçe konuşmaktan çekinmesine yol açıyor. Akıcılığı destekleyin, doğruluğu zamanla gelir.</li>
+            <li><strong>Türkçeyi "okul ödevi" olarak sunmak:</strong> Türkçe öğrenim eğlenceli ve gündelik bir şey olmalı — ceza değil.</li>
+            <li><strong>Tutarsızlık:</strong> Birkaç hafta yoğun strateji, birkaç hafta hiçbir şey yapmamak kalıcı sonuç vermiyor. Rutinin gücü tutarlılıktan geliyor.</li>
+            <li><strong>"Zaten biliyor" yanılgısı:</strong> İlkokul seviyesinde Türkçe bilen bir çocuğun soyut kavramları, akademik Türkçeyi ve edebiyat dilini öğrenmesi hâlâ gerekiyor. Erken dönem temel yeterli değil.</li>
+          </ul>
+
+          <h2>Ne Zaman Yardım Alınmalı?</h2>
+
+          <p>Bazı çocuklarda dil gelişiminin gerilemesi bireysel strateji çabalarının ötesinde profesyonel destek gerektirebiliyor. Aşağıdaki durumlar profesyonel değerlendirme sinyali:</p>
+
+          <ul style="padding-left:1.4rem;margin:.75rem 0 1.25rem;line-height:2.1">
+            <li>Çocuk ne Türkçede ne de İngilizcede yaşıtlarıyla kıyaslanabilir dil gelişimi gösteriyorsa</li>
+            <li>Türkçe konuşmaya karşı 6 aydan uzun süren aktif direnç veya kaygı</li>
+            <li>Her iki dilde de kelime dağarcığı beklenenin belirgin altındaysa</li>
+            <li>Dil değiştirme (code-switching) yoğunluğu artıyor ve Türkçe cümleler tamamlanamıyorsa</li>
+          </ul>
+
+          <p>Bu durumda bir dil gelişim uzmanına veya iki dilli çocukların gelişimiyle çalışan bir eğitim danışmanına başvurmanızı öneririm.</p>
+
+          <p class="mistake-hook">Bu konuyu daha fazla araştırıyorsanız: <a href="../ucuncu-kultur-cocugu-tck-rehberi/">Üçüncü Kültür Çocuğu (TCK) rehberine bakın →</a></p>
+
+          <aside class="blog-cluster-box" style="margin:2rem 0;padding:1.4rem 1.5rem;border-radius:10px;background:var(--bg-warm-secondary,#f3efe8)">
+            <p style="margin:0 0 .8rem;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-hover,#b8921f);font-weight:700">Bu konudaki tüm rehberler</p>
+            <p style="margin:0 0 .9rem;font-size:1.15rem;font-weight:700;color:var(--primary,#0b213a)">Dubai'de Çocuk ve Dil Gelişimi</p>
+            <ul style="margin:0;padding-left:1.1rem;columns:2 260px;column-gap:2rem;line-height:1.6">
+              <li style="break-inside:avoid"><a href="/blog/ucuncu-kultur-cocugu-tck-rehberi/" style="color:var(--primary,#0b213a)">Üçüncü Kültür Çocuğu (TCK) Rehberi</a></li>
+              <li style="break-inside:avoid"><a href="/blog/dubai-turk-okulu-var-mi/" style="color:var(--primary,#0b213a)">Dubai'de Türk Okulu Var Mı?</a></li>
+              <li style="break-inside:avoid"><a href="/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/" style="color:var(--primary,#0b213a)">İngilizcesi Zayıf Çocuk Dubai Okulu Uyumu</a></li>
+              <li style="break-inside:avoid"><a href="/blog/dubai-turk-toplulugu-mahalleler/" style="color:var(--primary,#0b213a)">Dubai'de Türk Aileler Hangi Semtte Oturuyor?</a></li>
+              <li style="break-inside:avoid"><a href="/uluslararasi-akademik-kocluk/" style="color:var(--primary,#0b213a)">Akademik Koçluk Hizmetleri</a></li>
+              <li style="break-inside:avoid"><a href="/dubai/" style="color:var(--primary,#0b213a)">Dubai'de Uluslararası Okul Rehberi</a></li>
+            </ul>
+          </aside>
+
+          <div class="blog-faq">
+            <h2>Sık Sorulan Sorular</h2>
+
+            <div class="faq-item">
+              <h3 class="faq-q">Dubai'de uluslararası okula giden çocuklar Türkçeyi gerçekten unutuyor mu?</h3>
+              <p class="faq-a">Bu tamamen ev ortamına bağlı. Araştırmalar, okul dışında ana dile yeterince maruz kalmayan çocuklarda 2–4 yıl içinde belirgin gerileme yaşandığını gösteriyor. Öte yandan bilinçli ve tutarlı aile stratejileriyle iki dilli yetkinlik sürdürülebilir. Unutma kaçınılmaz değil — ihmal edildiğinde kaçınılmaz oluyor.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-q">OPOL yöntemi nedir ve Dubai'de nasıl uygulanır?</h3>
+              <p class="faq-a">OPOL (One Parent One Language), ebeveynlerden birinin çocukla her zaman bir dilde, diğerinin başka bir dilde konuşmasını öngören yöntem. Dubai'de uygulama genellikle şöyle: anne her zaman Türkçe, baba İngilizce. Nörobilim araştırmaları bu yöntemin en etkin iki dilli strateji olduğunu ortaya koyuyor. Tutarlılık burada anahtar; dil değiştirme yöntemin etkinliğini düşürüyor.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-q">Dubai'de online Türkçe ders veren platformlar var mı?</h3>
+              <p class="faq-a">Evet. Dubai'de Türkçe öğretmeni bulmak fiziksel olarak güç olduğundan online seçenekler en pratik çözüm. Türkiye merkezli online Türkçe öğretim platformları çocuklar için video dersler sunuyor. Haftada 1–2 otuz dakikalık ders bile etkili bir temel oluşturuyor.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-q">Türkiye'ye yaz tatili dil açısından gerçekten işe yarıyor mu?</h3>
+              <p class="faq-a">Evet, en etkili dil daldırma yöntemlerinden biri. Özellikle 6–12 yaş grubunda 6–8 haftalık Türkiye ziyareti konuşma güven ve akıcılığında belirgin gelişme sağlıyor. Büyükanne ve büyükbabayla geçirilen zaman duygusal bağ nedeniyle dil öğrenimini de güçlendiriyor.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-q">Çocuğum artık Türkçe konuşmak istemiyor — ne yapabilirim?</h3>
+              <p class="faq-a">Bu çok yaygın bir dönem; genellikle 7–10 yaşında, akranlarla tam entegrasyon sırasında yaşanıyor. Zorlama bu dönemde geri tepebilir. Türkçeyi "özel ve güzel bir şey" olarak çerçeveleyin, Türkçe konuşmanın işe yaradığı doğal bağlamlar yaratın ve Türkçe öğrenimini bir aktiviteye bağlayın. Direnç 6 aydan uzun sürüyorsa dil gelişim uzmanına danışmanızı öneririm.</p>
+            </div>
+          </div>
+
+          <!-- END CTA -->
+          <div style="margin:2.5rem 0 1rem;padding:1.75rem 2rem;background:hsla(43,60%,92%,0.6);border-radius:var(--radius-md);border:1px solid hsla(43,60%,52%,.25)">
+            <p style="font-size:1rem;font-weight:700;margin-bottom:.5rem;color:var(--primary)">Çocuğunuzun dil ve akademik gelişimini birlikte planlayalım</p>
+            <p style="font-size:.93rem;color:var(--text-muted);margin-bottom:1.25rem;line-height:1.7">Dubai'deki uluslararası okul ortamında hem İngilizceyi hem Türkçeyi güçlü tutmanın yollarını ve akademik yolculuğunuzu birlikte değerlendirelim. İlk 30 dakika ücretsiz görüşme.</p>
+            <a href="/uluslararasi-akademik-kocluk/" style="display:inline-block;padding:.75rem 1.5rem;background:var(--primary);color:var(--text-light);font-weight:600;border-radius:var(--radius-sm);font-size:.95rem">Akademik Koçluk Görüşmesi Talep Et →</a>
+          </div>
+
+        </div>
+
+      </article>
+    </div>
+
+    <div class="container" style="padding:0 0 2rem;">
+      <p style="margin:0;padding:1rem 1.25rem;background:hsla(43,60%,92%,0.7);border-left:3px solid var(--accent,#DBAF2E);border-radius:0 6px 6px 0;font-size:0.95rem;line-height:1.8;">
+        Bu yazı hakkında görüş veya soru için: <a href="mailto:ozlem@edualist.com" style="color:var(--accent-hover,#b8921f);font-weight:600">ozlem@edualist.com</a>
+      </p>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <section class="blog-related-section">
+    <div class="container">
+      <h2>İlgili Rehberler</h2>
+      <div class="blog-related-grid">
+        <a href="/blog/ucuncu-kultur-cocugu-tck-rehberi/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-dubai.webp" alt="Üçüncü Kültür Çocuğu (TCK) Rehberi" width="800" height="450" loading="lazy" decoding="async">
+          <div class="blog-related-card-body">
+            <p class="blog-related-card-title">Üçüncü Kültür Çocuğu (TCK) Rehberi</p>
+            <p class="blog-related-card-meta">Kimlik, dil ve uyum</p>
+          </div>
+        </a>
+        <a href="/blog/dubai-turk-okulu-var-mi/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-dubai.webp" alt="Dubai'de Türk Okulu Var Mı?" width="800" height="450" loading="lazy" decoding="async">
+          <div class="blog-related-card-body">
+            <p class="blog-related-card-title">Dubai'de Türk Okulu Var Mı?</p>
+            <p class="blog-related-card-meta">Alternatif seçenekler ve cevaplar</p>
+          </div>
+        </a>
+        <a href="/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/" class="blog-related-card">
+          <img src="../../assets/blog/thumb-dubai.webp" alt="İngilizcesi Zayıf Çocuk Dubai Okulu Uyumu" width="800" height="450" loading="lazy" decoding="async">
+          <div class="blog-related-card-body">
+            <p class="blog-related-card-title">İngilizcesi Zayıf Çocuk Dubai Okulu Uyumu</p>
+            <p class="blog-related-card-meta">EAL desteği ve uyum stratejileri</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Özlem Çimen, 20 yılı aşkın eğitim deneyimiyle uluslararası okul seçimi ve akademik koçluk hizmetlerinde ailelere rehberlik etmektedir.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Hızlı Linkler</h4>
+          <ul class="footer-links">
+            <li><a href="/neden-biz/">Neden Biz?</a></li>
+            <li><a href="/hakkimda/">Hakkımda</a></li>
+            <li><a href="/uluslararasi-okul-danismanligi/">Görüşme Planla</a></li>
+            <li><a href="/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
+            <li><a href="/blog/">Blog <span class="nav-count-badge">95</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>İletişim</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div><span>Dubai, Birleşik Arap Emirlikleri</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <div><a href="https://www.linkedin.com/company/myedualist/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. Tüm hakları saklıdır. / All Rights Reserved.</div>
+        <div><a href="/gizlilik-politikasi/" style="color:inherit;opacity:0.7">Gizlilik Politikası</a></div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Sticky -->
+  <a href="https://wa.me/971585538075?text=Merhaba%2C%20Dubai%27de%20Türkçe%20dil%20koruma%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."
+     target="_blank" rel="noopener"
+     class="whatsapp-sticky" aria-label="WhatsApp ile yazın"
+     onclick="if(typeof gtag==='function'){gtag('event','whatsapp_click',{event_category:'engagement',event_label:'WhatsApp Sticky'});gtag('event','conversion',{send_to:'AW-18221941570/UASSCN7p18QcEMKG8_BD'});}"></a>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.getElementById('langTR').classList.toggle('active', lang === 'tr');
+      document.getElementById('langEN').classList.toggle('active', lang === 'en');
+    }
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    if (menuToggle) {
+      menuToggle.addEventListener('click', function() {
+        this.classList.toggle('active');
+        navLinks.classList.toggle('open');
+        this.setAttribute('aria-expanded', navLinks.classList.contains('open'));
+      });
+    }
+    const nav = document.getElementById('mainNav');
+    window.addEventListener('scroll', function() {
+      nav.classList.toggle('header-scrolled', window.scrollY > 50);
+    }, {passive: true});
+  </script>
+
+  <button class="chatbot-btn" id="chatbot-btn" aria-label="EduBot">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <span class="chatbot-btn-label">EduBot</span>
+  </button>
+  <div class="chatbot-popup" id="chatbot-popup" hidden>
+    <div class="chatbot-popup-header">
+      <span>EduBot</span>
+      <button class="chatbot-popup-close" id="chatbot-close" aria-label="Close">✕</button>
+    </div>
+    <iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe>
+  </div>
+  <script>
+    document.getElementById('chatbot-btn').addEventListener('click', () => {
+      const popup = document.getElementById('chatbot-popup');
+      const iframe = popup.querySelector('iframe');
+      if (iframe.dataset.src) { iframe.src = iframe.dataset.src; delete iframe.dataset.src; }
+      popup.hidden = !popup.hidden;
+    });
+    document.getElementById('chatbot-close').addEventListener('click', () => {
+      document.getElementById('chatbot-popup').hidden = true;
+    });
+  </script>
+</body>
+</html>

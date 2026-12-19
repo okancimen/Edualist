@@ -35,6 +35,23 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 18 Aralık 2026 — YENİ: 3 yeni blog yazısı + EduBot CTAs + og:title/og:description düzeltmeleri
+    "https://www.edualist.com/blog/dubai-okul-ucretleri-tl/",
+    "https://www.edualist.com/blog/dubai-turk-toplulugu-mahalleler/",
+    "https://www.edualist.com/blog/dubai-turkce-dil-koruma/",
+    "https://www.edualist.com/blog/dubai-okul-seciminde-5-hata/",
+    "https://www.edualist.com/blog/dubai-turk-aileler-okul-rehberi/",
+    "https://www.edualist.com/blog/dubai-turk-okulu-arayanlara/",
+    "https://www.edualist.com/blog/robert-kolej-ucreti-2026/",
+    "https://www.edualist.com/blog/international-school-nedir/",
+    "https://www.edualist.com/blog/eal-nedir/",
+    "https://www.edualist.com/blog/dubai-okul-tatil-tarihleri/",
+    "https://www.edualist.com/blog/dubai-okul-kayit-sezonu-ne-zaman-baslar/",
+    "https://www.edualist.com/blog/dubai-turk-okulu-var-mi/",
+    "https://www.edualist.com/en/blog/dubai-school-holidays/",
+    "https://www.edualist.com/en/blog/ib-diploma-university-requirements/",
+    "https://www.edualist.com/blog/",
+
     # 18 Aralık 2026 — GÜNCELLEME: 5 sayfa pozisyon kayıpları için güncellendi (GEMS alternatifleri, 2026-27 tatil tarihleri, 2027-28 ücret öngörüsü, keyword türevleri, okul kayıt SSS)
     "https://www.edualist.com/en/blog/dubai-top-schools/",
     "https://www.edualist.com/en/blog/dubai-school-holidays/",
