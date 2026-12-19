@@ -1160,9 +1160,10 @@
     {
       "@type": [
         "LocalBusiness",
-        "EducationalOrganization"
+        "EducationalOrganization",
+        "ProfessionalService"
       ],
-      "@id": "https://www.edualist.com/en/#business",
+      "@id": "https://www.edualist.com/#business",
       "name": "Edualist",
       "description": "International school consulting and parent-student coaching for families relocating internationally.",
       "url": "https://www.edualist.com/en/",
@@ -1175,15 +1176,17 @@
         "https://x.com/OzlemGunayCimen"
       ],
       "telephone": "+971502709379",
+      "priceRange": "AED 3,500–7,000",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Dubai",
         "addressCountry": "AE"
       },
       "founder": {
-        "@id": "https://www.edualist.com/en/#ozlem-cimen"
+        "@id": "https://www.edualist.com/#ozlem-cimen"
       },
-      "areaServed": ["AE", "GB", "DE", "FR", "NL", "IT", "CA", "ES", "SG", "QA"],
+      "availableLanguage": ["Turkish", "English"],
+      "areaServed": ["AE", "TR", "GB", "DE", "FR", "NL", "IT", "CA", "ES", "SG", "QA"],
       "aggregateRating": {
         "@type": "AggregateRating",
         "ratingValue": "5",
@@ -1227,11 +1230,11 @@
     },
     {
       "@type": "Person",
-      "@id": "https://www.edualist.com/en/#ozlem-cimen",
+      "@id": "https://www.edualist.com/#ozlem-cimen",
       "name": "Ozlem Cimen",
       "jobTitle": "International Education Consultant & Coach",
       "worksFor": {
-        "@id": "https://www.edualist.com/en/#business"
+        "@id": "https://www.edualist.com/#business"
       },
       "description": "20+ years in education at TED Istanbul College, ENKA Schools, and IICS. Expat parent with children educated across 5 countries. MBA in International Marketing. IB, EAL, and Child Protection certified.",
       "email": "ozlem@edualist.com",
@@ -1286,7 +1289,7 @@
     "en"
   ],
   "publisher": {
-    "@id": "https://www.edualist.com/en/#business"
+    "@id": "https://www.edualist.com/#business"
   },
   "potentialAction": {
     "@type": "SearchAction",
@@ -1443,24 +1446,15 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Course",
+  "@type": ["Service", "ProfessionalService"],
   "name": "Academic & Transition Coaching",
+  "serviceType": "Academic Coaching",
   "description": "Weekly 1-to-1 online coaching for students transitioning into IB, A-Level or a new international curriculum — EAL support, study strategies and academic confidence.",
   "provider": {
-    "@id": "https://www.edualist.com/en/#business"
+    "@id": "https://www.edualist.com/#business"
   },
-  "educationalLevel": "Primary and Secondary",
-  "hasCourseInstance": {
-    "@type": "CourseInstance",
-    "courseMode": "online",
-    "instructor": {
-      "@id": "https://www.edualist.com/en/#ozlem-cimen"
-    },
-    "inLanguage": [
-      "en",
-      "tr"
-    ]
-  },
+  "areaServed": ["AE", "TR", "GB", "DE", "FR", "NL", "IT", "CA", "ES", "SG", "QA"],
+  "availableLanguage": ["Turkish", "English"],
   "offers": {
     "@type": "Offer",
     "priceCurrency": "AED",
@@ -1476,24 +1470,15 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Course",
-  "name": "Education Relocation Support",
+  "@type": ["Service", "ProfessionalService"],
+  "name": "International School Consulting",
+  "serviceType": "International School Placement",
   "description": "In-depth student assessment, curriculum guidance, school shortlist (up to 4 schools) and admissions application support for families relocating abroad.",
   "provider": {
-    "@id": "https://www.edualist.com/en/#business"
+    "@id": "https://www.edualist.com/#business"
   },
-  "educationalLevel": "K-12",
-  "hasCourseInstance": {
-    "@type": "CourseInstance",
-    "courseMode": "online",
-    "instructor": {
-      "@id": "https://www.edualist.com/en/#ozlem-cimen"
-    },
-    "inLanguage": [
-      "en",
-      "tr"
-    ]
-  },
+  "areaServed": ["AE", "TR", "GB", "DE", "FR", "NL", "IT", "CA", "ES", "SG", "QA"],
+  "availableLanguage": ["Turkish", "English"],
   "offers": {
     "@type": "Offer",
     "priceCurrency": "AED",
