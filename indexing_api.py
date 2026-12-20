@@ -35,6 +35,10 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 21 Aralık 2026 — Section 1 SEO: canonical / → TR root, hreflang parity, blog badge fix
+    "https://www.edualist.com/",
+    "https://www.edualist.com/tr/",
+
     # 21 Aralık 2026 — /en/eduentry/ new landing page
     "https://www.edualist.com/en/eduentry/",
 
