@@ -35,6 +35,10 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 20 Aralık 2026 — /en/dubai/ + /en/international-school-consulting/ repositioned for expat families
+    "https://www.edualist.com/en/dubai/",
+    "https://www.edualist.com/en/international-school-consulting/",
+
     # 20 Aralık 2026 — /dubai/ + /blog/ converted to redirect pages; /tr/dubai/ unblocked
     "https://www.edualist.com/dubai/",
     "https://www.edualist.com/blog/",
