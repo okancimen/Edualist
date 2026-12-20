@@ -50,9 +50,10 @@
 
   <url>
     <loc>https://www.edualist.com/en/blog/academic-coaching-ib-students-dubai/</loc>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/tr/blog/dubai-ib-ogrencileri-akademik-kocluk/"/>
     <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/blog/academic-coaching-ib-students-dubai/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/blog/academic-coaching-ib-students-dubai/"/>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2869,20 +2870,52 @@
 
   <url>
     <loc>https://www.edualist.com/en/blog/dubai-schools-with-strong-eal-support/</loc>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/tr/blog/dubai-eal-destekli-okullar/"/>
     <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/blog/dubai-schools-with-strong-eal-support/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/blog/dubai-schools-with-strong-eal-support/"/>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://www.edualist.com/en/blog/dubai-schools-mid-year-admissions/</loc>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/tr/blog/dubai-okul-yil-ortasi-kayit/"/>
     <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/blog/dubai-schools-mid-year-admissions/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/en/blog/dubai-schools-mid-year-admissions/"/>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.edualist.com/tr/blog/dubai-okul-yil-ortasi-kayit/</loc>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/tr/blog/dubai-okul-yil-ortasi-kayit/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/blog/dubai-schools-mid-year-admissions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/tr/blog/dubai-okul-yil-ortasi-kayit/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.edualist.com/tr/blog/dubai-eal-destekli-okullar/</loc>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/tr/blog/dubai-eal-destekli-okullar/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/blog/dubai-schools-with-strong-eal-support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/tr/blog/dubai-eal-destekli-okullar/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.edualist.com/tr/blog/dubai-ib-ogrencileri-akademik-kocluk/</loc>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://www.edualist.com/tr/blog/dubai-ib-ogrencileri-akademik-kocluk/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.edualist.com/en/blog/academic-coaching-ib-students-dubai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.edualist.com/tr/blog/dubai-ib-ogrencileri-akademik-kocluk/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 
   <url>

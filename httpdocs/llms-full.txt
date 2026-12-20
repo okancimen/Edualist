@@ -27259,7 +27259,43 @@ Adım adım başvuru rehberi
 
 ---
 
-## 
+## Dubai'de Yıl Ortası Okul Kaydı: 2. ve 3. Dönem İçin Rehber
+
+URL: https://www.edualist.com/tr/blog/dubai-okul-yil-ortasi-kayit/
+Language: Turkish
+Published: 2026-12-20
+Updated: 2026-12-20
+EN: https://www.edualist.com/en/blog/dubai-schools-mid-year-admissions/
+
+Dubai'de okul yılı üç döneme bölünmüştür: Term 1 (Eylül–Aralık), Term 2 (Ocak–Mart) ve Term 3 (Nisan–Haziran). Türkiye'deki okul yılı Haziran'da sona erdiğinden Dubai'ye Eylül'de başlamak ideal olmakla birlikte, iş teklifi, vize gecikmesi veya konut bulma sorunu gibi nedenlerle pek çok Türk aile yıl ortasında (Term 2 veya Term 3) yerleşmektedir. Yıl ortası kayıt zorunlu değil, pratik bir seçenektir; özellikle Term 2 (Ocak) başlangıcı en yönetilebilir geçişi sunar çünkü okullar bu dönemde daha fazla boş yer açar. Term 3 (Nisan) için açık yer bulmak çok daha zordur; pek çok okul bu dönemde yalnızca özel durumlarda yeni kayıt kabul eder ve Foundation–Year 1 gibi erken yaş sınıflarında çok az esneklik vardır. Yıl ortası kayıtta gerekli belgeler Eylül başlangıcıyla aynıdır: apostilli transkript, Transfer Certificate (MEB onaylı), pasaport ve aşı kaydı. Online eğitim platformları NEC ve Pamoja, Term 3'te başlayan IB öğrencileri için kayıp dönemi kapatma imkânı sunar. Edualist'in AED 3.500 yıl ortası yerleştirme paketi kısa liste hazırlama, okul yazışmaları, belge kontrolü ve başvuru takibini kapsar.
+
+---
+
+## Dubai'de En İyi EAL Programı Olan Okullar: İngilizcesi Zayıf Çocuklar İçin Rehber
+
+URL: https://www.edualist.com/tr/blog/dubai-eal-destekli-okullar/
+Language: Turkish
+Published: 2026-12-20
+Updated: 2026-12-20
+EN: https://www.edualist.com/en/blog/dubai-schools-with-strong-eal-support/
+
+EAL (English as an Additional Language), İngilizce anadili olmayan öğrencilere yönelik dil destek programıdır ve Dubai'deki KHDA okullarının büyük çoğunluğunda sunulmaktadır. Üç ana model vardır: push-in (EAL öğretmeni sınıfa girer), pull-out (öğrenci ayrı destek oturumuna çıkar) ve hibrit (her ikisinin birleşimi). Başvuru sürecinde okul CAT4 sözel ve sözel olmayan profil farkını, okuma-yazma değerlendirmesini, kısa İngilizce mülakatı ve önceki okul raporunu dikkate alır. Adaptasyon süreleri yaşa göre değişir: ilkokul öğrencileri (5–10 yaş) genellikle 6–12 ayda akademik İngilizceye ulaşırken, lise öğrencileri (15–18 yaş) için bu süre 18–24 ayı bulabilir. EAL desteği en güçlü okullar arasında GEMS Wellington International School (★★★★★), Nord Anglia International School (★★★★★), Dubai International Academy (★★★★☆), DESS/DESC (★★★★☆), Greenfield International School (★★★★☆) ve Swiss International Scientific School (★★★☆☆) yer almaktadır. Türkçe konuşan çocuklar için erken yaş kaydı (Year 1–4) dil geçişini en hızlı tamamlayan dönemdir; dil seviyesinin düşük olduğu durumlarda Edualist, okul kısa listesini EAL kapasitesine göre oluşturur.
+
+---
+
+## Dubai'de IB Öğrencileri İçin Akademik Koçluk: Ücret, Kapsam ve Özel Ders Farkı
+
+URL: https://www.edualist.com/tr/blog/dubai-ib-ogrencileri-akademik-kocluk/
+Language: Turkish
+Published: 2026-12-20
+Updated: 2026-12-20
+EN: https://www.edualist.com/en/blog/academic-coaching-ib-students-dubai/
+
+IB Diploma Programı (DP), tek bir konu öğretmeni yerine tüm programı bütünleştiren bir yaklaşım gerektirdiğinden özel ders yerine akademik koçluk daha uygun bir destek modeli olabilir. Akademik koçluk; IA (İç Değerlendirme) ve EE (Genişletilmiş Deneme) planlaması, zaman yönetimi, akademik yazma ve sınav stratejisi üzerine yapılandırılmış destek sunar; özel ders ise konu bazlı bilgi aktarımına odaklanır. Dubai'de IB özel dersinin maliyeti 2.400–4.800 AED/ay arasında değişirken Edualist akademik koçluk paketi 900 AED/ay olarak sunulmaktadır. Edualist paketi haftada 2×30 dakika Zoom görüşmesi, haftalık yazılı eylem planı ve WhatsApp erişimi içerir; minimum 3 ay taahhüt istenmektedir. 20+ yıl IB deneyimine sahip Özlem Çimen tarafından yürütülen bu program, öğrencinin sistematik çalışma alışkanlığı kazanmasına ve IB'nin görmezden gelinemeyecek iç değerlendirme gereksinimlerini zamanında tamamlamasına odaklanır. IB koçluğunun özel dersten farkı, konu bilgisinden ziyade öğrenmeyi öğrenme ve kendi kendini yönetme becerilerini geliştirmesidir.
+
+---
+
+##
 
 URL: https://www.edualist.com/tr/blog/eal-nedir/
 Language: Turkish

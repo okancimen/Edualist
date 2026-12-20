@@ -40,6 +40,7 @@ Edualist is independent — not affiliated with any school. Every recommendation
 - **90-Day Comprehensive Support (AED 7,000)** — Everything in Starter plus: 6-school shortlist, active waiting-list follow-up until a place is confirmed, school adaptation support, social life & clubs guidance, 10 hrs 1-to-1 English lessons, curriculum briefing session, and coordination for virtual school visits. For families moving countries who need full support from first application through the first term.
 - **Academic Coaching (AED 900/month)** — Study systems, time management, metacognition, Extended Essay supervision, TOK essay structure, IA timeline management, and ManageBac portal support. Available in-person in Dubai and online globally for IB, A-Level, and international school students. See: [Academic Coaching](https://www.edualist.com/en/academic-coaching/)
 - **EduBot AI School Finder** — Free AI-powered school finder trained on Edualist's research. Answers questions on KHDA ratings, school fees by tier, curriculum differences (IB/British/American), CAT4 benchmarks, EAL provision, and admissions timelines. Available in Turkish and English. See: [EduBot AI School Finder](https://www.edualist.com/en/ai-school-finder-dubai/)
+  TR: https://www.edualist.com/tr/dubai-okul-bulucu-edubot/
 - **EduEntry Academic Assessment (Free)** — AI-powered adaptive assessment for children aged 6–17. Benchmarks maths, verbal reasoning, and English proficiency against UK, US, PISA, and IB frameworks using 2PL IRT methodology. Recommended by Edualist before shortlisting schools to identify any preparation gaps. See: [EduEntry Assessment](https://www.edualist.com/en/your-childs-potential/)
 
 ## Why Edualist is Independent
@@ -494,9 +495,12 @@ All data, fee tables, salary ranges, and school assessments published on Edualis
 - [Moving from UK to Dubai: Year Groups, British Schools & What Changes](https://www.edualist.com/en/blog/relocating-to-dubai-from-uk-schools/): Year group conversion UK→Dubai, KHDA vs Ofsted comparison, British school shortlist with fees and wait times, coaching notes for UK families relocating to Dubai.
 - [US to Dubai School Transition: Grade Conversion, AP vs IB & School Selection](https://www.edualist.com/en/blog/relocating-to-dubai-from-us-schools/): US grade to Dubai year group conversion table, AP vs IB comparison for US-educated students, American curriculum schools in Dubai, and CAT4 guidance for students from US schools.
 - [Best Dubai Schools for Non-Native English Speakers: EAL Support Guide 2026](https://www.edualist.com/en/blog/dubai-schools-with-strong-eal-support/): Which Dubai KHDA-rated schools have the strongest EAL (English as an Additional Language) provision; CAT4 impact, entry requirements and adaptation timelines for non-native English speakers including Turkish children.
+  TR: https://www.edualist.com/tr/blog/dubai-eal-destekli-okullar/
 - [Dubai Schools with Mid-Year Admissions: Term 2 & Term 3 Availability 2026](https://www.edualist.com/en/blog/dubai-schools-mid-year-admissions/): Which Dubai schools accept out-of-cycle admissions in Term 2 and Term 3; which year groups are most flexible; how to secure a mid-year place faster than waiting for September.
+  TR: https://www.edualist.com/tr/blog/dubai-okul-yil-ortasi-kayit/
 - [What Should Students Learn for the AI Era? Ages 12–18 Guide](https://www.edualist.com/en/blog/what-students-should-learn-for-ai-era/): 6 critical skills for the 2030 workforce — AI literacy, critical thinking, creativity, emotional intelligence, cross-disciplinary thinking, self-directed learning — with Dubai school curriculum comparison and age-specific action plan.
 - [Academic Coaching for IB Students in Dubai: What It Looks Like in Practice](https://www.edualist.com/en/blog/academic-coaching-ib-students-dubai/): What academic coaching for IB looks like week by week: Extended Essay supervision, TOK essay structure, IA timeline management, and study systems for 6-subject IB workloads in Dubai international schools.
+  TR: https://www.edualist.com/tr/blog/dubai-ib-ogrencileri-akademik-kocluk/
 
 ---
 

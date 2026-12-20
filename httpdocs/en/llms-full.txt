@@ -4046,6 +4046,7 @@ URL: https://www.edualist.com/en/blog/academic-coaching-ib-students-dubai/
 Language: English
 Published: 2026-12-10
 Updated: 2026-12-10
+TR: https://www.edualist.com/tr/blog/dubai-ib-ogrencileri-akademik-kocluk/
 
 > How much does IB academic coaching cost in Dubai? What does a session look like? Honest guide comparing coaching vs tutoring for IB Diploma students.
 
@@ -4126,6 +4127,7 @@ A: No. Some of the most effective coaching happens with students who are managin
 URL: https://www.edualist.com/en/blog/dubai-schools-mid-year-admissions/
 Language: English
 Published: 2026-12-09
+TR: https://www.edualist.com/tr/blog/dubai-okul-yil-ortasi-kayit/
 
 > Which Dubai international schools accept mid-year admissions? Term 2 and Term 3 availability, year group flexibility and how a consultant improves your chances.
 
@@ -4209,6 +4211,7 @@ If you cannot secure a place immediately, consider accredited interim options to
 URL: https://www.edualist.com/en/blog/dubai-schools-with-strong-eal-support/
 Language: English
 Published: 2026-12-09
+TR: https://www.edualist.com/tr/blog/dubai-eal-destekli-okullar/
 
 > Which Dubai schools have the strongest EAL provision? Entry requirements, language support, CAT4 impact and adaptation timelines for non-native English speakers.
 
@@ -5173,6 +5176,7 @@ URL: https://www.edualist.com/en/ai-school-finder-dubai/
 Language: English
 Published: 2026-12-14
 Updated: 2026-12-14
+TR: https://www.edualist.com/tr/dubai-okul-bulucu-edubot/
 
 ## Find the Right Dubai School for Your Child — Instantly
 
