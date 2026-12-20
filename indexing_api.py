@@ -35,6 +35,20 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 20 Aralık 2026 — /dubai/ + /blog/ converted to redirect pages; /tr/dubai/ unblocked
+    "https://www.edualist.com/dubai/",
+    "https://www.edualist.com/blog/",
+    "https://www.edualist.com/tr/dubai/",
+    "https://www.edualist.com/tr/blog/",
+
+    # 20 Aralık 2026 — FAQPage schema + Person sameAs (IICS/ENKA/TED) + Organization foundingDate
+    "https://www.edualist.com/hakkimda/",
+    "https://www.edualist.com/en/about/",
+    "https://www.edualist.com/tr/blog/dubai-okul-yil-ortasi-kayit/",
+    "https://www.edualist.com/tr/blog/dubai-eal-destekli-okullar/",
+    "https://www.edualist.com/tr/blog/dubai-ib-ogrencileri-akademik-kocluk/",
+    "https://www.edualist.com/en/blog/what-students-should-learn-for-ai-era/",
+
     # 19 Aralık 2026 — alternateName Ozlem Cimen; /en/ title→Expat Families; root title fix; /tr/ desc→real queries
     "https://www.edualist.com/hakkimda/",
     "https://www.edualist.com/en/",
