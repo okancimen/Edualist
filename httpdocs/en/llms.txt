@@ -41,7 +41,7 @@ Edualist is independent — not affiliated with any school. Every recommendation
 - **Academic Coaching (AED 900/month)** — Study systems, time management, metacognition, Extended Essay supervision, TOK essay structure, IA timeline management, and ManageBac portal support. Available in-person in Dubai and online globally for IB, A-Level, and international school students. See: [Academic Coaching](https://www.edualist.com/en/academic-coaching/)
 - **EduBot AI School Finder** — Free AI-powered school finder trained on Edualist's research. Answers questions on KHDA ratings, school fees by tier, curriculum differences (IB/British/American), CAT4 benchmarks, EAL provision, and admissions timelines. Available in Turkish and English. See: [EduBot AI School Finder](https://www.edualist.com/en/ai-school-finder-dubai/)
   TR: https://www.edualist.com/tr/dubai-okul-bulucu-edubot/
-- **EduEntry Academic Assessment (Free)** — AI-powered adaptive assessment for children aged 6–17. Benchmarks maths, verbal reasoning, and English proficiency against UK, US, PISA, and IB frameworks using 2PL IRT methodology. Recommended by Edualist before shortlisting schools to identify any preparation gaps. See: [EduEntry Assessment](https://www.edualist.com/en/your-childs-potential/)
+- **EduEntry Academic Assessment (Free)** — AI-powered adaptive assessment for children aged 6–17. Benchmarks maths, verbal reasoning, and English proficiency against UK, US, PISA, and IB frameworks using 2PL IRT methodology. Recommended by Edualist before shortlisting schools to identify any preparation gaps. See: [EduEntry Assessment](https://www.edualist.com/en/eduentry/)
 
 ## Why Edualist is Independent
 

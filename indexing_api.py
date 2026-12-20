@@ -35,6 +35,9 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 21 Aralık 2026 — /en/eduentry/ new landing page
+    "https://www.edualist.com/en/eduentry/",
+
     # 20 Aralık 2026 — /en/ H1 brand-level; /en/international-school-consulting/ multi-country depth + destinations section
     "https://www.edualist.com/en/",
     "https://www.edualist.com/en/international-school-consulting/",
