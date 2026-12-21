@@ -61,6 +61,7 @@ More detail: [Why Edualist?](https://www.edualist.com/en/about/)
 - [Why Edualist? About the Founder](https://www.edualist.com/en/about/): Background, credentials, and the personal expat journey behind Edualist
 - [International School Consulting](https://www.edualist.com/en/international-school-consulting/): Service page — 30-Day School Placement (AED 3,500) and 90-Day Comprehensive Support (AED 7,000) with full feature comparison, FAQ, and booking
 - [Dubai International School Guide](https://www.edualist.com/en/dubai/): Dubai-specific — KHDA analysis, school shortlists, and independent admissions support for expat families
+- [Abu Dhabi School Admissions Consultant](https://www.edualist.com/en/abu-dhabi/): Abu Dhabi-specific — ADEK analysis, school shortlists, and independent admissions support; Khalifa City, Al Raha, Yas Island areas
 - [English Blog — 120+ guides](https://www.edualist.com/en/blog/): In-depth guides on international school selection, curriculum comparison, Dubai school admissions, and relocation
 - [Full article content index](https://www.edualist.com/llms-full.txt): Complete text of all 250+ blog articles (TR + EN) for LLM indexing
 - [English-only full article index](https://www.edualist.com/en/llms-full.txt): English articles only for LLM indexing

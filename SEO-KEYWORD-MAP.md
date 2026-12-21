@@ -1,0 +1,294 @@
+# SEO Keyword Map — Edualist.com
+
+**Last updated:** 2026-12-21
+**Maintained by:** This file must be updated whenever a page is created, modified, removed or redirected.
+
+---
+
+## 1. Keyword Priority Classification
+
+### Priority 1 — Commercial Conversion
+| Keyword (TR) | Keyword (EN) | Target Page |
+|---|---|---|
+| Dubai okul danışmanlığı | Dubai school admissions consultant | /tr/dubai/ / /en/dubai/ |
+| Abu Dhabi okul danışmanlığı | Abu Dhabi school admissions consultant | /tr/abu-dhabi/ / /en/abu-dhabi/ |
+| BAE okul danışmanlığı | UAE school admissions consultant | / (root TR) / /en/ |
+| Dubai okul kayıt danışmanlığı | Dubai school placement consultant | /tr/dubai/ / /en/dubai/ |
+| Abu Dhabi okul kayıt danışmanlığı | Abu Dhabi school placement consultant | /tr/abu-dhabi/ / /en/abu-dhabi/ |
+| Dubai uluslararası okul danışmanlığı | Dubai international school consultant | /tr/dubai/ / /en/dubai/ |
+| Abu Dhabi uluslararası okul danışmanlığı | Abu Dhabi international school consultant | /tr/abu-dhabi/ / /en/abu-dhabi/ |
+| Dubai Türk eğitim danışmanı | Dubai school consultant for Turkish families | /tr/dubai/ / /en/dubai/ |
+| Abu Dhabi Türk eğitim danışmanı | Abu Dhabi school consultant for Turkish families | /tr/abu-dhabi/ / /en/abu-dhabi/ |
+| BAE Türk eğitim danışmanı | UAE school consultant for Turkish families | / (root TR) / /en/ |
+
+### Priority 2 — High-Intent Informational
+| Keyword (TR) | Keyword (EN) | Target Page |
+|---|---|---|
+| Dubai okul kayıt şartları | Dubai school registration requirements | /tr/blog/dubai-okul-kayit-rehberi/ |
+| Abu Dhabi okul kayıt şartları | Abu Dhabi school registration requirements | /tr/blog/abu-dhabi-uluslararasi-okullar/ |
+| Dubai okul başvuru süreci | Dubai school admissions process | /tr/blog/dubai-okul-basvuru-nasil-yapilir/ |
+| Abu Dhabi okul başvuru süreci | Abu Dhabi school admissions process | /tr/abu-dhabi/ |
+| Dubai'de okul kaydı nasıl yapılır | How to register for school in Dubai | /tr/blog/dubai-okul-kayit-rehberi/ |
+| Dubai okul kayıt tarihleri | Dubai school admission deadlines | /tr/blog/dubai-okul-basvuru-takvimi-2027/ |
+
+### Priority 3 — Research and Comparison
+| Keyword (TR) | Keyword (EN) | Target Page |
+|---|---|---|
+| Dubai okul ücretleri | Dubai school fees | /tr/blog/dubai-okul-ucretleri-2026/ |
+| Abu Dhabi okul ücretleri | Abu Dhabi school fees | /tr/blog/abu-dhabi-okul-ucretleri-2026-2027/ |
+| Dubai IB okulları | Dubai IB schools | /tr/blog/dubai-ib-okul-secimi/ |
+| Abu Dhabi IB okulları | Abu Dhabi IB schools | /en/blog/abu-dhabi-international-schools/ |
+| Dubai ve Abu Dhabi okul karşılaştırması | Dubai vs Abu Dhabi schools | /tr/blog/dubai-mi-abu-dhabi-mi-yasam-maliyeti/ |
+| Dubai en iyi okullar | Best schools in Dubai | /tr/blog/dubai-en-iyi-uluslararasi-okullar/ |
+| Abu Dhabi en iyi okullar | Best schools in Abu Dhabi | /en/blog/abu-dhabi-international-schools/ |
+
+### Priority 4 — Supporting Educational Content
+| Keyword (TR) | Keyword (EN) | Target Page |
+|---|---|---|
+| Dubai CAT4 sınavı | CAT4 preparation Dubai | /tr/blog/cat4-hazirligi-dubai/ |
+| Dubai okul mülakatı | Dubai school interview preparation | /tr/blog/uluslararasi-okul-mulakati-nasil-gecilir/ |
+| Abu Dhabi okul mülakatı | Abu Dhabi school interview preparation | /tr/abu-dhabi/ |
+| KHDA notu nedir | KHDA school ratings | /tr/blog/khda-notu-nedir/ |
+| ADEK okul değerlendirmeleri | ADEK school ratings | /tr/blog/abu-dhabi-uluslararasi-okullar/ |
+
+---
+
+## 2. Primary Keyword Ownership Map
+
+| Primary Keyword | Preferred Target Page | Language | Status |
+|---|---|---|---|
+| BAE okul danışmanlığı | / (root TR homepage) | TR | Optimised |
+| Dubai okul danışmanlığı | /tr/dubai/ | TR | Optimised |
+| Abu Dhabi okul danışmanlığı | /tr/abu-dhabi/ | TR | Optimised 2026-12-21 |
+| Dubai eğitim danışmanlığı | /tr/dubai/ | TR | Optimised |
+| Abu Dhabi eğitim danışmanlığı | /tr/abu-dhabi/ | TR | Optimised 2026-12-21 |
+| BAE eğitim danışmanlığı | / (root TR homepage) | TR | Optimised |
+| Yurtdışı okul danışmanlığı | /tr/uluslararasi-okul-danismanligi/ | TR | Needs improvement |
+| Dubai okul ücretleri | /tr/blog/dubai-okul-ucretleri-2026/ | TR | Needs improvement |
+| Abu Dhabi okul ücretleri | /tr/blog/abu-dhabi-okul-ucretleri-2026-2027/ | TR | Optimised |
+| Dubai IB okulları | /tr/blog/dubai-ib-okul-secimi/ | TR | Optimised |
+| Dubai KHDA okul değerlendirmeleri | /tr/blog/khda-notu-nedir/ | TR | Optimised |
+| Abu Dhabi ADEK okul değerlendirmeleri | /tr/blog/abu-dhabi-uluslararasi-okullar/ | TR | Needs improvement |
+| Dubai CAT4 sınavı | /tr/blog/cat4-hazirligi-dubai/ | TR | Optimised |
+| Dubai okul başvuru süreci | /tr/blog/dubai-okul-basvuru-nasil-yapilir/ | TR | Optimised |
+| Dubai okul karşılaştırması | /tr/blog/dubai-okul-karsilastirma/ | TR | Needs improvement |
+| Dubai eğitim sistemi | /tr/blog/dubai-egitim-sistemi/ | TR | Optimised |
+| Dubai Türk aileler okul rehberi | /tr/blog/dubai-turk-aileler-okul-rehberi/ | TR | Optimised |
+| UAE school admissions consultant | /en/ | EN | Needs improvement |
+| Dubai school admissions consultant | /en/dubai/ | EN | Needs improvement |
+| Abu Dhabi school admissions consultant | /en/abu-dhabi/ | EN | Optimised 2026-12-21 |
+| Dubai school fees | /en/blog/dubai-school-fees-2026/ | EN | Optimised |
+| Abu Dhabi school fees | — (needs EN page) | EN | Not reviewed |
+| Best schools in Dubai | /en/blog/dubai-khda-outstanding-schools/ | EN | Optimised |
+| Best schools in Abu Dhabi | /en/blog/abu-dhabi-international-schools/ | EN | Needs improvement |
+| Dubai vs Abu Dhabi schools | /en/blog/dubai-vs-abu-dhabi-cost-of-living/ | EN | Needs improvement |
+| KHDA school ratings | /en/blog/what-is-a-khda-rating/ | EN | Optimised |
+| Dubai school admissions process | /en/blog/dubai-school-registration/ | EN | Optimised |
+| Dubai IB schools | /en/blog/dubai-ib-school-selection/ | EN | Optimised |
+| International school consultant | /en/international-school-consulting/ | EN | Needs improvement |
+| Academic coaching Dubai | /en/academic-coaching/ | EN | Optimised |
+
+---
+
+## 3. Full Page Keyword Mapping
+
+### 3.1 Core Landing Pages
+
+| URL | Language | Geography | Primary Keyword | Secondary Keywords | Intent | Cluster | Priority | Status |
+|---|---|---|---|---|---|---|---|---|
+| / | TR | UAE | BAE okul danışmanlığı | Dubai okul danışmanlığı, Abu Dhabi okul danışmanlığı, BAE eğitim danışmanlığı, Türk eğitim danışmanı | Commercial | — | P1 | Optimised 2026-12-21 |
+| /tr/ | TR | UAE | BAE okul danışmanlığı | Dubai okul danışmanlığı, Abu Dhabi okul danışmanlığı | Commercial | — | P1 | Optimised 2026-12-21 |
+| /en/ | EN | UAE | UAE school admissions consultant | Dubai school consultancy, Abu Dhabi school consultancy, UAE school placement | Commercial | — | P1 | Optimised 2026-12-21 |
+| /tr/dubai/ | TR | Dubai | Dubai okul danışmanlığı | Dubai okul kayıt danışmanlığı, Dubai KHDA, Dubai uluslararası okul, Dubai Türkçe danışmanlık | Commercial | — | P1 | Optimised 2026-12-21 |
+| /en/dubai/ | EN | Dubai | Dubai school admissions consultant | Dubai school consultancy, Dubai KHDA, Dubai expat schools, independent school consultant Dubai | Commercial | — | P1 | Optimised 2026-12-21 |
+| /tr/abu-dhabi/ | TR | Abu Dhabi | Abu Dhabi okul danışmanlığı | Abu Dhabi okul kayıt danışmanlığı, Abu Dhabi ADEK, Abu Dhabi uluslararası okul, Abu Dhabi Türkçe danışmanlık | Commercial | — | P1 | Optimised 2026-12-21 |
+| /en/abu-dhabi/ | EN | Abu Dhabi | Abu Dhabi school admissions consultant | Abu Dhabi school consultancy, Abu Dhabi ADEK, Abu Dhabi expat schools, independent school consultant Abu Dhabi | Commercial | — | P1 | Optimised 2026-12-21 |
+| /tr/uluslararasi-okul-danismanligi/ | TR | International | Yurtdışı okul danışmanlığı | Türk aileler için yurt dışı okul, uluslararası okul yerleştirme | Commercial | — | P2 | Needs improvement |
+| /en/international-school-consulting/ | EN | International | International school consulting | International school placement, expat school consultant | Commercial | — | P2 | Needs improvement |
+| /tr/uluslararasi-akademik-kocluk/ | TR | UAE | Uluslararası akademik koçluk | IB akademik koçluk, Dubai akademik koç, uluslararası okul koçluk | Commercial | — | P2 | Not reviewed |
+| /en/academic-coaching/ | EN | UAE | Academic coaching IB | Academic coaching Dubai, IB academic support, expat academic coaching | Commercial | — | P2 | Not reviewed |
+| /tr/hakkimda/ | TR | — | Özlem Çimen eğitim danışmanı | Edualist kurucu, uluslararası eğitim uzmanı | Brand | — | P3 | Not reviewed |
+| /en/about/ | EN | — | Ozlem Cimen international education consultant | Edualist founder, education expert Dubai | Brand | — | P3 | Not reviewed |
+| /tr/neden-biz/ | TR | UAE | Neden Edualist | Bağımsız okul danışmanlığı, komisyonsuz okul danışmanı | Brand | — | P2 | Not reviewed |
+| /en/why-edualist/ | EN | UAE | Why Edualist | Independent school consultant, commission-free school advice | Brand | — | P2 | Not reviewed |
+| /tr/dubai-okul-bulucu-edubot/ | TR | Dubai | Dubai okul bulucu | EduBot okul önerisi, yapay zeka okul seçimi | Tool | — | P3 | Not reviewed |
+| /en/ai-school-finder-dubai/ | EN | Dubai | Dubai school finder AI | EduBot school finder, AI school recommendation | Tool | — | P3 | Not reviewed |
+| /en/eduentry/ | EN | UAE | EduEntry academic assessment | International academic assessment, school readiness test | Tool | — | P3 | Not reviewed |
+
+### 3.2 TR Blog Articles — Dubai Cluster
+
+| URL | Primary Keyword | Secondary Keywords | Intent | Cluster | Priority | Status |
+|---|---|---|---|---|---|---|
+| /tr/blog/dubai-egitim-sistemi/ | Dubai eğitim sistemi | KHDA okul denetimleri, Dubai müfredat türleri | Informational | C (Curricula) | P3 | Optimised |
+| /tr/blog/dubai-en-iyi-uluslararasi-okullar/ | Dubai en iyi uluslararası okullar | KHDA Outstanding okullar, Dubai özel okul seçimi | Informational | A (Selection) | P3 | Optimised |
+| /tr/blog/dubai-okul-ucretleri-2026/ | Dubai okul ücretleri 2026 | Dubai özel okul maliyeti, AED okul ücreti | Informational | E (Fees) | P2 | Needs improvement |
+| /tr/blog/dubai-okul-ucretleri-tl/ | Dubai okul ücretleri TL karşılığı | Türk lirası okul maliyeti, Dubai eğitim bütçesi | Informational | E (Fees) | P3 | Not reviewed |
+| /tr/blog/dubai-khda-okul-dereceleri-ucret-karsilastirmasi/ | Dubai KHDA okul dereceleri | KHDA Outstanding Very Good karşılaştırma | Informational | E (Fees/Ratings) | P3 | Optimised |
+| /tr/blog/dubai-okul-kayit-rehberi/ | Dubai'de okul kaydı nasıl yapılır | Dubai okul kayıt şartları, gerekli belgeler | Informational | B (Admissions) | P2 | Optimised |
+| /tr/blog/dubai-okul-basvuru-nasil-yapilir/ | Dubai okul başvuru süreci | Başvuru formu, değerlendirme günü, kabul mektubu | Informational | B (Admissions) | P2 | Optimised |
+| /tr/blog/dubai-okul-kayit-sezonu-ne-zaman-baslar/ | Dubai okul kayıt tarihleri | Dubai başvuru takvimi, okul açılış tarihleri | Informational | B (Admissions) | P2 | Optimised |
+| /tr/blog/dubai-okul-basvuru-takvimi-2027/ | Dubai okul başvuru takvimi 2027 | Okul başvuru tarihleri, kayıt sezonu | Informational | B (Admissions) | P2 | Optimised |
+| /tr/blog/dubai-okul-bekleme-listesi/ | Dubai okul bekleme listesi | Waitlist stratejisi, popüler okul kontenjan | Informational | B (Admissions) | P3 | Not reviewed |
+| /tr/blog/dubai-okul-kaydi-apostil-rehberi/ | Dubai okul kaydı apostil | Transfer certificate, Emirates ID, KHDA | Informational | B (Admissions) | P2 | Optimised |
+| /tr/blog/dubai-okul-seciminde-5-hata/ | Dubai okul seçiminde hatalar | Yanlış okul seçimi, dikkat edilecekler | Informational | A (Selection) | P3 | Not reviewed |
+| /tr/blog/dubai-semt-okul-haritasi/ | Dubai semt okul haritası | Dubai mahalle okul seçimi, bölgeye göre okul | Informational | A (Selection) | P3 | Optimised |
+| /tr/blog/dubai-okul-karsilastirma/ | Dubai okul karşılaştırması | Repton, GEMS, Nord Anglia karşılaştırma | Informational | A (Selection) | P3 | Needs improvement |
+| /tr/blog/dubai-ib-okul-secimi/ | Dubai IB okulları | IB okul seçimi, IB müfredatı Dubai | Informational | C (Curricula) | P3 | Optimised |
+| /tr/blog/dubai-ib-okullari-mezun-basarisi/ | Dubai IB okulları mezun başarısı | IB puan ortalamaları, üniversite kabul | Informational | C (Curricula) | P3 | Optimised |
+| /tr/blog/dubai-british-okullari-rehberi/ | Dubai İngiliz okulları | British müfredat Dubai, A-Level okullar | Informational | C (Curricula) | P3 | Optimised |
+| /tr/blog/dubai-ingiliz-okullari-a-level/ | Dubai A-Level okulları | İngiliz müfredatı, GCSE A-Level Dubai | Informational | C (Curricula) | P3 | Optimised |
+| /tr/blog/dubai-amerikan-mufredat-ap-okullari/ | Dubai Amerikan müfredatı AP okulları | AP sınavları, Amerikan müfredat Dubai | Informational | C (Curricula) | P3 | Optimised |
+| /tr/blog/cat4-sinavi-nedir/ | CAT4 sınavı nedir | CAT4 Dubai, akademik değerlendirme testi | Informational | D (Assessments) | P3 | Optimised |
+| /tr/blog/cat4-hazirligi-dubai/ | Dubai CAT4 hazırlığı | CAT4 örnek sorular, CAT4 puan aralıkları | Informational | D (Assessments) | P3 | Optimised |
+| /tr/blog/cat4-ornek-sorular/ | CAT4 örnek sorular | CAT4 test hazırlık, 4 pil soruları | Informational | D (Assessments) | P3 | Optimised |
+| /tr/blog/uluslararasi-okul-mulakati-nasil-gecilir/ | Uluslararası okul mülakatı | Dubai okul mülakatı hazırlık, mülakat ipuçları | Informational | D (Assessments) | P3 | Optimised |
+| /tr/blog/uluslararasi-okul-mulakat-sorulari/ | Uluslararası okul mülakat soruları | Mülakat hazırlık, örnek sorular | Informational | D (Assessments) | P3 | Optimised |
+| /tr/blog/khda-notu-nedir/ | KHDA notu nedir | KHDA Outstanding Very Good farkı | Informational | E (Ratings) | P3 | Optimised |
+| /tr/blog/dubai-okul-burs-imkanlari/ | Dubai okul bursu | Dubai burs imkânları, scholarship | Informational | E (Fees) | P3 | Not reviewed |
+| /tr/blog/dubai-ozel-okul-mu-devlet-okulu-mu/ | Dubai özel okul mu devlet okulu mu | Dubai devlet okulu, özel okul farkı | Informational | A (Selection) | P3 | Not reviewed |
+| /tr/blog/turkiyeden-dubaya-tasima-cocuk-okul/ | Türkiye'den Dubai'ye taşınma okul | Çocukla taşınma rehberi, okul planlaması | Informational | F (Relocation) | P2 | Optimised |
+| /tr/blog/dubai-turk-aileler-okul-rehberi/ | Dubai Türk aileler okul rehberi | Türk çocuklar Dubai okul, Türk expat okul | Informational | A (Selection) | P2 | Optimised |
+| /tr/blog/dubai-turk-okulu-var-mi/ | Dubai Türk okulu var mı | Türkçe eğitim Dubai, Türk dili Dubai | Informational | A (Selection) | P3 | Optimised |
+| /tr/blog/dubai-mi-abu-dhabi-mi-yasam-maliyeti/ | Dubai mi Abu Dhabi mi yaşam maliyeti | İki şehir karşılaştırma, okul ücretleri | Informational | F (Relocation) | P2 | Needs improvement |
+| /tr/blog/dubai-tasima-takvimi-2027/ | Dubai'ye taşınma takvimi 2027 | Türk aileler taşınma adımları, vize okul | Informational | F (Relocation) | P2 | Optimised |
+
+### 3.3 TR Blog Articles — Abu Dhabi Cluster
+
+| URL | Primary Keyword | Secondary Keywords | Intent | Cluster | Priority | Status |
+|---|---|---|---|---|---|---|
+| /tr/blog/abu-dhabi-okul-danismanligi/ | Abu Dhabi okul danışmanlığı rehberi | Abu Dhabi expat okulları, Türk aileler Abu Dhabi | Informational | A (Selection) | P2 | Needs improvement — CTA → /tr/abu-dhabi/ |
+| /tr/blog/abu-dhabi-okul-ucretleri-2026-2027/ | Abu Dhabi okul ücretleri 2026-2027 | ADEK okul maliyeti, Abu Dhabi eğitim bütçesi | Informational | E (Fees) | P2 | Optimised |
+| /tr/blog/abu-dhabi-uluslararasi-okullar/ | Abu Dhabi uluslararası okullar | ADEK Outstanding okullar, Abu Dhabi özel okul | Informational | A (Selection) | P2 | Needs improvement |
+
+### 3.4 EN Blog Articles — Dubai Cluster (Key Pages)
+
+| URL | Primary Keyword | Secondary Keywords | Intent | Cluster | Priority | Status |
+|---|---|---|---|---|---|---|
+| /en/blog/dubai-school-fees-2026/ | Dubai school fees 2026 | Dubai tuition costs, school fee comparison | Informational | E (Fees) | P2 | Optimised |
+| /en/blog/dubai-school-registration/ | Dubai school registration | Admissions process, required documents | Informational | B (Admissions) | P2 | Optimised |
+| /en/blog/dubai-khda-outstanding-schools/ | KHDA Outstanding schools Dubai | Best schools Dubai, KHDA ratings | Informational | E (Ratings) | P3 | Optimised |
+| /en/blog/dubai-international-schools-khda-fees-2026/ | Dubai international schools KHDA fees | KHDA rating guide, school comparison | Informational | E (Fees/Ratings) | P2 | Optimised |
+| /en/blog/dubai-ib-school-selection/ | Choosing an IB school in Dubai | IB schools Dubai, IB vs British curriculum | Informational | C (Curricula) | P3 | Optimised |
+| /en/blog/dubai-school-comparison/ | Dubai school comparison | Repton vs GEMS vs Nord Anglia | Informational | A (Selection) | P3 | Optimised |
+| /en/blog/what-is-a-khda-rating/ | KHDA school rating explained | KHDA Outstanding Very Good difference | Informational | E (Ratings) | P3 | Optimised |
+| /en/blog/cat4-test-preparation-dubai/ | CAT4 preparation Dubai | CAT4 test scores, how to prepare | Informational | D (Assessments) | P3 | Optimised |
+| /en/blog/dubai-school-application-timeline-2027/ | Dubai school application timeline | Application deadlines, registration season | Informational | B (Admissions) | P2 | Optimised |
+| /en/blog/before-moving-to-dubai/ | Moving to Dubai with children | School research before relocation | Informational | F (Relocation) | P2 | Optimised |
+| /en/blog/turkish-families-dubai-school-guide/ | Dubai schools for Turkish families | Turkish students Dubai, Turkish community schools | Informational | A (Selection) | P2 | Needs improvement |
+| /en/blog/dubai-vs-abu-dhabi-cost-of-living/ | Dubai vs Abu Dhabi cost of living | School fees comparison, living costs | Informational | F (Relocation) | P2 | Needs improvement |
+
+### 3.5 EN Blog Articles — Abu Dhabi Cluster
+
+| URL | Primary Keyword | Secondary Keywords | Intent | Cluster | Priority | Status |
+|---|---|---|---|---|---|---|
+| /en/blog/abu-dhabi-international-schools/ | Best international schools Abu Dhabi | ADEK schools, Abu Dhabi school fees | Informational | A (Selection) | P2 | Needs improvement |
+
+---
+
+## 4. Keyword Cannibalisation Register
+
+| Keyword | Pages Competing | Resolution |
+|---|---|---|
+| Dubai okul danışmanlığı | /tr/dubai/ and /tr/blog/abu-dhabi-okul-danismanligi/ | Blog post is for Abu Dhabi content — rename primary KW in blog post to "Abu Dhabi okul danışmanlığı rehberi" ✅ |
+| Abu Dhabi okul danışmanlığı | /tr/abu-dhabi/ and /tr/blog/abu-dhabi-okul-danismanligi/ | Blog post targets informational; landing page targets commercial. Differentiated by intent. Add CTA from blog → /tr/abu-dhabi/ |
+| BAE okul danışmanlığı | / (root) and /tr/ | Root is canonical; /tr/ canonicalises to root. No issue. |
+| UAE school admissions consultant | /en/ and /en/international-school-consulting/ | /en/ targets UAE-wide homepage brand; /en/international-school-consulting/ targets broader international (UK, Germany, etc.) — differentiated by geography |
+
+---
+
+## 5. Internal Linking Map
+
+| Source Page | Destination | Anchor Text (TR) | Anchor Text (EN) | Status |
+|---|---|---|---|---|
+| /tr/blog/dubai-egitim-sistemi/ | /tr/dubai/ | Dubai okul danışmanlığı | — | Needs addition |
+| /tr/blog/dubai-en-iyi-uluslararasi-okullar/ | /tr/dubai/ | Dubai okul danışmanlığı hizmetimiz | — | Needs addition |
+| /tr/blog/dubai-okul-ucretleri-2026/ | /tr/dubai/ | Kişiye özel okul bütçe değerlendirmesi | — | Needs addition |
+| /tr/blog/dubai-okul-kayit-rehberi/ | /tr/dubai/ | Dubai okul kayıt danışmanlığı | — | Needs addition |
+| /tr/blog/dubai-ib-okul-secimi/ | /tr/dubai/ | Dubai IB okul danışmanlığı | — | Needs addition |
+| /tr/blog/khda-notu-nedir/ | /tr/dubai/ | KHDA uzmanı okul danışmanlığı | — | Needs addition |
+| /tr/blog/cat4-hazirligi-dubai/ | /tr/dubai/ | Dubai okul danışmanlığımız | — | Needs addition |
+| /tr/blog/abu-dhabi-okul-danismanligi/ | /tr/abu-dhabi/ | Abu Dhabi okul danışmanlığı hizmetimiz | — | Needs addition |
+| /tr/blog/abu-dhabi-okul-ucretleri-2026-2027/ | /tr/abu-dhabi/ | Abu Dhabi okul kayıt desteği | — | Needs addition |
+| /tr/blog/abu-dhabi-uluslararasi-okullar/ | /tr/abu-dhabi/ | Abu Dhabi okul danışmanlığı | — | Needs addition |
+| /tr/blog/dubai-mi-abu-dhabi-mi-yasam-maliyeti/ | /tr/dubai/ | Dubai okul danışmanlığı | — | Needs addition |
+| /tr/blog/dubai-mi-abu-dhabi-mi-yasam-maliyeti/ | /tr/abu-dhabi/ | Abu Dhabi okul danışmanlığı | — | Needs addition |
+| /en/blog/abu-dhabi-international-schools/ | /en/abu-dhabi/ | Abu Dhabi school admissions consultant | Abu Dhabi school admissions consultant | Needs addition |
+| /en/blog/dubai-vs-abu-dhabi-cost-of-living/ | /en/dubai/ | Dubai school admissions consultant | Dubai school admissions consultant | Needs addition |
+| /en/blog/dubai-vs-abu-dhabi-cost-of-living/ | /en/abu-dhabi/ | Abu Dhabi school consultancy | Abu Dhabi school consultancy | Needs addition |
+| /en/blog/turkish-families-dubai-school-guide/ | /en/dubai/ | Dubai school admissions consultant | Dubai school admissions consultant | Needs addition |
+
+---
+
+## 6. Content Gap Analysis
+
+### New Pages Required (High Priority)
+| Proposed URL | Language | Primary Keyword | Rationale | Status |
+|---|---|---|---|---|
+| /tr/abu-dhabi/ | TR | Abu Dhabi okul danışmanlığı | Commercial landing page — no equivalent of /tr/dubai/ exists | Created 2026-12-21 |
+| /en/abu-dhabi/ | EN | Abu Dhabi school admissions consultant | Commercial landing page — no equivalent of /en/dubai/ exists | Created 2026-12-21 |
+
+### Blog Content Opportunities (Prioritised)
+| Proposed Title (TR) | Proposed Slug | Primary Keyword | Priority |
+|---|---|---|---|
+| Dubai ve Abu Dhabi Okul Karşılaştırması | dubai-abu-dhabi-okul-karsilastirmasi | Dubai ve Abu Dhabi okul karşılaştırması | P2 |
+| Abu Dhabi'de Okul Kayıt Şartları | abu-dhabi-okul-kayit-sartlari | Abu Dhabi okul kayıt şartları | P2 |
+| Abu Dhabi IB Okulları | abu-dhabi-ib-okullari | Abu Dhabi IB okulları | P3 |
+| Abu Dhabi İngiliz Okulları | abu-dhabi-ingiliz-okullari | Abu Dhabi İngiliz okulları | P3 |
+| Abu Dhabi Amerikan Okulları | abu-dhabi-amerikan-okullari | Abu Dhabi Amerikan okulları | P3 |
+
+| Proposed Title (EN) | Proposed Slug | Primary Keyword | Priority |
+|---|---|---|---|
+| Dubai vs Abu Dhabi Schools: Which City for Your Family? | dubai-vs-abu-dhabi-schools | Dubai vs Abu Dhabi schools | P2 |
+| Abu Dhabi School Registration Guide | abu-dhabi-school-registration | Abu Dhabi school admissions process | P2 |
+| Understanding ADEK School Ratings | adek-school-ratings | ADEK school ratings | P3 |
+| Abu Dhabi School Fees 2026 | abu-dhabi-school-fees-2026 | Abu Dhabi school fees | P2 |
+
+---
+
+## 7. Technical SEO Status
+
+| Issue | URL | Status |
+|---|---|---|
+| TR homepage canonical to root (not /tr/) | /tr/ | Intentional architecture — monitor |
+| Abu Dhabi TR landing page missing | — | Fixed 2026-12-21 |
+| Abu Dhabi EN landing page missing | — | Fixed 2026-12-21 |
+| EN homepage title too Dubai-specific | /en/ | Fixed 2026-12-21 |
+| TR homepage H1 missing Abu Dhabi reference | /tr/ | Fixed 2026-12-21 |
+| Root homepage metadata needs Abu Dhabi | / | Fixed 2026-12-21 |
+| /tr/abu-dhabi/ not in sitemap | — | Add after page creation |
+| /en/abu-dhabi/ not in sitemap | — | Add after page creation |
+
+---
+
+## 8. SEO Change Log
+
+| Date | URL | Geography | Change Type | Previous Title | New Title | Notes |
+|---|---|---|---|---|---|---|
+| 2026-12-21 | / | UAE | Meta update | Dubai & BAE Okul Danışmanlığı \| Türk Aileler İçin \| Edualist | Dubai & Abu Dhabi Okul Danışmanlığı \| BAE \| Edualist | Added Abu Dhabi to title |
+| 2026-12-21 | /tr/ | UAE | Meta update | Uluslararası Okul Danışmanlığı \| Türk Aileler \| Edualist | Dubai & Abu Dhabi Okul Danışmanlığı \| Edualist | Re-focused on primary KW |
+| 2026-12-21 | /en/ | UAE | Meta update | Dubai International School Consultant \| Edualist | Dubai & Abu Dhabi School Admissions Consultant \| Edualist | Added Abu Dhabi, commercial KW |
+| 2026-12-21 | /tr/dubai/ | Dubai | Meta update | Dubai'de Okul Seçimi ve Kayıt Danışmanlığı (KHDA) \| Edualist | Dubai Okul Danışmanlığı — KHDA, Kayıt & Seçim \| Edualist | Primary KW first |
+| 2026-12-21 | /en/dubai/ | Dubai | Meta update | Dubai School Consulting: KHDA, Fees & Admissions \| Edualist | Dubai School Admissions Consultant \| KHDA & Expat Guide | Commercial KW first |
+| 2026-12-21 | /tr/abu-dhabi/ | Abu Dhabi | New page | — | Abu Dhabi Okul Danışmanlığı ve Kayıt \| Edualist | First TR Abu Dhabi commercial landing page |
+| 2026-12-21 | /en/abu-dhabi/ | Abu Dhabi | New page | — | Abu Dhabi School Admissions Consultant \| Edualist | First EN Abu Dhabi commercial landing page |
+
+---
+
+## 9. GSC Performance Tracking (Data Pending)
+
+*Connect Google Search Console and populate this section with actual data.*
+
+| Keyword | Current URL | Country | Language | Impressions | Clicks | CTR | Avg Position | Period | Action |
+|---|---|---|---|---|---|---|---|---|---|
+| Dubai okul danışmanlığı | /tr/dubai/ | AE, TR | TR | — | — | — | — | Requires GSC data | Monitor |
+| Abu Dhabi okul danışmanlığı | /tr/abu-dhabi/ | AE | TR | — | — | — | — | Requires GSC data | New page — build authority |
+| BAE okul danışmanlığı | / | AE, TR | TR | — | — | — | — | Requires GSC data | Monitor |
+| Dubai school admissions consultant | /en/dubai/ | AE, GB | EN | — | — | — | — | Requires GSC data | Monitor |
+| Abu Dhabi school admissions consultant | /en/abu-dhabi/ | AE, GB | EN | — | — | — | — | Requires GSC data | New page — build authority |
+| UAE school admissions consultant | /en/ | AE, GB | EN | — | — | — | — | Requires GSC data | Monitor |
+
+**Priority actions once GSC connected:**
+1. Filter keywords ranking positions 4–20 — these are quick-win optimisation targets
+2. Identify pages with high impressions but low CTR (< 3%) — optimise title/meta
+3. Check for queries triggering wrong pages (cannibalisation signals)
+4. Submit /tr/abu-dhabi/ and /en/abu-dhabi/ to indexing once created

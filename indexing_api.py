@@ -35,6 +35,14 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 21 Aralık 2026 — New Abu Dhabi landing pages + SEO updates (TR/EN homepages, Dubai pages, blog CTAs)
+    "https://www.edualist.com/tr/abu-dhabi/",
+    "https://www.edualist.com/en/abu-dhabi/",
+    "https://www.edualist.com/tr/blog/abu-dhabi-okul-danismanligi/",
+    "https://www.edualist.com/tr/blog/abu-dhabi-okul-ucretleri-2026-2027/",
+    "https://www.edualist.com/tr/blog/abu-dhabi-uluslararasi-okullar/",
+    "https://www.edualist.com/en/blog/abu-dhabi-international-schools/",
+
     # 21 Aralık 2026 — Section 2 SEO: en/ title+H1+credentials+testimonials; consulting page credentials
     "https://www.edualist.com/en/",
     "https://www.edualist.com/en/international-school-consulting/",
