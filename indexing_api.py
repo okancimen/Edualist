@@ -35,6 +35,14 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 21 Aralık 2026 — Recommendation #5: school transfer pages + hub page optimizations (brand tagline, 20yr experience, Service schema, FAQs, blog CTAs)
+    "https://www.edualist.com/tr/dubai/okul-degistirme/",
+    "https://www.edualist.com/en/dubai/school-transfer/",
+    "https://www.edualist.com/tr/dubai/",
+    "https://www.edualist.com/en/dubai/",
+    "https://www.edualist.com/tr/abu-dhabi/",
+    "https://www.edualist.com/en/abu-dhabi/",
+
     # 21 Aralık 2026 — New Abu Dhabi landing pages + SEO updates (TR/EN homepages, Dubai pages, blog CTAs)
     "https://www.edualist.com/tr/abu-dhabi/",
     "https://www.edualist.com/en/abu-dhabi/",
