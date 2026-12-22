@@ -7,7 +7,7 @@
   "auth": {
     "type": "none"
   },
-  "logo_url": "https://www.edualist.com/assets/img/logo.png",
+  "logo_url": "https://www.edualist.com/assets/favicon_180x180.png",
   "contact_email": "ozlem@edualist.com",
   "legal_info_url": "https://www.edualist.com/en/about",
   "resources": {
@@ -18,5 +18,5 @@
     "ai_catalog": "https://www.edualist.com/ai-catalog.json",
     "sitemap": "https://www.edualist.com/sitemap.xml"
   },
-  "updated_at": "2026-12-14"
+  "updated_at": "2026-12-23"
 }
