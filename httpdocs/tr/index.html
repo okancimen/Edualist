@@ -1126,7 +1126,8 @@
   <!-- Script File -->
   <script src="../app.js?v=20261010" defer></script>
   <!-- Structured Data -->
-  <script type="application/ld+json">{
+  <script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -1135,7 +1136,7 @@
         "EducationalOrganization",
         "ProfessionalService"
       ],
-      "@id": "https://www.edualist.com/#business",
+      "@id": "https://www.edualist.com/#organization",
       "name": "Edualist",
       "description": "Uluslararası okul seçimi ve veli-öğrenci koçluğu. Yurt dışına taşınan Türk aileler için uzman danışmanlık.",
       "url": "https://www.edualist.com",
@@ -1149,7 +1150,10 @@
       ],
       "telephone": "+971502709379",
       "priceRange": "3.500–7.000 AED",
-      "availableLanguage": ["Turkish", "English"],
+      "availableLanguage": [
+        "Turkish",
+        "English"
+      ],
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Dubai",
@@ -1220,26 +1224,38 @@
       "jobTitle": "Uluslararası Eğitim Danışmanı ve Koç",
       "url": "https://www.edualist.com/hakkimda/",
       "worksFor": {
-        "@id": "https://www.edualist.com/#business"
+        "@id": "https://www.edualist.com/#organization"
       },
       "workedFor": [
         {
           "@type": "Organization",
           "name": "IICS — Istanbul International Community School",
           "description": "İngilizce Bölüm Başkanı ve Yönetici — Dubai",
-          "address": { "@type": "PostalAddress", "addressLocality": "Dubai", "addressCountry": "AE" }
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Dubai",
+            "addressCountry": "AE"
+          }
         },
         {
           "@type": "Organization",
           "name": "ENKA Okulları",
           "description": "İngilizce Bölüm Başkanı — İstanbul",
-          "address": { "@type": "PostalAddress", "addressLocality": "İstanbul", "addressCountry": "TR" }
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "İstanbul",
+            "addressCountry": "TR"
+          }
         },
         {
           "@type": "Organization",
           "name": "TED İstanbul Koleji",
           "description": "İngilizce Öğretmeni — İstanbul",
-          "address": { "@type": "PostalAddress", "addressLocality": "İstanbul", "addressCountry": "TR" }
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "İstanbul",
+            "addressCountry": "TR"
+          }
         }
       ],
       "description": "20+ yıl eğitim deneyimi (TED İstanbul Koleji, ENKA Okulları, IICS). 5 ülkede çocuk yetiştiren expatriyat anne. Uluslararası Pazarlama MBA'ine sahip. IB, EAL ve Çocuk Koruma sertifikalı.",
@@ -1269,7 +1285,7 @@
     },
     {
       "@type": "WebSite",
-      "@id": "https://www.edualist.com/tr/#website",
+      "@id": "https://www.edualist.com/#website",
       "url": "https://www.edualist.com",
       "name": "Edualist",
       "description": "Uluslararası okul seçimi ve uluslararası eğitim danışmanlığı — Dubai'deki Türk aileler için",
@@ -1301,14 +1317,20 @@
       }
     },
     {
-      "@type": ["Service", "ProfessionalService"],
+      "@type": [
+        "Service",
+        "ProfessionalService"
+      ],
       "name": "Akademik Koçluk & Özel Ders Desteği",
       "serviceType": "Akademik Koçluk",
       "description": "Uluslararası okullara geçen ilköğretim ve ortaöğretim öğrencileri için EAL desteği, stratejik çalışma planlaması ve adaptasyon koçluğu.",
       "provider": {
-        "@id": "https://www.edualist.com/#business"
+        "@id": "https://www.edualist.com/#organization"
       },
-      "availableLanguage": ["Turkish", "English"],
+      "availableLanguage": [
+        "Turkish",
+        "English"
+      ],
       "url": "https://www.edualist.com/#services",
       "offers": {
         "@type": "Offer",
@@ -1320,14 +1342,20 @@
       }
     },
     {
-      "@type": ["Service", "ProfessionalService"],
+      "@type": [
+        "Service",
+        "ProfessionalService"
+      ],
       "name": "Uluslararası Okul Danışmanlığı",
       "serviceType": "Uluslararası Okul Yerleştirme",
       "description": "Yurt dışına taşınan aileler için derinlemesine öğrenci değerlendirmesi, müfredat rehberliği, okul kısa listesi (en fazla 4 okul) ve kabul başvuru desteği.",
       "provider": {
-        "@id": "https://www.edualist.com/#business"
+        "@id": "https://www.edualist.com/#organization"
       },
-      "availableLanguage": ["Turkish", "English"],
+      "availableLanguage": [
+        "Turkish",
+        "English"
+      ],
       "url": "https://www.edualist.com/#services",
       "offers": {
         "@type": "Offer",
@@ -1339,28 +1367,10 @@
       }
     }
   ]
-}</script>
+}
+</script>
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "@id": "https://www.edualist.com/#website",
-    "name": "Edualist",
-    "url": "https://www.edualist.com",
-    "description": "Türk ailelere uluslararası okul seçimi ve eğitim danışmanlığı",
-    "inLanguage": ["tr", "en"],
-    "publisher": { "@id": "https://www.edualist.com/#business" },
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": {
-        "@type": "EntryPoint",
-        "urlTemplate": "https://www.edualist.com/blog/?q={search_term_string}"
-      },
-      "query-input": "required name=search_term_string"
-    }
-  }
-  </script>
+  
 
   <script type="application/ld+json">
   {
@@ -1430,28 +1440,35 @@
   </script>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Aylık Ücretsiz Uluslararası Okul Danışmanlık Webinarı",
-    "description": "Her ayın son Çarşambası gerçekleştirilen, uluslararası okul seçimi, müfredat karşılaştırması ve yurt dışı eğitim geçişi konularında Özlem Çimen ile canlı, ücretsiz online buluşma.",
-    "startDate": "2026-09-30T20:00:00+04:00",
-    "endDate": "2026-09-30T21:00:00+04:00",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
-    "isAccessibleForFree": true,
-    "location": { "@type": "VirtualLocation", "url": "https://www.edualist.com/#webinar" },
-    "organizer": { "@type": "Person", "name": "Özlem Çimen", "url": "https://www.edualist.com/neden-biz/" },
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "TRY",
-      "availability": "https://schema.org/InStock",
-      "url": "https://www.edualist.com/#webinar"
-    },
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Aylık Ücretsiz Uluslararası Okul Danışmanlık Webinarı",
+  "description": "Her ayın son Çarşambası gerçekleştirilen, uluslararası okul seçimi, müfredat karşılaştırması ve yurt dışı eğitim geçişi konularında Özlem Çimen ile canlı, ücretsiz online buluşma.",
+  "startDate": "2027-01-28T20:00:00+04:00",
+  "endDate": "2027-01-28T21:00:00+04:00",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+  "isAccessibleForFree": true,
+  "location": {
+    "@type": "VirtualLocation",
     "url": "https://www.edualist.com/#webinar"
-  }
-  </script>
+  },
+  "organizer": {
+    "@type": "Person",
+    "name": "Özlem Çimen",
+    "url": "https://www.edualist.com/neden-biz/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "TRY",
+    "availability": "https://schema.org/InStock",
+    "url": "https://www.edualist.com/#webinar"
+  },
+  "url": "https://www.edualist.com/#webinar"
+}
+</script>
 <script>
   window.setLang = function (l) {
     if (l === document.documentElement.lang) return;
