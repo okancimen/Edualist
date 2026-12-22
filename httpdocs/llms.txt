@@ -1,6 +1,6 @@
 # Edualist
 
-Son Güncelleme: 2026-12-19
+Son Güncelleme: 2026-12-23
 
 > Yurt dışına taşınan Türk aileler için uluslararası okul danışmanlığı ve ebeveyn-öğrenci koçluğu. Kurucu: Özlem Çimen, Dubai.
 
@@ -636,6 +636,21 @@ C: Evet. Türkiye'de yurt dışından dönen öğrenciler için "yurtiçi nakil"
 
 **S: A-Level ile Türkiye üniversitelerine başvurulabilir mi?**
 C: Evet. A-Level diplomaları YÖK tarafından tanınmakta ve denklik belgesi alınabilmektedir. Oxbridge, İngiltere ya da uluslararası üniversiteler için hazırlanan A-Level öğrencileri, IB öğrencileriyle aynı YÖK denklik sürecine tabidir. Devlet üniversitesi için ek olarak YÖS veya eşdeğer sınav şartı aranabilir; vakıf üniversiteleri daha esnektir. Kaynak: Edualist Müfredat Karşılaştırma Rehberi.
+
+**S: Abu Dhabi'deki en iyi uluslararası okullar hangileri?**
+C: 2023-24 ADEK denetiminde üst derecelendirme alan başlıca okullar: Cranleigh Abu Dhabi, Raha International School (RIS), Abu Dhabi International School (ADIS), GEMS World Academy Abu Dhabi, Yas American School ve Al Muna Academy. ADEK, Dubai'deki KHDA'ya karşılık gelen Abu Dhabi okul denetim kurumudur. Kaynak: Edualist, ADEK 2023-24.
+
+**S: Abu Dhabi ile Dubai okul seçimi nasıl karşılaştırılmalı?**
+C: Dubai 200+ uluslararası okula kıyasla Abu Dhabi'de ~80 okul bulunur. Abu Dhabi genel olarak yaklaşık %14 daha uygun maliyetlidir (kira, gıda, ulaşım). İşveren Abu Dhabi'de ise okul da orada seçilmeli; günlük Dubai–Abu Dhabi ulaşımı okul çağındaki çocuklar için pratik değildir. Abu Dhabi'de Türk expat topluluğu daha küçük olmakla birlikte Khalifa City, Al Raha ve Yas Island'da yoğunlaşmaktadır. Kaynak: Edualist Dubai–Abu Dhabi Karşılaştırma Rehberi.
+
+**S: Abu Dhabi'de ADEK nedir ve okul seçimini nasıl etkiler?**
+C: ADEK (Abu Dhabi Department of Education and Knowledge), Abu Dhabi'nin okul denetim ve lisans kurumudur; Dubai'deki KHDA'nın karşılığıdır. ADEK denetim raporlarına adek.gov.ae adresinden ulaşılabilir. Denetim sonuçları okul kalitesini değerlendirmede KHDA raporları kadar güvenilir bir referanstır. Edualist, Abu Dhabi okul seçiminde ADEK verilerini temel alır. Kaynak: Edualist Abu Dhabi Okul Danışmanlığı.
+
+**S: Abu Dhabi'de okul ücretleri ne kadar?**
+C: ADEK denetiminde üst derecelendirme alan okullarda yıllık eğitim ücreti AED 20.000–90.000 arasında değişir. Cranleigh Abu Dhabi ve GEMS World Academy Abu Dhabi üst kademe; ADIS ve Al Muna Academy orta-üst fiyat aralığındadır. Abu Dhabi ücretleri Dubai'deki muadillerine göre genellikle %10–15 daha düşüktür. Kaynak: Edualist Abu Dhabi Okul Ücreti Rehberi 2026.
+
+**S: Abu Dhabi'de hangi semtler expat aileler için okul açısından uygundur?**
+C: Khalifa City A okullara ve havalimanına yakınlığıyla popülerdir. Al Raha Beach ve Al Raha Gardens, Raha International School'a yakındır. Yas Island, Yas American School ve yeni gelişmeleriyle öne çıkmaktadır. Al Reem Island, şehir merkezine yakın ve iyi ulaşım bağlantısına sahip bir alternatiftir. Kaynak: Edualist Abu Dhabi Semt ve Okul Rehberi.
 
 ## Türkçe Sık Sorulan Sorular
 
