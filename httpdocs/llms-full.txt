@@ -2570,7 +2570,7 @@ Language: Turkish
 Published: 2026-06-07
 Updated: 2026-06-07
 
-Bu soruyu son yıllarda yüzlerce Türk aileden duydum. WhatsApp gruplarında, Dubai'deki kahve sohbetlerinde, Singapur'dan arayan annelerden, Londra'ya yeni taşınan babalardan. Ve her seferinde aynı şeyi söylüyorum: çocuğumu yurt dışında okutmalı mıyım sorusunun doğru ya da yanlış bir cevabı yok. Ama iyi sorular var.
+Bu soruyu son yıllarda onlarca Türk aileden duydum. WhatsApp gruplarında, Dubai'deki kahve sohbetlerinde, Singapur'dan arayan annelerden, Londra'ya yeni taşınan babalardan. Ve her seferinde aynı şeyi söylüyorum: çocuğumu yurt dışında okutmalı mıyım sorusunun doğru ya da yanlış bir cevabı yok. Ama iyi sorular var.
 
           Türkiye İstatistik Kurumu (TÜİK) verilerine göre yurt dışında yaşayan Türk vatandaşı sayısı 5,5 milyonu aşmış durumda; son göç raporları 25-44 yaş arası nitelikli iş gücünün en hızlı büyüyen göçmen segmentini oluşturduğunu ortaya koyuyor. Bu da demek oluyor ki yurt dışında eğitim artık bir lüks değil, milyonlarca Türk ailenin gündelik gerçekliği (bkz. Türkiye her yıl 46.000 çocuğunu yurt dışına gönderiyor). Bu rehberde, romantizmden arınmış ve içten içe gerçek olan şeyleri konuşacağız.
 
@@ -2829,7 +2829,7 @@ Bu soruyu son yıllarda yüzlerce Türk aileden duydum. WhatsApp gruplarında, D
 
         
         
-            I've heard this question from hundreds of Turkish families over the years — in WhatsApp groups, over coffee in Dubai, from mothers calling from Singapore, from fathers who just moved to London. And every time I say the same thing: there is no right or wrong answer to "should I send my child abroad?" But there are good questions to ask.
+            I've heard this question from dozens of Turkish families over the years — in WhatsApp groups, over coffee in Dubai, from mothers calling from Singapore, from fathers who just moved to London. And every time I say the same thing: there is no right or wrong answer to "should I send my child abroad?" But there are good questions to ask.
 
             According to TÜİK, more than 5.5 million Turkish citizens now live outside Turkey — and recent migration data show the fastest-growing segment is skilled professionals aged 25–44. International schooling is no longer a niche choice; it is an everyday reality for millions of Turkish families. This guide cuts through the romanticism and gets to the truth.
 
@@ -3103,7 +3103,7 @@ Updated: 2026-06-10
 
           Bu soruyu aileler genellikle çok geç soruyor. Vizeler çıkmış, okul kaydı yapılmış, uçak bileti alınmış — o noktada "hazır mı?" sorusu sorulmaz, çünkü geri dönüş yok gibi hissettiriyor. Oysa bu soruyu en az altı ay önce sormak, geçişi başarıyla tamamlamanın en önemli adımı.
 
-          Yıllar içinde yüzlerce aileyle çalışırken şunu öğrendim: hazırlıklı bir çocuk ile hazırlıksız bir çocuk arasındaki fark, zekayla değil — hazırlıkla ilgili. Ve iyi haber: hazırlık öğretilebilir.
+          Yıllar içinde onlarca aileyle çalışırken şunu öğrendim: hazırlıklı bir çocuk ile hazırlıksız bir çocuk arasındaki fark, zekayla değil — hazırlıkla ilgili. Ve iyi haber: hazırlık öğretilebilir.
 
           
             Özlem Çimen — Koçtan not
@@ -4320,7 +4320,7 @@ KHDA Inclusive Education Policy: all licensed Dubai private schools must make re
 
 Overseas diagnosis: submit with certified English translation; schools may use directly or request Dubai re-evaluation (AED 2,500–5,000).
 
-Disclosure timing: not legally required at application stage. Strategy: apply normally, receive acceptance, then request LSC meeting before formal enrolment.
+Disclosure: A diagnosis is not a condition of admission, and Dubai schools cannot refuse a child because of special needs. We recommend sharing your child's needs and reports early, before you accept a place, so you can check what support the school really offers. If a school refuses admission, ask for the reason in writing; it must report the refusal to KHDA.
 
 Top SEN schools: GEMS Wellington, Greenfield Community School, Repton Dubai, Brighton College Dubai, Dubai British School, Swiss International Scientific School, ASD (gifted GATE), Raffles World Academy.
 
@@ -4348,7 +4348,7 @@ KHDA Kapsayıcı Eğitim Politikası kapsamında Dubai'deki özel okullar özel 
 
 Türkiye'den belge: Türkçe tanı raporunu İngilizce noter onaylı tercümesiyle sunun. Okul kendi değerlendirmesini yapabilir.
 
-Bildirim zamanlaması: Başvuruda bildirme zorunlu değil. Stratejik yaklaşım: kabul sonrası LSC görüşmesi.
+Bildirim: Tanı, okula kabulün şartı değildir ve Dubai'deki okullar bir çocuğu özel gereksinimi nedeniyle reddedemez. Çocuğunuzun ihtiyaçlarını ve raporlarını erkenden, yeri kabul etmeden önce paylaşmanızı öneriyoruz; böylece okulun gerçekte hangi desteği sunduğunu görebilirsiniz. Okul kaydı reddederse gerekçeyi yazılı isteyin; okul bu reddi KHDA'ya bildirmek zorundadır.
 
 Öne çıkan okullar: GEMS Wellington, Repton, Brighton College Dubai, Dubai British School, Swiss International Scientific School, ASD, Greenfield Community School.
 
@@ -7358,7 +7358,7 @@ Dubai'ye taşınmaya karar verdiğinizde aklınıza gelen ilk sorulardan biri mu
 
           Ve hemen ardından gelen ikinci soru: "Dubai'de Türk okulu var mı?"
 
-          Bu soruyu yüzlerce Türk aileden duydum. Cevabı ilk öğrendiğimde ben de şaşırmıştım. Çünkü Dubai'de Hintlilerin okulu var, Pakistanlıların okulu var, Fransızların okulu var. Ama Türk müfredatıyla eğitim veren tek bir okul bile yok.
+          Bu soruyu onlarca Türk aileden duydum. Cevabı ilk öğrendiğimde ben de şaşırmıştım. Çünkü Dubai'de Hintlilerin okulu var, Pakistanlıların okulu var, Fransızların okulu var. Ama Türk müfredatıyla eğitim veren tek bir okul bile yok.
 
           Bu yazıda size bu gerçeği ve — daha önemlisi — bununla nasıl başa çıkacağınızı anlatacağım.
 
@@ -7464,7 +7464,7 @@ Dubai'ye taşınmaya karar verdiğinizde aklınıza gelen ilk sorulardan biri mu
 
           And the question that follows almost immediately: "Is there a Turkish school in Dubai?"
 
-          I've heard this from hundreds of Turkish families. I was surprised myself when I first learned the answer. Because Dubai has Indian schools, Pakistani schools, French schools. But there isn't a single school teaching the Turkish curriculum.
+          I've heard this from dozens of Turkish families. I was surprised myself when I first learned the answer. Because Dubai has Indian schools, Pakistani schools, French schools. But there isn't a single school teaching the Turkish curriculum.
 
           In this post, I'll walk you through this reality — and more importantly, what to do about it.
 
@@ -8557,7 +8557,7 @@ Yurt dışına taşınan Türk ailelerle yaptığım her görüşmede — Dubai'
 
 ## Benim Danışmanlık Pratiğimde Eduentry
 
-          Yüzlerce Türk aileyle çalışırken fark ettim ki "hangi okul" sorusu aslında "hangi seviye" sorusunu içeriyor. Ve "hangi seviye" sorusu, elinde veri olmadan cevaplanamıyor. Eduentry'yi şu dört durumda öneriyorum:
+          Onlarca Türk aileyle çalışırken fark ettim ki "hangi okul" sorusu aslında "hangi seviye" sorusunu içeriyor. Ve "hangi seviye" sorusu, elinde veri olmadan cevaplanamıyor. Eduentry'yi şu dört durumda öneriyorum:
 
           Yurt dışına taşınmadan önce: Mevcut seviyeyi netleştirmek, hangi ülkeye gidilirse gidilsin doğru okul kademesine ve programına yerleştirme kararını kolaylaştırıyor. Boşlukları görmek, taşınmadan önce kapatma fırsatı veriyor.
 
@@ -8779,7 +8779,7 @@ Yurt dışına taşınan Türk ailelerle yaptığım her görüşmede — Dubai'
 
 ## Eduentry in My Consulting Practice
 
-          After working with hundreds of Turkish families, I've noticed that the question "which school?" actually contains the question "which level?" — and "which level?" can't be answered without data in hand. I recommend Eduentry in these four situations:
+          After working with dozens of Turkish families, I've noticed that the question "which school?" actually contains the question "which level?" — and "which level?" can't be answered without data in hand. I recommend Eduentry in these four situations:
 
           Before relocating abroad: Establishing your child's current level makes it much easier to decide on the right school year and programme, wherever you're moving. Seeing the gaps gives you the chance to close them before you go.
 
@@ -10383,7 +10383,7 @@ Dubai'ye taşınmaya karar verdiniz. Vizeler tamam, ev bulundu, işler ayarland�
 
           İngilizcesi yetersiz çocuklar Dubai okullarında her gün başarıyla uyum sağlıyor. Bunun için iki şey şart: doğru okul ve bilinçli bir aile.
 
-          Doğru okulu bulmak — çocuğunuzun yaşına, karakterine ve ihtiyaçlarına göre — tam olarak Edualist'in yaptığı iş. Yüzlerce Türk ailenin bu süreci yaşamasına tanıklık ettim ve her birinde en kritik fark, okul seçiminde yapılan hazırlıktan geldi.
+          Doğru okulu bulmak — çocuğunuzun yaşına, karakterine ve ihtiyaçlarına göre — tam olarak Edualist'in yaptığı iş. Onlarca Türk ailenin bu süreci yaşamasına tanıklık ettim ve her birinde en kritik fark, okul seçiminde yapılan hazırlıktan geldi.
 
           Eğer "nereden başlayacağım" diyorsanız, benimle konuşun. Ücretsiz bir görüşme ayarlayalım.
 
@@ -10493,7 +10493,7 @@ Dubai'ye taşınmaya karar verdiniz. Vizeler tamam, ev bulundu, işler ayarland�
 
           Children with limited English successfully adapt to Dubai schools every day. Two things are required: the right school and an informed family.
 
-          Finding the right school — matched to your child's age, character and needs — is exactly what Edualist does. I have witnessed hundreds of Turkish families navigate this process, and in every single case the most critical difference came from the preparation made in choosing the school.
+          Finding the right school — matched to your child's age, character and needs — is exactly what Edualist does. I have witnessed dozens of Turkish families navigate this process, and in every single case the most critical difference came from the preparation made in choosing the school.
 
           If you're asking "where do I start?" — reach out. Let's arrange a free consultation.
 
@@ -14857,7 +14857,7 @@ Updated: 2026-06-09
             uluslararası okul zorlukları
           
 
-          Yıllar içinde yüzlerce Türk aileyle çalıştım. Ve hepsinin geçiş sürecinde yaşadığı zorluklar şaşırtıcı derecede benzer. Sistem bilmezliğinden başlayıp kimlik bunalımına uzanan bu zorluklar, önceden bilinseydi çok daha kolay atlatılabilirdi.
+          Yıllar içinde onlarca Türk aileyle çalıştım. Ve hepsinin geçiş sürecinde yaşadığı zorluklar şaşırtıcı derecede benzer. Sistem bilmezliğinden başlayıp kimlik bunalımına uzanan bu zorluklar, önceden bilinseydi çok daha kolay atlatılabilirdi.
 
           Bu yazıda hem kendi expatriyat annelik deneyimimden hem de 20 yılı aşkın danışmanlık birikimimden yola çıkarak bu geçişin gerçek yüzünü anlatıyorum. Romantizm yok, gerçekler var.
 
@@ -15134,7 +15134,7 @@ Updated: 2026-06-09
 
           This article is currently available in Turkish. Switch the language toggle above to TR to read the full guide, or book a free session with Özlem Çimen for personalised guidance in English.
 
-          Summary: Over years of working with hundreds of Turkish families, Özlem Çimen has identified 7 recurring challenges in transitioning from the Turkish national curriculum (MEB) to international schools. From curriculum confusion and language shock to identity questions and equivalency concerns — this guide covers them all with practical solutions and a transition timeline.
+          Summary: Over years of working with dozens of Turkish families, Özlem Çimen has identified 7 recurring challenges in transitioning from the Turkish national curriculum (MEB) to international schools. From curriculum confusion and language shock to identity questions and equivalency concerns — this guide covers them all with practical solutions and a transition timeline.
 
 
 ---
@@ -16633,7 +16633,7 @@ Geçtiğimiz ay Dubai'de bir kahve buluşmasında eski bir iş arkadaşımla kar
 
 ## Bu Aileleri Ne Harekete Geçiriyor?
 
-          Yüzlerce ailenin taşınma sürecine eşlik ettiğim danışmanlık pratiğimde, bu kararların arkasında genellikle üç motivasyon görüyorum:
+          Onlarca ailenin taşınma sürecine eşlik ettiğim danışmanlık pratiğimde, bu kararların arkasında genellikle üç motivasyon görüyorum:
 
           1. Eğitim Sermayesinin Küreselleşmesi. Aileler artık eğitimi yalnızca yerel bir not ortalaması olarak değil, uluslararası geçerliliği olan bir "sermaye" olarak görüyor. IB diploması, İngilizce akademik yeterlilik, uluslararası üniversite kabul süreçlerine erken hazırlık — bunların hepsi, çocuğun gelecekte hangi ülkede yaşamak isterse istesin elinde tutacağı bir varlık haline geliyor.
 
@@ -16788,7 +16788,7 @@ Geçtiğimiz ay Dubai'de bir kahve buluşmasında eski bir iş arkadaşımla kar
 
 ## What Drives These Families?
 
-          Having guided hundreds of families through this process, I consistently see three motivations behind these decisions:
+          Having guided dozens of families through this process, I consistently see three motivations behind these decisions:
 
           1. The Globalisation of Educational Capital. Families increasingly see education not just as a local grade average but as internationally recognised "capital." An IB diploma, academic English proficiency, early preparation for international university admissions — all of these become an asset the child carries wherever they choose to live in the future.
 
@@ -17030,7 +17030,7 @@ Updated: 2026-06-07
 
           
             Özlem Çimen — Koçtan not
-              Benim çocuklarım da TCK. Farklı ülkelerde, farklı okullarda, farklı arkadaş çevrelerinde büyüdüler. 'Ben nereye aitim?' sorusunu ilk kez ağlayarak sorduklarında ne yanıt vereceğimi bilmiyordum. Bu rehberi o anları yaşayan bir anne olarak ve sonrasında yüzlerce aileye bu konuda eşlik eden bir koç olarak yazdım.
+              Benim çocuklarım da TCK. Farklı ülkelerde, farklı okullarda, farklı arkadaş çevrelerinde büyüdüler. 'Ben nereye aitim?' sorusunu ilk kez ağlayarak sorduklarında ne yanıt vereceğimi bilmiyordum. Bu rehberi o anları yaşayan bir anne olarak ve sonrasında onlarca aileye bu konuda eşlik eden bir koç olarak yazdım.
 
             
           
@@ -17642,7 +17642,7 @@ Updated: 2026-06-07
 
           
             Özlem Çimen — Koçtan not
-              İlk okul mülakatımıza gittiğimizde hiç hazır değildik. Çocuğum odaya girdi, kapı kapandı — ben dışarıda bekliyordum ve o beş dakika hayatımın en uzun beş dakikasından biri oldu. O günden bu yana yüzlerce aileye mülakat hazırlığı yaptım. Artık şunu kesin olarak biliyorum: doğru hazırlık gerçekten fark yaratıyor. Bu rehber, o kapının dışında yazdığım notlardan doğdu.
+              İlk okul mülakatımıza gittiğimizde hiç hazır değildik. Çocuğum odaya girdi, kapı kapandı — ben dışarıda bekliyordum ve o beş dakika hayatımın en uzun beş dakikasından biri oldu. O günden bu yana onlarca aileye mülakat hazırlığı yaptım. Artık şunu kesin olarak biliyorum: doğru hazırlık gerçekten fark yaratıyor. Bu rehber, o kapının dışında yazdığım notlardan doğdu.
 
             
           
@@ -19299,7 +19299,7 @@ Updated: 2026-06-07
 
 7 Haziran 2026 Özlem Çimen 10 dakika okuma Güncellendi: 23 Haziran 2026 Özet Uluslararası okul başvurusundaki tüm değerlendirme aşamalarına — çocuk mülakatı, ebeveyn görüşmesi ve yazılı sınav — nasıl hazırlanılacağını anlatan uygulamalı rehber. 
 # Uluslararası Okul Mülakatı Nasıl Geçilir? Çocuk & Ebeveyn Rehberi
-uluslararası okul mülakatı international school interview mülakat soruları Dubai okul seçme okul hazırlık Uluslararası okula başvuru, tek bir sınav değildir — bir süreçtir. Yazılı sınav, çocuğun mülakatı, ebeveyn görüşmesi, hatta playdate değerlendirmesi. Tüm bu aşamalar okulun şunu anlamaya çalışır: "Bu çocuk ve bu aile bizim topluluğumuzun bir parçası mı?" Özlem Çimen — Koçtan not İlk okul mülakatımıza gittiğimizde hiç hazır değildik. Çocuğum odaya girdi, kapı kapandı — ben dışarıda bekliyordum ve o beş dakika hayatımın en uzun beş dakikasından biri oldu. O günden bu yana yüzlerce aileye mülakat hazırlığı yaptım. Artık şunu kesin olarak biliyorum: doğru hazırlık gerçekten fark yaratıyor. Bu rehber, o kapının dışında yazdığım notlardan doğdu. Mülakatın amacı: Akademik başarı test edilir, evet. Ama asıl hedef çocuğun adaptasyon kabiliyetini, sosyal becerilerini, meraklı olup olmadığını ve aile değerlerinin okul felsefesiyle uyumlu olup olmadığını anlamaktır. 
+uluslararası okul mülakatı international school interview mülakat soruları Dubai okul seçme okul hazırlık Uluslararası okula başvuru, tek bir sınav değildir — bir süreçtir. Yazılı sınav, çocuğun mülakatı, ebeveyn görüşmesi, hatta playdate değerlendirmesi. Tüm bu aşamalar okulun şunu anlamaya çalışır: "Bu çocuk ve bu aile bizim topluluğumuzun bir parçası mı?" Özlem Çimen — Koçtan not İlk okul mülakatımıza gittiğimizde hiç hazır değildik. Çocuğum odaya girdi, kapı kapandı — ben dışarıda bekliyordum ve o beş dakika hayatımın en uzun beş dakikasından biri oldu. O günden bu yana onlarca aileye mülakat hazırlığı yaptım. Artık şunu kesin olarak biliyorum: doğru hazırlık gerçekten fark yaratıyor. Bu rehber, o kapının dışında yazdığım notlardan doğdu. Mülakatın amacı: Akademik başarı test edilir, evet. Ama asıl hedef çocuğun adaptasyon kabiliyetini, sosyal becerilerini, meraklı olup olmadığını ve aile değerlerinin okul felsefesiyle uyumlu olup olmadığını anlamaktır. 
 ## Uluslararası Okul Mülakatı Nasıl Geçilir?
 Uluslararası okul mülakatı, hazırlık + mülakat günü + takip olmak üzere üç aşamada yönetilir. Çocuk için: sınıf ortamını simüle eden sorulara alışma, merakını ve kendini ifade etme becerisini öne çıkarma. Ebeveyn için: okul değerlerine uyumu ve çocuğun öğrenme profilini net aktarma. Çoğu aile hazırlık yapmadan geliyor — fark orada başlıyor. 
 ## Mülakatın 4 Aşaması
@@ -25638,7 +25638,7 @@ Türkiye'den Dubai'ye taşınan ailelerin okul seçiminde ve başvuru sürecinde
 
 ## Dubai'de Okul Seçerken Yapılan 5 Hata
 
-Yıllar içinde yüzlerce aileyle çalıştım. Türkiye'den Dubai'ye taşınan, ya da taşınmayı planlayan aileler. Ve aynı hataları — birbiriyle hiç tanışmamış ailelerden — tekrar tekrar duyuyorum.
+Yıllar içinde onlarca aileyle çalıştım. Türkiye'den Dubai'ye taşınan, ya da taşınmayı planlayan aileler. Ve aynı hataları — birbiriyle hiç tanışmamış ailelerden — tekrar tekrar duyuyorum.
 Bu yazıyı yargılamak için değil, uyarmak için yazdım. Bu hataların bir kısmını anlamak kolay: hiç kimse size Dubai okul sistemini önceden öğretmiyor. Ama bazıları önlenebilir, ve önlendiğinde fark büyük oluyor.
 
 ## Hata 1 — "Taşınınca Bakarız" Demek
@@ -31237,20 +31237,20 @@ Updated: 2026-12-20
 
 Uluslararası Eğitim Danışmanı & Edualist Kurucusu
 - 20+ yıl eğitim deneyimi
-- 100+ Türk aileye destek
+- 68 aile, 94 öğrenci yerleştirildi
 - Dubai merkezli hizmet
 Merhaba, ben Özlem. Kariyerimin ilk 20 yılını Türkiye'nin en prestijli uluslararası okullarında — TED İstanbul Koleji, ENKA Okulları ve IICS — İngilizce öğretmeni, bölüm başkanı ve yönetici olarak geçirdim. Sınıfın içinden okul sisteminin nasıl çalıştığını öğrendim; hangi okulun kağıt üzerinde parlak göründüğünü, hangisinin gerçekten işlediğini gördüm.
 Sonra hayatım değişti. Eşimin kariyeri bizi Singapur'a, ardından Myanmar, Fransa, Azerbaycan ve Dubai'ye götürdü. Bir anda eğitim uzmanı olmaktan çıkıp expatriyat bir anne oldum — çocuklarıma yabancı bir ülkede doğru okulu bulmak için panikte araştırma yapan bir anne. 20 yıllık deneyimime rağmen bu süreç çok zordu.
-İşte Edualist bu deneyimden doğdu. Türk ailelere, sahadan gelen bilgiyle — hem eğitimci hem anne perspektifiyle — uluslararası okul seçiminde rehberlik etmek için kurdum. Bugüne kadar Dubai başta olmak üzere 10'dan fazla ülkede 100'ün üzerinde aileyle çalıştım.
+İşte Edualist bu deneyimden doğdu. Türk ailelere, sahadan gelen bilgiyle — hem eğitimci hem anne perspektifiyle — uluslararası okul seçiminde rehberlik etmek için kurdum. Bugüne kadar Dubai başta olmak üzere 10'dan fazla ülkede 68 aileyle çalıştım ve 94 öğrencinin okula yerleşmesine yardımcı oldum.
 Koçluğum formül ezberlemek ya da sınav tekniği çalışmakla ilgili değil. Expat öğrencilerin uluslararası okul ortamına uyum sağlaması, özgüven inşa etmesi ve gerçekten gelişmesi için güçlendirmek; ailelerin ise her adımda bağlı ve bilgili kalmasını sağlamak için buradayım.
 — Özlem Çimen, Edualist Kurucusu
 
 ## IB, KHDA ve Dubai Uzmanlığım
 
-- E Kurucu — Edualist Dubai ve dünya genelinde 100+ Türk aileye uluslararası okul danışmanlığı. Okul seçimi, başvuru yönetimi, mülakat hazırlığı ve adaptasyon koçluğu.
-Dubai ve dünya genelinde 100+ Türk aileye uluslararası okul danışmanlığı. Okul seçimi, başvuru yönetimi, mülakat hazırlığı ve adaptasyon koçluğu.
-- I IICS — Istanbul International Community School İngilizce bölüm başkanı ve yönetici. Dubai okul sistemini içeriden öğrendi; KHDA denetim süreçleri, kabul prosedürleri ve expatriyat aile dinamikleri.
-İngilizce bölüm başkanı ve yönetici. Dubai okul sistemini içeriden öğrendi; KHDA denetim süreçleri, kabul prosedürleri ve expatriyat aile dinamikleri.
+- E Kurucu — Edualist Dubai ve dünya genelinde 68 aileye uluslararası okul danışmanlığı, 94 öğrenci yerleştirmesi. Okul seçimi, başvuru yönetimi, mülakat hazırlığı ve adaptasyon koçluğu.
+Dubai ve dünya genelinde 68 aileye uluslararası okul danışmanlığı, 94 öğrenci yerleştirmesi. Okul seçimi, başvuru yönetimi, mülakat hazırlığı ve adaptasyon koçluğu.
+- I IICS — Istanbul International Community School İstanbul'da İngilizce bölüm başkanı ve yönetici.
+İstanbul'da İngilizce bölüm başkanı ve yönetici.
 - E ENKA Okulları — İngilizce Bölüm Başkanı IB ve British müfredat sistemlerinde uzmanlaşma. Farklı dil seviyelerinde öğrencilerle çalışma; EAL programlarının geliştirilmesi.
 IB ve British müfredat sistemlerinde uzmanlaşma. Farklı dil seviyelerinde öğrencilerle çalışma; EAL programlarının geliştirilmesi.
 - T TED İstanbul Koleji — İngilizce Öğretmeni Kariyer başlangıcı. Türkiye'nin en köklü eğitim kurumlarından birinde öğretmenlik ve program geliştirme.

@@ -274,6 +274,8 @@
 | 2026-12-23 | 21 pages (14 posts given a visible FAQ; 7 pages with schema aligned to the existing FAQ) | Dubai / UAE | FAQ update | FAQ schema not visible on page | Visible FAQ matches FAQPage schema | 10 unverified answers removed; no keyword or title changes |
 | 2026-12-23 | 11 EN pages, en/llms.txt, ai-catalog.json | — | Link fixes | Old root URLs and 3 dead URLs | Current /tr/ and /en/ URLs | No keyword changes |
 | 2026-12-23 | TR pages sitewide | Dubai / Abu Dhabi | Asset path fix | Relative CSS, image and script paths broken by the /tr/ migration | Root-absolute paths; remaining dead internal links repointed | No keyword changes |
+| 2026-12-23 | About, Dubai, Abu Dhabi, consulting and coaching pages (TR + EN) | Dubai / Abu Dhabi | Fact correction | ~100 / 100+ families, 47 reviews, IICS in Dubai | 68 families, 94 students placed, 6 reviews, IICS in Istanbul plus two years working in Dubai | Founder confirmed; no keyword changes |
+| 2026-12-23 | SEN guides (TR + EN) and articles mentioning family numbers | Dubai / UAE | Content correction | Advice to disclose after acceptance; "hundreds of families" | Share needs before accepting a place; "dozens of families" | Wording approved; no keyword changes |
 
 ---
 
