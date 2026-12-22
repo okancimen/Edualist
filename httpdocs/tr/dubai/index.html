@@ -21,7 +21,7 @@
   <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/tr/dubai/">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
   <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
-  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 
   <meta property="og:type"        content="website">
   <meta property="og:locale"      content="tr_TR">
@@ -36,9 +36,9 @@
   <meta name="twitter:image"       content="https://www.edualist.com/assets/blog/thumb-dubai.webp">
 
 
-  <link rel="preload" as="style" href="../styles.css?v=16">
-  <link rel="stylesheet" href="../styles.css?v=16" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="../styles.css?v=16"></noscript>
+  <link rel="preload" as="style" href="/styles.css?v=16">
+  <link rel="stylesheet" href="/styles.css?v=16" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="/styles.css?v=16"></noscript>
   <style>body{background:hsl(35,40%,98%);margin:0}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}</style>
 
   <style>
@@ -997,7 +997,7 @@
     </svg>
   </a>
 
-  <script src="../app.js?v=20261010" defer></script>
+  <script src="/app.js?v=20261010" defer></script>
   <script>
     // Dubai contact form handler
     document.addEventListener('DOMContentLoaded', () => {
@@ -1019,7 +1019,7 @@
           children: document.getElementById('d-children').value,
           details: document.getElementById('d-details').value
         };
-        fetch('../mail.php', {
+        fetch('/mail.php', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(data)

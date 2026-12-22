@@ -3,7 +3,7 @@
   "host": {
     "displayName": "Edualist",
     "identifier": "did:web:edualist.com",
-    "documentationUrl": "https://www.edualist.com/en/about",
+    "documentationUrl": "https://www.edualist.com/en/about/",
     "logoUrl": "https://www.edualist.com/assets/favicon_180x180.png"
   },
   "entries": [
@@ -85,7 +85,7 @@
       "displayName": "International School Consulting (EN)",
       "description": "Service page describing school placement and consulting packages for families moving abroad.",
       "type": "text/html",
-      "url": "https://www.edualist.com/en/international-school-consulting",
+      "url": "https://www.edualist.com/en/international-school-consulting/",
       "tags": ["services", "school-consulting", "en"],
       "representativeQueries": [
         "How much does Edualist's school placement service cost?",
@@ -99,7 +99,7 @@
       "displayName": "Uluslararası Okul Danışmanlığı (TR)",
       "description": "Yurt dışına taşınan aileler için okul yerleştirme ve danışmanlık hizmetlerini açıklayan sayfa.",
       "type": "text/html",
-      "url": "https://www.edualist.com/uluslararasi-okul-danismanligi",
+      "url": "https://www.edualist.com/tr/uluslararasi-okul-danismanligi/",
       "tags": ["services", "school-consulting", "tr"],
       "representativeQueries": [
         "Dubai'deki okul yerleştirme danışmanlığının ücreti nedir?",
@@ -113,7 +113,7 @@
       "displayName": "Academic Coaching (EN)",
       "description": "Parent-student academic coaching service for international school transitions.",
       "type": "text/html",
-      "url": "https://www.edualist.com/en/academic-coaching",
+      "url": "https://www.edualist.com/en/academic-coaching/",
       "tags": ["services", "coaching", "en"],
       "representativeQueries": [
         "What academic coaching does Edualist offer students?",
@@ -127,7 +127,7 @@
       "displayName": "Uluslararası Akademik Koçluk (TR)",
       "description": "Uluslararası okul geçişlerinde ebeveyn-öğrenci akademik koçluk hizmeti.",
       "type": "text/html",
-      "url": "https://www.edualist.com/uluslararasi-akademik-kocluk",
+      "url": "https://www.edualist.com/tr/uluslararasi-akademik-kocluk/",
       "tags": ["services", "coaching", "tr"],
       "representativeQueries": [
         "Akademik koçluk hizmeti nedir ve neler içeriyor?",
@@ -140,7 +140,7 @@
       "displayName": "About Özlem Çimen (EN)",
       "description": "Founder biography: 20+ years in international education, expat mother, Dubai-based consultant.",
       "type": "text/html",
-      "url": "https://www.edualist.com/en/about",
+      "url": "https://www.edualist.com/en/about/",
       "tags": ["about", "founder", "en"],
       "representativeQueries": [
         "What is Özlem Çimen's background in international education?",
@@ -154,7 +154,7 @@
       "displayName": "Dubai International Schools Guide (EN)",
       "description": "Guide to international school options, curricula, and admissions in Dubai.",
       "type": "text/html",
-      "url": "https://www.edualist.com/en/dubai",
+      "url": "https://www.edualist.com/en/dubai/",
       "tags": ["dubai", "schools", "guide", "en"],
       "representativeQueries": [
         "Which international schools are available in Dubai?",
@@ -168,7 +168,7 @@
       "displayName": "Blog (EN)",
       "description": "English-language articles on international schools, school transitions, Dubai education, and student wellbeing.",
       "type": "text/html",
-      "url": "https://www.edualist.com/en/blog",
+      "url": "https://www.edualist.com/en/blog/",
       "tags": ["blog", "articles", "en"],
       "representativeQueries": [
         "What articles does Edualist have about Dubai school admissions?",
@@ -348,7 +348,7 @@
       "displayName": "Blog (TR)",
       "description": "Uluslararası okullar, okul geçişleri, Dubai eğitimi ve öğrenci refahı üzerine Türkçe makaleler.",
       "type": "text/html",
-      "url": "https://www.edualist.com/tr",
+      "url": "https://www.edualist.com/tr/",
       "tags": ["blog", "articles", "tr"],
       "representativeQueries": [
         "Uluslararası okullar hakkında Türkçe makaleler nelerdir?",
@@ -497,7 +497,7 @@
       "displayName": "Dubai'de Özel Eğitim: Disleksi, ADHD, Otizm ve Üstün Zekâ Rehberi (TR)",
       "description": "KHDA kapsayıcı eğitim politikası kapsamında disleksi, ADHD, otizm ve gifted kategorilerinde Dubai okul seçimi, destek seçenekleri, Türkiye tanı belgesi geçerliliği ve learning support maliyetleri.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/dubai-ozel-egitim-sen-rehberi/",
+      "url": "https://www.edualist.com/tr/blog/dubai-ozel-egitim-sen-rehberi/",
       "tags": ["dubai", "sen", "special-education", "adhd", "dyslexia", "autism", "gifted", "tr"],
       "representativeQueries": [
         "Dubai'de disleksi olan çocuk için okul",
@@ -512,7 +512,7 @@
       "displayName": "Dubai'de Hangi Okul Hangi Üniversiteye Gönderiyor? (TR)",
       "description": "IB, A-Level ve Amerikan müfredatının üniversite kapıları karşılaştırması; hedef ülkeye göre müfredat seçim rehberi ve YÖK denklik süreci. Dubai okulları ve mezun üniversite profilleri.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/dubai-okul-universite-yerlesim/",
+      "url": "https://www.edualist.com/tr/blog/dubai-okul-universite-yerlesim/",
       "tags": ["dubai", "university", "ib", "a-level", "american-curriculum", "yok", "tr"],
       "representativeQueries": [
         "Dubai'de hangi okul hangi üniversiteye gönderiyor",
@@ -527,7 +527,7 @@
       "displayName": "Çocuğum IB'ye Hazır mı? 8 Soruda Değerlendirme (TR)",
       "description": "IB MYP ve DP geçişi öncesinde çocuğun duygusal dayanıklılığını ve organizasyon becerilerini ölçen 8 soruluk puanlı değerlendirme. Türk aileler için.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/cocugum-ib-ye-hazir-mi/",
+      "url": "https://www.edualist.com/tr/blog/cocugum-ib-ye-hazir-mi/",
       "tags": ["ib", "academic-coaching", "ib-myp", "ib-dp", "tr"],
       "representativeQueries": [
         "çocuğum IB'ye hazır mı",
@@ -542,7 +542,7 @@
       "displayName": "Dubai'ye Taşınma Takvimi 2027 (TR)",
       "description": "Eylül 2027 için Dubai'ye taşınan Türk aileler için okul merkezli adım adım taşınma takvimi. KHDA Outstanding okullar Ocak-Şubat'ta doluyor; vize, apostil, konut, Emirates ID süreçleri.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/dubai-tasima-takvimi-2027/",
+      "url": "https://www.edualist.com/tr/blog/dubai-tasima-takvimi-2027/",
       "tags": ["dubai", "relocation", "school-application", "visa", "tr"],
       "representativeQueries": [
         "Dubai'ye taşınma takvimi 2027",
@@ -572,7 +572,7 @@
       "displayName": "Dubai Yazılım ve Teknoloji Maaşları 2026-27 (TR)",
       "description": "Dubai'de yazılım ve teknoloji maaşları 2026-27: junior developer 7.000–11.000 AED/ay, senior developer 18.000–28.000 AED, DevOps mühendisi 15.000–35.000 AED, data scientist 15.000–40.000 AED, siber güvenlik uzmanı 14.000–38.000 AED. AWS/GCP/Azure sertifika etkileri ve Türkiye karşılaştırması.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/dubai-maaslar-yazilim-teknoloji/",
+      "url": "https://www.edualist.com/tr/blog/dubai-maaslar-yazilim-teknoloji/",
       "tags": ["dubai", "salaries", "software", "technology", "it", "tr"],
       "representativeQueries": [
         "Dubai'de yazılım mühendisi maaşı ne kadar?",
@@ -602,7 +602,7 @@
       "displayName": "Dubai Sağlık Sektörü Maaşları 2026 (TR)",
       "description": "Dubai'de sağlık sektörü maaşları 2026: pratisyen hekim 18.000–45.000 AED/ay, uzman hekim 35.000–70.000 AED, konsültan 65.000–120.000+ AED, hemşire 5.000–35.000 AED, diş hekimi 15.000–90.000+ AED. DHA lisans süreci ve Türkiye karşılaştırması.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/dubai-maaslar-saglik/",
+      "url": "https://www.edualist.com/tr/blog/dubai-maaslar-saglik/",
       "tags": ["dubai", "salaries", "healthcare", "tr"],
       "representativeQueries": [
         "Dubai'de doktor maaşı ne kadar?",
@@ -632,7 +632,7 @@
       "displayName": "Dubai mi Abu Dhabi mi? 2026 Yaşam Maliyeti Karşılaştırması (TR)",
       "description": "Dubai ve Abu Dhabi yaşam maliyeti karşılaştırması 2026: aylık aile bütçesi (Dubai ~28.900 AED vs Abu Dhabi ~24.900 AED, ~%14 ucuz), KHDA ve ADEK okul dereceleri, okul ücreti karşılaştırması, karar rehberi.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/dubai-mi-abu-dhabi-mi-yasam-maliyeti/",
+      "url": "https://www.edualist.com/tr/blog/dubai-mi-abu-dhabi-mi-yasam-maliyeti/",
       "tags": ["dubai", "abu-dhabi", "comparison", "living-cost", "tr"],
       "representativeQueries": [
         "Dubai mı Abu Dhabi mi daha pahalı?",
@@ -692,7 +692,7 @@
       "displayName": "Dubai İnşaat ve Mimarlık Maaşları 2026 (TR)",
       "description": "Dubai'de inşaat ve mimarlık sektörü maaşları 2026: proje yöneticisi 20.000–50.000 AED/ay, mimar 12.000–70.000+ AED, QS 12.000–70.000+ AED, BIM uzmanı 8.000–60.000+ AED. PMP ve MRICS sertifika etkileri.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/dubai-maaslar-insaat-mimarlik/",
+      "url": "https://www.edualist.com/tr/blog/dubai-maaslar-insaat-mimarlik/",
       "tags": ["dubai", "salaries", "construction", "architecture", "tr"],
       "representativeQueries": [
         "Dubai'de inşaat mühendisi maaşı ne kadar?",
@@ -722,7 +722,7 @@
       "displayName": "Dubai Finans, Muhasebe ve Hukuk Maaşları 2026 (TR)",
       "description": "Dubai'de finans, muhasebe ve hukuk sektörü maaşları 2026: CFO 55.000–110.000 AED/ay, finans müdürü 25.000–55.000 AED, kıdemli muhasebeci 15.000–28.000 AED, avukat 25.000–80.000 AED. CFA/ACCA/CPA etkileri.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/dubai-maaslar-finans-muhasebe-hukuk/",
+      "url": "https://www.edualist.com/tr/blog/dubai-maaslar-finans-muhasebe-hukuk/",
       "tags": ["dubai", "salaries", "finance", "accounting", "legal", "tr"],
       "representativeQueries": [
         "Dubai'de finans müdürü maaşı ne kadar?",
@@ -752,7 +752,7 @@
       "displayName": "Dubai Otelcilik, Turizm ve Havacılık Maaşları 2026 (TR)",
       "description": "Dubai'de otelcilik, turizm ve havacılık sektörü maaşları 2026: otel genel müdürü 55.000–120.000 AED/ay, F&B müdürü 20.000–40.000 AED, Emirates kabin memuru 7.000–14.000 AED, pilot 55.000–100.000+ AED.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/dubai-maaslar-otelcilik-turizm-havayollari/",
+      "url": "https://www.edualist.com/tr/blog/dubai-maaslar-otelcilik-turizm-havayollari/",
       "tags": ["dubai", "salaries", "hospitality", "tourism", "aviation", "tr"],
       "representativeQueries": [
         "Dubai'de otel müdürü maaşı ne kadar?",
@@ -782,7 +782,7 @@
       "displayName": "Almanya Okul Kayıt Rehberi 2026 (TR)",
       "description": "Almanya'da çocukları okula kaydettirme rehberi: devlet okulu kayıt süreci, uluslararası okul seçenekleri, Gymnasium girişi, dil gereksinimleri ve süreçler.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/almanya-okul-kayit-rehberi/",
+      "url": "https://www.edualist.com/tr/blog/almanya-okul-kayit-rehberi/",
       "tags": ["germany", "school-enrolment", "tr"],
       "representativeQueries": [
         "Almanya'da okula nasıl kaydolunur?",
@@ -812,7 +812,7 @@
       "displayName": "Hollanda Okul Kayıt Rehberi 2026 (TR)",
       "description": "Hollanda'da okula kayıt rehberi: uluslararası okullar, Hollanda devlet okulları, üç kademeli sistem (VMBO/HAVO/VWO) ve süreçler hakkında Türk aileler için pratik rehber.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/hollanda-okul-kayit-rehberi/",
+      "url": "https://www.edualist.com/tr/blog/hollanda-okul-kayit-rehberi/",
       "tags": ["netherlands", "school-enrolment", "tr"],
       "representativeQueries": [
         "Hollanda'da okula nasıl kaydolunur?",
@@ -842,7 +842,7 @@
       "displayName": "İngiltere Okul Kayıt Rehberi 2026 (TR)",
       "description": "İngiltere'de okula kayıt rehberi: yerel yönetim üzerinden devlet okulu başvurusu, bağımsız okul başvuruları, GCSE ve A-Level sistemi, Birleşik Krallık'a taşınan aileler için pratik rehber.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/ingiltere-okul-kayit-rehberi/",
+      "url": "https://www.edualist.com/tr/blog/ingiltere-okul-kayit-rehberi/",
       "tags": ["uk", "school-enrolment", "tr"],
       "representativeQueries": [
         "İngiltere'de okula nasıl kaydolunur?",
@@ -857,7 +857,7 @@
       "displayName": "Abu Dhabi Okul Ücretleri 2026-2027: ADEK Notlu Top 15 Okul (TR)",
       "description": "Abu Dhabi uluslararası okul ücretleri 2026-27: 20,000–103,000 AED. ADEK Outstanding 12 okul dahil top 15 — Cranleigh (69,670–103,260 AED), ACS, Nord Anglia, BISAD, Repton (63,351–80,960 AED), Brighton College, BSAK (45,560–74,560 AED), Aldar network (Muna/Yasmina/Bateen/Pearl), Canadian Int'l, Aspen Heights, ADIS, Merryland. ADEK Irtiqa'a framework, enrollment process, hidden costs, Dubai vs Abu Dhabi school comparison.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/abu-dhabi-okul-ucretleri-2026-2027/",
+      "url": "https://www.edualist.com/tr/blog/abu-dhabi-okul-ucretleri-2026-2027/",
       "tags": ["abu-dhabi", "school-fees", "adek", "tr"],
       "representativeQueries": [
         "Abu Dhabi'de okul ücreti ne kadar?",
@@ -979,7 +979,7 @@
       "displayName": "Fransa Okul Kayıt Rehberi 2026 (TR)",
       "description": "Fransa'da okula kayıt rehberi: Fransız milli müfredatı, idari adımlar, dil gereksinimleri, uluslararası okullar ve OIB (Fransız uluslararası bölümleri) hakkında Türk aileler için rehber.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/fransa-okul-kayit-rehberi/",
+      "url": "https://www.edualist.com/tr/blog/fransa-okul-kayit-rehberi/",
       "tags": ["france", "school-enrolment", "tr"],
       "representativeQueries": [
         "Fransa'da okula nasıl kaydolunur?",
@@ -1009,7 +1009,7 @@
       "displayName": "İtalya Okul Kayıt Rehberi 2026 (TR)",
       "description": "İtalya'da okula kayıt rehberi: kademeli sistem, zorunlu eğitim yaşları, kayıt adımları ve Roma, Milano gibi büyük şehirlerdeki uluslararası okullar hakkında Türk aileler için rehber.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/italya-okul-kayit-rehberi/",
+      "url": "https://www.edualist.com/tr/blog/italya-okul-kayit-rehberi/",
       "tags": ["italy", "school-enrolment", "tr"],
       "representativeQueries": [
         "İtalya'da okula nasıl kaydolunur?",
@@ -1039,7 +1039,7 @@
       "displayName": "Kanada Okul Kayıt Rehberi 2026 (TR)",
       "description": "Kanada'da okul kaydı: Ontario (TDSB/Peel), BC (VSB) ve Quebec eyalet sistemleri, gerekli belgeler, ücretsiz devlet okulu (PR/çalışma izniyle), ESL desteği ve Türk aileler için şehir rehberi (Toronto, Vancouver, Montreal).",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/kanada-okul-kayit-rehberi/",
+      "url": "https://www.edualist.com/tr/blog/kanada-okul-kayit-rehberi/",
       "tags": ["canada", "school-enrolment", "tr"],
       "representativeQueries": [
         "Kanada'da okula nasıl kaydolunur?",
@@ -1069,7 +1069,7 @@
       "displayName": "Katar Uluslararası Okul Kaydı 2026: Doha Rehberi (TR)",
       "description": "Doha'daki İngiliz, IB ve Amerikan müfredatlı uluslararası okullar, yıllık ücretler (QAR 18.000–75.000), başvuru süreci, bölgeye göre okul seçimi, gerekli belgeler ve Dubai ile temel farklar — Katar'a taşınan Türk aileler için rehber.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/katar-okul-kayit-rehberi/",
+      "url": "https://www.edualist.com/tr/blog/katar-okul-kayit-rehberi/",
       "tags": ["qatar", "doha", "school-enrolment", "tr"],
       "representativeQueries": [
         "Katar'da uluslararası okul ücretleri ne kadar?",
@@ -1084,7 +1084,7 @@
       "displayName": "İspanya Okul Kayıt Rehberi 2026 (TR)",
       "description": "Madrid, Barselona ve Costa del Sol'daki İngiliz, IB ve Amerikan müfredatlı uluslararası okullar, ücretler (0–28.000 EUR), NIE numarası, adım adım kayıt süreci ve İspanyolca geçiş planı hakkında Türk aileler için rehber.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/ispanya-okul-kayit-rehberi/",
+      "url": "https://www.edualist.com/tr/blog/ispanya-okul-kayit-rehberi/",
       "tags": ["spain", "school-enrolment", "tr"],
       "representativeQueries": [
         "İspanya'da okula nasıl kaydolunur?",
@@ -1099,7 +1099,7 @@
       "displayName": "İsviçre Okul Kayıt Rehberi 2026 (TR)",
       "description": "İsviçre'de okul kaydı: belediye ikamet kaydıyla başlar. Zürih/Basel Almanca, Cenevre/Lozan Fransızca, Lugano İtalyanca. Matura ile ETH Zürich ve EPFL'e başvuru. Cenevre IB merkezi; yıllık 25.000–55.000+ CHF uluslararası okul. 100.000 kişilik Türk topluluğu.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/isvicre-okul-kayit-rehberi/",
+      "url": "https://www.edualist.com/tr/blog/isvicre-okul-kayit-rehberi/",
       "tags": ["switzerland", "school-enrolment", "tr"],
       "representativeQueries": [
         "İsviçre'de okula nasıl kaydolunur?",
@@ -1114,7 +1114,7 @@
       "displayName": "Dubai 2027-2028 Okul Başvuru Takvimi (TR)",
       "description": "Eylül 2027 ve 2028 girişi için Dubai KHDA Outstanding okullarının başvuru durumu: Repton (hâlâ açık), GEMS Wellington ve Nord Anglia (sınırda), JESS ve DIA (sadece bekleme listesi). Okul kademesine göre başvuru takvim tablosu, gerekli belgeler listesi ve Türk ailelerin yaptığı 3 kritik hata.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/dubai-okul-basvuru-takvimi-2027/",
+      "url": "https://www.edualist.com/tr/blog/dubai-okul-basvuru-takvimi-2027/",
       "tags": ["dubai", "school-admissions", "timeline", "tr"],
       "representativeQueries": [
         "Dubai okul başvuru takvimi 2027",
@@ -1129,7 +1129,7 @@
       "displayName": "Emirates International School Dubai İncelemesi 2026 (TR)",
       "description": "Dubai'nin ilk IB Dünya Okulu (1992). İki kampüs: EIS Jumeirah (KHDA Çok İyi, 2.225+ öğrenci) ve EIS Meadows (KHDA İyi, 1.835 öğrenci). Tam IB PYP–MYP–DP–CP. Al Habtoor Group bünyesinde. Yaklaşık ücret 34k–75k AED.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/emirates-international-school-dubai-incelemesi/",
+      "url": "https://www.edualist.com/tr/blog/emirates-international-school-dubai-incelemesi/",
       "tags": ["dubai", "school-review", "ib", "tr"],
       "representativeQueries": [
         "Emirates International School Dubai inceleme",
@@ -1159,7 +1159,7 @@
       "displayName": "Greenfield International School Dubai İncelemesi 2026 (TR)",
       "description": "Al Barsha, 25+ yıllık IB geçmişi, KHDA İyi. Tam IB PYP–MYP–DP. Yaklaşık ücret 26k–62k AED (355k–846k TL). IB odaklı, bütçe bilinçli ailelerin Dubai seçeneği.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/greenfield-international-school-dubai-incelemesi/",
+      "url": "https://www.edualist.com/tr/blog/greenfield-international-school-dubai-incelemesi/",
       "tags": ["dubai", "school-review", "ib", "tr"],
       "representativeQueries": [
         "Greenfield International School Dubai inceleme",
@@ -1189,7 +1189,7 @@
       "displayName": "GEMS Winchester School Dubai İncelemesi 2026 (TR)",
       "description": "Motor City, KHDA İyi. İngiliz Milli Müfredatı → IGCSE → A-Level. GEMS Education Group. Yaklaşık ücret 22k–58k AED (300k–792k TL). IB Diploma yok. GEMS Dubai portföyünün daha erişilebilir seçeneği.",
       "type": "text/html",
-      "url": "https://www.edualist.com/blog/gems-winchester-school-dubai-incelemesi/",
+      "url": "https://www.edualist.com/tr/blog/gems-winchester-school-dubai-incelemesi/",
       "tags": ["dubai", "school-review", "british-curriculum", "tr"],
       "representativeQueries": [
         "GEMS Winchester School Dubai inceleme",

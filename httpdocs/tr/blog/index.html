@@ -41,15 +41,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- LCP image preloads: declared before inline CSS so preload scanner queues them at highest priority -->
-  <link rel="preload" as="image" href="../assets/hero-bg-480.webp" type="image/webp" media="(max-width:640px)" fetchpriority="high">
-  <link rel="preload" as="image" href="../assets/hero-bg.webp" type="image/webp" media="(min-width:641px)" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/hero-bg-480.webp" type="image/webp" media="(max-width:640px)" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/hero-bg.webp" type="image/webp" media="(min-width:641px)" fetchpriority="high">
 
   <!-- Critical CSS inlined: eliminates render-blocking resource -->
-  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:all 0.4s cubic-bezier(0.25, 1, 0.5, 1);--transition-fast:all 0.2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.section-title-wrapper{text-align:center;margin-bottom:4rem;max-width:700px;margin-left:auto;margin-right:auto}.section-subtitle{font-size:1rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-weight:600;margin-bottom:.75rem;display:block}.section-title{font-size:3rem;margin-bottom:1.5rem;font-weight:600}.section-desc{font-size:1.15rem;color:var(--text-muted)}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.glass-dark{background:rgba(11,33,58,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.08);color:var(--text-light)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-accent{background-color:var(--accent);color:var(--primary);box-shadow:var(--shadow-sm);font-weight:600}.btn-accent:hover{background-color:var(--accent-hover);color:var(--text-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-outline{background-color:transparent;color:var(--primary);border-color:var(--primary)}.btn-outline:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.btn-outline-white{background-color:transparent;color:var(--text-light);border-color:var(--text-light)}.btn-outline-white:hover{background-color:var(--text-light);color:var(--primary);transform:translateY(-2px)}.btn-text{padding:.5rem 0;background:0 0;border:none;color:var(--primary);font-weight:600;cursor:pointer;position:relative;display:inline-flex;align-items:center;gap:.35rem}.btn-text::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .3s ease}.btn-text:hover{color:var(--accent)}.btn-text:hover::after{transform:scaleX(1);transform-origin:left}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a.active,.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a.active::after,.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight:hover{background:rgba(219,175,46,.2)}.nav-links a.nav-blog-highlight::after{display:none}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07);border-color:rgba(11,33,58,.3)}html[lang=tr] .lang-btn[data-lang=tr]{display:none!important}html[lang=en] .lang-btn[data-lang=en]{display:none!important}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media (prefers-reduced-motion:no-preference){@supports ((animation-timeline:view()) and (animation-range:entry)){@keyframes revealUp{from{opacity:0;transform:translateY(40px)}}.scroll-reveal{animation:revealUp auto linear backwards;animation-timeline:view();animation-range:entry 10% cover 40%}}}.reveal-init{opacity:0;transform:translateY(30px);will-change:transform,opacity;transition:opacity .8s cubic-bezier(.25, 1, .5, 1),transform .8s cubic-bezier(.25, 1, .5, 1)}.reveal-active{opacity:1;transform:translateY(0)}@media (max-width:1024px){.hero h1{font-size:3.2rem}.services-grid{grid-template-columns:1fr 1fr}.service-card:last-child{grid-column:span 2}.booking-grid,.webinar-grid{grid-template-columns:1fr;gap:3rem}.footer-grid{grid-template-columns:1fr 1fr;gap:3rem}.footer-bio-col{grid-column:span 2}}@media (max-width:768px){.section{padding:2.5rem 0}.section-title{font-size:2.25rem}.hero{min-height:auto;padding:140px 0 60px 0}.hero-grid{grid-template-columns:1fr;gap:3rem}.hero h1{font-size:2.5rem}.hero-visual{justify-content:center}.why-grid{grid-template-columns:1fr;gap:3rem}.about-grid{grid-template-columns:1fr;gap:3rem}.about-image{height:350px}.services-grid{grid-template-columns:1fr}.service-card:last-child{grid-column:span 1}.form-group-grid{grid-template-columns:1fr}.form-group.full-width{grid-column:span 1}.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}@media (max-width:480px){.hero-ctas{flex-direction:column;align-items:stretch}.why-badge-list{grid-template-columns:1fr;gap:1rem}.booking-form-wrap{padding:1.5rem}.footer-grid{grid-template-columns:1fr}.footer-bio-col{grid-column:span 1}.footer-bottom{flex-direction:column;gap:1rem;text-align:center}}@starting-style{opacity:0}@keyframes highlightRing{0%{box-shadow:0 0 0 0 hsla(43,60%,52%,.8)}50%{box-shadow:0 0 0 15px hsla(43,60%,52%,.3)}100%{box-shadow:0 0 0 30px hsla(43,60%,52%,0)}}@media (max-width:480px){.whatsapp-sticky{padding:.85rem;border-radius:50%}.whatsapp-sticky-label{display:none}}@keyframes chatbot-pop-in{from{opacity:0;transform:scale(.93) translateY(10px)}to{opacity:1;transform:scale(1) translateY(0)}}@media (max-width:480px){.chatbot-btn{padding:.85rem;border-radius:50%}.chatbot-btn-label{display:none}.chatbot-popup{left:.75rem;right:.75rem;width:auto;bottom:5rem;height:72vh}}.blog-listing-hero{padding:130px 0 70px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('../assets/hero-bg.webp') no-repeat center center/cover}.blog-hero-inner{display:grid;grid-template-columns:1fr auto;gap:4rem;align-items:center}.blog-hero-text{text-align:left}.blog-hero-text .section-subtitle{margin-bottom:.5rem}.blog-hero-text .section-title{margin-bottom:1rem}.blog-hero-text .section-desc{max-width:520px}.blog-hero-visual{position:relative;flex-shrink:0}.blog-hero-portrait-ring{width:112px;height:140px;border-radius:50%;padding:5px;background:linear-gradient(135deg,var(--accent) 0,#edc45e 100%);box-shadow:0 12px 40px rgba(11,33,58,.18);overflow:hidden}.blog-hero-portrait{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center 18%;display:block;transform:scale(1.75);transform-origin:center 22%}.blog-hero-badge{position:absolute;bottom:-10px;left:-10px;padding:.5rem 1rem;border-radius:50px;font-size:.8rem;font-weight:700;color:var(--primary);white-space:nowrap}@media (max-width:768px){.blog-hero-inner{grid-template-columns:1fr;gap:2.5rem}.blog-hero-text{text-align:center}.blog-hero-text .section-desc{max-width:100%;margin:0 auto}.blog-hero-visual{display:flex;justify-content:center}.blog-hero-portrait-ring{width:90px;height:112px}.blog-author-card{flex-direction:column;text-align:center}.blog-author-card picture{margin:0 auto}}.btn-secondary{background:0 0;color:var(--primary);border:1.5px solid var(--primary)}.btn-secondary:hover{background:var(--primary);color:var(--text-light);transform:translateY(-2px)}.blog-tl-item.active{background:var(--primary)}.blog-tl-item.active .blog-tl-month{color:rgba(255,255,255,.6)}.blog-tl-item.active .blog-tl-label{color:#fff}@media (max-width:540px){.blog-school-types{grid-template-columns:1fr}.blog-docs-table{font-size:.82rem}.blog-docs-table td,.blog-docs-table th{padding:8px 10px}}@media (max-width:560px){.blog-track-desc{display:none}}@media (max-width:640px){.blog-grid{grid-template-columns:1fr}.blog-listing-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('../assets/hero-bg-480.webp') no-repeat center center/cover}.blog-timeline{flex-wrap:wrap}.blog-tl-item{flex:0 0 33.33%;border-bottom:1px solid rgba(11,33,58,.1)}}@media (max-width:560px){.blog-cost-grid{grid-template-columns:1fr}}@media (max-width:560px){.blog-hidden-grid{grid-template-columns:1fr 1fr}}@media (max-width:540px){.blog-pros-cons{grid-template-columns:1fr}}@media (max-width:540px){.blog-profile-grid{grid-template-columns:1fr}}@media (max-width:768px){.blog-related-grid{grid-template-columns:1fr;gap:.9rem}}@media (max-width:640px){.blog-curr-cards{grid-template-columns:1fr}}@media (max-width:640px){.blog-verdict-grid{grid-template-columns:1fr}}@media (max-width:540px){.blog-personal-note{flex-direction:column;gap:.75rem}.blog-personal-note-img{width:44px;height:44px}}@media (max-width:768px){.faq-item{padding:1.25rem 1.5rem}.faq-q{font-size:1rem}}.blog-listing-section{padding:4rem 0 5rem}.blog-card{border-radius:var(--radius-lg);overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}.blog-card-thumb{width:100%;aspect-ratio:16/9;overflow:hidden;position:relative}.blog-card-thumb img{width:100%;height:100%;display:block;object-fit:cover}.blog-card-body{padding:1.5rem 1.75rem;flex:1;display:flex;flex-direction:column;gap:.6rem}</style>
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:all 0.4s cubic-bezier(0.25, 1, 0.5, 1);--transition-fast:all 0.2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.section-title-wrapper{text-align:center;margin-bottom:4rem;max-width:700px;margin-left:auto;margin-right:auto}.section-subtitle{font-size:1rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-weight:600;margin-bottom:.75rem;display:block}.section-title{font-size:3rem;margin-bottom:1.5rem;font-weight:600}.section-desc{font-size:1.15rem;color:var(--text-muted)}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.glass-dark{background:rgba(11,33,58,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.08);color:var(--text-light)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-accent{background-color:var(--accent);color:var(--primary);box-shadow:var(--shadow-sm);font-weight:600}.btn-accent:hover{background-color:var(--accent-hover);color:var(--text-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-outline{background-color:transparent;color:var(--primary);border-color:var(--primary)}.btn-outline:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.btn-outline-white{background-color:transparent;color:var(--text-light);border-color:var(--text-light)}.btn-outline-white:hover{background-color:var(--text-light);color:var(--primary);transform:translateY(-2px)}.btn-text{padding:.5rem 0;background:0 0;border:none;color:var(--primary);font-weight:600;cursor:pointer;position:relative;display:inline-flex;align-items:center;gap:.35rem}.btn-text::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .3s ease}.btn-text:hover{color:var(--accent)}.btn-text:hover::after{transform:scaleX(1);transform-origin:left}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a.active,.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a.active::after,.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight:hover{background:rgba(219,175,46,.2)}.nav-links a.nav-blog-highlight::after{display:none}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07);border-color:rgba(11,33,58,.3)}html[lang=tr] .lang-btn[data-lang=tr]{display:none!important}html[lang=en] .lang-btn[data-lang=en]{display:none!important}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media (prefers-reduced-motion:no-preference){@supports ((animation-timeline:view()) and (animation-range:entry)){@keyframes revealUp{from{opacity:0;transform:translateY(40px)}}.scroll-reveal{animation:revealUp auto linear backwards;animation-timeline:view();animation-range:entry 10% cover 40%}}}.reveal-init{opacity:0;transform:translateY(30px);will-change:transform,opacity;transition:opacity .8s cubic-bezier(.25, 1, .5, 1),transform .8s cubic-bezier(.25, 1, .5, 1)}.reveal-active{opacity:1;transform:translateY(0)}@media (max-width:1024px){.hero h1{font-size:3.2rem}.services-grid{grid-template-columns:1fr 1fr}.service-card:last-child{grid-column:span 2}.booking-grid,.webinar-grid{grid-template-columns:1fr;gap:3rem}.footer-grid{grid-template-columns:1fr 1fr;gap:3rem}.footer-bio-col{grid-column:span 2}}@media (max-width:768px){.section{padding:2.5rem 0}.section-title{font-size:2.25rem}.hero{min-height:auto;padding:140px 0 60px 0}.hero-grid{grid-template-columns:1fr;gap:3rem}.hero h1{font-size:2.5rem}.hero-visual{justify-content:center}.why-grid{grid-template-columns:1fr;gap:3rem}.about-grid{grid-template-columns:1fr;gap:3rem}.about-image{height:350px}.services-grid{grid-template-columns:1fr}.service-card:last-child{grid-column:span 1}.form-group-grid{grid-template-columns:1fr}.form-group.full-width{grid-column:span 1}.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}@media (max-width:480px){.hero-ctas{flex-direction:column;align-items:stretch}.why-badge-list{grid-template-columns:1fr;gap:1rem}.booking-form-wrap{padding:1.5rem}.footer-grid{grid-template-columns:1fr}.footer-bio-col{grid-column:span 1}.footer-bottom{flex-direction:column;gap:1rem;text-align:center}}@starting-style{opacity:0}@keyframes highlightRing{0%{box-shadow:0 0 0 0 hsla(43,60%,52%,.8)}50%{box-shadow:0 0 0 15px hsla(43,60%,52%,.3)}100%{box-shadow:0 0 0 30px hsla(43,60%,52%,0)}}@media (max-width:480px){.whatsapp-sticky{padding:.85rem;border-radius:50%}.whatsapp-sticky-label{display:none}}@keyframes chatbot-pop-in{from{opacity:0;transform:scale(.93) translateY(10px)}to{opacity:1;transform:scale(1) translateY(0)}}@media (max-width:480px){.chatbot-btn{padding:.85rem;border-radius:50%}.chatbot-btn-label{display:none}.chatbot-popup{left:.75rem;right:.75rem;width:auto;bottom:5rem;height:72vh}}.blog-listing-hero{padding:130px 0 70px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('/assets/hero-bg.webp') no-repeat center center/cover}.blog-hero-inner{display:grid;grid-template-columns:1fr auto;gap:4rem;align-items:center}.blog-hero-text{text-align:left}.blog-hero-text .section-subtitle{margin-bottom:.5rem}.blog-hero-text .section-title{margin-bottom:1rem}.blog-hero-text .section-desc{max-width:520px}.blog-hero-visual{position:relative;flex-shrink:0}.blog-hero-portrait-ring{width:112px;height:140px;border-radius:50%;padding:5px;background:linear-gradient(135deg,var(--accent) 0,#edc45e 100%);box-shadow:0 12px 40px rgba(11,33,58,.18);overflow:hidden}.blog-hero-portrait{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center 18%;display:block;transform:scale(1.75);transform-origin:center 22%}.blog-hero-badge{position:absolute;bottom:-10px;left:-10px;padding:.5rem 1rem;border-radius:50px;font-size:.8rem;font-weight:700;color:var(--primary);white-space:nowrap}@media (max-width:768px){.blog-hero-inner{grid-template-columns:1fr;gap:2.5rem}.blog-hero-text{text-align:center}.blog-hero-text .section-desc{max-width:100%;margin:0 auto}.blog-hero-visual{display:flex;justify-content:center}.blog-hero-portrait-ring{width:90px;height:112px}.blog-author-card{flex-direction:column;text-align:center}.blog-author-card picture{margin:0 auto}}.btn-secondary{background:0 0;color:var(--primary);border:1.5px solid var(--primary)}.btn-secondary:hover{background:var(--primary);color:var(--text-light);transform:translateY(-2px)}.blog-tl-item.active{background:var(--primary)}.blog-tl-item.active .blog-tl-month{color:rgba(255,255,255,.6)}.blog-tl-item.active .blog-tl-label{color:#fff}@media (max-width:540px){.blog-school-types{grid-template-columns:1fr}.blog-docs-table{font-size:.82rem}.blog-docs-table td,.blog-docs-table th{padding:8px 10px}}@media (max-width:560px){.blog-track-desc{display:none}}@media (max-width:640px){.blog-grid{grid-template-columns:1fr}.blog-listing-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('/assets/hero-bg-480.webp') no-repeat center center/cover}.blog-timeline{flex-wrap:wrap}.blog-tl-item{flex:0 0 33.33%;border-bottom:1px solid rgba(11,33,58,.1)}}@media (max-width:560px){.blog-cost-grid{grid-template-columns:1fr}}@media (max-width:560px){.blog-hidden-grid{grid-template-columns:1fr 1fr}}@media (max-width:540px){.blog-pros-cons{grid-template-columns:1fr}}@media (max-width:540px){.blog-profile-grid{grid-template-columns:1fr}}@media (max-width:768px){.blog-related-grid{grid-template-columns:1fr;gap:.9rem}}@media (max-width:640px){.blog-curr-cards{grid-template-columns:1fr}}@media (max-width:640px){.blog-verdict-grid{grid-template-columns:1fr}}@media (max-width:540px){.blog-personal-note{flex-direction:column;gap:.75rem}.blog-personal-note-img{width:44px;height:44px}}@media (max-width:768px){.faq-item{padding:1.25rem 1.5rem}.faq-q{font-size:1rem}}.blog-listing-section{padding:4rem 0 5rem}.blog-card{border-radius:var(--radius-lg);overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}.blog-card-thumb{width:100%;aspect-ratio:16/9;overflow:hidden;position:relative}.blog-card-thumb img{width:100%;height:100%;display:block;object-fit:cover}.blog-card-body{padding:1.5rem 1.75rem;flex:1;display:flex;flex-direction:column;gap:.6rem}</style>
   <!-- Full CSS: deferred — fetchpriority=low keeps hero image highest in queue -->
-  <link rel="preload" as="style" href="../styles.css?v=16" fetchpriority="low">
-  <link rel="stylesheet" href="../styles.css?v=16" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="../styles.css?v=16"></noscript>
+  <link rel="preload" as="style" href="/styles.css?v=16" fetchpriority="low">
+  <link rel="stylesheet" href="/styles.css?v=16" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="/styles.css?v=16"></noscript>
 
   <!-- DNS prefetch for external origins -->
   <link rel="dns-prefetch" href="https://www.googletagmanager.com">
@@ -68,7 +68,7 @@
   <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/tr/blog/">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
   <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
-  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 
   <meta property="og:type"  content="website">
   <meta property="og:title" content="Blog — Yurt Dışı &amp; Uluslararası Okul Rehberleri | Edualist">
@@ -765,27 +765,27 @@
         <div style="display:flex;flex-direction:column;gap:.35rem;">
           <a href="dubai-egitim-sistemi/" style="display:flex;align-items:center;gap:.9rem;text-decoration:none;color:inherit;padding:.45rem .5rem;border-radius:6px;">
             <span style="font-size:.75rem;font-weight:800;color:var(--accent);min-width:1.2rem;text-align:center;flex-shrink:0;">1</span>
-            <img src="../assets/blog/thumb-dubai-egitim-sistemi-100.webp" alt="" width="56" height="32" loading="lazy" decoding="async" style="border-radius:4px;flex-shrink:0;object-fit:cover;width:56px;height:32px;">
+            <img src="/assets/blog/thumb-dubai-egitim-sistemi-100.webp" alt="" width="56" height="32" loading="lazy" decoding="async" style="border-radius:4px;flex-shrink:0;object-fit:cover;width:56px;height:32px;">
             <span style="font-size:.88rem;font-weight:600;color:var(--primary);line-height:1.35;">Dubai'de Eğitim Sistemi Nasıl Çalışır? KHDA, Müfredatlar ve Okul Türleri</span>
           </a>
           <a href="cocugunuzun-guclu-yonleri/" style="display:flex;align-items:center;gap:.9rem;text-decoration:none;color:inherit;padding:.45rem .5rem;border-radius:6px;">
             <span style="font-size:.75rem;font-weight:800;color:var(--accent);min-width:1.2rem;text-align:center;flex-shrink:0;">2</span>
-            <img src="../assets/blog/thumb-cocugunuzun-guclu-yonleri-100.webp" alt="" width="56" height="32" loading="lazy" decoding="async" style="border-radius:4px;flex-shrink:0;object-fit:cover;width:56px;height:32px;">
+            <img src="/assets/blog/thumb-cocugunuzun-guclu-yonleri-100.webp" alt="" width="56" height="32" loading="lazy" decoding="async" style="border-radius:4px;flex-shrink:0;object-fit:cover;width:56px;height:32px;">
             <span style="font-size:.88rem;font-weight:600;color:var(--primary);line-height:1.35;">Çocuğunuzun Güçlü ve Zayıf Yönlerini Tanımak: Doğal Yetenekler Nerede?</span>
           </a>
           <a href="dubai-okul-tatil-tarihleri/" style="display:flex;align-items:center;gap:.9rem;text-decoration:none;color:inherit;padding:.45rem .5rem;border-radius:6px;">
             <span style="font-size:.75rem;font-weight:800;color:var(--accent);min-width:1.2rem;text-align:center;flex-shrink:0;">3</span>
-            <img src="../assets/blog/thumb-dubai-100.webp" alt="" width="56" height="32" loading="lazy" decoding="async" style="border-radius:4px;flex-shrink:0;object-fit:cover;width:56px;height:32px;">
+            <img src="/assets/blog/thumb-dubai-100.webp" alt="" width="56" height="32" loading="lazy" decoding="async" style="border-radius:4px;flex-shrink:0;object-fit:cover;width:56px;height:32px;">
             <span style="font-size:.88rem;font-weight:600;color:var(--primary);line-height:1.35;">Dubai Okul Tatil Tarihleri 2026–2027</span>
           </a>
           <a href="ib-alevel-amerikan-mufredat-karsilastirma/" style="display:flex;align-items:center;gap:.9rem;text-decoration:none;color:inherit;padding:.45rem .5rem;border-radius:6px;">
             <span style="font-size:.75rem;font-weight:800;color:var(--accent);min-width:1.2rem;text-align:center;flex-shrink:0;">4</span>
-            <img src="../assets/blog/thumb-mufredat-100.webp" alt="" width="56" height="32" loading="lazy" decoding="async" style="border-radius:4px;flex-shrink:0;object-fit:cover;width:56px;height:32px;">
+            <img src="/assets/blog/thumb-mufredat-100.webp" alt="" width="56" height="32" loading="lazy" decoding="async" style="border-radius:4px;flex-shrink:0;object-fit:cover;width:56px;height:32px;">
             <span style="font-size:.88rem;font-weight:600;color:var(--primary);line-height:1.35;">IB mi, A-Level mi, Amerikan Sistemi mi?</span>
           </a>
           <a href="dubai-en-iyi-uluslararasi-okullar/" style="display:flex;align-items:center;gap:.9rem;text-decoration:none;color:inherit;padding:.45rem .5rem;border-radius:6px;">
             <span style="font-size:.75rem;font-weight:800;color:var(--accent);min-width:1.2rem;text-align:center;flex-shrink:0;">5</span>
-            <img src="../assets/blog/thumb-dubai-okul-100.webp" alt="" width="56" height="32" loading="lazy" decoding="async" style="border-radius:4px;flex-shrink:0;object-fit:cover;width:56px;height:32px;">
+            <img src="/assets/blog/thumb-dubai-okul-100.webp" alt="" width="56" height="32" loading="lazy" decoding="async" style="border-radius:4px;flex-shrink:0;object-fit:cover;width:56px;height:32px;">
             <span style="font-size:.88rem;font-weight:600;color:var(--primary);line-height:1.35;">Dubai'nin En İyi Uluslararası Okulları: KHDA Outstanding Listesi</span>
           </a>
         </div>
@@ -809,7 +809,7 @@
       <div class="blog-grid" id="blog-grid">
         <a href="dubai-egitim-sistemi/" data-tags="dubai" class="blog-card glass blog-card-featured">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-egitim-sistemi-640.webp 640w, ../assets/blog/thumb-dubai-egitim-sistemi.webp 800w" src="../assets/blog/thumb-dubai-egitim-sistemi.webp" alt="Dubai'de Eğitim Sistemi — KHDA, Müfredat ve Okul Seçimi Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-egitim-sistemi-640.webp 640w, /assets/blog/thumb-dubai-egitim-sistemi.webp 800w" src="/assets/blog/thumb-dubai-egitim-sistemi.webp" alt="Dubai'de Eğitim Sistemi — KHDA, Müfredat ve Okul Seçimi Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -833,7 +833,7 @@
         </a>
         <a href="dubai-okul-ucretleri-tl/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-dubai.webp" alt="Dubai Okul Ücretleri Kaç TL? 2026" loading="lazy" decoding="async" width="800" height="450">
+            <img src="/assets/blog/thumb-dubai.webp" alt="Dubai Okul Ücretleri Kaç TL? 2026" loading="lazy" decoding="async" width="800" height="450">
             <span class="blog-card-flag">💰</span>
           </div>
           <div class="blog-card-body">
@@ -852,7 +852,7 @@
         </a>
         <a href="dubai-turk-toplulugu-mahalleler/" data-tags="dubai" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-dubai.webp" alt="Dubai'de Türk Aileler Hangi Semtte Oturuyor?" loading="lazy" decoding="async" width="800" height="450">
+            <img src="/assets/blog/thumb-dubai.webp" alt="Dubai'de Türk Aileler Hangi Semtte Oturuyor?" loading="lazy" decoding="async" width="800" height="450">
             <span class="blog-card-flag">🏘️</span>
           </div>
           <div class="blog-card-body">
@@ -871,7 +871,7 @@
         </a>
         <a href="dubai-turkce-dil-koruma/" data-tags="dubai akademik-destek" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-dubai.webp" alt="Dubai'de Türkçe Nasıl Korunur?" loading="lazy" decoding="async" width="800" height="450">
+            <img src="/assets/blog/thumb-dubai.webp" alt="Dubai'de Türkçe Nasıl Korunur?" loading="lazy" decoding="async" width="800" height="450">
             <span class="blog-card-flag">🇹🇷</span>
           </div>
           <div class="blog-card-body">
@@ -890,7 +890,7 @@
         </a>
         <a href="dubai-british-okullari-rehberi/" data-tags="dubai muefredat okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-ingiliz-okullari-a-level-640.webp 640w, ../assets/blog/thumb-dubai-ingiliz-okullari-a-level.webp 800w" src="../assets/blog/thumb-dubai-ingiliz-okullari-a-level.webp" alt="Dubai British Okulları 2027: Kapsamlı Seçim Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-ingiliz-okullari-a-level-640.webp 640w, /assets/blog/thumb-dubai-ingiliz-okullari-a-level.webp 800w" src="/assets/blog/thumb-dubai-ingiliz-okullari-a-level.webp" alt="Dubai British Okulları 2027: Kapsamlı Seçim Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇬🇧</span>
           </div>
           <div class="blog-card-body">
@@ -909,7 +909,7 @@
         </a>
         <a href="yurt-disina-tasinirken-okul-secimi/" data-tags="yurtdisi okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-turkiyeden-dubaya-tasima-cocuk-okul-640.webp 640w, ../assets/blog/thumb-turkiyeden-dubaya-tasima-cocuk-okul.webp 800w" src="../assets/blog/thumb-turkiyeden-dubaya-tasima-cocuk-okul.webp" alt="Yurt Dışına Taşınırken Okul Seçimi: Adım Adım Rehber" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-turkiyeden-dubaya-tasima-cocuk-okul-640.webp 640w, /assets/blog/thumb-turkiyeden-dubaya-tasima-cocuk-okul.webp 800w" src="/assets/blog/thumb-turkiyeden-dubaya-tasima-cocuk-okul.webp" alt="Yurt Dışına Taşınırken Okul Seçimi: Adım Adım Rehber" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">✈️</span>
           </div>
           <div class="blog-card-body">
@@ -928,7 +928,7 @@
         </a>
         <a href="abu-dhabi-okul-danismanligi/" data-tags="yurtdisi okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-abudhabi-640.webp 640w, ../assets/blog/thumb-abudhabi.webp 800w" src="../assets/blog/thumb-abudhabi.webp" alt="Abu Dhabi Okul Danışmanlığı: Türk Aileler İçin Rehber 2027" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-abudhabi-640.webp 640w, /assets/blog/thumb-abudhabi.webp 800w" src="/assets/blog/thumb-abudhabi.webp" alt="Abu Dhabi Okul Danışmanlığı: Türk Aileler İçin Rehber 2027" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏛️</span>
           </div>
           <div class="blog-card-body">
@@ -985,7 +985,7 @@
         </a>
         <a href="dubai-maaslar-ogretmen/" data-tags="dubai" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-maaslar-640.webp 640w, ../assets/blog/thumb-dubai-maaslar.webp 800w" src="../assets/blog/thumb-dubai-maaslar.webp" alt="Dubai'de Öğretmen Maaşları 2026-27" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-maaslar-640.webp 640w, /assets/blog/thumb-dubai-maaslar.webp 800w" src="/assets/blog/thumb-dubai-maaslar.webp" alt="Dubai'de Öğretmen Maaşları 2026-27" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎓</span>
           </div>
           <div class="blog-card-body">
@@ -1004,7 +1004,7 @@
         </a>
         <a href="cat4-hazirligi-dubai/" data-tags="muefredat" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-cat4-sinavi-nedir-640.webp 640w, ../assets/blog/thumb-cat4-sinavi-nedir.webp 800w" src="../assets/blog/thumb-cat4-sinavi-nedir.webp" alt="Dubai CAT4 Hazırlığı Adım Adım Rehber" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-cat4-sinavi-nedir-640.webp 640w, /assets/blog/thumb-cat4-sinavi-nedir.webp 800w" src="/assets/blog/thumb-cat4-sinavi-nedir.webp" alt="Dubai CAT4 Hazırlığı Adım Adım Rehber" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🧠</span>
           </div>
           <div class="blog-card-body">
@@ -1023,7 +1023,7 @@
         </a>
         <a href="dubai-tasima-takvimi-2027/" data-tags="dubai tasima" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-tasima-takvimi-640.webp 640w, ../assets/blog/thumb-dubai-tasima-takvimi.webp 800w" src="../assets/blog/thumb-dubai-tasima-takvimi.webp" alt="Dubai'ye Taşınma Takvimi 2027: Türk Aileler İçin 7 Adım" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-tasima-takvimi-640.webp 640w, /assets/blog/thumb-dubai-tasima-takvimi.webp 800w" src="/assets/blog/thumb-dubai-tasima-takvimi.webp" alt="Dubai'ye Taşınma Takvimi 2027: Türk Aileler İçin 7 Adım" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">✈️</span>
           </div>
           <div class="blog-card-body">
@@ -1042,7 +1042,7 @@
         </a>
         <a href="dubai-ozel-egitim-sen-rehberi/" data-tags="dubai akademik-destek" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-ozel-egitim-sen-640.webp 640w, ../assets/blog/thumb-dubai-ozel-egitim-sen.webp 800w" src="../assets/blog/thumb-dubai-ozel-egitim-sen.webp" alt="Dubai'de Özel Eğitim Rehberi: Disleksi, ADHD ve Otizm" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-ozel-egitim-sen-640.webp 640w, /assets/blog/thumb-dubai-ozel-egitim-sen.webp 800w" src="/assets/blog/thumb-dubai-ozel-egitim-sen.webp" alt="Dubai'de Özel Eğitim Rehberi: Disleksi, ADHD ve Otizm" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">♿</span>
           </div>
           <div class="blog-card-body">
@@ -1054,7 +1054,7 @@
         </a>
         <a href="dubai-okul-universite-yerlesim/" data-tags="okul-secimi muefredat ib" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-okul-universite-640.webp 640w, ../assets/blog/thumb-dubai-okul-universite.webp 800w" src="../assets/blog/thumb-dubai-okul-universite.webp" alt="Dubai Okulları ve Üniversite Başarısı: IB, British ve Amerikan" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-okul-universite-640.webp 640w, /assets/blog/thumb-dubai-okul-universite.webp 800w" src="/assets/blog/thumb-dubai-okul-universite.webp" alt="Dubai Okulları ve Üniversite Başarısı: IB, British ve Amerikan" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎓</span>
           </div>
           <div class="blog-card-body">
@@ -1066,7 +1066,7 @@
         </a>
         <a href="cocugum-ib-ye-hazir-mi/" data-tags="ib akademik-destek" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-ib-hazirlik-degerlendirme-640.webp 640w, ../assets/blog/thumb-ib-hazirlik-degerlendirme.webp 800w" src="../assets/blog/thumb-ib-hazirlik-degerlendirme.webp" alt="Çocuğum IB'ye Hazır mı? 8 Soruda Değerlendirme Testi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-ib-hazirlik-degerlendirme-640.webp 640w, /assets/blog/thumb-ib-hazirlik-degerlendirme.webp 800w" src="/assets/blog/thumb-ib-hazirlik-degerlendirme.webp" alt="Çocuğum IB'ye Hazır mı? 8 Soruda Değerlendirme Testi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📋</span>
           </div>
           <div class="blog-card-body">
@@ -1078,7 +1078,7 @@
         </a>
         <a href="abu-dhabi-okul-ucretleri-2026-2027/" data-tags="yurtdisi okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-abudhabi-640.webp 640w, ../assets/blog/thumb-abudhabi.webp 800w" src="../assets/blog/thumb-abudhabi.webp" alt="Abu Dhabi Okul Ücretleri 2026-2027 ADEK Top 15" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-abudhabi-640.webp 640w, /assets/blog/thumb-abudhabi.webp 800w" src="/assets/blog/thumb-abudhabi.webp" alt="Abu Dhabi Okul Ücretleri 2026-2027 ADEK Top 15" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏛</span>
           </div>
           <div class="blog-card-body">
@@ -1097,7 +1097,7 @@
         </a>
         <a href="dubai-okul-kaydi-apostil-rehberi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-okul-kaydi-apostil-rehberi-640.webp 640w, ../assets/blog/thumb-dubai-okul-kaydi-apostil-rehberi.webp 800w" src="../assets/blog/thumb-dubai-okul-kaydi-apostil-rehberi.webp" alt="Dubai Okul Kaydı: Apostil, Transfer Certificate, Emirates ID ve KHDA Sözleşmesi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-okul-kaydi-apostil-rehberi-640.webp 640w, /assets/blog/thumb-dubai-okul-kaydi-apostil-rehberi.webp 800w" src="/assets/blog/thumb-dubai-okul-kaydi-apostil-rehberi.webp" alt="Dubai Okul Kaydı: Apostil, Transfer Certificate, Emirates ID ve KHDA Sözleşmesi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📄</span>
           </div>
           <div class="blog-card-body">
@@ -1120,7 +1120,7 @@
         </div>
         <a href="dess-desc-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dess-desc-dubai-incelemesi-640.webp 640w, ../assets/blog/thumb-dess-desc-dubai-incelemesi.webp 800w" src="../assets/blog/thumb-dess-desc-dubai-incelemesi.webp" alt="DESS &amp; DESC Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dess-desc-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-dess-desc-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-dess-desc-dubai-incelemesi.webp" alt="DESS &amp; DESC Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1139,7 +1139,7 @@
         </a>
         <a href="gems-world-academy-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-gems-world-academy-dubai-incelemesi-640.webp 640w, ../assets/blog/thumb-gems-world-academy-dubai-incelemesi.webp 800w" src="../assets/blog/thumb-gems-world-academy-dubai-incelemesi.webp" alt="GEMS World Academy Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-gems-world-academy-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-gems-world-academy-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-gems-world-academy-dubai-incelemesi.webp" alt="GEMS World Academy Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1158,7 +1158,7 @@
         </a>
         <a href="raffles-world-academy-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-raffles-world-academy-dubai-incelemesi-640.webp 640w, ../assets/blog/thumb-raffles-world-academy-dubai-incelemesi.webp 800w" src="../assets/blog/thumb-raffles-world-academy-dubai-incelemesi.webp" alt="Raffles World Academy Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-raffles-world-academy-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-raffles-world-academy-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-raffles-world-academy-dubai-incelemesi.webp" alt="Raffles World Academy Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1177,7 +1177,7 @@
         </a>
         <a href="jumeirah-college-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-jumeirah-college-dubai-incelemesi-640.webp 640w, ../assets/blog/thumb-jumeirah-college-dubai-incelemesi.webp 800w" src="../assets/blog/thumb-jumeirah-college-dubai-incelemesi.webp" alt="Jumeirah College Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-jumeirah-college-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-jumeirah-college-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-jumeirah-college-dubai-incelemesi.webp" alt="Jumeirah College Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1196,7 +1196,7 @@
         </a>
         <a href="safa-community-school-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-safa-community-school-dubai-incelemesi-640.webp 640w, ../assets/blog/thumb-safa-community-school-dubai-incelemesi.webp 800w" src="../assets/blog/thumb-safa-community-school-dubai-incelemesi.webp" alt="Safa Community School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-safa-community-school-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-safa-community-school-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-safa-community-school-dubai-incelemesi.webp" alt="Safa Community School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1215,7 +1215,7 @@
         </a>
         <a href="nord-anglia-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-nord-anglia-dubai-incelemesi-640.webp 640w, ../assets/blog/thumb-nord-anglia-dubai-incelemesi.webp 800w" src="../assets/blog/thumb-nord-anglia-dubai-incelemesi.webp" alt="Nord Anglia International School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-nord-anglia-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-nord-anglia-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-nord-anglia-dubai-incelemesi.webp" alt="Nord Anglia International School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1234,7 +1234,7 @@
         </a>
         <a href="kings-school-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-kings-school-dubai-incelemesi-640.webp 640w, ../assets/blog/thumb-kings-school-dubai-incelemesi.webp 800w" src="../assets/blog/thumb-kings-school-dubai-incelemesi.webp" alt="Kings' School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-kings-school-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-kings-school-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-kings-school-dubai-incelemesi.webp" alt="Kings' School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1253,7 +1253,7 @@
         </a>
         <a href="dubai-british-school-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-british-school-incelemesi-640.webp 640w, ../assets/blog/thumb-dubai-british-school-incelemesi.webp 800w" src="../assets/blog/thumb-dubai-british-school-incelemesi.webp" alt="Dubai British School Emirates Hills İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-british-school-incelemesi-640.webp 640w, /assets/blog/thumb-dubai-british-school-incelemesi.webp 800w" src="/assets/blog/thumb-dubai-british-school-incelemesi.webp" alt="Dubai British School Emirates Hills İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1272,7 +1272,7 @@
         </a>
         <a href="sunmarke-school-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-sunmarke-school-dubai-incelemesi-640.webp 640w, ../assets/blog/thumb-sunmarke-school-dubai-incelemesi.webp 800w" src="../assets/blog/thumb-sunmarke-school-dubai-incelemesi.webp" alt="Sunmarke School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-sunmarke-school-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-sunmarke-school-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-sunmarke-school-dubai-incelemesi.webp" alt="Sunmarke School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1291,7 +1291,7 @@
         </a>
         <a href="dubai-international-academy-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-international-academy-incelemesi-640.webp 640w, ../assets/blog/thumb-dubai-international-academy-incelemesi.webp 800w" src="../assets/blog/thumb-dubai-international-academy-incelemesi.webp" alt="Dubai International Academy İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-international-academy-incelemesi-640.webp 640w, /assets/blog/thumb-dubai-international-academy-incelemesi.webp 800w" src="/assets/blog/thumb-dubai-international-academy-incelemesi.webp" alt="Dubai International Academy İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1310,7 +1310,7 @@
         </a>
         <a href="dubai-college-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-college-incelemesi-640.webp 640w, ../assets/blog/thumb-dubai-college-incelemesi.webp 800w" src="../assets/blog/thumb-dubai-college-incelemesi.webp" alt="Dubai College İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-college-incelemesi-640.webp 640w, /assets/blog/thumb-dubai-college-incelemesi.webp 800w" src="/assets/blog/thumb-dubai-college-incelemesi.webp" alt="Dubai College İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1329,7 +1329,7 @@
         </a>
         <a href="dubai-turk-okulu-arayanlara/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-turk-okulu-640.webp 640w, ../assets/blog/thumb-dubai-turk-okulu.webp 800w" src="../assets/blog/thumb-dubai-turk-okulu.webp" alt="Dubai'de Türk Okulu Arayanlar İçin Müfredat ve TCK Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-turk-okulu-640.webp 640w, /assets/blog/thumb-dubai-turk-okulu.webp 800w" src="/assets/blog/thumb-dubai-turk-okulu.webp" alt="Dubai'de Türk Okulu Arayanlar İçin Müfredat ve TCK Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎓</span>
           </div>
           <div class="blog-card-body">
@@ -1348,7 +1348,7 @@
         </a>
         <a href="american-school-of-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-american-school-of-dubai-incelemesi-640.webp 640w, ../assets/blog/thumb-american-school-of-dubai-incelemesi.webp 800w" src="../assets/blog/thumb-american-school-of-dubai-incelemesi.webp" alt="American School of Dubai İncelemesi 2026: Ücretler, KHDA, Veli Yorumları" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-american-school-of-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-american-school-of-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-american-school-of-dubai-incelemesi.webp" alt="American School of Dubai İncelemesi 2026: Ücretler, KHDA, Veli Yorumları" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1367,7 +1367,7 @@
         </a>
         <a href="gems-wellington-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-gems-wellington-dubai-incelemesi-640.webp 640w, ../assets/blog/thumb-gems-wellington-dubai-incelemesi.webp 800w" src="../assets/blog/thumb-gems-wellington-dubai-incelemesi.webp" alt="GEMS Wellington International School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-gems-wellington-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-gems-wellington-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-gems-wellington-dubai-incelemesi.webp" alt="GEMS Wellington International School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1386,7 +1386,7 @@
         </a>
         <a href="repton-school-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-repton-school-dubai-incelemesi-640.webp 640w, ../assets/blog/thumb-repton-school-dubai-incelemesi.webp 800w" src="../assets/blog/thumb-repton-school-dubai-incelemesi.webp" alt="Repton School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-repton-school-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-repton-school-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-repton-school-dubai-incelemesi.webp" alt="Repton School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1405,7 +1405,7 @@
         </a>
         <a href="jess-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-jess-dubai-incelemesi-640.webp 640w, ../assets/blog/thumb-jess-dubai-incelemesi.webp 800w" src="../assets/blog/thumb-jess-dubai-incelemesi.webp" alt="JESS Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-jess-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-jess-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-jess-dubai-incelemesi.webp" alt="JESS Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1424,7 +1424,7 @@
         </a>
         <a href="gems-dubai-american-academy-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-gems-dubai-american-academy-incelemesi-640.webp 640w, ../assets/blog/thumb-gems-dubai-american-academy-incelemesi.webp 800w" src="../assets/blog/thumb-gems-dubai-american-academy-incelemesi.webp" alt="GEMS Dubai American Academy (DAA) İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-gems-dubai-american-academy-incelemesi-640.webp 640w, /assets/blog/thumb-gems-dubai-american-academy-incelemesi.webp 800w" src="/assets/blog/thumb-gems-dubai-american-academy-incelemesi.webp" alt="GEMS Dubai American Academy (DAA) İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1443,7 +1443,7 @@
         </a>
         <a href="gems-jumeirah-primary-school-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-gems-jumeirah-primary-school-dubai-incelemesi-640.webp 640w, ../assets/blog/thumb-gems-jumeirah-primary-school-dubai-incelemesi.webp 800w" src="../assets/blog/thumb-gems-jumeirah-primary-school-dubai-incelemesi.webp" alt="GEMS Jumeirah Primary School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-gems-jumeirah-primary-school-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-gems-jumeirah-primary-school-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-gems-jumeirah-primary-school-dubai-incelemesi.webp" alt="GEMS Jumeirah Primary School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1462,7 +1462,7 @@
         </a>
         <a href="gems-founders-school-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-gems-founders-school-dubai-incelemesi-640.webp 640w, ../assets/blog/thumb-gems-founders-school-dubai-incelemesi.webp 800w" src="../assets/blog/thumb-gems-founders-school-dubai-incelemesi.webp" alt="GEMS Founders School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-gems-founders-school-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-gems-founders-school-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-gems-founders-school-dubai-incelemesi.webp" alt="GEMS Founders School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1481,7 +1481,7 @@
         </a>
         <a href="brighton-college-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-brighton-college-dubai-incelemesi-640.webp 640w, ../assets/blog/thumb-brighton-college-dubai-incelemesi.webp 800w" src="../assets/blog/thumb-brighton-college-dubai-incelemesi.webp" alt="Brighton College Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-brighton-college-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-brighton-college-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-brighton-college-dubai-incelemesi.webp" alt="Brighton College Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1500,7 +1500,7 @@
         </a>
         <a href="emirates-international-school-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-dubai-okul.webp" alt="Emirates International School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-dubai-okul.webp" alt="Emirates International School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1519,7 +1519,7 @@
         </a>
         <a href="greenfield-international-school-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-dubai-okul.webp" alt="Greenfield International School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-dubai-okul.webp" alt="Greenfield International School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1538,7 +1538,7 @@
         </a>
         <a href="gems-winchester-school-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-dubai-okul.webp" alt="GEMS Winchester School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-dubai-okul.webp" alt="GEMS Winchester School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1561,7 +1561,7 @@
         </div>
         <a href="dubai-mi-abu-dhabi-mi-yasam-maliyeti/" data-tags="dubai" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-maliyet-640.webp 640w, ../assets/blog/thumb-maliyet.webp 800w" src="../assets/blog/thumb-maliyet.webp" alt="Dubai mi Abu Dhabi mi? 2026 Yaşam Maliyeti Karşılaştırması" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-maliyet-640.webp 640w, /assets/blog/thumb-maliyet.webp 800w" src="/assets/blog/thumb-maliyet.webp" alt="Dubai mi Abu Dhabi mi? 2026 Yaşam Maliyeti Karşılaştırması" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💰</span>
           </div>
           <div class="blog-card-body">
@@ -1580,7 +1580,7 @@
         </a>
         <a href="cocugum-ozguvensiz-ve-cekingen/" data-tags="akademik-destek" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-cocugunuzun-guclu-yonleri.webp" srcset="../assets/blog/thumb-cocugunuzun-guclu-yonleri-640.webp 640w, ../assets/blog/thumb-cocugunuzun-guclu-yonleri.webp 800w" alt="Çocuğum özgüvensiz ve çekingen: güçlü yönlerle özgüven inşası" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-cocugunuzun-guclu-yonleri.webp" srcset="/assets/blog/thumb-cocugunuzun-guclu-yonleri-640.webp 640w, /assets/blog/thumb-cocugunuzun-guclu-yonleri.webp 800w" alt="Çocuğum özgüvensiz ve çekingen: güçlü yönlerle özgüven inşası" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💪</span>
           </div>
           <div class="blog-card-body">
@@ -1599,7 +1599,7 @@
         </a>
         <a href="cocugum-telefona-ekrana-bagimli/" data-tags="akademik-destek" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-anxious-gen.webp" srcset="../assets/blog/thumb-anxious-gen-640.webp 640w, ../assets/blog/thumb-anxious-gen.webp 800w" alt="Çocuğum telefona ekrana bağımlı: işe yarayan sınırlar" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-anxious-gen.webp" srcset="/assets/blog/thumb-anxious-gen-640.webp 640w, /assets/blog/thumb-anxious-gen.webp 800w" alt="Çocuğum telefona ekrana bağımlı: işe yarayan sınırlar" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📱</span>
           </div>
           <div class="blog-card-body">
@@ -1618,7 +1618,7 @@
         </a>
         <a href="dubai-maaslar-yazilim-teknoloji/" data-tags="dubai" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-maaslar-yazilim-640.webp 640w, ../assets/blog/thumb-dubai-maaslar-yazilim.webp 800w" src="../assets/blog/thumb-dubai-maaslar-yazilim.webp" alt="Dubai'de Yazılım ve Teknoloji Maaşları 2026-27" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-maaslar-yazilim-640.webp 640w, /assets/blog/thumb-dubai-maaslar-yazilim.webp 800w" src="/assets/blog/thumb-dubai-maaslar-yazilim.webp" alt="Dubai'de Yazılım ve Teknoloji Maaşları 2026-27" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💻</span>
           </div>
           <div class="blog-card-body">
@@ -1637,7 +1637,7 @@
         </a>
         <a href="dubai-maaslar-saglik/" data-tags="dubai" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-maaslar-saglik-640.webp 640w, ../assets/blog/thumb-dubai-maaslar-saglik.webp 800w" src="../assets/blog/thumb-dubai-maaslar-saglik.webp" alt="Dubai'de Sağlık Sektörü Maaşları 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-maaslar-saglik-640.webp 640w, /assets/blog/thumb-dubai-maaslar-saglik.webp 800w" src="/assets/blog/thumb-dubai-maaslar-saglik.webp" alt="Dubai'de Sağlık Sektörü Maaşları 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏥</span>
           </div>
           <div class="blog-card-body">
@@ -1656,7 +1656,7 @@
         </a>
         <a href="dubai-maaslar-insaat-mimarlik/" data-tags="dubai" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-maaslar-insaat-640.webp 640w, ../assets/blog/thumb-dubai-maaslar-insaat.webp 800w" src="../assets/blog/thumb-dubai-maaslar-insaat.webp" alt="Dubai'de İnşaat ve Mimarlık Maaşları 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-maaslar-insaat-640.webp 640w, /assets/blog/thumb-dubai-maaslar-insaat.webp 800w" src="/assets/blog/thumb-dubai-maaslar-insaat.webp" alt="Dubai'de İnşaat ve Mimarlık Maaşları 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏗️</span>
           </div>
           <div class="blog-card-body">
@@ -1675,7 +1675,7 @@
         </a>
         <a href="dubai-maaslar-otelcilik-turizm-havayollari/" data-tags="dubai" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-maaslar-640.webp 640w, ../assets/blog/thumb-dubai-maaslar.webp 800w" src="../assets/blog/thumb-dubai-maaslar.webp" alt="Dubai'de Maaşlar 2026: Otelcilik, Turizm ve Havacılık Sektörü Ücret Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-maaslar-640.webp 640w, /assets/blog/thumb-dubai-maaslar.webp 800w" src="/assets/blog/thumb-dubai-maaslar.webp" alt="Dubai'de Maaşlar 2026: Otelcilik, Turizm ve Havacılık Sektörü Ücret Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">✈️</span>
           </div>
           <div class="blog-card-body">
@@ -1694,7 +1694,7 @@
         </a>
         <a href="dubai-maaslar-finans-muhasebe-hukuk/" data-tags="dubai" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-maaslar-640.webp 640w, ../assets/blog/thumb-dubai-maaslar.webp 800w" src="../assets/blog/thumb-dubai-maaslar.webp" alt="Dubai'de Maaşlar 2026: Finans, Muhasebe ve Hukuk Sektörü Ücret Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-maaslar-640.webp 640w, /assets/blog/thumb-dubai-maaslar.webp 800w" src="/assets/blog/thumb-dubai-maaslar.webp" alt="Dubai'de Maaşlar 2026: Finans, Muhasebe ve Hukuk Sektörü Ücret Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💼</span>
           </div>
           <div class="blog-card-body">
@@ -1713,7 +1713,7 @@
         </a>
         <a href="cat4-ornek-sorular/" data-tags="muefredat" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-cat4-sinavi-nedir-640.webp 640w, ../assets/blog/thumb-cat4-sinavi-nedir.webp 800w" src="../assets/blog/thumb-cat4-sinavi-nedir.webp" alt="CAT4 Örnek Sorular 2026: 4 Pil İçin Soru Tipleri" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-cat4-sinavi-nedir-640.webp 640w, /assets/blog/thumb-cat4-sinavi-nedir.webp 800w" src="/assets/blog/thumb-cat4-sinavi-nedir.webp" alt="CAT4 Örnek Sorular 2026: 4 Pil İçin Soru Tipleri" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🧠</span>
           </div>
           <div class="blog-card-body">
@@ -1732,7 +1732,7 @@
         </a>
         <a href="dubai-okul-gizli-maliyetler/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-okul-ucretleri-2026-640.webp 640w, ../assets/blog/thumb-dubai-okul-ucretleri-2026.webp 800w" src="../assets/blog/thumb-dubai-okul-ucretleri-2026.webp" alt="Dubai Okul Gizli Maliyetler 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-okul-ucretleri-2026-640.webp 640w, /assets/blog/thumb-dubai-okul-ucretleri-2026.webp 800w" src="/assets/blog/thumb-dubai-okul-ucretleri-2026.webp" alt="Dubai Okul Gizli Maliyetler 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💰</span>
           </div>
           <div class="blog-card-body">
@@ -1751,7 +1751,7 @@
         </a>
         <a href="dubai-okul-yil-grubu-kayit-yasi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-kayit-sureci-640.webp 640w, ../assets/blog/thumb-dubai-kayit-sureci.webp 800w" src="../assets/blog/thumb-dubai-kayit-sureci.webp" alt="Dubai'de Okul Yıl Grubu ve Kayıt Yaşı" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-kayit-sureci-640.webp 640w, /assets/blog/thumb-dubai-kayit-sureci.webp 800w" src="/assets/blog/thumb-dubai-kayit-sureci.webp" alt="Dubai'de Okul Yıl Grubu ve Kayıt Yaşı" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1770,7 +1770,7 @@
 
         <a href="dubai-ilkokul-ortaokul-gecisi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-gecis-640.webp 640w, ../assets/blog/thumb-gecis.webp 800w" src="../assets/blog/thumb-gecis.webp" alt="Dubai'de İlkokuldan Ortaokula Geçiş" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-gecis-640.webp 640w, /assets/blog/thumb-gecis.webp 800w" src="/assets/blog/thumb-gecis.webp" alt="Dubai'de İlkokuldan Ortaokula Geçiş" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎒</span>
           </div>
           <div class="blog-card-body">
@@ -1789,7 +1789,7 @@
         </a>
         <a href="dubai-yatili-okul-rehberi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-okul.webp 800w" src="../assets/blog/thumb-dubai-okul.webp" alt="Dubai Yatılı Okul Rehberi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-okul.webp 800w" src="/assets/blog/thumb-dubai-okul.webp" alt="Dubai Yatılı Okul Rehberi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -1808,7 +1808,7 @@
         </a>
         <a href="dubai-maaslar-2026/" data-tags="dubai" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-maaslar-640.webp 640w, ../assets/blog/thumb-dubai-maaslar.webp 800w" src="../assets/blog/thumb-dubai-maaslar.webp" alt="Dubai'de Maaşlar 2026 — Mühendislik ve IT Sektörü Ücret Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-maaslar-640.webp 640w, /assets/blog/thumb-dubai-maaslar.webp 800w" src="/assets/blog/thumb-dubai-maaslar.webp" alt="Dubai'de Maaşlar 2026 — Mühendislik ve IT Sektörü Ücret Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💰</span>
           </div>
           <div class="blog-card-body">
@@ -1827,7 +1827,7 @@
         </a>
         <a href="ingilterede-turk-okulu-var-mi/" data-tags="yurtdisi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-ingiltere-640.webp 640w, ../assets/blog/thumb-ingiltere.webp 800w" src="../assets/blog/thumb-ingiltere.webp" alt="İngiltere'de Türk Okulu Var Mı? 2026 Güncel Rehber" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-ingiltere-640.webp 640w, /assets/blog/thumb-ingiltere.webp 800w" src="/assets/blog/thumb-ingiltere.webp" alt="İngiltere'de Türk Okulu Var Mı? 2026 Güncel Rehber" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇬🇧</span>
           </div>
           <div class="blog-card-body">
@@ -1846,7 +1846,7 @@
         </a>
         <a href="isvicre-okul-kayit-rehberi/" data-tags="yurtdisi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-isvicre-640.webp 640w, ../assets/blog/thumb-isvicre.webp 800w" src="../assets/blog/thumb-isvicre.webp" alt="İsviçre'de Okul Kaydı 2026: Türk Aileler İçin Rehber" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-isvicre-640.webp 640w, /assets/blog/thumb-isvicre.webp 800w" src="/assets/blog/thumb-isvicre.webp" alt="İsviçre'de Okul Kaydı 2026: Türk Aileler İçin Rehber" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇨🇭</span>
           </div>
           <div class="blog-card-body">
@@ -1865,7 +1865,7 @@
         </a>
         <a href="abd-okul-kayit-rehberi/" data-tags="yurtdisi" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-abd-640.webp 640w, ../assets/blog/thumb-abd.webp 800w" src="../assets/blog/thumb-abd.webp" alt="ABD'de Okul Kaydı 2026: Türk Aileler İçin Rehber" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-abd-640.webp 640w, /assets/blog/thumb-abd.webp 800w" src="/assets/blog/thumb-abd.webp" alt="ABD'de Okul Kaydı 2026: Türk Aileler İçin Rehber" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇺🇸</span>
           </div>
           <div class="blog-card-body">
@@ -1884,7 +1884,7 @@
         </a>
         <a href="cocugumun-guclu-yonleri/" data-tags="akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-cocugunuzun-guclu-yonleri.webp" srcset="../assets/blog/thumb-cocugunuzun-guclu-yonleri-640.webp 640w, ../assets/blog/thumb-cocugunuzun-guclu-yonleri.webp 800w" alt="Çocuğumun güçlü yönleri VIA karakter profili ve 24 örnek" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-cocugunuzun-guclu-yonleri.webp" srcset="/assets/blog/thumb-cocugunuzun-guclu-yonleri-640.webp 640w, /assets/blog/thumb-cocugunuzun-guclu-yonleri.webp 800w" alt="Çocuğumun güçlü yönleri VIA karakter profili ve 24 örnek" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💛</span>
           </div>
           <div class="blog-card-body">
@@ -1903,7 +1903,7 @@
         </a>
         <a href="anxious-generation-oyun-temelli-cocukluk/" data-tags="akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-anxious-gen-640.webp 640w, ../assets/blog/thumb-anxious-gen.webp 800w" src="../assets/blog/thumb-anxious-gen.webp" alt="The Anxious Generation Bölüm 2 — Oyun Temelli Çocukluğun Çöküşü ve Psikolojik Sağlamlık" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-anxious-gen-640.webp 640w, /assets/blog/thumb-anxious-gen.webp 800w" src="/assets/blog/thumb-anxious-gen.webp" alt="The Anxious Generation Bölüm 2 — Oyun Temelli Çocukluğun Çöküşü ve Psikolojik Sağlamlık" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🧠</span>
           </div>
           <div class="blog-card-body">
@@ -1927,7 +1927,7 @@
         </a>
         <a href="dubai-ingiliz-okullari-a-level/" data-tags="dubai muefredat" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-dubai-ingiliz-okullari-a-level.webp" srcset="../assets/blog/thumb-dubai-ingiliz-okullari-a-level.webp 800w" alt="Dubai İngiliz okulları top 10 A-Level mezun başarısı" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-dubai-ingiliz-okullari-a-level.webp" srcset="/assets/blog/thumb-dubai-ingiliz-okullari-a-level.webp 800w" alt="Dubai İngiliz okulları top 10 A-Level mezun başarısı" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇬🇧</span>
           </div>
           <div class="blog-card-body">
@@ -1946,7 +1946,7 @@
         </a>
         <a href="dubai-amerikan-mufredat-ap-okullari/" data-tags="dubai ap" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-dubai-amerikan-mufredat-ap-okullari.webp" srcset="../assets/blog/thumb-dubai-amerikan-mufredat-ap-okullari-640.webp 640w, ../assets/blog/thumb-dubai-amerikan-mufredat-ap-okullari.webp 800w" alt="Dubai AP okulları top 10 Amerikan müfredatı" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-dubai-amerikan-mufredat-ap-okullari.webp" srcset="/assets/blog/thumb-dubai-amerikan-mufredat-ap-okullari-640.webp 640w, /assets/blog/thumb-dubai-amerikan-mufredat-ap-okullari.webp 800w" alt="Dubai AP okulları top 10 Amerikan müfredatı" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎓</span>
           </div>
           <div class="blog-card-body">
@@ -1965,7 +1965,7 @@
         </a>
         <a href="dubai-ib-okullari-mezun-basarisi/" data-tags="dubai ib" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-dubai-ib-okullari-mezun-basarisi.webp" srcset="../assets/blog/thumb-dubai-ib-okullari-mezun-basarisi.webp 800w" alt="Dubai IB okulları top 10 mezun başarısı" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-dubai-ib-okullari-mezun-basarisi.webp" srcset="/assets/blog/thumb-dubai-ib-okullari-mezun-basarisi.webp 800w" alt="Dubai IB okulları top 10 mezun başarısı" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏆</span>
           </div>
           <div class="blog-card-body">
@@ -1984,7 +1984,7 @@
         </a>
         <a href="dubai-lise-secimi/" data-tags="dubai lise okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-dubai-lise-secimi.webp" alt="Dubai'de lise seçimi IB mi A-Level mi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-dubai-lise-secimi.webp" alt="Dubai'de lise seçimi IB mi A-Level mi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎓</span>
           </div>
           <div class="blog-card-body">
@@ -2003,7 +2003,7 @@
         </a>
         <a href="dubai-ib-okul-secimi/" data-tags="dubai ib okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-dubai-ib-okul-secimi.webp" alt="Dubai'de IB okul seçimi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-dubai-ib-okul-secimi.webp" alt="Dubai'de IB okul seçimi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎓</span>
           </div>
           <div class="blog-card-body">
@@ -2039,7 +2039,7 @@
         </a>
         <a href="turkiyeden-dubaya-tasima-cocuk-okul/" data-tags="dubai" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-turkiyeden-dubaya-tasima-cocuk-okul.webp" alt="Türkiye'den Dubai'ye taşınma çocuk okul" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-turkiyeden-dubaya-tasima-cocuk-okul.webp" alt="Türkiye'den Dubai'ye taşınma çocuk okul" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">✈️</span>
           </div>
           <div class="blog-card-body">
@@ -2058,7 +2058,7 @@
         </a>
         <a href="dubai-ozel-okul-mu-devlet-okulu-mu/" data-tags="dubai okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-dubai-ozel-okul-mu-devlet-okulu-mu.webp" alt="Dubai özel okul devlet okulu karşılaştırma" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-dubai-ozel-okul-mu-devlet-okulu-mu.webp" alt="Dubai özel okul devlet okulu karşılaştırma" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -2077,7 +2077,7 @@
         </a>
         <a href="dubai-turk-aileler-okul-rehberi/" data-tags="dubai okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-dubai-turk-aileler-okul-rehberi.webp" alt="Dubai Türk aileler okul rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-dubai-turk-aileler-okul-rehberi.webp" alt="Dubai Türk aileler okul rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇹🇷</span>
           </div>
           <div class="blog-card-body">
@@ -2096,7 +2096,7 @@
         </a>
         <a href="dubai-khda-okul-dereceleri-ucret-karsilastirmasi/" data-tags="dubai okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-dubai-top-schools.webp" alt="Dubai KHDA okul dereceleri ve ücret karşılaştırması 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-dubai-top-schools.webp" alt="Dubai KHDA okul dereceleri ve ücret karşılaştırması 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -2115,7 +2115,7 @@
         </a>
         <a href="cocugunuzun-gercek-akademik-seviyesi/" data-tags="akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-cocugunuzun-gercek-seviyesi.webp" alt="Çocuğumun gerçek akademik seviyesini nasıl öğrenirim" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-cocugunuzun-gercek-seviyesi.webp" alt="Çocuğumun gerçek akademik seviyesini nasıl öğrenirim" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📊</span>
           </div>
           <div class="blog-card-body">
@@ -2136,7 +2136,7 @@
         <div class="blog-cta-banner" style="grid-column:1/-1;background:var(--primary);color:#fff;border-radius:12px;padding:1.5rem 2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin:.25rem 0;"><p style="margin:0;font-size:1rem;font-weight:600;line-height:1.5;">Dubai'ye taşınıyorsunuz ve doğru okulu seçmek istiyorsunuz?</p><a href="/tr/#contact" style="display:inline-block;background:var(--accent);color:var(--primary);padding:.6rem 1.4rem;border-radius:8px;font-weight:700;text-decoration:none;white-space:nowrap;font-size:.9rem;">Ücretsiz görüşme planla →</a></div>
         <a href="cocugum-motivasyonunu-kaybetti/" data-tags="akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-cocugum-motivasyonunu-kaybetti.webp" alt="Çocuğum motivasyonunu kaybetti" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-cocugum-motivasyonunu-kaybetti.webp" alt="Çocuğum motivasyonunu kaybetti" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💡</span>
           </div>
           <div class="blog-card-body">
@@ -2155,7 +2155,7 @@
         </a>
         <a href="cocugum-sinav-kaygisi-yasiyor/" data-tags="akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-cocugum-sinav-kaygisi-yasiyor.webp" alt="Çocuğum sınav kaygısı yaşıyor" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-cocugum-sinav-kaygisi-yasiyor.webp" alt="Çocuğum sınav kaygısı yaşıyor" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">😰</span>
           </div>
           <div class="blog-card-body">
@@ -2174,7 +2174,7 @@
         </a>
         <a href="cocugum-okul-degistiriyor/" data-tags="okul-secimi akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-cocugum-okul-degistiriyor.webp" alt="Çocuğum okul değiştiriyor" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-cocugum-okul-degistiriyor.webp" alt="Çocuğum okul değiştiriyor" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -2212,7 +2212,7 @@
         </a>
         <a href="gelecegin-meslekleri-ebeveyn-sorulari/" data-tags="kariyer" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-gelecegin-meslekleri-ebeveyn-sorulari.webp" srcset="../assets/blog/thumb-gelecegin-meslekleri-ebeveyn-sorulari.webp 800w" alt="Geleceğin meslekleri ebeveynlerin soruları" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-gelecegin-meslekleri-ebeveyn-sorulari.webp" srcset="/assets/blog/thumb-gelecegin-meslekleri-ebeveyn-sorulari.webp 800w" alt="Geleceğin meslekleri ebeveynlerin soruları" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎯</span>
           </div>
           <div class="blog-card-body">
@@ -2231,7 +2231,7 @@
         </a>
         <a href="lise-ogrencisi-staj-is-deneyimi/" data-tags="kariyer" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-lise-ogrencisi-staj-is-deneyimi.webp" alt="Lise Öğrencisi İş Deneyimi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-lise-ogrencisi-staj-is-deneyimi.webp" alt="Lise Öğrencisi İş Deneyimi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💼</span>
           </div>
           <div class="blog-card-body">
@@ -2250,7 +2250,7 @@
         </a>
         <a href="universitede-fark-yaratan-aktiviteler/" data-tags="kariyer" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-universitede-fark-yaratan-aktiviteler.webp" alt="Üniversiteye Fark Yaratan Aktiviteler" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-universitede-fark-yaratan-aktiviteler.webp" alt="Üniversiteye Fark Yaratan Aktiviteler" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏆</span>
           </div>
           <div class="blog-card-body">
@@ -2269,7 +2269,7 @@
         </a>
         <a href="lise-ogrencisi-yaz-programlari/" data-tags="kariyer" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-lise-ogrencisi-yaz-programlari.webp" alt="Lise Öğrencisi Yaz Programları" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-lise-ogrencisi-yaz-programlari.webp" alt="Lise Öğrencisi Yaz Programları" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">☀️</span>
           </div>
           <div class="blog-card-body">
@@ -2288,7 +2288,7 @@
         </a>
         <a href="cocugum-uluslararasi-okula-geciyor/" data-tags="okul-secimi akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-cocugum-uluslararasi-okula-geciyor.webp" alt="Çocuğum uluslararası okula geçiyor" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-cocugum-uluslararasi-okula-geciyor.webp" alt="Çocuğum uluslararası okula geçiyor" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">✈️</span>
           </div>
           <div class="blog-card-body">
@@ -2307,7 +2307,7 @@
         </a>
         <a href="ib-de-zorlaniyorum-akademik-koc/" data-tags="akademik-destek ib" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-ib-gecisinde-akademik-kocluk.webp" alt="IB'de zorlanıyorum: akademik koçla 3 ayda neler değişiyor" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-ib-gecisinde-akademik-kocluk.webp" alt="IB'de zorlanıyorum: akademik koçla 3 ayda neler değişiyor" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎓</span>
           </div>
           <div class="blog-card-body">
@@ -2326,7 +2326,7 @@
         </a>
         <a href="online-akademik-kocluk/" data-tags="akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-ib-gecisinde-akademik-kocluk.webp" alt="Online akademik koçluk: Dubai dışında da mümkün mü" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-ib-gecisinde-akademik-kocluk.webp" alt="Online akademik koçluk: Dubai dışında da mümkün mü" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💻</span>
           </div>
           <div class="blog-card-body">
@@ -2345,7 +2345,7 @@
         </a>
         <a href="ozel-ders-mi-akademik-koc-mu/" data-tags="akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-ozel-ders-mi-akademik-koc-mu.webp" alt="Özel ders mi akademik koç mu" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-ozel-ders-mi-akademik-koc-mu.webp" alt="Özel ders mi akademik koç mu" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">⚖️</span>
           </div>
           <div class="blog-card-body">
@@ -2364,7 +2364,7 @@
         </a>
         <a href="cocugum-ib-ye-basliyor/" data-tags="ib akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-cocugum-ib-ye-basliyor.webp" alt="Çocuğum IB'ye başlıyor ilk yıl" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-cocugum-ib-ye-basliyor.webp" alt="Çocuğum IB'ye başlıyor ilk yıl" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📗</span>
           </div>
           <div class="blog-card-body">
@@ -2383,7 +2383,7 @@
         </a>
         <a href="cocugum-akademik-olarak-geride-kaliyor/" data-tags="akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-cocugum-akademik-olarak-geride-kaliyor.webp" alt="Çocuğum akademik olarak geride kalıyor" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-cocugum-akademik-olarak-geride-kaliyor.webp" alt="Çocuğum akademik olarak geride kalıyor" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📉</span>
           </div>
           <div class="blog-card-body">
@@ -2402,7 +2402,7 @@
         </a>
         <a href="cocugum-ders-calismak-istemiyor/" data-tags="akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-cocugum-ders-calismak-istemiyor.webp" alt="Çocuğum ders çalışmak istemiyor" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-cocugum-ders-calismak-istemiyor.webp" alt="Çocuğum ders çalışmak istemiyor" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📚</span>
           </div>
           <div class="blog-card-body">
@@ -2421,7 +2421,7 @@
         </a>
         <a href="ogretmen-tembel-dedi/" data-tags="akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-ogretmen-tembel-dedi.webp" alt="Öğretmeni tembel dedi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-ogretmen-tembel-dedi.webp" alt="Öğretmeni tembel dedi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💬</span>
           </div>
           <div class="blog-card-body">
@@ -2440,7 +2440,7 @@
         </a>
         <a href="yurt-disi-universite-hazirlik-lisede/" data-tags="kariyer" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-yurt-disi-universite-hazirlik-lisede.webp" alt="Yurt Dışı Üniversiteye Hazırlık" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-yurt-disi-universite-hazirlik-lisede.webp" alt="Yurt Dışı Üniversiteye Hazırlık" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎓</span>
           </div>
           <div class="blog-card-body">
@@ -2459,7 +2459,7 @@
         </a>
         <a href="farklilastirilmis-ogretim-nedir/" data-tags="muefredat" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-farklilastirilmis-ogretim-nedir.webp" alt="Farklılaştırılmış Öğretim Nedir?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-farklilastirilmis-ogretim-nedir.webp" alt="Farklılaştırılmış Öğretim Nedir?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🧠</span>
           </div>
           <div class="blog-card-body">
@@ -2478,7 +2478,7 @@
         </a>
         <a href="lgs-surecinde-ders-calis-savaslari/" data-tags="muefredat akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-lgs-surecinde-ders-calis-savaslari.webp" alt="LGS Sürecinde Ders Çalış Savaşlarını Bitirin" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-lgs-surecinde-ders-calis-savaslari.webp" alt="LGS Sürecinde Ders Çalış Savaşlarını Bitirin" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📖</span>
           </div>
           <div class="blog-card-body">
@@ -2497,7 +2497,7 @@
         </a>
         <a href="basarili-ogrenciler-ib-de-neden-zorlanir/" data-tags="ib akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-basarili-ogrenciler-ib-de-neden-zorlanir.webp" alt="Başarılı Öğrenciler IB'de Neden Zorlanır?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-basarili-ogrenciler-ib-de-neden-zorlanir.webp" alt="Başarılı Öğrenciler IB'de Neden Zorlanır?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📚</span>
           </div>
           <div class="blog-card-body">
@@ -2516,7 +2516,7 @@
         </a>
         <a href="egitim-kocu-ne-yapar/" data-tags="akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-egitim-kocu-ne-yapar.webp" alt="Eğitim Koçu Ne Yapar?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-egitim-kocu-ne-yapar.webp" alt="Eğitim Koçu Ne Yapar?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎯</span>
           </div>
           <div class="blog-card-body">
@@ -2535,7 +2535,7 @@
         </a>
         <a href="akademik-koc-nedir/" data-tags="akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-akademik-koc-nedir.webp" alt="Akademik Koç Nedir?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-akademik-koc-nedir.webp" alt="Akademik Koç Nedir?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎓</span>
           </div>
           <div class="blog-card-body">
@@ -2556,7 +2556,7 @@
         <div class="blog-cta-banner" style="grid-column:1/-1;background:var(--primary);color:#fff;border-radius:12px;padding:1.5rem 2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin:.25rem 0;"><p style="margin:0;font-size:1rem;font-weight:600;line-height:1.5;">IB, A-Level mi, AP mi? Çocuğunuz için doğru müfredatı birlikte bulalım.</p><a href="/tr/#contact" style="display:inline-block;background:var(--accent);color:var(--primary);padding:.6rem 1.4rem;border-radius:8px;font-weight:700;text-decoration:none;white-space:nowrap;font-size:.9rem;">Ücretsiz görüşme planla →</a></div>
         <a href="ib-gecisinde-akademik-kocluk/" data-tags="ib akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-ib-gecisinde-akademik-kocluk.webp" alt="IB'ye Geçişte Akademik Koçluk" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-ib-gecisinde-akademik-kocluk.webp" alt="IB'ye Geçişte Akademik Koçluk" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📘</span>
           </div>
           <div class="blog-card-body">
@@ -2575,7 +2575,7 @@
         </a>
         <a href="dubai-expat-cocuk-akademik-destek/" data-tags="dubai akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-dubai-expat-cocuk-akademik-destek.webp" alt="Dubai Expat Çocuklar için Akademik Destek" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-dubai-expat-cocuk-akademik-destek.webp" alt="Dubai Expat Çocuklar için Akademik Destek" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇦🇪</span>
           </div>
           <div class="blog-card-body">
@@ -2594,7 +2594,7 @@
         </a>
         <a href="yapay-zekaya-direncli-meslekler/" data-tags="kariyer" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-yapay-zekaya-direncli-meslekler.webp" srcset="../assets/blog/thumb-yapay-zekaya-direncli-meslekler.webp 800w" alt="WEF Big 4 çocuklar için gelecek becerileri" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-yapay-zekaya-direncli-meslekler.webp" srcset="/assets/blog/thumb-yapay-zekaya-direncli-meslekler.webp 800w" alt="WEF Big 4 çocuklar için gelecek becerileri" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📊</span>
           </div>
           <div class="blog-card-body">
@@ -2613,7 +2613,7 @@
         </a>
         <a href="yapay-zeka-caginda-ogrenciler-ne-ogrenmeli/" data-tags="kariyer yapay-zeka" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-yapay-zeka-caginda-ogrenciler-ne-ogrenmeli.webp" srcset="../assets/blog/thumb-yapay-zeka-caginda-ogrenciler-ne-ogrenmeli.webp 800w" alt="Yapay zeka çağında öğrenciler ne öğrenmeli 12-18 yaş rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-yapay-zeka-caginda-ogrenciler-ne-ogrenmeli.webp" srcset="/assets/blog/thumb-yapay-zeka-caginda-ogrenciler-ne-ogrenmeli.webp 800w" alt="Yapay zeka çağında öğrenciler ne öğrenmeli 12-18 yaş rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🤖</span>
           </div>
           <div class="blog-card-body">
@@ -2632,7 +2632,7 @@
         </a>
         <a href="yapay-zekaya-direncli-meslekler/" data-tags="kariyer" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-yapay-zekaya-direncli-meslekler.webp" srcset="../assets/blog/thumb-yapay-zekaya-direncli-meslekler.webp 800w" alt="Yapay zekaya dirençli meslekler US Career Institute araştırması" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-yapay-zekaya-direncli-meslekler.webp" srcset="/assets/blog/thumb-yapay-zekaya-direncli-meslekler.webp 800w" alt="Yapay zekaya dirençli meslekler US Career Institute araştırması" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🤖</span>
           </div>
           <div class="blog-card-body">
@@ -2651,7 +2651,7 @@
         </a>
         <a href="cocugunuzun-guclu-yonleri/" data-tags="akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-cocugunuzun-guclu-yonleri.webp" srcset="../assets/blog/thumb-cocugunuzun-guclu-yonleri.webp 800w" alt="Çocuğunuzun güçlü ve zayıf yönleri bilişsel değerlendirme" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-cocugunuzun-guclu-yonleri.webp" srcset="/assets/blog/thumb-cocugunuzun-guclu-yonleri.webp 800w" alt="Çocuğunuzun güçlü ve zayıf yönleri bilişsel değerlendirme" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🧠</span>
           </div>
           <div class="blog-card-body">
@@ -2670,7 +2670,7 @@
         </a>
         <a href="dubai-okul-ucretleri-2026/" data-tags="dubai okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-dubai-okul-ucretleri-2026.webp" srcset="../assets/blog/thumb-dubai-okul-ucretleri-2026.webp 800w" alt="Dubai okul ücretleri 2026-2027 fiyat tablosu" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-dubai-okul-ucretleri-2026.webp" srcset="/assets/blog/thumb-dubai-okul-ucretleri-2026.webp 800w" alt="Dubai okul ücretleri 2026-2027 fiyat tablosu" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💰</span>
           </div>
           <div class="blog-card-body">
@@ -2689,7 +2689,7 @@
         </a>
         <a href="katar-okul-kayit-rehberi/" data-tags="yurtdisi okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-katar-okul-kayit-rehberi.webp" srcset="../assets/blog/thumb-katar-okul-kayit-rehberi.webp 800w" alt="Katar uluslararası okul kaydı Doha rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-katar-okul-kayit-rehberi.webp" srcset="/assets/blog/thumb-katar-okul-kayit-rehberi.webp 800w" alt="Katar uluslararası okul kaydı Doha rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇶🇦</span>
           </div>
           <div class="blog-card-body">
@@ -2708,7 +2708,7 @@
         </a>
         <a href="dubai-okul-tatil-tarihleri/" data-tags="dubai" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-dubai.webp" srcset="../assets/blog/thumb-dubai.webp 800w" alt="Dubai okul tatil tarihleri 2026-2027" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-dubai.webp" srcset="/assets/blog/thumb-dubai.webp 800w" alt="Dubai okul tatil tarihleri 2026-2027" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📅</span>
           </div>
           <div class="blog-card-body">
@@ -2727,7 +2727,7 @@
         </a>
         <a href="khda-notu-nedir/" data-tags="dubai" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-khda-notu-nedir.webp" srcset="../assets/blog/thumb-khda-notu-nedir.webp 800w" alt="KHDA notu nedir, Outstanding ile Very Good farkı" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-khda-notu-nedir.webp" srcset="/assets/blog/thumb-khda-notu-nedir.webp 800w" alt="KHDA notu nedir, Outstanding ile Very Good farkı" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏆</span>
           </div>
           <div class="blog-card-body">
@@ -2746,7 +2746,7 @@
         </a>
         <a href="eal-nedir/" data-tags="dubai muefredat" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-eal-nedir.webp" srcset="../assets/blog/thumb-eal-nedir.webp 800w" alt="EAL nedir, Dubai uluslararası okullarında İngilizce dil desteği" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-eal-nedir.webp" srcset="/assets/blog/thumb-eal-nedir.webp 800w" alt="EAL nedir, Dubai uluslararası okullarında İngilizce dil desteği" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🗣️</span>
           </div>
           <div class="blog-card-body">
@@ -2765,7 +2765,7 @@
         </a>
         <a href="dubai-okul-kayit-sezonu-ne-zaman-baslar/" data-tags="dubai okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img src="../assets/blog/thumb-dubai-okul-kayit-sezonu-ne-zaman-baslar.webp" srcset="../assets/blog/thumb-dubai-okul-kayit-sezonu-ne-zaman-baslar.webp 800w" alt="Dubai okul kayıt sezonu ne zaman başlar" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img src="/assets/blog/thumb-dubai-okul-kayit-sezonu-ne-zaman-baslar.webp" srcset="/assets/blog/thumb-dubai-okul-kayit-sezonu-ne-zaman-baslar.webp 800w" alt="Dubai okul kayıt sezonu ne zaman başlar" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📆</span>
           </div>
           <div class="blog-card-body">
@@ -2784,7 +2784,7 @@
         </a>
         <a href="ib-diploma-universite-basvuru/" data-tags="ib kariyer" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-ib-diploma-universite-basvuru-640.webp 640w, ../assets/blog/thumb-ib-diploma-universite-basvuru.webp 800w" src="../assets/blog/thumb-ib-diploma-universite-basvuru.webp" alt="IB Diploma ile Üniversite Başvurusu: Puan Eşikleri 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-ib-diploma-universite-basvuru-640.webp 640w, /assets/blog/thumb-ib-diploma-universite-basvuru.webp 800w" src="/assets/blog/thumb-ib-diploma-universite-basvuru.webp" alt="IB Diploma ile Üniversite Başvurusu: Puan Eşikleri 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎓</span>
           </div>
           <div class="blog-card-body">
@@ -2803,7 +2803,7 @@
         </a>
         <a href="pisa-nedir/" data-tags="muefredat" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-pisa-640.webp 640w, ../assets/blog/thumb-pisa.webp 800w" src="../assets/blog/thumb-pisa.webp" alt="PISA Nedir? PISA 2025 Puanı Nasıl Hesaplanır" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-pisa-640.webp 640w, /assets/blog/thumb-pisa.webp 800w" src="/assets/blog/thumb-pisa.webp" alt="PISA Nedir? PISA 2025 Puanı Nasıl Hesaplanır" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📊</span>
           </div>
           <div class="blog-card-body">
@@ -2822,7 +2822,7 @@
         </a>
         <a href="almanyada-turk-okulu-var-mi/" data-tags="yurtdisi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-almanyada-turk-okulu-var-mi-640.webp 640w, ../assets/blog/thumb-almanyada-turk-okulu-var-mi.webp 800w" src="../assets/blog/thumb-almanyada-turk-okulu-var-mi.webp" alt="Almanya'da Türk Okulu Var Mı? 2026 Güncel Rehber" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-almanyada-turk-okulu-var-mi-640.webp 640w, /assets/blog/thumb-almanyada-turk-okulu-var-mi.webp 800w" src="/assets/blog/thumb-almanyada-turk-okulu-var-mi.webp" alt="Almanya'da Türk Okulu Var Mı? 2026 Güncel Rehber" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇩🇪</span>
           </div>
           <div class="blog-card-body">
@@ -2841,7 +2841,7 @@
         </a>
         <a href="pisa-2025-erken-is-deneyimi/" data-tags="muefredat kariyer" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-pisa-2025-erken-is-deneyimi-640.webp 640w, ../assets/blog/thumb-pisa-2025-erken-is-deneyimi.webp 800w" src="../assets/blog/thumb-pisa-2025-erken-is-deneyimi.webp" alt="PISA 2025 ve Erken İş Deneyimi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-pisa-2025-erken-is-deneyimi-640.webp 640w, /assets/blog/thumb-pisa-2025-erken-is-deneyimi.webp 800w" src="/assets/blog/thumb-pisa-2025-erken-is-deneyimi.webp" alt="PISA 2025 ve Erken İş Deneyimi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💼</span>
           </div>
           <div class="blog-card-body">
@@ -2865,7 +2865,7 @@
         </a>
         <a href="dubai-okul-bekleme-listesi/" data-tags="dubai okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-okul-bekleme-listesi-640.webp 640w, ../assets/blog/thumb-dubai-okul-bekleme-listesi.webp 800w" src="../assets/blog/thumb-dubai-okul-bekleme-listesi.webp" alt="Dubai Okul Bekleme Listesi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-okul-bekleme-listesi-640.webp 640w, /assets/blog/thumb-dubai-okul-bekleme-listesi.webp 800w" src="/assets/blog/thumb-dubai-okul-bekleme-listesi.webp" alt="Dubai Okul Bekleme Listesi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">⏳</span>
           </div>
           <div class="blog-card-body">
@@ -2889,7 +2889,7 @@
         </a>
         <a href="cat4-sinavi-nedir/" data-tags="muefredat" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-cat4-sinavi-nedir-640.webp 640w, ../assets/blog/thumb-cat4-sinavi-nedir.webp 800w" src="../assets/blog/thumb-cat4-sinavi-nedir.webp" alt="CAT4 Sınavı Nedir? Dubai Okullarında Başvuru ve Hazırlık Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-cat4-sinavi-nedir-640.webp 640w, /assets/blog/thumb-cat4-sinavi-nedir.webp 800w" src="/assets/blog/thumb-cat4-sinavi-nedir.webp" alt="CAT4 Sınavı Nedir? Dubai Okullarında Başvuru ve Hazırlık Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🧠</span>
           </div>
           <div class="blog-card-body">
@@ -2913,7 +2913,7 @@
         </a>
         <a href="pisa-2025-turkiye-sonuclari/" data-tags="muefredat" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-pisa-2025-turkiye-sonuclari-640.webp 640w, ../assets/blog/thumb-pisa-2025-turkiye-sonuclari.webp 800w" src="../assets/blog/thumb-pisa-2025-turkiye-sonuclari.webp" alt="PISA 2025 Türkiye Sonuçları" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-pisa-2025-turkiye-sonuclari-640.webp 640w, /assets/blog/thumb-pisa-2025-turkiye-sonuclari.webp 800w" src="/assets/blog/thumb-pisa-2025-turkiye-sonuclari.webp" alt="PISA 2025 Türkiye Sonuçları" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📊</span>
           </div>
           <div class="blog-card-body">
@@ -2937,7 +2937,7 @@
         </a>
         <a href="turkiye-ozel-okuldan-dubai-uluslararasi-okula-gecis/" data-tags="dubai okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-turkiye-ozel-okuldan-dubai-uluslararasi-okula-gecis-640.webp 640w, ../assets/blog/thumb-turkiye-ozel-okuldan-dubai-uluslararasi-okula-gecis.webp 800w" src="../assets/blog/thumb-turkiye-ozel-okuldan-dubai-uluslararasi-okula-gecis.webp" alt="Türkiye'deki Özel Okullardan Dubai Uluslararası Okullarına Geçiş: Kapsamlı Rehber" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-turkiye-ozel-okuldan-dubai-uluslararasi-okula-gecis-640.webp 640w, /assets/blog/thumb-turkiye-ozel-okuldan-dubai-uluslararasi-okula-gecis.webp 800w" src="/assets/blog/thumb-turkiye-ozel-okuldan-dubai-uluslararasi-okula-gecis.webp" alt="Türkiye'deki Özel Okullardan Dubai Uluslararası Okullarına Geçiş: Kapsamlı Rehber" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇦🇪</span>
           </div>
           <div class="blog-card-body">
@@ -2961,7 +2961,7 @@
         </a>
         <a href="international-school-nedir/" data-tags="okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-international-school-nedir-640.webp 640w, ../assets/blog/thumb-international-school-nedir.webp 800w" src="../assets/blog/thumb-international-school-nedir.webp" alt="International School Nedir? Türk Aileler İçin Eksiksiz Rehber" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-international-school-nedir-640.webp 640w, /assets/blog/thumb-international-school-nedir.webp 800w" src="/assets/blog/thumb-international-school-nedir.webp" alt="International School Nedir? Türk Aileler İçin Eksiksiz Rehber" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🌍</span>
           </div>
           <div class="blog-card-body">
@@ -2987,7 +2987,7 @@
         <div class="blog-cta-banner" style="grid-column:1/-1;background:var(--primary);color:#fff;border-radius:12px;padding:1.5rem 2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin:.25rem 0;"><p style="margin:0;font-size:1rem;font-weight:600;line-height:1.5;">Çocuğunuzun akademik potansiyelini ölçmek ister misiniz?</p><a href="/tr/cocugunuzun-potansiyeli/" style="display:inline-block;background:var(--accent);color:var(--primary);padding:.6rem 1.4rem;border-radius:8px;font-weight:700;text-decoration:none;white-space:nowrap;font-size:.9rem;">Değerlendirmeyi başlat →</a></div>
         <a href="robert-kolej-ucreti-2026/" data-tags="okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-robert-kolej-ucreti-2026-640.webp 640w, ../assets/blog/thumb-robert-kolej-ucreti-2026.webp 800w" src="../assets/blog/thumb-robert-kolej-ucreti-2026.webp" alt="Robert Kolej Ücreti 2026-27 ve Alternatifler" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-robert-kolej-ucreti-2026-640.webp 640w, /assets/blog/thumb-robert-kolej-ucreti-2026.webp 800w" src="/assets/blog/thumb-robert-kolej-ucreti-2026.webp" alt="Robert Kolej Ücreti 2026-27 ve Alternatifler" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💰</span>
           </div>
           <div class="blog-card-body">
@@ -3006,7 +3006,7 @@
         </a>
         <a href="dubai-basarili-turk-ogrenciler/" data-tags="dubai" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-turk-ogrenci-640.webp 640w, ../assets/blog/thumb-dubai-turk-ogrenci.webp 800w" src="../assets/blog/thumb-dubai-turk-ogrenci.webp" alt="Dubai'deki Başarılı Türk Öğrenciler — 5-14 Yaş Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-turk-ogrenci-640.webp 640w, /assets/blog/thumb-dubai-turk-ogrenci.webp 800w" src="/assets/blog/thumb-dubai-turk-ogrenci.webp" alt="Dubai'deki Başarılı Türk Öğrenciler — 5-14 Yaş Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🌟</span>
           </div>
           <div class="blog-card-body">
@@ -3030,7 +3030,7 @@
         </a>
         <a href="anxious-generation-ergen-ruh-sagligi/" data-tags="akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-anxious-gen-640.webp 640w, ../assets/blog/thumb-anxious-gen.webp 800w" src="../assets/blog/thumb-anxious-gen.webp" alt="The Anxious Generation Bölüm 1 — Dijital Çağda Ergen Ruh Sağlığı ve Kaygılı Nesil" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-anxious-gen-640.webp 640w, /assets/blog/thumb-anxious-gen.webp 800w" src="/assets/blog/thumb-anxious-gen.webp" alt="The Anxious Generation Bölüm 1 — Dijital Çağda Ergen Ruh Sağlığı ve Kaygılı Nesil" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🧠</span>
           </div>
           <div class="blog-card-body">
@@ -3054,7 +3054,7 @@
         </a>
         <a href="dubai-yasam-maliyeti-2026/" data-tags="dubai" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-yasam-640.webp 640w, ../assets/blog/thumb-dubai-yasam.webp 800w" src="../assets/blog/thumb-dubai-yasam.webp" alt="Dubai'de Yaşam Maliyeti 2026 — Türk Aileler İçin Gerçek Rakamlar" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-yasam-640.webp 640w, /assets/blog/thumb-dubai-yasam.webp 800w" src="/assets/blog/thumb-dubai-yasam.webp" alt="Dubai'de Yaşam Maliyeti 2026 — Türk Aileler İçin Gerçek Rakamlar" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💰</span>
           </div>
           <div class="blog-card-body">
@@ -3078,7 +3078,7 @@
         </a>
         <a href="ispanya-okul-kayit-rehberi/" data-tags="yurtdisi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-ispanya-640.webp 640w, ../assets/blog/thumb-ispanya.webp 800w" src="../assets/blog/thumb-ispanya.webp" alt="İspanya'da Uluslararası Okul Rehberi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-ispanya-640.webp 640w, /assets/blog/thumb-ispanya.webp 800w" src="/assets/blog/thumb-ispanya.webp" alt="İspanya'da Uluslararası Okul Rehberi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇪🇸</span>
           </div>
           <div class="blog-card-body">
@@ -3102,7 +3102,7 @@
         </a>
         <a href="dubai-semt-rehberi/" data-tags="dubai" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-semt-640.webp 640w, ../assets/blog/thumb-dubai-semt.webp 800w" src="../assets/blog/thumb-dubai-semt.webp" alt="Dubai Semt Rehberi 2026 — Okula Göre Bölge" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-semt-640.webp 640w, /assets/blog/thumb-dubai-semt.webp 800w" src="/assets/blog/thumb-dubai-semt.webp" alt="Dubai Semt Rehberi 2026 — Okula Göre Bölge" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🗺️</span>
           </div>
           <div class="blog-card-body">
@@ -3126,7 +3126,7 @@
         </a>
         <a href="ingiltere-devlet-ozel-okul/" data-tags="muefredat yurtdisi okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-ingiltere-devlet-ozel-640.webp 640w, ../assets/blog/thumb-ingiltere-devlet-ozel.webp 800w" src="../assets/blog/thumb-ingiltere-devlet-ozel.webp" alt="İngiltere Devlet mi Özel mi Okul Rehberi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-ingiltere-devlet-ozel-640.webp 640w, /assets/blog/thumb-ingiltere-devlet-ozel.webp 800w" src="/assets/blog/thumb-ingiltere-devlet-ozel.webp" alt="İngiltere Devlet mi Özel mi Okul Rehberi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -3150,7 +3150,7 @@
         </a>
         <a href="dubai-okul-burs-imkanlari/" data-tags="dubai okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-burs-640.webp 640w, ../assets/blog/thumb-burs.webp 800w" src="../assets/blog/thumb-burs.webp" alt="Dubai'de Okul Bursu İmkânları 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-burs-640.webp 640w, /assets/blog/thumb-burs.webp 800w" src="/assets/blog/thumb-burs.webp" alt="Dubai'de Okul Bursu İmkânları 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎓</span>
           </div>
           <div class="blog-card-body">
@@ -3174,7 +3174,7 @@
         </a>
         <a href="abu-dhabi-uluslararasi-okullar/" data-tags="yurtdisi okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-abudhabi-640.webp 640w, ../assets/blog/thumb-abudhabi.webp 800w" src="../assets/blog/thumb-abudhabi.webp" alt="Abu Dhabi'de Uluslararası Okul Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-abudhabi-640.webp 640w, /assets/blog/thumb-abudhabi.webp 800w" src="/assets/blog/thumb-abudhabi.webp" alt="Abu Dhabi'de Uluslararası Okul Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏛</span>
           </div>
           <div class="blog-card-body">
@@ -3198,7 +3198,7 @@
         </a>
         <a href="dubai-okul-basvuru-nasil-yapilir/" data-tags="dubai okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-basvuru-640.webp 640w, ../assets/blog/thumb-basvuru.webp 800w" src="../assets/blog/thumb-basvuru.webp" alt="Dubai'de Okul Başvurusu Nasıl Yapılır?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-basvuru-640.webp 640w, /assets/blog/thumb-basvuru.webp 800w" src="/assets/blog/thumb-basvuru.webp" alt="Dubai'de Okul Başvurusu Nasıl Yapılır?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📋</span>
           </div>
           <div class="blog-card-body">
@@ -3222,7 +3222,7 @@
         </a>
         <a href="uluslararasi-okul-mulakat-sorulari/" data-tags="okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-mulakat-sorular-640.webp 640w, ../assets/blog/thumb-mulakat-sorular.webp 800w" src="../assets/blog/thumb-mulakat-sorular.webp" alt="Uluslararası Okul Mülakat Soruları" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-mulakat-sorular-640.webp 640w, /assets/blog/thumb-mulakat-sorular.webp 800w" src="/assets/blog/thumb-mulakat-sorular.webp" alt="Uluslararası Okul Mülakat Soruları" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💬</span>
           </div>
           <div class="blog-card-body">
@@ -3246,7 +3246,7 @@
         </a>
         <a href="turkiye-dubai-okul-ucreti-karsilastirma/" data-tags="dubai okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-turkiye-dubai-okul-640.webp 640w, ../assets/blog/thumb-turkiye-dubai-okul.webp 800w" src="../assets/blog/thumb-turkiye-dubai-okul.webp" alt="Türkiye'nin En Pahalı Okulları vs Dubai'nin En İyileri" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-turkiye-dubai-okul-640.webp 640w, /assets/blog/thumb-turkiye-dubai-okul.webp 800w" src="/assets/blog/thumb-turkiye-dubai-okul.webp" alt="Türkiye'nin En Pahalı Okulları vs Dubai'nin En İyileri" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💰</span>
           </div>
           <div class="blog-card-body">
@@ -3270,7 +3270,7 @@
         </a>
         <a href="gelecekte-hangi-meslekler-onem-kazanacak/" data-tags="kariyer" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-meslekler-640.webp 640w, ../assets/blog/thumb-meslekler.webp 800w" src="../assets/blog/thumb-meslekler.webp" alt="Gelecekte Hangi Meslekler Önem Kazanacak?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-meslekler-640.webp 640w, /assets/blog/thumb-meslekler.webp 800w" src="/assets/blog/thumb-meslekler.webp" alt="Gelecekte Hangi Meslekler Önem Kazanacak?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🚀</span>
           </div>
           <div class="blog-card-body">
@@ -3294,7 +3294,7 @@
         </a>
         <a href="turkiye-yilda-46000-cocugunu-yurt-disina-gonderiyor/" data-tags="yurtdisi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-goc-istatistik-640.webp 640w, ../assets/blog/thumb-goc-istatistik.webp 800w" src="../assets/blog/thumb-goc-istatistik.webp" alt="Türkiye Her Yıl 46.000 Çocuğunu Yurt Dışına Gönderiyor" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-goc-istatistik-640.webp 640w, /assets/blog/thumb-goc-istatistik.webp 800w" src="/assets/blog/thumb-goc-istatistik.webp" alt="Türkiye Her Yıl 46.000 Çocuğunu Yurt Dışına Gönderiyor" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">✈️</span>
           </div>
           <div class="blog-card-body">
@@ -3315,7 +3315,7 @@
         </a>
         <a href="dubai-turk-okulu-var-mi/" data-tags="dubai" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-turk-okulu-640.webp 640w, ../assets/blog/thumb-dubai-turk-okulu.webp 800w" src="../assets/blog/thumb-dubai-turk-okulu.webp" alt="Dubai'de Türk Okulu Var Mı?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-turk-okulu-640.webp 640w, /assets/blog/thumb-dubai-turk-okulu.webp 800w" src="/assets/blog/thumb-dubai-turk-okulu.webp" alt="Dubai'de Türk Okulu Var Mı?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇹🇷</span>
           </div>
           <div class="blog-card-body">
@@ -3339,7 +3339,7 @@
         </a>
         <a href="eduentry-uluslararasi-akademik-degerlendirme-nedir/" data-tags="akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-eduentry-640.webp 640w, ../assets/blog/thumb-eduentry.webp 800w" src="../assets/blog/thumb-eduentry.webp" alt="Eduentry Uluslararası Akademik Değerlendirme" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" loading="lazy" width="800" height="450" decoding="async">
+            <img srcset="/assets/blog/thumb-eduentry-640.webp 640w, /assets/blog/thumb-eduentry.webp 800w" src="/assets/blog/thumb-eduentry.webp" alt="Eduentry Uluslararası Akademik Değerlendirme" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" loading="lazy" width="800" height="450" decoding="async">
             <span class="blog-card-flag">🌍</span>
           </div>
           <div class="blog-card-body">
@@ -3363,7 +3363,7 @@
         </a>
         <a href="ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/" data-tags="dubai akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-ingilizce-uyum-640.webp 640w, ../assets/blog/thumb-ingilizce-uyum.webp 800w" src="../assets/blog/thumb-ingilizce-uyum.webp" alt="İngilizcesi Yetersiz Çocuk Dubai Okuluna Nasıl Uyum Sağlar?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-ingilizce-uyum-640.webp 640w, /assets/blog/thumb-ingilizce-uyum.webp 800w" src="/assets/blog/thumb-ingilizce-uyum.webp" alt="İngilizcesi Yetersiz Çocuk Dubai Okuluna Nasıl Uyum Sağlar?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇦🇪</span>
           </div>
           <div class="blog-card-body">
@@ -3387,7 +3387,7 @@
         </a>
         <a href="turkiye-egitim-sistemi-neden-yetmiyor/" data-tags="muefredat" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-turkiye-egitim-640.webp 640w, ../assets/blog/thumb-turkiye-egitim.webp 800w" src="../assets/blog/thumb-turkiye-egitim.webp" alt="Türkiye Eğitim Sistemi Neden Yetmiyor?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-turkiye-egitim-640.webp 640w, /assets/blog/thumb-turkiye-egitim.webp 800w" src="/assets/blog/thumb-turkiye-egitim.webp" alt="Türkiye Eğitim Sistemi Neden Yetmiyor?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
           </div>
           <div class="blog-card-body">
@@ -3408,7 +3408,7 @@
         </a>
         <a href="lise-yurt-disi-tasinma-adaptasyon/" data-tags="yurtdisi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-lise-tasima-640.webp 640w, ../assets/blog/thumb-lise-tasima.webp 800w" src="../assets/blog/thumb-lise-tasima.webp" alt="Çocuğum Lisedeyken Yurt Dışına Taşınsak Nasıl Adapte Olur?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-lise-tasima-640.webp 640w, /assets/blog/thumb-lise-tasima.webp 800w" src="/assets/blog/thumb-lise-tasima.webp" alt="Çocuğum Lisedeyken Yurt Dışına Taşınsak Nasıl Adapte Olur?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎓</span>
           </div>
           <div class="blog-card-body">
@@ -3429,7 +3429,7 @@
         </a>
         <a href="bae-uluslararasi-okul-rehberi/" data-tags="dubai yurtdisi okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-american-school-of-dubai-incelemesi-640.webp 640w, ../assets/blog/thumb-american-school-of-dubai-incelemesi.webp 800w" src="../assets/blog/thumb-american-school-of-dubai-incelemesi.webp" alt="BAE'de Uluslararası Okul Seçimi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-american-school-of-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-american-school-of-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-american-school-of-dubai-incelemesi.webp" alt="BAE'de Uluslararası Okul Seçimi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇦🇪</span>
           </div>
           <div class="blog-card-body">
@@ -3450,7 +3450,7 @@
         </a>
         <a href="kizim-sinifin-zemininde-yatiyordu/" data-tags="yurtdisi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-yanlis-okul-640.webp 640w, ../assets/blog/thumb-yanlis-okul.webp 800w" src="../assets/blog/thumb-yanlis-okul.webp" alt="Kızım Sınıfın Zemininde Yatıyordu — Yanlış Okulu Seçmenin Bedeli" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-yanlis-okul-640.webp 640w, /assets/blog/thumb-yanlis-okul.webp 800w" src="/assets/blog/thumb-yanlis-okul.webp" alt="Kızım Sınıfın Zemininde Yatıyordu — Yanlış Okulu Seçmenin Bedeli" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💔</span>
           </div>
           <div class="blog-card-body">
@@ -3471,7 +3471,7 @@
         </a>
         <a href="oglumun-ingilizcesi-iyiydi/" data-tags="yurtdisi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-ingilizce-640.webp 640w, ../assets/blog/thumb-ingilizce.webp 800w" src="../assets/blog/thumb-ingilizce.webp" alt="Oğlumun İngilizcesi İyiydi — Müdürün Odasında Nefes Alamadığım Gün" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-ingilizce-640.webp 640w, /assets/blog/thumb-ingilizce.webp 800w" src="/assets/blog/thumb-ingilizce.webp" alt="Oğlumun İngilizcesi İyiydi — Müdürün Odasında Nefes Alamadığım Gün" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💬</span>
           </div>
           <div class="blog-card-body">
@@ -3492,7 +3492,7 @@
         </a>
         <a href="cocugunuz-yurt-disinda-okumaya-hazir-mi/" data-tags="yurtdisi okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-hazir-640.webp 640w, ../assets/blog/thumb-hazir.webp 800w" src="../assets/blog/thumb-hazir.webp" alt="Çocuğunuz Yurt Dışında Okumaya Hazır Mı?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-hazir-640.webp 640w, /assets/blog/thumb-hazir.webp 800w" src="/assets/blog/thumb-hazir.webp" alt="Çocuğunuz Yurt Dışında Okumaya Hazır Mı?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">✅</span>
           </div>
           <div class="blog-card-body">
@@ -3513,7 +3513,7 @@
         </a>
         <a href="turk-egitim-sisteminden-uluslararasi-okula-gecis/" data-tags="muefredat okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-gecis-640.webp 640w, ../assets/blog/thumb-gecis.webp 800w" src="../assets/blog/thumb-gecis.webp" alt="Türk Eğitim Sisteminden Uluslararası Okula Geçiş" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-gecis-640.webp 640w, /assets/blog/thumb-gecis.webp 800w" src="/assets/blog/thumb-gecis.webp" alt="Türk Eğitim Sisteminden Uluslararası Okula Geçiş" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎓</span>
           </div>
           <div class="blog-card-body">
@@ -3534,7 +3534,7 @@
         </a>
         <a href="dubai-okul-seciminde-5-hata/" data-tags="dubai okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-okul-seciminde-5-hata-640.webp 640w, ../assets/blog/thumb-dubai-okul-seciminde-5-hata.webp 800w" src="../assets/blog/thumb-dubai-okul-seciminde-5-hata.webp" alt="Dubai'de Okul Seçerken Yapılan 5 Hata" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-okul-seciminde-5-hata-640.webp 640w, /assets/blog/thumb-dubai-okul-seciminde-5-hata.webp 800w" src="/assets/blog/thumb-dubai-okul-seciminde-5-hata.webp" alt="Dubai'de Okul Seçerken Yapılan 5 Hata" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">⚠️</span>
           </div>
           <div class="blog-card-body">
@@ -3555,7 +3555,7 @@
         </a>
                 <a href="dubai-okul-basvuru-takvimi-2027/" data-tags="dubai okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-okul-basvuru-takvimi-2027-640.webp 640w, ../assets/blog/thumb-dubai-okul-basvuru-takvimi-2027.webp 800w" src="../assets/blog/thumb-dubai-okul-basvuru-takvimi-2027.webp" alt="Dubai 2027-2028 Okul Başvuru Takvimi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-okul-basvuru-takvimi-2027-640.webp 640w, /assets/blog/thumb-dubai-okul-basvuru-takvimi-2027.webp 800w" src="/assets/blog/thumb-dubai-okul-basvuru-takvimi-2027.webp" alt="Dubai 2027-2028 Okul Başvuru Takvimi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📅</span>
           </div>
           <div class="blog-card-body">
@@ -3576,7 +3576,7 @@
         </a>
         <a href="dubai-okul-karsilastirma/" data-tags="dubai okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-okul-karsilastirma-640.webp 640w, ../assets/blog/thumb-dubai-okul-karsilastirma.webp 800w" src="../assets/blog/thumb-dubai-okul-karsilastirma.webp" alt="Repton GEMS Nord Anglia JESS Karşılaştırması" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-okul-karsilastirma-640.webp 640w, /assets/blog/thumb-dubai-okul-karsilastirma.webp 800w" src="/assets/blog/thumb-dubai-okul-karsilastirma.webp" alt="Repton GEMS Nord Anglia JESS Karşılaştırması" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">⚖️</span>
           </div>
           <div class="blog-card-body">
@@ -3597,7 +3597,7 @@
         </a>
         <a href="dubai-en-iyi-uluslararasi-okullar/" data-tags="dubai okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-jess-dubai-incelemesi-640.webp 640w, ../assets/blog/thumb-jess-dubai-incelemesi.webp 800w" src="../assets/blog/thumb-jess-dubai-incelemesi.webp" alt="Dubai En İyi Uluslararası Okullar" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-jess-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-jess-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-jess-dubai-incelemesi.webp" alt="Dubai En İyi Uluslararası Okullar" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏆</span>
           </div>
           <div class="blog-card-body">
@@ -3618,7 +3618,7 @@
         </a>
         <a href="uluslararasi-okul-mulakati-nasil-gecilir/" data-tags="okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-mulakat-640.webp 640w, ../assets/blog/thumb-mulakat.webp 800w" src="../assets/blog/thumb-mulakat.webp" alt="Uluslararası Okul Mülakatı" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-mulakat-640.webp 640w, /assets/blog/thumb-mulakat.webp 800w" src="/assets/blog/thumb-mulakat.webp" alt="Uluslararası Okul Mülakatı" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🌐</span>
           </div>
           <div class="blog-card-body">
@@ -3639,7 +3639,7 @@
         </a>
         <a href="kanada-okul-kayit-rehberi/" data-tags="yurtdisi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-kanada-640.webp 640w, ../assets/blog/thumb-kanada.webp 800w" src="../assets/blog/thumb-kanada.webp" alt="Kanada Okul Kayıt" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-kanada-640.webp 640w, /assets/blog/thumb-kanada.webp 800w" src="/assets/blog/thumb-kanada.webp" alt="Kanada Okul Kayıt" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇨🇦</span>
           </div>
           <div class="blog-card-body">
@@ -3660,7 +3660,7 @@
         </a>
         <a href="ucuncu-kultur-cocugu-tck-rehberi/" data-tags="yurtdisi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-tck-640.webp 640w, ../assets/blog/thumb-tck.webp 800w" src="../assets/blog/thumb-tck.webp" alt="Üçüncü Kültür Çocuğu TCK" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-tck-640.webp 640w, /assets/blog/thumb-tck.webp 800w" src="/assets/blog/thumb-tck.webp" alt="Üçüncü Kültür Çocuğu TCK" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🌐</span>
           </div>
           <div class="blog-card-body">
@@ -3681,7 +3681,7 @@
         </a>
         <a href="cocugumu-yurtdisinda-okutmali-miyim/" data-tags="yurtdisi okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-karar-640.webp 640w, ../assets/blog/thumb-karar.webp 800w" src="../assets/blog/thumb-karar.webp" alt="Yurt Dışı Eğitim Kararı" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-karar-640.webp 640w, /assets/blog/thumb-karar.webp 800w" src="/assets/blog/thumb-karar.webp" alt="Yurt Dışı Eğitim Kararı" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🌐</span>
           </div>
           <div class="blog-card-body">
@@ -3702,7 +3702,7 @@
         </a>
         <a href="yurtdisi-egitim-maliyet-karsilastirma/" data-tags="yurtdisi okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-maliyet-640.webp 640w, ../assets/blog/thumb-maliyet.webp 800w" src="../assets/blog/thumb-maliyet.webp" alt="Yurt Dışı Eğitim Maliyeti" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-maliyet-640.webp 640w, /assets/blog/thumb-maliyet.webp 800w" src="/assets/blog/thumb-maliyet.webp" alt="Yurt Dışı Eğitim Maliyeti" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🌐</span>
           </div>
           <div class="blog-card-body">
@@ -3723,7 +3723,7 @@
         </a>
         <a href="dubai-gcse-nedir/" data-tags="ib ap muefredat" class="blog-card glass">
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-gcse-nedir-640.webp 640w, ../assets/blog/thumb-dubai-gcse-nedir.webp 800w" src="../assets/blog/thumb-dubai-gcse-nedir.webp" alt="Dubai'de GCSE Nedir? Türk Ailelerin Rehberi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-gcse-nedir-640.webp 640w, /assets/blog/thumb-dubai-gcse-nedir.webp 800w" src="/assets/blog/thumb-dubai-gcse-nedir.webp" alt="Dubai'de GCSE Nedir? Türk Ailelerin Rehberi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📋</span>
           </div>
           <div class="blog-card-body">
@@ -3744,7 +3744,7 @@
         </a>
         <a href="ib-alevel-amerikan-mufredat-karsilastirma/" data-tags="ib ap muefredat" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-mufredat-640.webp 640w, ../assets/blog/thumb-mufredat.webp 800w" src="../assets/blog/thumb-mufredat.webp" alt="IB A-Level AP Müfredat Karşılaştırma" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-mufredat-640.webp 640w, /assets/blog/thumb-mufredat.webp 800w" src="/assets/blog/thumb-mufredat.webp" alt="IB A-Level AP Müfredat Karşılaştırma" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🌐</span>
           </div>
           <div class="blog-card-body">
@@ -3765,7 +3765,7 @@
         </a>
         <a href="dubai-gelmeden-once-bilmeniz-gerekenler/" data-tags="dubai" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-once-640.webp 640w, ../assets/blog/thumb-dubai-once.webp 800w" src="../assets/blog/thumb-dubai-once.webp" alt="Dubai'ye Gelmeden Önce Bilmeniz Gerekenler" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-once-640.webp 640w, /assets/blog/thumb-dubai-once.webp 800w" src="/assets/blog/thumb-dubai-once.webp" alt="Dubai'ye Gelmeden Önce Bilmeniz Gerekenler" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇦🇪</span>
           </div>
           <div class="blog-card-body">
@@ -3789,7 +3789,7 @@
         </a>
         <a href="ingiltere-okul-kayit-rehberi/" data-tags="yurtdisi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-ingiltere-640.webp 640w, ../assets/blog/thumb-ingiltere.webp 800w" src="../assets/blog/thumb-ingiltere.webp" alt="İngiltere Okul Kayıt" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-ingiltere-640.webp 640w, /assets/blog/thumb-ingiltere.webp 800w" src="/assets/blog/thumb-ingiltere.webp" alt="İngiltere Okul Kayıt" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇬🇧</span>
           </div>
           <div class="blog-card-body">
@@ -3813,7 +3813,7 @@
         </a>
         <a href="fransa-okul-kayit-rehberi/" data-tags="yurtdisi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-fransa-640.webp 640w, ../assets/blog/thumb-fransa.webp 800w" src="../assets/blog/thumb-fransa.webp" alt="Fransa Okul Kayıt" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-fransa-640.webp 640w, /assets/blog/thumb-fransa.webp 800w" src="/assets/blog/thumb-fransa.webp" alt="Fransa Okul Kayıt" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇫🇷</span>
           </div>
           <div class="blog-card-body">
@@ -3834,7 +3834,7 @@
         </a>
         <a href="hollanda-okul-kayit-rehberi/" data-tags="yurtdisi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-hollanda-640.webp 640w, ../assets/blog/thumb-hollanda.webp 800w" src="../assets/blog/thumb-hollanda.webp" alt="Hollanda Okul Kayıt" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-hollanda-640.webp 640w, /assets/blog/thumb-hollanda.webp 800w" src="/assets/blog/thumb-hollanda.webp" alt="Hollanda Okul Kayıt" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇳🇱</span>
           </div>
           <div class="blog-card-body">
@@ -3855,7 +3855,7 @@
         </a>
         <a href="italya-okul-kayit-rehberi/" data-tags="yurtdisi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-italya-640.webp 640w, ../assets/blog/thumb-italya.webp 800w" src="../assets/blog/thumb-italya.webp" alt="İtalya Okul Kayıt" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-italya-640.webp 640w, /assets/blog/thumb-italya.webp 800w" src="/assets/blog/thumb-italya.webp" alt="İtalya Okul Kayıt" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇮🇹</span>
           </div>
           <div class="blog-card-body">
@@ -3876,7 +3876,7 @@
         </a>
         <a href="almanya-okul-kayit-rehberi/" data-tags="yurtdisi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-almanya-640.webp 640w, ../assets/blog/thumb-almanya.webp 800w" src="../assets/blog/thumb-almanya.webp" alt="Almanya Okul Kayıt" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-almanya-640.webp 640w, /assets/blog/thumb-almanya.webp 800w" src="/assets/blog/thumb-almanya.webp" alt="Almanya Okul Kayıt" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇩🇪</span>
           </div>
           <div class="blog-card-body">
@@ -3900,7 +3900,7 @@
         </a>
         <a href="dubai-okul-kayit-rehberi/" data-tags="dubai okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
-            <img srcset="../assets/blog/thumb-dubai-kayit-sureci-640.webp 640w, ../assets/blog/thumb-dubai-kayit-sureci.webp 800w" src="../assets/blog/thumb-dubai-kayit-sureci.webp" alt="Dubai Okul Kayıt" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+            <img srcset="/assets/blog/thumb-dubai-kayit-sureci-640.webp 640w, /assets/blog/thumb-dubai-kayit-sureci.webp 800w" src="/assets/blog/thumb-dubai-kayit-sureci.webp" alt="Dubai Okul Kayıt" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇦🇪</span>
           </div>
           <div class="blog-card-body">
@@ -3934,8 +3934,8 @@
     <div class="container">
       <div class="blog-author-card glass">
         <picture>
-          <source srcset="../assets/founder-avatar-300.webp 300w, ../assets/founder-avatar-600.webp 600w" sizes="(max-width:640px) 143px, 200px" type="image/webp">
-          <img src="../assets/founder-avatar-300.webp" alt="Özlem Çimen" class="blog-author-img" loading="lazy" decoding="async" width="300" height="375">
+          <source srcset="/assets/founder-avatar-300.webp 300w, /assets/founder-avatar-600.webp 600w" sizes="(max-width:640px) 143px, 200px" type="image/webp">
+          <img src="/assets/founder-avatar-300.webp" alt="Özlem Çimen" class="blog-author-img" loading="lazy" decoding="async" width="300" height="375">
         </picture>
         <div class="blog-author-info">
           <p class="blog-author-role">
@@ -3944,7 +3944,7 @@
           <h3>Özlem Çimen</h3>
           <p class="blog-author-bio">Eğitimci, iki çocuk annesi ve 20 yılı aşkın deneyime sahip bir veli-öğrenci koçu olarak Türkiye, Myanmar, Azerbaycan ve Dubai'de farklı eğitim sistemleriyle iç içe yaşadım. Bu blogda, kendi deneyimlerimden ve yüzlerce aileye danışmanlık yaptığım süreçlerden öğrendiklerimi paylaşıyorum.</p>
           
-          <a href="../tr/#contact" class="btn btn-primary" style="display:inline-flex;margin-top:0.5rem">Ücretsiz Görüşme Planla</a>
+          <a href="/tr/#contact" class="btn btn-primary" style="display:inline-flex;margin-top:0.5rem">Ücretsiz Görüşme Planla</a>
         </div>
       </div>
     </div>
@@ -4079,7 +4079,7 @@
   }
   </script>
 
-  <script src="../app.js?v=20261010" defer></script>
+  <script src="/app.js?v=20261010" defer></script>
 <script>
   window.setLang = function (l) {
     if (l === document.documentElement.lang) return;

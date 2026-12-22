@@ -271,6 +271,9 @@
 | 2026-12-21 | /en/dubai/ | Dubai | Meta update | Dubai School Consulting: KHDA, Fees & Admissions \| Edualist | Dubai School Admissions Consultant \| KHDA & Expat Guide | Commercial KW first |
 | 2026-12-21 | /tr/abu-dhabi/ | Abu Dhabi | New page | — | Abu Dhabi Okul Danışmanlığı ve Kayıt \| Edualist | First TR Abu Dhabi commercial landing page |
 | 2026-12-21 | /en/abu-dhabi/ | Abu Dhabi | New page | — | Abu Dhabi School Admissions Consultant \| Edualist | First EN Abu Dhabi commercial landing page |
+| 2026-12-23 | 21 pages (14 posts given a visible FAQ; 7 pages with schema aligned to the existing FAQ) | Dubai / UAE | FAQ update | FAQ schema not visible on page | Visible FAQ matches FAQPage schema | 10 unverified answers removed; no keyword or title changes |
+| 2026-12-23 | 11 EN pages, en/llms.txt, ai-catalog.json | — | Link fixes | Old root URLs and 3 dead URLs | Current /tr/ and /en/ URLs | No keyword changes |
+| 2026-12-23 | TR pages sitewide | Dubai / Abu Dhabi | Asset path fix | Relative CSS, image and script paths broken by the /tr/ migration | Root-absolute paths; remaining dead internal links repointed | No keyword changes |
 
 ---
 
