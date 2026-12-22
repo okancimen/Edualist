@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="canonical" href="https://www.edualist.com/">
-  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/tr/">
   <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/">
   <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/">
   <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
@@ -15,11 +15,14 @@
     (function () {
       var lang = localStorage.getItem('edualist_lang');
       if (lang === 'en') { window.location.replace('/en/'); return; }
+      if (lang === 'tr') { window.location.replace('/tr/'); return; }
       var bl = (navigator.language || navigator.userLanguage || '').toLowerCase();
       if (bl.startsWith('en')) {
         localStorage.setItem('edualist_lang', 'en');
         window.location.replace('/en/');
+        return;
       }
+      window.location.replace('/tr/');
     }());
   </script>
   <!-- Google Analytics -->

@@ -15,9 +15,9 @@ Edualist is an independent international education consultancy specialising in s
 ## Directory Structure
 ```
 httpdocs/
-  index.html          — Root redirect (TR canonical homepage, redirects to /en/ for English browsers)
+  index.html          — Root language router: redirects tr→/tr/, en→/en/, English browsers→/en/, default→/tr/
   tr/
-    index.html        — Turkish homepage (canonical: /)
+    index.html        — Turkish homepage (canonical: /tr/)
     dubai/            — TR Dubai landing page
     abu-dhabi/        — TR Abu Dhabi landing page
     uluslararasi-okul-danismanligi/ — TR consultancy service page
