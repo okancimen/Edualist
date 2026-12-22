@@ -23,7 +23,7 @@
   <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/tr/uluslararasi-okul-danismanligi/">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
   <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
-  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 
   <meta property="og:type"        content="website">
   <meta property="og:locale"      content="tr_TR">
@@ -38,9 +38,9 @@
   <meta name="twitter:image"       content="https://www.edualist.com/assets/blog/thumb-danismanligi.webp">
 
 
-  <link rel="preload" as="style" href="../styles.css?v=16">
-  <link rel="stylesheet" href="../styles.css?v=16" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="../styles.css?v=16"></noscript>
+  <link rel="preload" as="style" href="/styles.css?v=16">
+  <link rel="stylesheet" href="/styles.css?v=16" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="/styles.css?v=16"></noscript>
   <style>
     body{background:hsl(35,40%,98%);margin:0}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}
     .consult-hero{position:relative;min-height:560px;display:flex;align-items:center;background:url('/assets/hero-bg.webp') center/cover no-repeat;padding:7rem 0 5rem}
@@ -557,7 +557,7 @@
             <a href="../neden-biz/">Neden Biz?</a>
           </li>
           <li>
-            <a href="../tr/#services">Hizmetler</a>
+            <a href="/tr/#services">Hizmetler</a>
           </li>
           <li>
             <a href="../neden-biz/#about">Hakkımızda</a>
@@ -592,6 +592,7 @@
           <span>Türk Aileler İçin<br>Uluslararası Okul Danışmanlığı</span>
         </h1>
         <p>Dubai, İngiltere, Almanya ve daha fazlası. Bağımsız, Türkçe ve sahadan gelen deneyimle — çocuğunuza en uygun uluslararası okulu bulup başvuruyu tamamlıyoruz.</p>
+        <p class="hero-desc" style="font-size:0.9rem;opacity:0.8;margin-top:0.4rem"><strong>Özlem Çimen</strong> tarafından — Edualist kurucusu, uluslararası eğitim uzmanı (20+ yıl), expat anne, Dubai merkezli danışman.</p>
         <div class="consult-hero-btns">
           <a href="#iletisim" class="btn btn-primary">
             <span>Ücretsiz İlk Görüşme</span>
@@ -992,7 +993,7 @@
     </svg>
   </a>
 
-  <script src="../app.js?v=20261010" defer></script>
+  <script src="/app.js?v=20261010" defer></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       const form = document.getElementById('consult-contact-form');
@@ -1012,7 +1013,7 @@
           children: document.getElementById('c-children').value,
           details: document.getElementById('c-details').value
         };
-        fetch('../mail.php', {
+        fetch('/mail.php', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(data)
