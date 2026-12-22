@@ -114,15 +114,21 @@ ErrorDocument 404 /404.html
   RewriteCond %{HTTP_HOST} ^edualist\.com$ [NC]
   RewriteRule ^ https://www.edualist.com%{REQUEST_URI} [R=301,L]
 
-  # 301: /tr/ homepage → / (canonical consolidation — Dec 2026)
-  RewriteRule ^tr/?$ / [R=301,L]
+  # /tr/ homepage: serve TR content directly (internal rewrite; URL stays as /tr/)
+  # Must come before the bare-domain rules so explicit /tr/ access always shows Turkish
+  # regardless of Accept-Language — removing the old 301→/ redirect that sent English
+  # browsers from /tr/ straight to /en/
+  RewriteRule ^tr/?$ /tr/index.html [END]
 
-  # Bare domain → language home: EN (cookie or browser) → /en/ (302 temporary)
+  # Bare domain → language home
+  # Cookie takes priority over Accept-Language so an explicit TR choice is respected
   RewriteCond %{HTTP_COOKIE} (^|;\s*)edualist_lang=en(;|$)
   RewriteRule ^(index\.html)?$ /en/ [R=302,L]
+  RewriteCond %{HTTP_COOKIE} (^|;\s*)edualist_lang=tr(;|$)
+  RewriteRule ^(index\.html)?$ /tr/index.html [END]
   RewriteCond %{HTTP:Accept-Language} ^en [NC]
   RewriteRule ^(index\.html)?$ /en/ [R=302,L]
-  # Bare domain TR/default → serve TR homepage at / (internal rewrite; URL stays as /)
+  # TR/default → serve TR homepage at / (internal rewrite; URL stays as /)
   RewriteRule ^(index\.html)?$ /tr/index.html [END]
 
   # Strip index.html from all URLs → canonical trailing-slash form
