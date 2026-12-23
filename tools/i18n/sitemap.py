@@ -106,5 +106,5 @@ def llms():
 
 if __name__ == '__main__':
     n = sitemap()
-    llms()
+    # llms() is switched off (Dec 2026): the llms files are hand-edited. See CLAUDE.md, "LLM files".
     print(f'sitemap: {n} urls')

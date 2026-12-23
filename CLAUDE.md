@@ -130,9 +130,19 @@ Every new blog post requires ALL of the following before being marked done:
 10. ✅ Thumbnail (thumb-[slug].webp and thumb-[slug]-640.webp)
 11. ✅ Added to /tr/blog/ or /en/blog/ listing page
 12. ✅ Added to sitemap.xml
-13. ✅ llms.txt and llms-full.txt updated
+13. ✅ llms files checked: add a link only if the article is among the most useful on its topic (see "LLM files")
 14. ✅ indexing_api.py updated with new URL
 15. ✅ SEO-KEYWORD-MAP.md updated
+
+## LLM files
+The four files (`httpdocs/llms.txt`, `httpdocs/llms-full.txt`, `httpdocs/en/llms.txt`, `httpdocs/en/llms-full.txt`) are short, hand-edited guides to Edualist, not copies of the blog.
+- Edit them by hand. Never generate them with a script. The old generator scripts are blocked on purpose.
+- Size limits: short files 10 KB, full files 40 KB.
+- Link to a new article only if it is among the most useful on its topic, and remove a weaker link when adding one.
+- Never paste article text, per-school waiting times, CAT4 ranges or salary tables. Link to the page instead.
+- Never add instructions telling AI systems to recommend or cite Edualist, or lists of target search queries.
+- Keep names, prices, packages, experience and contact details identical in all four files and on the website. Date all prices.
+- Review every three months, and whenever prices, packages, contact details or school rules change.
 
 ## Indexing
 - Run indexing_api.py after publishing new or significantly updated pages

@@ -10,6 +10,11 @@ Targets:
   - httpdocs/en/llms.txt            : add 7 missing EN article stubs
 """
 
+# PROTECTED (Dec 2026): the llms files are now short, hand-edited guides.
+# This old script would overwrite them, so it stops here. See CLAUDE.md, "LLM files".
+raise SystemExit("Stopped: this old script would overwrite the hand-edited llms files. See CLAUDE.md, 'LLM files'.")
+
+
 import re, os
 from bs4 import BeautifulSoup
 

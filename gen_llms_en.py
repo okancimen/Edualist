@@ -5,6 +5,11 @@ Tasks 2 + 3:
   2. Generate en/llms-full.txt with English-only articles
 """
 
+# PROTECTED (Dec 2026): the llms files are now short, hand-edited guides.
+# This old script would overwrite them, so it stops here. See CLAUDE.md, "LLM files".
+raise SystemExit("Stopped: this old script would overwrite the hand-edited llms files. See CLAUDE.md, 'LLM files'.")
+
+
 import re, os
 
 BASE = '/Users/okancimen/Documents/GitHub/new/Edualist/httpdocs'

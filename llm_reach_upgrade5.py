@@ -8,6 +8,11 @@ LLM Reach Upgrade 5:
   5. Add @id + sameAs to BlogPosting author on all 275 blog posts
 """
 
+# PROTECTED (Dec 2026): the llms files are now short, hand-edited guides.
+# This old script would overwrite them, so it stops here. See CLAUDE.md, "LLM files".
+raise SystemExit("Stopped: this old script would overwrite the hand-edited llms files. See CLAUDE.md, 'LLM files'.")
+
+
 import os, re, json, glob
 from datetime import date
 
