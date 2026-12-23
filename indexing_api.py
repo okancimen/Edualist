@@ -41,6 +41,26 @@ URLS = [
     "https://www.edualist.com/tr/dubai/",
     "https://www.edualist.com/dubai/",  # eski adres — Google 301 yönlendirmesini görsün
     "https://www.edualist.com/tr/abu-dhabi/",
+    "https://www.edualist.com/tr/dubai/okul-degistirme/",
+    "https://www.edualist.com/tr/uluslararasi-akademik-kocluk/",
+    # 23 Aralık 2026 — 3. hafta: yazı güncellemeleri, iki birleştirme (eski adresler 301 görsün)
+    "https://www.edualist.com/tr/blog/dubai-turk-okulu-var-mi/",
+    "https://www.edualist.com/tr/blog/dubai-okul-kayit-rehberi/",
+    "https://www.edualist.com/tr/blog/dubai-top-10-okullari/",
+    "https://www.edualist.com/tr/blog/dubai-en-iyi-uluslararasi-okullar/",
+    "https://www.edualist.com/tr/blog/dubai-turk-aileler-okul-rehberi/",
+    "https://www.edualist.com/tr/blog/abu-dhabi-uluslararasi-okullar/",
+    "https://www.edualist.com/tr/blog/cocugumun-guclu-yonleri/",
+    "https://www.edualist.com/tr/blog/dubai-turk-okulu-arayanlara/",
+    "https://www.edualist.com/tr/blog/cocugunuzun-guclu-yonleri/",
+    "https://www.edualist.com/tr/blog/dubai-okul-ucretleri-2026/",
+    "https://www.edualist.com/tr/blog/dubai-okul-kayit-sezonu-ne-zaman-baslar/",
+    "https://www.edualist.com/tr/blog/dubai-okul-tatil-tarihleri/",
+    "https://www.edualist.com/tr/blog/dubai-egitim-sistemi/",
+    "https://www.edualist.com/tr/blog/dubai-turk-toplulugu-mahalleler/",
+    "https://www.edualist.com/tr/blog/eal-nedir/",
+    "https://www.edualist.com/en/blog/dubai-school-fees-2026/",
+    "https://www.edualist.com/en/blog/dubai-school-registration/",
     "https://www.edualist.com/en/abu-dhabi/",
     "https://www.edualist.com/en/dubai/",
     "https://www.edualist.com/tr/uluslararasi-okul-danismanligi/",
@@ -109,7 +129,6 @@ URLS = [
     "https://www.edualist.com/tr/blog/cocugum-ib-ye-basliyor/",
     "https://www.edualist.com/tr/blog/cocugum-ib-ye-hazir-mi/",
     "https://www.edualist.com/tr/blog/cocugum-uluslararasi-okula-geciyor/",
-    "https://www.edualist.com/tr/blog/cocugunuzun-guclu-yonleri/",
     "https://www.edualist.com/tr/blog/dess-desc-dubai-incelemesi/",
     "https://www.edualist.com/tr/blog/dubai-egitim-sistemi/",
     "https://www.edualist.com/tr/blog/dubai-en-iyi-uluslararasi-okullar/",
@@ -126,7 +145,6 @@ URLS = [
     "https://www.edualist.com/tr/blog/dubai-semt-okul-haritasi/",
     "https://www.edualist.com/tr/blog/dubai-tasima-takvimi-2027/",
     "https://www.edualist.com/tr/blog/dubai-turk-aileler-okul-rehberi/",
-    "https://www.edualist.com/tr/blog/dubai-turk-okulu-arayanlara/",
     "https://www.edualist.com/tr/blog/gems-jumeirah-primary-school-dubai-incelemesi/",
     "https://www.edualist.com/tr/blog/gems-world-academy-dubai-incelemesi/",
     "https://www.edualist.com/tr/blog/ib-alevel-amerikan-mufredat-karsilastirma/",
@@ -319,7 +337,6 @@ URLS = [
     "https://www.edualist.com/tr/blog/cocugum-uluslararasi-okula-geciyor/",
     "https://www.edualist.com/tr/blog/cocugumun-guclu-yonleri/",
     "https://www.edualist.com/tr/blog/cocugunuzun-gercek-akademik-seviyesi/",
-    "https://www.edualist.com/tr/blog/cocugunuzun-guclu-yonleri/",
     "https://www.edualist.com/tr/blog/dubai-amerikan-mufredat-ap-okullari/",
     "https://www.edualist.com/tr/blog/dubai-basarili-turk-ogrenciler/",
     "https://www.edualist.com/tr/blog/dubai-british-okullari-rehberi/",
@@ -470,7 +487,6 @@ URLS = [
     "https://www.edualist.com/blog/dubai-turkce-dil-koruma/",
     "https://www.edualist.com/blog/dubai-okul-seciminde-5-hata/",
     "https://www.edualist.com/blog/dubai-turk-aileler-okul-rehberi/",
-    "https://www.edualist.com/blog/dubai-turk-okulu-arayanlara/",
     "https://www.edualist.com/blog/robert-kolej-ucreti-2026/",
     "https://www.edualist.com/blog/international-school-nedir/",
     "https://www.edualist.com/blog/eal-nedir/",
@@ -485,7 +501,6 @@ URLS = [
     "https://www.edualist.com/en/blog/dubai-top-schools/",
     "https://www.edualist.com/en/blog/dubai-school-holidays/",
     "https://www.edualist.com/en/blog/dubai-school-fees-2026/",
-    "https://www.edualist.com/blog/cocugunuzun-guclu-yonleri/",
     "https://www.edualist.com/blog/dubai-okul-kayit-rehberi/",
 
     # 17 Aralık 2026 — YENİ: Dubai Maaş Hesaplayıcı (TR + EN) + inline widget tüm 14 maaş blog yazısında
@@ -598,7 +613,6 @@ URLS = [
     # 7 Aralık 2026 — content update: okul-ucretleri-karsilastirma (visible summary table added above chart)
     "https://www.edualist.com/okul-ucretleri-karsilastirma/",
     # 7 Aralık 2026 — Dubai bridge CTA added: cocugunuzun-guclu-yonleri
-    "https://www.edualist.com/blog/cocugunuzun-guclu-yonleri/",
     # 7 Aralık 2026 — Dubai bridge CTA added: yapay-zekaya-direncli-meslekler
     "https://www.edualist.com/blog/yapay-zekaya-direncli-meslekler/",
     # 7 Aralık 2026 — article:modified_time added: dubai-okul-ucretleri-2026, dubai-maaslar-2026
@@ -834,7 +848,6 @@ URLS = [
     "https://www.edualist.com/blog/international-school-nedir/",
     "https://www.edualist.com/en/blog/dubai-british-schools-a-level/",
     "https://www.edualist.com/en/blog/dubai-school-holidays/",
-    "https://www.edualist.com/blog/cocugunuzun-guclu-yonleri/",
     "https://www.edualist.com/blog/robert-kolej-ucreti-2026/",
     "https://www.edualist.com/en/blog/cat4-test-dubai/",
     "https://www.edualist.com/blog/dubai-egitim-sistemi/",

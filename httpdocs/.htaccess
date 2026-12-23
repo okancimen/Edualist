@@ -246,6 +246,10 @@ ErrorDocument 404 /404.html
   RewriteRule ^en/blog/future-skills-for-children(/index\.html)?/?$ /en/blog/ai-proof-jobs/ [R=301,L]
   RewriteRule ^en/blog/uae-international-school-guide(/index\.html)?/?$ /en/blog/abu-dhabi-international-schools/ [R=301,L]
 
+  # 2026-12-23 Merge: two Turkish duplicates consolidated
+  RewriteRule ^(tr/)?blog/cocugunuzun-guclu-yonleri(/index\.html)?/?$ /tr/blog/cocugumun-guclu-yonleri/ [R=301,L]
+  RewriteRule ^(tr/)?blog/dubai-turk-okulu-arayanlara(/index\.html)?/?$ /tr/blog/dubai-turk-okulu-var-mi/ [R=301,L]
+
   # Typo slug under the old /blog/ path
   RewriteRule ^blog/anxous(/index\.html)?/?$ /tr/blog/anxious-generation-ergen-ruh-sagligi/ [R=301,L]
 
