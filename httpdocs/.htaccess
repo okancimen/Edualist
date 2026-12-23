@@ -78,7 +78,7 @@ ErrorDocument 404 /404.html
   RewriteCond %{HTTP_HOST} ^edualist\.com$ [NC]
   RewriteCond %{REQUEST_URI} ^(/index\.html)?/?$
   RewriteCond %{HTTP_COOKIE} (^|;\s*)edualist_lang=tr(;|$)
-  RewriteRule ^ https://www.edualist.com/ [R=302,L]
+  RewriteRule ^ https://www.edualist.com/tr/ [R=302,L]
 
   RewriteCond %{HTTPS} on
   RewriteCond %{HTTP_HOST} ^edualist\.com$ [NC]
@@ -89,7 +89,7 @@ ErrorDocument 404 /404.html
   RewriteCond %{HTTPS} on
   RewriteCond %{HTTP_HOST} ^edualist\.com$ [NC]
   RewriteCond %{REQUEST_URI} ^(/index\.html)?/?$
-  RewriteRule ^ https://www.edualist.com/ [R=302,L]
+  RewriteRule ^ https://www.edualist.com/tr/ [R=302,L]
 
   # non-www + index.html → www canonical (1 hop, before the generic non-www→www rule)
   RewriteCond %{HTTP_HOST} ^edualist\.com$ [NC]
@@ -125,17 +125,23 @@ ErrorDocument 404 /404.html
   RewriteCond %{HTTP_COOKIE} (^|;\s*)edualist_lang=en(;|$)
   RewriteRule ^(index\.html)?$ /en/ [R=302,L]
   RewriteCond %{HTTP_COOKIE} (^|;\s*)edualist_lang=tr(;|$)
-  RewriteRule ^(index\.html)?$ /tr/index.html [END]
+  RewriteRule ^(index\.html)?$ /tr/ [R=302,L]
   RewriteCond %{HTTP:Accept-Language} ^en [NC]
   RewriteRule ^(index\.html)?$ /en/ [R=302,L]
-  # TR/default → serve TR homepage at / (internal rewrite; URL stays as /)
-  RewriteRule ^(index\.html)?$ /tr/index.html [END]
+  # TR/default → /tr/, the only canonical Turkish homepage. / is a language router.
+  # Never redirect /tr/ back to / and never set / as the canonical (causes a loop).
+  RewriteRule ^(index\.html)?$ /tr/ [R=302,L]
 
   # Strip index.html from all URLs → canonical trailing-slash form
   RewriteRule ^(.+)/index\.html$ /$1/ [R=301,L]
 
   # /privacy-policy/ → EN canonical (Dec 2026 — GSC 404 fix)
   RewriteRule ^privacy-policy/?$ /en/privacy-policy/ [R=301,L]
+
+  # 404 fix: slug typed with dotless ı (and ü), under /blog/ and /tr/blog/.
+  # Must come before the generic /blog/ rule, which would keep the wrong slug.
+  RewriteRule ^(tr/)?blog/uluslararasi-okul-m(u|ü|%C3%BC)lakat(ı|%C4%B1)-nasil-gecilir/?$ /tr/blog/uluslararasi-okul-mulakati-nasil-gecilir/ [NC,R=301,L]
+  RewriteRule ^(tr/)?blog/cocugum-ingilizce-ogrenem(ı|%C4%B1)yor/?$ /tr/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/ [NC,R=301,L]
 
   # ── TR URL migration: root paths → /tr/ prefix (Dec 2026) ────────────
   RewriteRule ^blog/([^/]+)(/index\.html)?/?$ /tr/blog/$1/ [R=301,L]
@@ -187,16 +193,6 @@ ErrorDocument 404 /404.html
   RewriteRule ^dubai-british-school-incelemesi/?$ /tr/blog/dubai-british-school-incelemesi/ [R=301,L]
   # Stray colon appended to blog URL
   RewriteRule ^blog/cocugum-ders-calismak-istemiyor/:/?$ /tr/blog/cocugum-ders-calismak-istemiyor/ [R=301,L]
-
-  # 404 fix: URL with Turkish ü/ı chars → correct slug
-  # Apache 2.4+ decodes URL before matching, so Unicode form is required
-  RewriteRule ^blog/uluslararasi-okul-mülakatı-nasil-gecilir/?$ /tr/blog/uluslararasi-okul-mulakati-nasil-gecilir/ [R=301,L]
-  # Fallback: URL-encoded form for older Apache or proxies that pass encoded path
-  RewriteRule ^blog/uluslararasi-okul-m%C3%BClakat%C4%B1-nasil-gecilir/?$ /tr/blog/uluslararasi-okul-mulakati-nasil-gecilir/ [R=301,L]
-  # 404 fix: indexed slug with dotless ı (ogrenemıyor) → correct slug (ogrenemiyor)
-  # Apache 2.4+ decodes before matching → Unicode form required; percent-encoded form as fallback
-  RewriteRule ^blog/cocugum-ingilizce-ogrenemıyor/?$ /tr/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/ [R=301,L]
-  RewriteRule ^blog/cocugum-ingilizce-ogrenem%C4%B1yor/?$ /tr/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/ [R=301,L]
 
   # Redirect old dubai slug to new Turkish slug (also catches /index.html variant)
   RewriteRule ^blog/dubai-school-guide(/index\.html)?/?$ /tr/blog/dubai-gelmeden-once-bilmeniz-gerekenler/ [R=301,L]
