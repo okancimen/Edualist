@@ -266,6 +266,7 @@
 
 | Date | URL | Geography | Change Type | Previous Title | New Title | Notes |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | All pages | UAE | Measurement, consent, conversion | — | — | One shared file (assets/measure.js) for consent, GA4, Ads and Clarity; WhatsApp texts match page topic; Abu Dhabi forms fixed; `/#contact` links to consulting pages corrected; independence line added to /tr/ and /en/; EN coaching buttons point to the English EduEntry page; enquiry form added to both coaching pages; WhatsApp number corrected on the school transfer pages. No titles, URLs or keywords changed. See measurement/GUIDE.md |
 | 2026-12-21 | / | UAE | Meta update | Dubai & BAE Okul Danışmanlığı \| Türk Aileler İçin \| Edualist | Dubai & Abu Dhabi Okul Danışmanlığı \| BAE \| Edualist | Added Abu Dhabi to title |
 | 2026-12-21 | /tr/ | UAE | Meta update | Uluslararası Okul Danışmanlığı \| Türk Aileler \| Edualist | Dubai & Abu Dhabi Okul Danışmanlığı \| Edualist | Re-focused on primary KW |
 | 2026-12-21 | /en/ | UAE | Meta update | Dubai International School Consultant \| Edualist | Dubai & Abu Dhabi School Admissions Consultant \| Edualist | Added Abu Dhabi, commercial KW |

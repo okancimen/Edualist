@@ -1,10 +1,8 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <!-- Google Analytics -->
-  <script>
-    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=AW-18221941570';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
-  </script>
+  <!-- Consent, GA4, Google Ads, Clarity -->
+  <script src="/assets/measure.js?v=20261223" defer></script>
   <meta charset="UTF-8">
   <!-- Self-hosted fonts (Latin + Turkish subset): no third-party round trip -->
   <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
@@ -250,9 +248,9 @@
   </script>
 
 
-  <link rel="preload" as="style" href="/styles.css?v=16">
-  <link rel="stylesheet" href="/styles.css?v=16" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="/styles.css?v=16"></noscript>
+  <link rel="preload" as="style" href="/styles.css?v=17">
+  <link rel="stylesheet" href="/styles.css?v=17" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="/styles.css?v=17"></noscript>
   <style>
     body{background:hsl(35,40%,98%);margin:0}
     html[lang=tr] .en-only{display:none!important}
@@ -318,13 +316,6 @@
     .highlight-cell{background:hsla(43,60%,52%,.13)!important;color:var(--primary);font-weight:500;line-height:1.55;padding:.85rem 1rem;border-left:2px solid rgba(219,175,46,.5)}
     @media(max-width:600px){.testimonial-grid{grid-template-columns:1fr}.coach-about{grid-template-columns:1fr;text-align:center}.coach-about-creds{justify-content:center}.coach-hero-stat{gap:1.5rem}}
   </style>
-  <script type="text/javascript">
-    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
-  </script>
   <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
 </head>
 <body>
@@ -358,7 +349,7 @@
           </li>
           <li><a href="/tr/blog/" class="nav-blog-highlight">Blog <span class="nav-count-badge">92</span></a></li>
           <li>
-            <a href="/tr/#contact">İletişim</a>
+            <a href="#iletisim">İletişim</a>
           </li>
         </ul>
       </nav>
@@ -647,7 +638,7 @@
 
       <span class="section-kicker">Paket İçeriği</span>
       <h2 class="section-h2">Paketler</h2>
-      <p class="section-lead" style="white-space:nowrap">Sadece bir danışman değil — haftalık sistemi olan, çocuğunuzun akademik yolculuğunu bilen bir koç.</p>
+      <p class="section-lead">Sadece bir danışman değil — haftalık sistemi olan, çocuğunuzun akademik yolculuğunu bilen bir koç.</p>
 
       <div class="pricing-tab-bar">
         <button class="pricing-tab active" data-col="starter">
@@ -732,12 +723,12 @@
             <tr class="cta-row">
               <td class="col-feature"></td>
               <td class="col-starter">
-                <a href="https://eduentry.com/tr#akademik" target="_blank" rel="noopener noreferrer" class="btn btn-outline" onclick="if(typeof gtag==='function'){gtag('event','coaching_cta_click',{event_category:'engagement',event_label:'Package Core'});}">
+                <a href="#iletisim" class="btn btn-outline">
                   <span>Hemen Başlayın →</span>
                 </a>
               </td>
               <td class="col-pro">
-                <a href="https://eduentry.com/tr#akademik" target="_blank" rel="noopener noreferrer" class="btn btn-accent" onclick="if(typeof gtag==='function'){gtag('event','coaching_cta_click',{event_category:'engagement',event_label:'Package Full Support'});}">
+                <a href="#iletisim" class="btn btn-accent">
                   <span>Hemen Başlayalım →</span>
                 </a>
               </td>
@@ -1060,7 +1051,51 @@
       <a href="https://eduentry.com/tr#akademik" target="_blank" rel="noopener noreferrer" class="btn btn-accent" style="font-size:1.1rem;padding:1rem 2.5rem" onclick="if(typeof gtag==='function'){gtag('event','coaching_cta_click',{event_category:'engagement',event_label:'Bottom CTA'});}">
         <span>eduentry.com'da Değerlendirme Yap →</span>
       </a>
-      <p class="cta-meta">Veya doğrudan WhatsApp'tan yazın: <a href="https://api.whatsapp.com/send?phone=971502709379&text=Akademik%20ko%C3%A7luk%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum" style="color:rgba(255,255,255,.7);text-decoration:underline" target="_blank" rel="noopener noreferrer">+971 50 270 9379</a></p>
+      <p class="cta-meta">Veya doğrudan WhatsApp'tan yazın: <a href="https://api.whatsapp.com/send?phone=971502709379&text=Merhaba%2C%20Edualist%20%C3%BCzerinden%20akademik%20ko%C3%A7luk%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." style="color:rgba(255,255,255,.7);text-decoration:underline" target="_blank" rel="noopener noreferrer">+971 50 270 9379</a></p>
+    </div>
+  </section>
+
+  <!-- ENQUIRY FORM -->
+  <section class="section" id="iletisim">
+    <div class="container" style="max-width:680px">
+      <h2 class="section-h2">Koçluk İçin Bize Yazın</h2>
+      <p class="section-lead">Çocuğunuzdan kısaca bahsedin, uygun koçluk planını birlikte konuşalım. İlk görüşme ücretsizdir.</p>
+      <div class="booking-form-wrap glass">
+        <div id="coach-form-alert" role="status" style="display:none;background:#e8f5ec;color:#1e7a3d;border-radius:8px;padding:.9rem 1.1rem;margin-bottom:1.25rem;font-weight:600">✓ Mesajınız alındı. En kısa sürede dönüş yapacağız.</div>
+        <div id="coach-form-error" role="alert" style="display:none;background:#fdecec;color:#a81818;border-radius:8px;padding:.9rem 1.1rem;margin-bottom:1.25rem;font-weight:600">Mesaj gönderilemedi. Lütfen WhatsApp veya e-posta ile ulaşın.</div>
+        <form id="coaching-contact-form">
+          <div class="form-group">
+            <label class="form-label" for="k-name">Adınız Soyadınız</label>
+            <input class="form-control" type="text" id="k-name" name="name" autocomplete="name" required placeholder="Örn: Ayşe Demir">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="k-email">E-posta</label>
+            <input class="form-control" type="email" id="k-email" name="email" autocomplete="email" required placeholder="ornek@email.com">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="k-phone">Telefon (WhatsApp)</label>
+            <input class="form-control" type="tel" id="k-phone" name="phone" autocomplete="tel" placeholder="+90 / +971 …">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="k-package">İlgilendiğiniz paket</label>
+            <select class="form-control" id="k-package" name="package">
+              <option value="Henüz karar vermedim">Henüz karar vermedim</option>
+              <option value="Temel Koçluk">Temel Koçluk</option>
+              <option value="Tam Destek">Tam Destek</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="k-children">Çocuğunuzun yaşı / sınıfı</label>
+            <input class="form-control" type="text" id="k-children" name="children" placeholder="Örn: 14 yaş, 9. sınıf">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="k-details">Hangi konuda destek arıyorsunuz?</label>
+            <textarea class="form-control" id="k-details" name="details" rows="4" placeholder="Okulu veya müfredatı, zorlandığı alanlar, sorularınız…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">Mesaj Gönder</button>
+        </form>
+      </div>
+      <p style="margin-top:1.5rem;color:var(--text-muted);font-size:.9rem;text-align:center">Ya da doğrudan WhatsApp'tan yazın: <a href="https://api.whatsapp.com/send?phone=971502709379&text=Merhaba%2C%20Edualist%20%C3%BCzerinden%20akademik%20ko%C3%A7luk%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" style="color:var(--primary);font-weight:600">+971 50 270 9379</a></p>
     </div>
   </section>
 
@@ -1137,8 +1172,8 @@
   </footer>
 
   <!-- Sticky WhatsApp -->
-  <a href="https://api.whatsapp.com/send?phone=971502709379&text=Akademik%20ko%C3%A7luk%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum" target="_blank" rel="noopener noreferrer"
-     class="whatsapp-sticky" aria-label="Chat on WhatsApp" onclick="if(typeof gtag==='function'){gtag('event','whatsapp_click',{event_category:'engagement',event_label:'WhatsApp Sticky'});gtag('event','conversion',{send_to:'AW-18221941570/UASSCN7p18QcEMKG8_BD'});}">
+  <a href="https://api.whatsapp.com/send?phone=971502709379&text=Merhaba%2C%20Edualist%20%C3%BCzerinden%20akademik%20ko%C3%A7luk%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer"
+     class="whatsapp-sticky" aria-label="Chat on WhatsApp">
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
       <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
       <path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.553 4.122 1.523 5.854L.057 23.57a.5.5 0 0 0 .611.611l5.718-1.466A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.9a9.9 9.9 0 0 1-5.042-1.377l-.361-.214-3.741.98.999-3.648-.235-.374A9.86 9.86 0 0 1 2.1 12C2.1 6.533 6.533 2.1 12 2.1S21.9 6.533 21.9 12 17.467 21.9 12 21.9z"/>
@@ -1146,7 +1181,49 @@
     <span class="whatsapp-sticky-label">WhatsApp</span>
   </a>
 
-  <script src="/app.js?v=20261010" defer></script>
+  <script src="/app.js?v=20261223" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const form = document.getElementById('coaching-contact-form');
+      if (!form) return;
+      const done = document.getElementById('coach-form-alert'), failed = document.getElementById('coach-form-error');
+      const field = id => document.getElementById(id);
+      // package buttons lead here: preselect the package that was clicked
+      document.querySelectorAll('.pricing-table a[href="#iletisim"]').forEach(a => a.addEventListener('click', () => {
+        field('k-package').selectedIndex = a.closest('.col-pro') ? 2 : 1;
+      }));
+      form.addEventListener('submit', e => {
+        e.preventDefault();
+        const btn = form.querySelector('[type="submit"]');
+        btn.disabled = true;
+        failed.style.display = 'none';
+        const fail = () => { btn.disabled = false; failed.style.display = 'block'; failed.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); };
+        fetch('/mail.php', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            type: 'coaching',
+            name: field('k-name').value,
+            email: field('k-email').value,
+            phone: field('k-phone').value,
+            package: field('k-package').value,
+            children: field('k-children').value,
+            details: field('k-details').value,
+            attribution: window.edAttribution ? window.edAttribution() : null
+          })
+        })
+          .then(r => r.json())
+          .then(res => {
+            if (!res.ok) return fail();
+            form.reset();
+            done.style.display = 'block';
+            done.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            if (window.edLead) window.edLead('coaching-contact-form');
+          })
+          .catch(fail);
+      });
+    });
+  </script>
   <script>
     document.querySelectorAll('.faq-q').forEach(btn => {
       btn.addEventListener('click', () => {

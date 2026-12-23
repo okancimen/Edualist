@@ -27,7 +27,25 @@ function cl($v) {
     return htmlspecialchars(strip_tags(trim((string)$v)), ENT_QUOTES, 'UTF-8');
 }
 
-if ($type === 'consultation' || $type === 'dubai-consultation') {
+// Where the enquiry came from (sent by assets/measure.js). Fixed list of fields, no free text.
+function sourceBlock($input) {
+    $labels = [
+        'page' => 'Form sayfasi', 'language' => 'Dil', 'service' => 'Hizmet', 'emirate' => 'Emirlik',
+        'landing' => 'Giris sayfasi', 'source' => 'Kaynak', 'medium' => 'Kanal', 'campaign' => 'Kampanya',
+        'first_landing' => 'Ilk giris sayfasi', 'first_source' => 'Ilk kaynak', 'cta' => 'Tiklanan buton', 'package' => 'Paket',
+    ];
+    $a   = isset($input['attribution']) && is_array($input['attribution']) ? $input['attribution'] : [];
+    $out = "\n\n--- Kayit bilgisi ---\nLead ID: ED-" . date('ymd') . '-' . strtoupper(bin2hex(random_bytes(3)));
+    foreach ($labels as $key => $label) {
+        if (!isset($a[$key]) || !is_string($a[$key]) || $a[$key] === '') { continue; }
+        $out .= "\n$label: " . substr(preg_replace('~[^\w ./\-]~', '', $a[$key]), 0, 120);
+    }
+    return $out;
+}
+
+$consultations = ['consultation', 'dubai-consultation', 'abudhabi-consultation', 'abudhabi-en-consultation', 'coaching'];
+
+if (in_array($type, $consultations, true)) {
     $name     = cl(isset($input['name'])        ? $input['name']        : '');
     $email    = filter_var(isset($input['email']) ? $input['email'] : '', FILTER_SANITIZE_EMAIL);
     $phone    = cl(isset($input['phone'])       ? $input['phone']       : '');
@@ -35,12 +53,22 @@ if ($type === 'consultation' || $type === 'dubai-consultation') {
     $children = cl(isset($input['children'])    ? $input['children']    : '');
     $det      = cl(isset($input['details'])     ? $input['details']     : '');
 
+    $package  = cl(isset($input['package']) && is_string($input['package']) ? $input['package'] : '');
+
+    if (!$dest && strpos($type, 'abudhabi') === 0) { $dest = 'Abu Dhabi'; }
+    if (!$dest && $type === 'dubai-consultation')  { $dest = 'Dubai'; }
+
     if (!$name || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
         jsonOut(false, 'Invalid input');
     }
 
     $subject = "Edualist - Yeni Danismanlik Talebi: " . $name;
     $body    = "Yeni danismanlik talebi:\n\nAd Soyad:    $name\nE-posta:     $email\nTelefon:     $phone\nHedef Ulke:  $dest\nCocuk Yasi:  $children\n\nDetaylar:\n$det";
+
+    if ($type === 'coaching') {
+        $subject = "Edualist - Yeni Akademik Kocluk Talebi: " . $name;
+        $body    = "Yeni akademik kocluk talebi:\n\nAd Soyad:    $name\nE-posta:     $email\nTelefon:     $phone\nPaket:       $package\nCocuk Yasi:  $children\n\nDetaylar:\n$det";
+    }
 
 } elseif ($type === 'webinar') {
     $name  = cl(isset($input['name'])  ? $input['name']  : '');
@@ -129,7 +157,7 @@ function smtpSend($subject, $body, $replyTo) {
     return strpos($resp, '250') !== false;
 }
 
-$sent = smtpSend($subject, $body, $email);
+$sent = smtpSend($subject, $body . sourceBlock($input), $email);
 
 if ($sent) {
     jsonOut(true);

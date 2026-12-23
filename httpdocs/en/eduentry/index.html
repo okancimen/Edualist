@@ -1,10 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google Analytics -->
-  <script>
-    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=AW-18221941570';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
-  </script>
+  <!-- Consent, GA4, Google Ads, Clarity -->
+  <script src="/assets/measure.js?v=20261223" defer></script>
   <meta charset="UTF-8">
   <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
@@ -146,19 +144,11 @@
 }
   </script>
 
-  <!-- Microsoft Clarity -->
-  <script type="text/javascript">
-    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
-  </script>
 
   <link rel="preload" as="image" href="/assets/hero-bg.webp" type="image/webp" fetchpriority="high">
-  <link rel="preload" as="style" href="/styles.css?v=16">
-  <link rel="stylesheet" href="/styles.css?v=16" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="/styles.css?v=16"></noscript>
+  <link rel="preload" as="style" href="/styles.css?v=17">
+  <link rel="stylesheet" href="/styles.css?v=17" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="/styles.css?v=17"></noscript>
 
   <style>
     body{background:hsl(35,40%,98%);margin:0}
@@ -622,13 +612,13 @@
   </footer>
 
   <!-- WhatsApp Floating Button -->
-  <a href="https://api.whatsapp.com/send?phone=971502709379&text=Hello,%20I%20would%20like%20more%20information" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Contact us on WhatsApp">
+  <a href="https://api.whatsapp.com/send?phone=971502709379&text=Hello%2C%20I%20would%20like%20to%20learn%20more%20about%20Edualist%27s%20academic%20assessment." target="_blank" rel="noopener noreferrer" class="whatsapp-sticky" aria-label="Contact us on WhatsApp">
     <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
       <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.966C16.588 1.974 14.116.95 11.487.95 6.056.95 1.632 5.32 1.628 10.753c-.001 1.77.475 3.497 1.38 5.04L2.01 21.547l5.811-1.516c1.51.825 3.09 1.245 4.67 1.245z"/>
     </svg>
   </a>
 
-  <script src="/app.js?v=20261010" defer></script>
+  <script src="/app.js?v=20261223" defer></script>
   <script>
     /* FAQ accordion */
     document.querySelectorAll('.ee-faq-q').forEach(function(btn){
@@ -648,5 +638,19 @@
       document.querySelectorAll('.scroll-reveal').forEach(function(el){ el.classList.add('reveal-init'); obs.observe(el); });
     }
   </script>
+  <script>
+  window.setLang = function (l) {
+    if (l === document.documentElement.lang) return;
+    try { localStorage.setItem('edualist_lang', l); } catch (e) {}
+    document.cookie = 'edualist_lang=' + l + ';path=/;max-age=31536000;samesite=lax';
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    location.href = alt ? new URL(alt.getAttribute('href'), location.href).pathname : '/' + l + '/';
+  };
+  document.querySelectorAll('.lang-btn').forEach(function (b) {
+    var l = b.getAttribute('data-lang') || (b.id === 'langEN' ? 'en' : b.id === 'langTR' ? 'tr' : '');
+    b.classList.toggle('active', l === document.documentElement.lang);
+    if (b.hasAttribute('data-lang')) b.addEventListener('click', function () { setLang(l); });
+  });
+</script>
 </body>
 </html>
