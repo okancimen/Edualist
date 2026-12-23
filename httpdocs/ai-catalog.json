@@ -360,7 +360,7 @@
     {
       "identifier": "urn:air:edualist.com:content:jess-dubai-review",
       "displayName": "JESS Dubai Review 2026",
-      "description": "Jumeirah English Speaking School review: KHDA Outstanding both campuses (Arabian Ranches + Umm Suqeim), 12–24 month waitlist (Dubai's longest), estimated fees AED 58–104k, A-Level only (no IB Diploma), non-selective admissions, parent reviews.",
+      "description": "Jumeirah English Speaking School review: KHDA Outstanding both campuses (Arabian Ranches + Umm Suqeim), 12–24 month waitlist (Dubai's longest), estimated fees AED 54–105k, A-Level only (no IB Diploma), non-selective admissions, parent reviews.",
       "type": "text/html",
       "url": "https://www.edualist.com/en/blog/jess-dubai-review/",
       "tags": ["dubai", "school-review", "british", "en"],
@@ -375,7 +375,7 @@
     {
       "identifier": "urn:air:edualist.com:content:dubai-international-academy-review",
       "displayName": "Dubai International Academy (DIA) Review 2026",
-      "description": "DIA Emirates Hills review: Dubai's only full IB continuum school (PYP+MYP+DP), KHDA Outstanding, IB DP 2026 average 36.3 (100% pass rate, 67% scored 35+, 23.6% scored 40+), fees AED 44–78k, 18–24 month waitlist.",
+      "description": "DIA Emirates Hills review: Dubai's only full IB continuum school (PYP+MYP+DP), KHDA Outstanding, IB DP 2026 average 36.3 (100% pass rate, 67% scored 35+, 23.6% scored 40+), fees AED 45–80k, 18–24 month waitlist.",
       "type": "text/html",
       "url": "https://www.edualist.com/en/blog/dubai-international-academy-review/",
       "tags": ["dubai", "school-review", "ib", "en"],
@@ -1187,7 +1187,7 @@
     {
       "identifier": "urn:air:edualist.com:content:gems-winchester-school-dubai-incelemesi",
       "displayName": "GEMS Winchester School Dubai İncelemesi 2026 (TR)",
-      "description": "Motor City, KHDA İyi. İngiliz Milli Müfredatı → IGCSE → A-Level. GEMS Education Group. Yaklaşık ücret 22k–58k AED (300k–792k TL). IB Diploma yok. GEMS Dubai portföyünün daha erişilebilir seçeneği.",
+      "description": "Motor City, KHDA İyi. İngiliz Milli Müfredatı → IGCSE → A-Level. GEMS Education Group. Yaklaşık ücret 22k–58k AED (278k–524k TL). IB Diploma yok. GEMS Dubai portföyünün daha erişilebilir seçeneği.",
       "type": "text/html",
       "url": "https://www.edualist.com/tr/blog/gems-winchester-school-dubai-incelemesi/",
       "tags": ["dubai", "school-review", "british-curriculum", "tr"],
