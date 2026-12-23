@@ -7981,7 +7981,7 @@ Updated: 2026-06-25
           
 
           
-            Okul kategorisi: Temel bütçede KHDA Good okul (~20.000 AED/yıl/çocuk), orta segmentte KHDA Outstanding (~38.000 AED/yıl/çocuk), üst segmentte premium IB okul (~55.000 AED/yıl/çocuk) baz alınmıştır.
+            Okul kategorisi: Temel bütçede KHDA Good okul (~20.000 AED/yıl/çocuk), orta segmentte KHDA Very Good (~38.000 AED/yıl/çocuk), üst segmentte premium IB okul (~55.000 AED/yıl/çocuk) baz alınmıştır.
           
 
           
@@ -8042,7 +8042,7 @@ Updated: 2026-06-25
           
 
           
-            Özlem'den not: "Ailelerin büyük çoğunluğu Dubai'ye taşınmadan önce rakamlardan korkuyor. Ama gerçek tablo genellikle şu çıkıyor: Türkiye'de özel okul + istanbul kirasıyla yaşarken ödedikleri net maliyet, Dubai'deki orta segment bütçeden çok da farklı değil — tek fark Dubai'de hem maaş vergisiz hem de çocukları KHDA Outstanding, İngilizce eğitim alıyor. Tabii bu her aile için geçerli değil; net maaş rakamına ve hayat standardı beklentisine göre hesap değişiyor. Bu yüzden bir görüşmede kişiselleştirilmiş analiz yapmak çok daha doğru sonuç veriyor."
+            Özlem'den not: "Ailelerin büyük çoğunluğu Dubai'ye taşınmadan önce rakamlardan korkuyor. Ama gerçek tablo genellikle şu çıkıyor: Türkiye'de özel okul + istanbul kirasıyla yaşarken ödedikleri net maliyet, Dubai'deki orta segment bütçeden çok da farklı değil — tek fark Dubai'de hem maaş vergisiz hem de çocukları KHDA Very Good, İngilizce eğitim alıyor. Tabii bu her aile için geçerli değil; net maaş rakamına ve hayat standardı beklentisine göre hesap değişiyor. Bu yüzden bir görüşmede kişiselleştirilmiş analiz yapmak çok daha doğru sonuç veriyor."
           
 
           
@@ -8230,7 +8230,7 @@ Updated: 2026-06-25
           
 
           
-            School category used: Budget = KHDA Good (~20,000 AED/year per child); Mid-range = KHDA Outstanding (~38,000 AED/year); Premium = top IB school (~55,000 AED/year).
+            School category used: Budget = KHDA Good (~20,000 AED/year per child); Mid-range = KHDA Very Good (~38,000 AED/year); Premium = top IB school (~55,000 AED/year).
           
 
           
@@ -8289,7 +8289,7 @@ Updated: 2026-06-25
           
 
           
-            Özlem's note: "Most families are worried by the numbers before they move. But the reality that usually emerges: the net cost of a private school plus city rent in their home country is often not that different from Dubai's mid-range budget — the key difference is that in Dubai the salary is tax-free and the children are in KHDA Outstanding, English-medium education. That said, it varies by salary level and lifestyle expectations — which is exactly why a personalised analysis in one session is far more useful than these general figures."
+            Özlem's note: "Most families are worried by the numbers before they move. But the reality that usually emerges: the net cost of a private school plus city rent in their home country is often not that different from Dubai's mid-range budget — the key difference is that in Dubai the salary is tax-free and the children are in KHDA Very Good, English-medium education. That said, it varies by salary level and lifestyle expectations — which is exactly why a personalised analysis in one session is far more useful than these general figures."
           
 
           
@@ -8302,7 +8302,7 @@ Updated: 2026-06-25
 
 ## What is the monthly cost of living in Dubai for a family of four?
 
-              As of 2026, between 18,700 and 50,500 AED/month depending on neighbourhood and school choice. A family in JVC with a KHDA Good school: ~18,700–22,000 AED. Jumeirah with an Outstanding school: 28,000–35,000 AED. Villa and premium IB: 45,000 AED+.
+              As of 2026, between 18,700 and 50,500 AED/month depending on neighbourhood and school choice. A family in JVC with a KHDA Good school: ~18,700–22,000 AED. Jumeirah with a Very Good school: 28,000–35,000 AED. Villa and premium IB: 45,000 AED+.
 
             
 
@@ -8373,7 +8373,7 @@ Updated: 2026-06-25
 
 ## Dubai'de aylık yaşam maliyeti ne kadar?
 
-            2026 itibarıyla 2 çocuklu bir aile için 18.000–50.000 AED arasında değişir. JVC'de KHDA Good okulla ~18.000–22.000 AED, Jumeirah'ta Outstanding okulla 28.000–35.000 AED, villa ve premium IB tercihiyle 45.000 AED üstü bekleyin. 1 AED ≈ 13,65 TL.
+            2026 itibarıyla 2 çocuklu bir aile için 18.000–50.000 AED arasında değişir. JVC'de KHDA Good okulla ~18.000–22.000 AED, Jumeirah'ta Very Good okulla 28.000–35.000 AED, villa ve premium IB tercihiyle 45.000 AED üstü bekleyin. 1 AED ≈ 13,65 TL.
 
           
 
