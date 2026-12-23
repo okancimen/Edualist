@@ -202,10 +202,10 @@
 
 | Source Page | Destination | Anchor Text (TR) | Anchor Text (EN) | Status |
 |---|---|---|---|---|
-| /tr/blog/dubai-egitim-sistemi/ | /tr/dubai/ | Dubai okul danışmanlığı | — | Needs addition |
-| /tr/blog/dubai-en-iyi-uluslararasi-okullar/ | /tr/dubai/ | Dubai okul danışmanlığı hizmetimiz | — | Needs addition |
+| /tr/blog/dubai-egitim-sistemi/ | /tr/dubai/ | Dubai okul danışmanlığı | — | Added 2026-12-23 |
+| /tr/blog/dubai-en-iyi-uluslararasi-okullar/ | /tr/dubai/ | Dubai okul danışmanlığı hizmetimiz | — | Added 2026-12-23 |
 | /tr/blog/dubai-okul-ucretleri-2026/ | /tr/dubai/ | Kişiye özel okul bütçe değerlendirmesi | — | Needs addition |
-| /tr/blog/dubai-okul-kayit-rehberi/ | /tr/dubai/ | Dubai okul kayıt danışmanlığı | — | Needs addition |
+| /tr/blog/dubai-okul-kayit-rehberi/ | /tr/dubai/ | Dubai okul kayıt danışmanlığı | — | Added 2026-12-23 |
 | /tr/blog/dubai-ib-okul-secimi/ | /tr/dubai/ | Dubai IB okul danışmanlığı | — | Needs addition |
 | /tr/blog/khda-notu-nedir/ | /tr/dubai/ | KHDA uzmanı okul danışmanlığı | — | Needs addition |
 | /tr/blog/cat4-hazirligi-dubai/ | /tr/dubai/ | Dubai okul danışmanlığımız | — | Needs addition |
@@ -266,6 +266,9 @@
 
 | Date | URL | Geography | Change Type | Previous Title | New Title | Notes |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | /tr/dubai/ | Dubai | Meta, H1, FAQ, packages section | Dubai Okul Danışmanlığı — KHDA, Kayıt & Seçim \| Edualist | Dubai Okul Danışmanlığı: Türk Aileler İçin \| Edualist | 3 new FAQs; prices shown; broken package link fixed |
+| 2026-12-23 | /tr/abu-dhabi/ | Abu Dhabi | Meta, H1, FAQ, packages and areas sections | Abu Dhabi Okul Danışmanlığı ve Kayıt \| Edualist | Abu Dhabi Okul Danışmanlığı: Türk Aileler İçin \| Edualist | 1 new FAQ; schools by area; prices shown |
+| 2026-12-23 | 37 Turkish Dubai articles | Dubai | Internal links | — | — | One contextual link each to /tr/dubai/ or /tr/dubai/okul-degistirme/ |
 | 2026-12-23 | /tr/blog/dubai-okul-tatil-tarihleri/, /en/blog/dubai-school-holidays/ | Dubai | Content correction | — | — | 2026-27 dates from KHDA, 2027-28 from the UAE Ministry announcement; public holidays corrected; titles kept |
 | 2026-12-23 | /tr/blog/dubai-okul-ucretleri-2026/ | Dubai | Content correction, meta update | Dubai Okul Fiyatları 2027-28: Tam Ücret Tablosu \| Edualist | Dubai Okul Fiyatları 2026-27: Ücret Tablosu \| Edualist | Year labels, TL amounts at 13,65, 2026-27 fee freeze added |
 | 2026-12-23 | /tr/blog/dubai-turk-okulu-var-mi/, /en/blog/turkish-school-in-dubai/ and 4 pages with the same figure | Dubai | Content correction | — | — | "5.000'den fazla" students attributed to officials, removed from descriptions |
