@@ -19,9 +19,9 @@ Written 23 December 2026. Baseline period: 25 November to 22 December 2026.
 | Personal data in web addresses | Full address sent to Google | An email in a link's query string would have been sent | Unknown query parameters are removed before Analytics and Ads see them | Done |
 | Coaching pages (TR, EN) | No enquiry form; package buttons left the site | Enquiries could not be measured | Form added; package buttons lead to it with the package selected. EduEntry assessment buttons unchanged | Done |
 | School transfer pages | A different WhatsApp number | Enquiries went to another phone | Now +971 50 270 9379 | Done |
-| Floating WhatsApp button | Missing on 38 articles; hidden behind EduBot on 4 | No quick way to write from those pages | On every page except the two salary calculators | Done |
+| Floating WhatsApp button | Missing on 38 articles; hidden behind EduBot on 4 | No quick way to write from those pages | On all 312 pages | Done |
 | Top menu | See-through while scrolling on 18 articles; phone menu did not open on 14 pages; language button did nothing or led to the wrong page on about 30 | Hard to read and to move around | Solid on all 312 pages; every phone menu opens; language buttons lead to the matching page | Done |
-| EduBot button | No styling on 14 pages; click did nothing on 142 articles | Visitors could not open the chat | Floats and opens on all 286 pages that have it | Done |
+| EduBot button | No styling on 14 pages; click did nothing on 142 articles | Visitors could not open the chat | Floats and opens on 310 pages; the two school finder pages have the chat built in instead | Done |
 | Phone layout | 36 of 312 pages were wider than a phone screen, including both homepages and coaching pages | The WhatsApp button was partly or fully off screen | All 312 pages fit a 390-pixel screen | Done |
 | Booking tool, downloadable guides | None on the site | `consultation_booked` and `guide_download` have nothing to measure | Not added | Not applicable |
 

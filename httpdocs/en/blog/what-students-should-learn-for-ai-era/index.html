@@ -107,6 +107,7 @@
   </script>
   <style>@media (max-width:768px){.blog-post-article,.blog-post-body,.container>div>*,.webinar-grid>*,.webinar-benefit-card,.webinar-benefit-card>*,.booking-grid>*,.pain-card,.pain-card>*,.blog-verdict-row>*,.topic-nav-card{min-width:0}.blog-post-article,.blog-post-body,.blog-verdict-val,.section-title,.section-h2,.topic-nav-card,.webinar-info{overflow-wrap:anywhere}.blog-post-article img,.blog-hero-img img{max-width:100%;height:auto}.blog-post-article table,article table{display:block;max-width:100%;overflow-x:auto;overflow-wrap:normal;-webkit-overflow-scrolling:touch}}</style>
   <style>.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}@media (max-width:1100px){.header-scrolled{background-color:#fff!important}}@media (max-width:480px){.nav-container{padding:0 1.25rem}.nav-controls{gap:1rem}.lang-btn{white-space:nowrap;padding:5px 8px;font-size:.85rem}}</style>
+  <style>.chatbot-btn{position:fixed;bottom:1.75rem;left:1.75rem;z-index:9999;display:flex;align-items:center;gap:.6rem;background:var(--primary);color:#fff;border:none;cursor:pointer;padding:.75rem 1.25rem .75rem 1rem;border-radius:50px;box-shadow:0 4px 20px rgba(11,33,58,.4);font-size:.95rem;font-weight:600;font-family:inherit;transition:transform .2s ease,box-shadow .2s ease}.chatbot-btn::before{content:"";position:absolute;inset:0;border-radius:inherit;background:rgba(219,175,46,.4);opacity:0;animation:chatbot-pulse 1.8s ease-out 1.6s 2;pointer-events:none}.chatbot-btn:hover{transform:translateY(-3px);box-shadow:0 8px 28px rgba(11,33,58,.55)}.chatbot-btn svg{flex-shrink:0;color:var(--accent)}@keyframes chatbot-pulse{0%{transform:scale(1);opacity:.6}70%{transform:scale(1.5);opacity:0}100%{transform:scale(1.5);opacity:0}}@media (prefers-reduced-motion:reduce){.chatbot-btn{animation:none}.chatbot-btn::before{animation:none}}.chatbot-popup{position:fixed;bottom:5.5rem;left:1.75rem;z-index:9998;width:418px;height:540px;background:#fff;border-radius:16px;box-shadow:0 12px 48px rgba(11,33,58,.25);display:flex;flex-direction:column;overflow:hidden;animation:chatbot-pop-in .2s ease}.chatbot-popup[hidden]{display:none!important}@keyframes chatbot-pop-in{from{opacity:0;transform:scale(.93) translateY(10px)}to{opacity:1;transform:scale(1) translateY(0)}}.chatbot-popup-header{display:flex;align-items:center;justify-content:space-between;padding:.85rem 1rem;background:var(--primary);color:#fff;font-weight:600;font-size:.9rem;flex-shrink:0}.chatbot-popup-close{background:0 0;border:none;color:#fff;cursor:pointer;font-size:1.1rem;padding:.1rem .35rem;line-height:1;border-radius:4px;opacity:.75;transition:opacity .15s,background .15s}.chatbot-popup-close:hover{opacity:1;background:rgba(255,255,255,.15)}.chatbot-iframe{flex:1;width:100%;border:none}@media (max-width:480px){.chatbot-btn{width:48px;height:48px;padding:0;gap:0;border-radius:50%;justify-content:center}.chatbot-btn-label{display:none}.chatbot-popup{left:.75rem;right:.75rem;width:auto;bottom:5rem;height:72vh}}</style>
 </head>
 <body>
 
@@ -437,5 +438,29 @@
     if (b.hasAttribute('data-lang')) b.addEventListener('click', function () { setLang(l); });
   });
 </script>
+  <button class="chatbot-btn" id="chatbot-btn" aria-label="EduBot">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <span class="chatbot-btn-label">EduBot</span>
+  </button>
+  <div class="chatbot-popup" id="chatbot-popup" hidden>
+    <div class="chatbot-popup-header">
+      <span>EduBot</span>
+      <button class="chatbot-popup-close" id="chatbot-close" aria-label="Close">✕</button>
+    </div>
+    <iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe>
+  </div>
+  <script>
+    document.getElementById('chatbot-btn').addEventListener('click', () => {
+      const popup = document.getElementById('chatbot-popup');
+      const iframe = popup.querySelector('iframe');
+      if (iframe.dataset.src) { iframe.src = iframe.dataset.src; delete iframe.dataset.src; }
+      popup.hidden = !popup.hidden;
+    });
+    document.getElementById('chatbot-close').addEventListener('click', () => {
+      document.getElementById('chatbot-popup').hidden = true;
+    });
+  </script>
 </body>
 </html>
