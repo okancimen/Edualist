@@ -280,6 +280,9 @@
 | 2026-12-23 | University placement, boarding, Turkish school and Turkish families guides (TR + EN), plus Abu Dhabi schools (TR) | Dubai / Abu Dhabi | Fact correction | Brighton College Dubai and Jumeirah College listed as IB; Abu Dhabi boarding; Turkish "embassy" in Dubai | A-Level schools; boarding unconfirmed; Consulate General in Dubai | Boarding guide meta descriptions updated |
 | 2026-12-23 | FAQ pages sitewide | Dubai / Abu Dhabi | FAQ update | Schema questions or answers differed from visible FAQ | Schema matches visible FAQ | No keyword changes |
 | 2026-12-23 | School reviews and pages with missing images | Dubai | Link and asset fixes | Non-existent school web and email addresses; missing thumbnails and fonts | Verified school websites; existing thumbnails and fonts | No keyword changes |
+| 2026-12-23 | 16 Dubai school reviews (TR + EN) | Dubai | Fee correction | — | — | Fee tables, summaries, FAQs and descriptions now use the schools' own published fees (GEMS World Academy and Jumeirah College: 2025–26) |
+| 2026-12-23 | Fee, comparison and relocation articles, blog cards, llms files (TR + EN) | Dubai | Fee correction | — | — | One official range per school; TL at 13.65; false comparisons removed |
+| 2026-12-23 | GEMS Founders and Safa reviews (TR + EN) | Dubai | Fact correction | GEMS Founders School Dubai 2026: Fees, AP Programme & Expat… | GEMS Founders School Dubai 2026: Fees, KHDA & Expat Guide | Founders is a British school rated Very Good, not American with AP; Safa has its own sixth form |
 
 ---
 
