@@ -1,10 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google Analytics -->
-  <script>
-    (function(){var l=false;function g(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=AW-18221941570';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-5KG3GY4CNJ');gtag('config','AW-18221941570');}['click','touchstart','mousemove','scroll','keydown'].forEach(function(e){document.addEventListener(e,g,{once:true,passive:true});});})();
-  </script>
+  <!-- Consent, GA4, Google Ads, Clarity -->
+  <script src="/assets/measure.js?v=20261223" defer></script>
   <meta charset="UTF-8">
   <!-- Self-hosted fonts (Latin + Turkish subset): no third-party round trip -->
   <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
@@ -30,9 +28,9 @@
   <meta name="twitter:title" content="Privacy Policy">
   <meta name="twitter:image" content="https://www.edualist.com/assets/hero-bg.webp">
 
-  <link rel="preload" as="style" href="/styles.css?v=16">
-  <link rel="stylesheet" href="/styles.css?v=16" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="/styles.css?v=16"></noscript>
+  <link rel="preload" as="style" href="/styles.css?v=17">
+  <link rel="stylesheet" href="/styles.css?v=17" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="/styles.css?v=17"></noscript>
   <style>body{background:hsl(35,40%,98%);margin:0}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}</style>
 
   <script type="application/ld+json">
@@ -66,14 +64,6 @@
     "@id": "https://www.edualist.com/#organization"
   }
 }
-  </script>
-  <!-- Microsoft Clarity -->
-  <script type="text/javascript">
-    window.addEventListener("load",function(){setTimeout(function(){(function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "yf8tc516c9");},5000);});
   </script>
   <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
 </head>
@@ -133,7 +123,7 @@
         </h1>
 
         <div class="blog-post-meta">
-          <span>Last updated: June 2026</span>
+          <span>Last updated: December 2026</span>
         </div>
 
         <!-- TURKISH KVKK -->
@@ -152,31 +142,37 @@
           <p>We may collect the following personal data when you visit our website or submit the contact form:</p>
           <ul>
             <li><strong>Contact form:</strong> Full name, email address, phone number, and message content</li>
-            <li><strong>Technical data:</strong> IP address, browser type, pages visited, session duration (collected anonymously via Google Analytics 4)</li>
-            <li><strong>Cookies:</strong> Google Analytics cookies — see Section 6 for details</li>
+            <li><strong>Technical data:</strong> IP address, browser type, pages visited, clicks and session duration (only if you accept cookies, via Google Analytics 4, Google Ads and Microsoft Clarity)</li>
+            <li><strong>Enquiry source:</strong> The page and language you sent the form from, and how you reached the site (for example, Google search). This is emailed to us with your enquiry.</li>
+            <li><strong>Cookies:</strong> See Section 6 for details</li>
           </ul>
 
           <h2>3. How We Use Your Data</h2>
           <ul>
             <li>To respond to your enquiries and provide information about our services</li>
-            <li>To improve website performance and user experience via analytics</li>
+            <li>To measure how the website is used and whether our ads work, only with your consent</li>
             <li>To comply with legal obligations</li>
           </ul>
           <p>We do not use your data for automated decision-making, profiling, or marketing without your explicit consent.</p>
 
           <h2>4. Data Sharing</h2>
-          <p>We do not sell or share your personal data with third parties, except where required by law. Anonymous analytics data is processed by Google LLC via Google Analytics 4. You can review Google's privacy policy at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>.</p>
+          <p>We do not sell or share your personal data with third parties, except where required by law. If you accept cookies, website usage data is processed by Google (Analytics and Ads) and Microsoft (Clarity), whose servers may be outside your country. We do not send your name, email, phone number or message to these services as measurement data. WhatsApp's own terms apply when you message us there, and the chat service's terms apply when you use EduBot; please don't enter details that identify your child in the chat. You can review Google's privacy policy at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>.</p>
 
           <h2>5. Data Retention</h2>
           <p>Contact form data is retained for as long as necessary to fulfil our legal and business obligations. Google Analytics data is retained for 14 months and then automatically deleted.</p>
 
           <h2>6. Cookies</h2>
-          <p>We use Google Analytics 4 cookies to collect anonymous usage statistics. These cookies do not identify you personally. You can disable cookies at any time through your browser settings.</p>
+          <p>Measurement and advertising cookies run only after you press “Accept”. If you reject them, the site works the same way. Your choice is kept for 180 days and you can change it at any time:</p>
+          <p><button type="button" class="ed-cookie-link" style="background:none;border:1px solid currentColor;border-radius:8px;padding:.55rem 1rem;font:inherit;color:inherit;cursor:pointer">Cookie settings</button></p>
           <p>Cookies used on this site:</p>
           <ul>
-            <li><code>_ga</code> — Google Analytics session identifier (2 years)</li>
-            <li><code>_ga_*</code> — Google Analytics session state (2 years)</li>
-            <li><code>edualist_lang</code> — Remembers your language preference (local storage, persistent)</li>
+            <li><code>_ga</code> — Google Analytics visitor identifier (with consent, 2 years)</li>
+            <li><code>_ga_*</code> — Google Analytics session state (with consent, 2 years)</li>
+            <li><code>_gcl_*</code> — Google Ads measurement (with consent, 90 days)</li>
+            <li><code>_clck</code>, <code>_clsk</code> — Microsoft Clarity page usage analysis (with consent, 1 year / 1 day)</li>
+            <li><code>edualist_first</code>, <code>edualist_session</code>, <code>edualist_cta</code>, <code>edualist_once_*</code> — Which page and channel you arrived from (with consent, browser storage; used for up to 90 days)</li>
+            <li><code>edualist_consent</code> — Your cookie choice (necessary, browser storage; valid for 180 days)</li>
+            <li><code>edualist_lang</code> — Remembers your language preference (necessary, local storage and a 1-year cookie)</li>
           </ul>
 
           <h2>7. Your Rights</h2>
@@ -251,8 +247,8 @@
   </footer>
 
   <!-- Sticky WhatsApp -->
-  <a href="https://api.whatsapp.com/send?phone=971502709379&text=Hello,%20I%20would%20like%20more%20information" target="_blank" rel="noopener noreferrer"
-     class="whatsapp-sticky" aria-label="Chat on WhatsApp" onclick="if(typeof gtag==='function'){gtag('event','whatsapp_click',{event_category:'engagement',event_label:'WhatsApp Sticky'});gtag('event','conversion',{send_to:'AW-18221941570/UASSCN7p18QcEMKG8_BD'});}">
+  <a href="https://api.whatsapp.com/send?phone=971502709379&text=Hello%2C%20I%20would%20like%20to%20learn%20more%20about%20Edualist%27s%20school%20admissions%20consultancy%20in%20Dubai%20and%20Abu%20Dhabi." target="_blank" rel="noopener noreferrer"
+     class="whatsapp-sticky" aria-label="Chat on WhatsApp">
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
       <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
       <path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.553 4.122 1.523 5.854L.057 23.57a.5.5 0 0 0 .611.611l5.718-1.466A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.9a9.9 9.9 0 0 1-5.042-1.377l-.361-.214-3.741.98.999-3.648-.235-.374A9.86 9.86 0 0 1 2.1 12C2.1 6.533 6.533 2.1 12 2.1S21.9 6.533 21.9 12 17.467 21.9 12 21.9z"/>
@@ -274,7 +270,7 @@
     <iframe data-src="https://ai-edualist-com.vercel.app/" class="chatbot-iframe" title="EduBot"></iframe>
   </div>
 
-  <script src="/app.js?v=20261010" defer></script>
+  <script src="/app.js?v=20261223" defer></script>
 <script>
   window.setLang = function (l) {
     if (l === document.documentElement.lang) return;

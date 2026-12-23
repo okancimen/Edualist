@@ -100,7 +100,8 @@ document.addEventListener("DOMContentLoaded", () => {
           email: document.getElementById("form-email").value,
           phone: document.getElementById("form-phone").value,
           relocation: document.getElementById("form-relocation").value,
-          details: document.getElementById("form-details").value
+          details: document.getElementById("form-details").value,
+          attribution: window.edAttribution ? window.edAttribution() : null
         };
         const url = "/mail.php";
         fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) })
@@ -112,10 +113,7 @@ document.addEventListener("DOMContentLoaded", () => {
               consultForm.classList.remove("was-validated");
               consultAlert.scrollIntoView({ behavior: "smooth", block: "nearest" });
               setTimeout(() => { consultAlert.style.display = "none"; }, 5000);
-              if (typeof gtag === "function") {
-                gtag("event", "consultation_form_submit", { event_category: "lead", event_label: "Consultation Form" });
-                gtag("event", "conversion", { send_to: "AW-18221941570/A9mqCOy81MQcEMKG8_BD" });
-              }
+              if (window.edLead) window.edLead("consultation-form");
             } else {
               if (submitBtn) submitBtn.disabled = false;
               alert(formErrors.send);
@@ -141,7 +139,8 @@ document.addEventListener("DOMContentLoaded", () => {
           type: "webinar",
           name: document.getElementById("webinar-name").value,
           email: document.getElementById("webinar-email").value,
-          phone: document.getElementById("webinar-phone").value
+          phone: document.getElementById("webinar-phone").value,
+          attribution: window.edAttribution ? window.edAttribution() : null
         };
         const url = "/mail.php";
         fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) })
@@ -152,10 +151,7 @@ document.addEventListener("DOMContentLoaded", () => {
               webinarForm.reset();
               webinarAlert.scrollIntoView({ behavior: "smooth", block: "nearest" });
               setTimeout(() => { webinarAlert.style.display = "none"; }, 5000);
-              if (typeof gtag === "function") {
-                gtag("event", "webinar_form_submit", { event_category: "lead", event_label: "Webinar Registration" });
-                gtag("event", "conversion", { send_to: "AW-18221941570/nVpmCL_R1MQcEMKG8_BD" });
-              }
+              if (window.edLead) window.edLead("webinar-form", "webinar");
             } else {
               if (submitBtn) submitBtn.disabled = false;
               alert(formErrors.send);
@@ -252,10 +248,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (!link || !link.classList.contains("btn") || typeof gtag !== "function") return;
         const href = link.getAttribute("href") || "";
         if (href.includes("#contact") || href.includes("/uluslararasi-okul-danismanligi/") || href.includes("/en/international-school-consulting/") || href.includes("/uluslararasi-akademik-kocluk/") || href.includes("/en/academic-coaching/")) {
-          gtag("event", "blog_cta_click", { event_category: "lead", event_label: slug });
           gtag("event", "conversion", { send_to: "AW-18221941570/YZxyCOLI6cQcEMKG8_BD" });
-        } else if (href.includes("/dubai/")) {
-          gtag("event", "blog_dubai_cta_click", { event_category: "engagement", event_label: slug });
         } else if (href.includes("eduentry.com") && href.includes("sample-report")) {
           gtag("event", "blog_eduentry_sample_report", { event_category: "lead", event_label: slug });
         } else if (href.includes("eduentry.com")) {
