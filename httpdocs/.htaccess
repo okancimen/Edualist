@@ -118,7 +118,10 @@ ErrorDocument 404 /404.html
   # Must come before the bare-domain rules so explicit /tr/ access always shows Turkish
   # regardless of Accept-Language — removing the old 301→/ redirect that sent English
   # browsers from /tr/ straight to /en/
-  RewriteRule ^tr/?$ /tr/index.html [END]
+  # /tr (no slash) → /tr/. The REQUEST_URI check means /tr/ itself can never match (no loop).
+  RewriteCond %{REQUEST_URI} ^/tr$
+  RewriteRule ^tr$ https://www.edualist.com/tr/ [R=301,L]
+  RewriteRule ^tr/$ /tr/index.html [END]
 
   # Bare domain → language home
   # Cookie takes priority over Accept-Language so an explicit TR choice is respected
