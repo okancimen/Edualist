@@ -71,7 +71,7 @@
 | Abu Dhabi ADEK okul değerlendirmeleri | /tr/blog/abu-dhabi-uluslararasi-okullar/ | TR | Needs improvement |
 | Dubai CAT4 sınavı | /tr/blog/cat4-hazirligi-dubai/ | TR | Optimised |
 | Dubai okul başvuru süreci | /tr/blog/dubai-okul-basvuru-nasil-yapilir/ | TR | Optimised |
-| Dubai okul karşılaştırması | /tr/blog/dubai-okul-karsilastirma/ | TR | Needs improvement |
+| Dubai okul karşılaştırması | /tr/blog/dubai-top-10-okullari/ | TR | Merged (301 from dubai-okul-karsilastirma) |
 | Dubai eğitim sistemi | /tr/blog/dubai-egitim-sistemi/ | TR | Optimised |
 | Dubai Türk aileler okul rehberi | /tr/blog/dubai-turk-aileler-okul-rehberi/ | TR | Optimised |
 | UAE school admissions consultant | /en/ | EN | Needs improvement |
@@ -133,7 +133,7 @@
 | /tr/blog/dubai-okul-kaydi-apostil-rehberi/ | Dubai okul kaydı apostil | Transfer certificate, Emirates ID, KHDA | Informational | B (Admissions) | P2 | Optimised |
 | /tr/blog/dubai-okul-seciminde-5-hata/ | Dubai okul seçiminde hatalar | Yanlış okul seçimi, dikkat edilecekler | Informational | A (Selection) | P3 | Not reviewed |
 | /tr/blog/dubai-semt-okul-haritasi/ | Dubai semt okul haritası | Dubai mahalle okul seçimi, bölgeye göre okul | Informational | A (Selection) | P3 | Optimised |
-| /tr/blog/dubai-okul-karsilastirma/ | Dubai okul karşılaştırması | Repton, GEMS, Nord Anglia karşılaştırma | Informational | A (Selection) | P3 | Needs improvement |
+| /tr/blog/dubai-okul-karsilastirma/ | Dubai okul karşılaştırması | Repton, GEMS, Nord Anglia karşılaştırma | Informational | A (Selection) | P3 | Redirected to /tr/blog/dubai-top-10-okullari/ |
 | /tr/blog/dubai-ib-okul-secimi/ | Dubai IB okulları | IB okul seçimi, IB müfredatı Dubai | Informational | C (Curricula) | P3 | Optimised |
 | /tr/blog/dubai-ib-okullari-mezun-basarisi/ | Dubai IB okulları mezun başarısı | IB puan ortalamaları, üniversite kabul | Informational | C (Curricula) | P3 | Optimised |
 | /tr/blog/dubai-british-okullari-rehberi/ | Dubai İngiliz okulları | British müfredat Dubai, A-Level okullar | Informational | C (Curricula) | P3 | Optimised |
@@ -290,6 +290,9 @@
 | 2026-12-23 | 102 articles (TR + EN) | Dubai / Abu Dhabi | Title and description | Titles or descriptions cut off with "…" | Complete titles (max 60) and descriptions (max 160) | Includes high-impression pages: holidays, fees, IB scores, Robert Koleji, international school |
 | 2026-12-23 | /en/blog/how-to-apply-dubai-school/ and /en/blog/dubai-school-registration/ | Dubai | Keyword separation | Both targeted admissions | First owns "admissions / how to apply"; second owns "registration, KHDA steps, timeline" | Pages link to each other |
 | 2026-12-23 | /tr/blog/robert-kolej-ucreti-2026/ | Türkiye / Dubai | Fact correction | 2026-27 prices labelled 2027-28 | Labelled 2026-27 | Title now leads with "fiyatı" |
+| 2026-12-23 | Six merged Turkish articles (/tr/blog/): dubai-okul-karsilastirma, bae-uluslararasi-okul-rehberi, cocugunuz-yurt-disinda-okumaya-hazir-mi, cocugum-ingilizce-ogrenemiyor, gelecekte-hangi-meslekler-onem-kazanacak, cocuklar-icin-gelecek-becerileri | Dubai / Abu Dhabi | Redirect | Live again after the /tr/ move | 301 to the articles they were merged into | Listing cards and internal links updated; generic /blog/ rule must stay below the specific rules |
+| 2026-12-23 | Old /blog/ addresses | Dubai | 404 fix | 9 addresses gave 404 after the /tr/ move | 301 to the right page | Same rule-order cause |
+| 2026-12-23 | Sitemap, hreflang, internal links | Dubai / Abu Dhabi | Clean-up | llms files in sitemap; links to redirected pages; three EN pages paired with merged TR pages | Removed, updated, unpaired | About 35 articles now link to rarely linked pages |
 
 ---
 

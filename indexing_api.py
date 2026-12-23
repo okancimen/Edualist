@@ -85,7 +85,7 @@ URLS = [
     "https://www.edualist.com/tr/blog/dubai-lise-secimi/",
     "https://www.edualist.com/tr/blog/dubai-mi-abu-dhabi-mi-yasam-maliyeti/",
     "https://www.edualist.com/tr/blog/dubai-okul-basvuru-takvimi-2027/",
-    "https://www.edualist.com/tr/blog/dubai-okul-karsilastirma/",
+    "https://www.edualist.com/tr/blog/dubai-top-10-okullari/",
     "https://www.edualist.com/tr/blog/dubai-okul-ucretleri-2026/",
     "https://www.edualist.com/tr/blog/dubai-okul-ucretleri-tl/",
     "https://www.edualist.com/tr/blog/dubai-okul-yil-ortasi-kayit/",
