@@ -8075,7 +8075,7 @@ Updated: 2026-06-25
           
 
           
-            Exchange rate note: Figures in this article use 1 AED ≈ 12.65 TRY (June 2026 approximate). Numbers are planning references, not financial advice.
+            Exchange rate note: To convert the amounts in this article to Turkish lira, use 1 AED ≈ 13.65 TRY (October 2026 approximate). Numbers are planning references, not financial advice.
           
 
           
@@ -8121,7 +8121,7 @@ Updated: 2026-06-25
           
           
 
-          Fees are typically paid in three terms (September, January, April). KHDA caps annual fee increases based on inspection rating — Outstanding schools are generally limited to 3–5% annual rises.
+          Fees are typically paid in three terms (September, January, April). KHDA decides whether schools can raise their fees each year. For 2026–27, it announced no tuition fee increase at private schools in Dubai. Extras such as transport, uniforms and trips are not covered by the freeze.
 
           
 
@@ -13594,7 +13594,7 @@ Updated: 2026-09-11
 
 ## Dubai'deki Türk Aileler İçin Özel Not
 
-          Dubai'de 5.000'den fazla Türk öğrenci uluslararası okullarda eğitim görüyor. Bu öğrencilerin büyük çoğunluğu KHDA Outstanding veya Very Good dereceli okullarda — yani akademik açıdan sağlam bir zeminde. Ama üniversite başvurularında Singapurlu, Hindistanlı ve İngiliz akranlarıyla yarışırken sadece not ortalaması yetmiyor.
+          Yetkililerden aldığımız sözlü bilgiye göre Dubai'de 5.000'den fazla Türk öğrenci uluslararası okullarda eğitim görüyor. Bu öğrencilerin büyük çoğunluğu KHDA Outstanding veya Very Good dereceli okullarda — yani akademik açıdan sağlam bir zeminde. Ama üniversite başvurularında Singapurlu, Hindistanlı ve İngiliz akranlarıyla yarışırken sadece not ortalaması yetmiyor.
 
           Dubai'nin iş ekosistemi — startup'lardan uluslararası şirketlere, teknoloji firmalarından lojistik devlerine kadar — staj konusunda küresel standartlarda fırsatlar sunuyor. EduEntry tam da bu ekosistemi Türk öğrenciler için erişilebilir kılıyor.
 
@@ -13882,7 +13882,7 @@ Updated: 2026-09-11
 
 ## A Note for Turkish Families in Dubai
 
-          Over 5,000 Turkish students attend international schools in Dubai. Most are in KHDA Outstanding or Very Good-rated schools — academically, they are on solid ground. But in university applications, competing with peers from Singapore, India and the UK, grades alone are not enough.
+          According to officials we have spoken with, more than 5,000 Turkish students attend international schools in Dubai. Most are in KHDA Outstanding or Very Good-rated schools — academically, they are on solid ground. But in university applications, competing with peers from Singapore, India and the UK, grades alone are not enough.
 
           Dubai's business ecosystem — from startups to multinationals, from tech firms to logistics giants — offers internship opportunities that match global standards. EduEntry makes this ecosystem accessible specifically for Turkish students.
 
@@ -25530,34 +25530,65 @@ Fark, ücret ve aile tercihleri
 
 ---
 
-## 
+## Dubai Okul Tatil Tarihleri 2026–2027 ve 2027–2028
 
 URL: https://www.edualist.com/tr/blog/dubai-okul-tatil-tarihleri/
 Language: Turkish
 Published: 2026-09-26
-Updated: 2026-12-07
+Updated: 2026-12-23
 
-## Dubai Okul Tatil Tarihleri 2027–2028
+Dubai'de okullar ne zaman açılıyor? Kış tatili 14 Aralık 2026'da başladı; dersler 4 Ocak 2027 Pazartesi günü yeniden başlıyor. 2026–2027 eğitim yılının son günü 2 Temmuz 2027. Yeni eğitim yılı 30 Ağustos 2027'de açılıyor.
 
-Dubai'deki uluslararası okullar 2027–2028 akademik yılında üç döneme göre çalışır: 1. Dönem Ağustos–Aralık 2027, 2. Dönem Ocak–Mart 2028, 3. Dönem Nisan–Haziran 2028. Her dönemin ortasında yaklaşık bir haftalık yarı yıl tatili vardır; yaz tatili ise Temmuz–Ağustos olmak üzere yaklaşık 9 haftayı kapsar. KHDA her yıl çerçeve takvimi yayımlar; okullar bu takvim içinde birkaç günlük esnekliğe sahip olabilir.
+## Dubai Okul Tatilleri 2026–2027 ve 2027–2028
+
+Dubai'de Eylül başlangıçlı özel okullar ortak bir takvime göre çalışır: 14 Aralık'ta başlayan üç haftalık kış tatili, Nisan başında bir haftalık bahar tatili ve Temmuz başında başlayan yaklaşık sekiz haftalık yaz tatili. KHDA, tüm özel okulların eğitim yılının başlangıç ve bitiş tarihleriyle kış, bahar ve yaz tatillerine uymak zorunda olduğunu belirtiyor. Ekim ve Şubat ara tatilleri ise okula göre değişebilir.
+
+Bu yazıda: 3 dönem tarihleri · yarı yıl tatilleri · UAE resmi tatilleri · Ramazan etkisi · müfredat farklılıkları · Türkiye ziyaret planlaması
 
 ## 3 Dönem Yapısı: Genel Çerçeve
 
-Dubai'deki tüm özel uluslararası okullar KHDA (Dubai Bilgi ve İnsan Geliştirme Otoritesi) denetimindedir. KHDA, her yıl tüm okullar için geçerli olan asgari öğretim günü sayısını (185 gün) ve genel tatil çerçevesini belirler. Bu çerçeveye göre akademik yıl üç döneme ayrılır.
+Dubai'deki tüm özel okullar KHDA (Bilgi ve İnsan Geliştirme Kurumu) denetimindedir. Takvimi BAE hükümeti yayımlar, Dubai'deki özel okullar için uygulanmasını KHDA izler. Eylül başlangıçlı okullarda yılda en az 185 okul günü şarttır. Eğitim yılı genellikle üç döneme ayrılır.
 
-## 2027–2028 Dönem Takvimi (Genel Çerçeve)
+## 2026–2027 Takvimi (İçinde Bulunduğumuz Yıl)
 
+- 1. Dönem: 31 Ağustos – 11 Aralık 2026
+- Ekim ara tatili: 12–18 Ekim 2026 (BAE Bakanlık müfredatı okulları; diğer okullarda değişebilir)
+- Kış tatili: 14 Aralık 2026 – 3 Ocak 2027 · dersler 4 Ocak'ta başlar
+- 2. Dönem: 4 Ocak – 2 Nisan 2027
+- Bahar tatili: 5–11 Nisan 2027 · dersler 12 Nisan'da başlar
+- 3. Dönem: 12 Nisan – 2 Temmuz 2027
+- Yaz tatili: 3 Temmuz – 29 Ağustos 2027 (yaklaşık 8 hafta)
 
-## UAE Resmi Tatilleri 2027–2028
+## 2027–2028 Takvimi
 
-BAE'deki uluslararası okullar hem sabit (Miladi takvim) hem de değişken (Hicri takvim) resmi tatillere uymak zorundadır. Sabit tarihli tatilleri planlamak kolaydır; İslami takvime bağlı tatiller ise ay gözlemine göre ± 1–2 gün kayabilir.
+- 1. Dönem: 30 Ağustos – 10 Aralık 2027
+- Ekim ara tatili: 11–17 Ekim 2027 (diğer müfredatlarda değişebilir)
+- Kış tatili: 13 Aralık 2027 – 2 Ocak 2028 · dersler 3 Ocak'ta başlar
+- 2. Dönem: 3 Ocak – 24 Mart 2028
+- Bahar tatili: 27 Mart – 2 Nisan 2028 · dersler 3 Nisan'da başlar
+- 3. Dönem: 3 Nisan – 30 Haziran 2028
+- Yaz tatili: 1 Temmuz – 27 Ağustos 2028 (yaklaşık 8 hafta)
 
-## Sabit Tarihli Resmi Tatiller
+Önemli not: 2026–2027 tarihleri KHDA takvimine, 2027–2028 tarihleri BAE Eğitim Bakanlığı'nın üç yıllık takvim duyurusuna dayanır. Bakanlık müfredatı dışındaki okullar Ekim ara tatilini Ekim ve Şubat arasında bölebilir. Hint, Pakistan ve Bangladeş müfredatlı okullar farklı bir takvim izler. Bilet almadan önce tarihleri okulunuzdan doğrulayın.
 
+## BAE Resmî Tatilleri 2026–2027 ve 2027–2028
+
+Okullar BAE resmî tatil listesindeki günlerde kapalıdır. Milli Gün ve yılbaşı sabittir. İslami tatiller hilalin görülmesine göre belirlenir; aşağıdaki tarihler tahminidir ve 1–2 gün kayabilir. Hafta sonuna denk gelen tatil başka bir güne aktarılmaz.
+
+## Resmî Tatil Tarihleri
+
+- BAE Milli Günü: 2–3 Aralık 2026 · 2–3 Aralık 2027
+- Yılbaşı: 1 Ocak 2027 · 1 Ocak 2028
+- Ramazan Bayramı (Eid Al Fitr): ~9–11 Mart 2027 · ~26–28 Şubat 2028
+- Arife ve Kurban Bayramı (Eid Al Adha): ~15–18 Mayıs 2027 · ~4–7 Mayıs 2028
+- Hicri Yeni Yıl (1 Muharrem): ~6 Haziran 2027 · ~25 Mayıs 2028
+- Mevlid: ~14 Ağustos 2027 · ~3 Ağustos 2028 (yaz tatilinde)
+
+30 Kasım Şehitler Günü (Commemoration Day) resmî tatil listesinde yer almıyor.
 
 ## Ramazan Dönemi: Okullar Nasıl Etkileniyor?
 
-2027–2028 akademik yılında Ramazan Ocak sonundan Şubat sonuna (~28 Ocak – 26 Şubat 2028) denk gelecektir; yani 2. Dönem'in içinde kalır. Uluslararası okullar Ramazan'da kapanmaz; ancak KHDA zorunluluğu gereği ders günleri kısaltılır.
+Ramazan 2027'de yaklaşık 8 Şubat – 8 Mart, 2028'de ise yaklaşık 28 Ocak – 25 Şubat arasına denk geliyor; her iki yılda da 2. Dönem'in içinde kalıyor. Uluslararası okullar Ramazan'da kapanmaz; ancak KHDA zorunluluğu gereği ders günleri kısaltılır.
 
 ## Ramazan'da Tipik Okul Günü
 
@@ -25565,22 +25596,31 @@ BAE'deki uluslararası okullar hem sabit (Miladi takvim) hem de değişken (Hicr
 - Yemekhaneler açık; Müslüman olmayan öğrenciler ayrı alanlarda yemek yiyebilir
 - Spor etkinlikleri ve saha gezileri genellikle askıya alınır
 - Ödev yükü hafifler; sınavlar genellikle Ramazan'a denk getirilmez
-Türk ailelerin dikkat etmesi gereken nokta: Ramazan, 2027–28'de 2. Dönem ortasına denk geldiğinden, bu dönemin ikinci yarısında çocukların akademik temposu yavaşlar. Önemli sınavlar varsa öncesinde hazırlık yapmak önemlidir.
+
+Türk ailelerin dikkat etmesi gereken nokta: Ramazan her iki yılda da 2. Dönem'e denk geldiğinden, bu haftalarda çocukların akademik temposu yavaşlar. Önemli sınavlar varsa öncesinde hazırlık yapmak önemlidir.
+
 Çocuğunuzun Güçlü Yönlerini Tanıyın
+
 Her çocuğun güçlü ve zayıf yönleri farklıdır
+
 Hangi öğrenme tarzı, hangi sosyal çevre ona daha uygun? 10 dakikalık ebeveyn değerlendirmesiyle netlik kazanın.
+
+Ücretsiz Testi Başlat →
 
 ## Müfredata Göre Takvim Farkları
 
-KHDA çerçeve takvimi tüm okullar için bağlayıcıdır; ancak okullar kendi müfredatlarına göre birkaç günlük esnekliğe sahip olabilir.
+Eğitim yılının başlangıcı ve bitişi ile kış ve bahar tatilleri bağlayıcıdır. Müfredata göre değişen kısım, ara tatiller ve okulun kendi etkinlik günleridir. Nisan başlangıçlı okulların takvimi ayrıdır.
 
 ## British Müfredat Okulları
 
-GEMS, Repton, Dubai British School gibi okullar KHDA takvimine en yakın şekilde çalışır. 3 dönem + yarı yıl tatilleri formatı İngiltere'deki sistemi yansıtır. İngiliz aileler için alışkın oldukları yapıyla örtüşür.
+3 dönem + yarı yıl tatilleri formatı İngiltere'deki sistemi yansıtır. İngiliz aileler için alışkın oldukları yapıyla örtüşür.
 
 ## Amerikan Müfredat Okulları
 
-Amerikan müfredat okulları (örn. American School of Dubai) iki dönemli (semester) sistemi tercih eder. Başlangıç tarihleri birkaç gün farklı olabilir; Şükran Günü (Kasım) ve Bağımsızlık Günü (Temmuz 4) gibi ABD'ye özgü tatiller eklenebilir. Yaz tatili başlangıcı Haziran sonu yerine Haziran ortasına denk gelebilir.
+Amerikan müfredat okulları (örn. American School of Dubai) iki dönemli (semester) sistemi tercih eder. Ortak tatil tarihleri bu okullar için de geçerlidir; ara tatil günleri ve okul içi takvim farklı olabilir.
+
+## IB Okulları
+
 IB müfredatı uygulayan okullar genellikle British ya da Amerikan takvim yapısını benimser. IB sınavları (Mayıs) dönem takvimiyle örtüşür; 3. dönemin başı sınav yoğunluğu nedeniyle Nisan'dan itibaren yoğun bir tempo kazanır.
 
 ## Türk Aileler İçin Türkiye Ziyaret Planlaması
@@ -25589,18 +25629,22 @@ Dubai'deki Türk ailelerin en sık sorduğu sorulardan biri: "Türkiye'ye ne zam
 
 ## Türkiye Ziyareti İçin En Uygun Pencereler
 
+- Ekim ara tatili (en fazla 1 hafta): Kısa; İstanbul uçuşları pahalı olabilir ama mümkün
+- Kış tatili – Aralık ortası / Ocak başı (3 hafta): En popüler pencere; Yeni Yıl ile çakışır, bilet erken alınmalı
+- Bahar tatili – 5–11 Nisan 2027 · 27 Mart – 2 Nisan 2028 (1 hafta): Hava güzel; süre kısa olduğu için bileti erken alın
+- Kurban Bayramı – Mayıs (~4 gün): Kısa ama yurt dışı gezmek için yeterli; Türkiye yoğun olur
+- Yaz tatili – Temmuz–Ağustos (~8 hafta): Ana pencere; çoğu aile tüm yaz Türkiye'de geçirir
+
+Pratik not: Dubai'de okullar 2027'de 30 Ağustos'ta, Türkiye'de ise genellikle Eylül ayında açılır. Yaz dönüş biletinizi Dubai takvimine göre alın.
 
 ## Okulunuzun Kesin Takvimini Nasıl Öğrenirsiniz?
 
-KHDA çerçeve takvimi bir yol haritası sağlar; ancak okul başına birkaç günlük fark olabilir. Kesin tarihleri şu yollarla öğrenebilirsiniz:
+Ortak takvim ana tarihleri verir; ara tatiller ve etkinlik günleri okula göre değişebilir. Kesin tarihleri şu yollarla öğrenebilirsiniz:
+
 - Okulun resmi web sitesindeki "School Calendar" bölümü (genellikle Ağustos'ta güncellenir)
 - Kayıt sırasında size verilecek "Parent Handbook" veya "Welcome Pack"
 - Okulun MySchool, GEMS Connect veya benzeri aile portalı
-- KHDA'nın resmi sitesi: khda.ae → Private Schools → Academic Calendar
-
-## Dubai'de hangi okul size uygun?
-
-Okul seçiminde takvim önemli ama tek kıstas değil. KHDA notu , müfredat uyumu, ücret yapısı ve sınıf kapasitesi de hesaba girer. Ücretsiz danışmanlık görüşmesinde tüm bunları birlikte değerlendirelim.
+- KHDA'nın resmî sayfası: Dubai özel okulları akademik takvimi
 
 ## Tatil Takvimini Bilmenin Okul Seçimine Etkisi
 
@@ -25608,7 +25652,7 @@ Tatil takvimi sıradan bir bilgi gibi görünse de okul seçimini doğrudan etki
 
 ## Küçük Çocuklarda Uyum Süreci
 
-3–6 yaş grubunda çocuklar için ilk dönem uzunluğu önemlidir. 1. Dönem 16 haftayla en uzun dönemdir; Ekim tatili bu uzun koşunun ortasında gelen nefes arasıdır. Bazı aileler bu nedenle Amerikan takvimini (daha kısa ara dönemler) tercih ediyor.
+3–6 yaş grubunda çocuklar için ilk dönem uzunluğu önemlidir. 1. Dönem yaklaşık 15 haftayla en uzun dönemdir; Ekim tatili bu uzun koşunun ortasında gelen nefes arasıdır. Bazı aileler bu nedenle Amerikan takvimini (daha kısa ara dönemler) tercih ediyor.
 
 ## Çalışan Ebeveynlerin Planlama Yükü
 
@@ -25616,43 +25660,27 @@ Tatil takvimi sıradan bir bilgi gibi görünse de okul seçimini doğrudan etki
 
 ## Türkiye Bağlantısı Kuvvetli Ailelerde Tatil Yönetimi
 
-Türkiye'deki büyükanne büyükbaba ile düzenli görüşmek isteyen aileler için kış tatilinin aralık sonu / ocak başına denk gelmesi büyük avantaj. Bu pencere, Türkiye okul tatiliyle (yılbaşı haftası) tam örtüşür.
-Uluslararası eğitim danışmanı ve Edualist'in kurucusu. 20 yılı aşkın süre TED İstanbul Koleji, ENKA Okulları ve IICS'te öğretmen, bölüm başkanı ve yönetici olarak çalıştı; çocuklarını 5 ülkede uluslararası okullarda büyüttü.
-Özlem Çimen hakkında →
-Bu konudaki tüm rehberler
-- Dubai'de Eğitim Sistemi Nasıl İşler? KHDA 2026
-- Dubai'deki Türk Aileler İçin Okul Rehberi 2026
-- Dubai'de En İyi Okullar 2026: KHDA Outstanding
-- KHDA Notu Nedir? Outstanding, Very Good, Good
-- Dubai'de IB Okulu Nasıl Seçilir? Aile Rehberi
-- Dubai'de Özel Okul mu, Devlet Okulu mu?
-- Dubai Okul Kaydı 2026: Adım Adım ve Belgeler
-- Dubai Okul Kayıt Sezonu: 2026–2027 Takvimi
-- Dubai'de Okul Başvurusu Nasıl Yapılır? 2026
-- Dubai Okul Bekleme Listesi: Ne Zaman Başvurmalı?
-- CAT4 Sınavı Nedir? Dubai Okulları İçin Hazırlık
-- Dubai'de Türk Okulu Var Mı? (2026 Güncel Rehber)
+Türkiye'deki büyükanne büyükbaba ile düzenli görüşmek isteyen aileler için üç haftalık kış tatili büyük avantaj. Türkiye'de okulların yarıyıl tatili ise genellikle Ocak ayının ikinci yarısında başlar; bu nedenle iki tatil çoğu yıl örtüşmez.
+
+Henüz okul seçmediyseniz Dubai okul danışmanlığı sayfamızda seçim ve kayıt sürecinde nasıl destek verdiğimizi görebilirsiniz.
 
 ## Sıkça Sorulan Sorular
 
-Dubai'de okul tatil tarihleri ne zaman?
-Dubai uluslararası okullarında 3 ana tatil dönemi vardır: Kış tatili (~2 hafta, Aralık sonu–Ocak başı), Bahar tatili (~2 hafta, Mart sonu–Nisan başı) ve Yaz tatili (~9 hafta, Temmuz–Ağustos). Bunlara ek olarak her dönemde birer haftalık yarı yıl tatili ve UAE resmi tatilleri eklenir.
-Dubai okullarında yarı yıl tatili var mı?
-Evet. 1. Dönem'de Ekim sonunda ve 2. Dönem'de Şubat ortasında yaklaşık birer haftalık yarı yıl tatili (half-term break) vardır. 3. Dönem'de yarı yıl tatili bulunmaz.
-Dubai'de okullar Ramazan'da kapanıyor mu?
-Hayır. Dubai'deki uluslararası okullar Ramazan boyunca açık kalır; ancak ders günleri KHDA kararıyla kısaltılır. Büyük sınavlar ve spor etkinlikleri genellikle bu döneme programlanmaz. 2027 Ramazan'ı yaklaşık 7 Şubat – 8 Mart arasına denk geliyor.
-Müfredata göre tatil tarihleri değişiyor mu?
-KHDA çerçeve takvimi tüm okullar için bağlayıcıdır. Okullar bu çerçeve içinde birkaç gün oynayabilir. Amerikan müfredat okulları dönem başlangıcında veya yaz tatili başlangıcında birkaç günlük farklılık gösterebilir; British ve IB okulları KHDA takvimine çok daha yakın gider. Okulunuzun kesin takvimi için okul web sitesini kontrol edin.
+**Dubai'de okul tatil tarihleri ne zaman?**
 
-## Okul seçimini erken başlatın
+2026–2027 eğitim yılında kış tatili 14 Aralık 2026 – 3 Ocak 2027, bahar tatili 5–11 Nisan 2027'dir. Son okul günü 2 Temmuz 2027, yeni yılın ilk günü 30 Ağustos 2027'dir. Bunlara BAE resmî tatilleri ve okula göre değişen ara tatiller eklenir.
 
-KHDA Outstanding kategorisindeki okulların başvuru pencereleri genellikle Eylül–Kasım'da açılır. Tatil planlamasını yaparken başvuru takvimini de göz önünde bulundurmak gerekiyor. Ücretsiz görüşmede her ikisini birlikte planlamak mümkün.
-Dubai'de Okul Kayıt Sezonu Ne Zaman Başlar?
-Başvuru takvimleri ve ay ay plan
-KHDA Notu Nedir? Outstanding ile Very Good Farkı
-Dubai okul denetim sistemi
-Dubai Okul Kaydı: Adım Adım Rehber
-Belgeler, KHDA onayı, süreç
+**Dubai okullarında yarı yıl tatili var mı?**
+
+Evet. BAE Bakanlık müfredatı okullarında Ekim ara tatili 12–18 Ekim 2026 ve 11–17 Ekim 2027'dir. Diğer özel okullar toplam beş okul gününü aşmadan bu tatili Ekim ve Şubat arasında bölebilir. Kesin günleri okulunuzdan öğrenin.
+
+**Dubai'de okullar Ramazan'da kapanıyor mu?**
+
+Hayır. Dubai'deki uluslararası okullar Ramazan boyunca açık kalır; ancak ders günleri KHDA kararıyla kısaltılır. Büyük sınavlar ve spor etkinlikleri genellikle bu döneme programlanmaz. 2027 Ramazan'ı yaklaşık 8 Şubat – 8 Mart arasına denk geliyor.
+
+**Müfredata göre tatil tarihleri değişiyor mu?**
+
+Eğitim yılının başlangıcı ve bitişi ile kış ve bahar tatilleri tüm Eylül başlangıçlı özel okullar için aynıdır. Ara tatiller ve etkinlik günleri değişebilir. Hint, Pakistan ve Bangladeş müfredatlı okullar farklı bir takvim izler.
 
 ---
 
@@ -25663,9 +25691,9 @@ Language: Turkish
 Published: 2026-09-27
 Updated: 2026-12-23
 
-## Dubai Okul Ücretleri 2027–2028: KHDA ve Müfredada Göre Fiyat Tablosu
+## Dubai Okul Ücretleri 2026–2027: KHDA ve Müfredada Göre Fiyat Tablosu
 
-## Dubai Okul Ücretleri 2027–2028: KHDA Notuna Göre
+## Dubai Okul Ücretleri 2026–2027: KHDA Notuna Göre
 
 Dubai'de uluslararası okul ücretleri 2026–27'de yıllık 25.000–100.000 AED aralığında değişir. KHDA Outstanding okullarda 65.000–100.000 AED, Very Good okullarda 40.000–65.000 AED, Good okullarda 25.000–45.000 AED'dir. Bu rakamlar yalnızca öğrenim ücretini kapsar; servis, üniformalar ve aktiviteler hariçtir.
 
@@ -25673,12 +25701,12 @@ Dubai'de uluslararası okul ücretleri 2026–27'de yıllık 25.000–100.000 AE
 
 Dubai'deki okul ücretlerini anlamanın en güvenilir yolu KHDA denetim sisteminden geçer. Okul kalitesi ile fiyat doğrudan bağlantılıdır. Güncel okul ücretleri ve notlarına KHDA ücret veritabanından ulaşabilirsiniz.
 | KHDA Notu | Okul Sayısı | Yıllık Ücret Aralığı | TL Karşılığı (~13,65 TL) |
-| Outstanding ⭐⭐⭐ | ~23 okul | 65.000–100.000 AED | 822.000–1.265.000 TL |
-| Very Good ⭐⭐ | ~72 okul | 40.000–65.000 AED | 506.000–822.000 TL |
-| Good ⭐ | ~64 okul | 25.000–45.000 AED | 316.000–569.000 TL |
-| Acceptable | ~30 okul | 15.000–30.000 AED | 190.000–379.000 TL |
+| Outstanding ⭐⭐⭐ | ~23 okul | 65.000–100.000 AED | 887.000–1.365.000 TL |
+| Very Good ⭐⭐ | ~72 okul | 40.000–65.000 AED | 546.000–887.000 TL |
+| Good ⭐ | ~64 okul | 25.000–45.000 AED | 341.000–614.000 TL |
+| Acceptable | ~30 okul | 15.000–30.000 AED | 205.000–410.000 TL |
 
-## Müfredatlara Göre Dubai Okul Ücretleri 2027
+## Müfredatlara Göre Dubai Okul Ücretleri 2026–27
 
 | Müfredat | Yıllık Ücret Aralığı | Örnek Okullar |
 | IB (Diploma + MYP + PYP) | 34.000–123.000 AED | Dubai International Academy, GEMS World Academy, Nord Anglia |
@@ -25687,7 +25715,7 @@ Dubai'deki okul ücretlerini anlamanın en güvenilir yolu KHDA denetim sistemin
 | British (orta segment) | 20.000–38.000 AED | GEMS Winchester, GEMS Founders |
 | Hint (CBSE / ICSE) | 10.000–25.000 AED | Indian High School, GEMS Modern Academy |
 
-## Popüler Okullarda 2027–28 Ücret Örnekleri
+## Popüler Okullarda 2026–27 Ücret Örnekleri
 
 | Okul Adı | Müfredat | KHDA Derecesi | Tahmini Yıllık Ücret Aralığı (AED) |
 | Dubai College | İngiliz (British) | Outstanding | 68.000 – 102.000 |
@@ -25748,9 +25776,11 @@ Aşağıdaki tablo, ek masrafların tam döküm ve tahmini yıllık aralıkları
 | Okul gezileri | 1.500–4.000 | Günübirlik + yurt dışı geziler |
 | Kayıt ücreti (tek seferlik) | 500–1.500 | Genellikle iade edilmez |
 | Toplam Ek Gider | 12.800–24.500 AED/yıl | Yıllık ücretin yakl. %20–30'u |
-Outstanding okul için gerçek yıllık toplam : 80.000–115.000 AED (~3,04 milyon–4,37 milyon TL @ 38 TL/AED). Good okul için: 30.000–55.000 AED (~1.140.000–2.090.000 TL).
+Outstanding okul için gerçek yıllık toplam : 80.000–115.000 AED (yaklaşık 1,09–1,57 milyon TL, 1 AED = 13,65 TL). Good okul için: 30.000–55.000 AED (yaklaşık 410.000–751.000 TL).
 
 ## KHDA Ücret Artış Sistemi: Yıllık Artış Ne Kadar?
+
+2026–2027'de ücret artışı yok: KHDA, Mayıs 2026'da Dubai'deki özel okulların 2026–2027 öğrenim ücretlerini artırmayacağını duyurdu. Karar öğrenim ücretini kapsıyor; servis, üniforma, gezi ve aktivite gibi ek giderler değişebilir.
 
 Dubai'de okul ücret artışlarını anlamak, 5 yıllık bütçe planlaması yapacak aileler için kritik öneme sahiptir. KHDA, her akademik yıl öncesinde okulların uygulayabileceği azami artış oranını belirler ve kamuoyuyla paylaşır.
 
@@ -25838,11 +25868,11 @@ Okul Ücretleri ve Maliyetler
 ## Sıkça Sorulan Sorular
 
 Dubai'de okul ücreti ne kadar?
-2026–27'de yıllık 25.000–100.000 AED (yaklaşık 316.000–1.265.000 TL). KHDA Outstanding okullarda 65.000–100.000 AED, Good okullarda 25.000–45.000 AED. Servis, ünifroma ve aktiviteler ekstra.
+2026–27'de yıllık 25.000–100.000 AED (yaklaşık 341.000–1.365.000 TL). KHDA Outstanding okullarda 65.000–100.000 AED, Good okullarda 25.000–45.000 AED. Servis, üniforma ve aktiviteler ekstra.
 Dubai'de IB okul ücreti ne kadar?
 Dubai'de IB müfredatlı okulların yıllık ücreti yaklaşık 34.000–123.000 AED arasındadır. DIA 44.979–79.696 AED, Nord Anglia 69.625–105.288 AED, GEMS World Academy 71.113–123.442 AED ücret almaktadır.
 Dubai'de okul ücretleri her yıl ne kadar artıyor?
-KHDA, her okulun yıllık ücret artışını denetler. Artış oranı okul performansına göre belirlenir ve duyurulur. Türkiye'deki %40–70 sürpriz artışların aksine Dubai'de öngörülebilir bir bant içinde kalır.
+KHDA, her okulun yıllık ücret artışını denetler. Artış oranı okul performansına göre belirlenir ve duyurulur. KHDA, 2026–2027'de öğrenim ücretlerinin artmayacağını duyurdu. Servis ve üniforma gibi ek giderler bu kararın dışındadır.
 Dubai'de okul ücretlerine neler dahil değil?
 Servis (6.000–9.000 AED/yıl), üniformalar (800–1.500 AED), ders kitapları (1.000–2.500 AED), aktiviteler (3.000–6.000 AED) ve okul gezileri genellikle okul ücretine dahil değildir. Gerçek toplam maliyet, headline ücretin %20–30 üzerindedir.
 Dubai'de en ucuz uluslararası okul hangisi?

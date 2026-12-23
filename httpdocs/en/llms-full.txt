@@ -741,11 +741,11 @@ A: At the AED/TL rate of 13.65 (October 2026), a mid-range Dubai family budget o
 
 25 June 2026 Ozlem Cimen 12 min read Updated: 4 October 2026 
 # Cost of Living in Dubai 2026: Real Numbers for Families
-Summary For a family of four in Dubai, monthly costs range from 18,700 AED (budget — KHDA Good school, JVC apartment) to 50,500 AED (premium IB school, Emirates Hills villa). The figure that surprises most families: zero income tax means every dirham you earn is yours to keep, making Dubai's real cost significantly lower than the gross equivalent in most countries. Exchange rate note: Figures in this article use 1 AED ≈ 12.65 TRY (June 2026 approximate). Numbers are planning references, not financial advice. 
+Summary For a family of four in Dubai, monthly costs range from 18,700 AED (budget — KHDA Good school, JVC apartment) to 50,500 AED (premium IB school, Emirates Hills villa). The figure that surprises most families: zero income tax means every dirham you earn is yours to keep, making Dubai's real cost significantly lower than the gross equivalent in most countries. Exchange rate note: To convert the amounts in this article to Turkish lira, use 1 AED ≈ 13.65 TRY (October 2026 approximate). Numbers are planning references, not financial advice. 
 ## 1. Rent
 Rent is the single largest cost category in Dubai. Which neighbourhood you choose directly affects both the rent level and your child's commute to school. Area Property type Annual rent (AED) Monthly equiv. JVC, DSO, Al Barsha 2-bed apartment 80,000–100,000 6,600–8,300 AED JVC, JLT, Motor City 3-bed apartment 110,000–140,000 9,200–11,700 AED Jumeirah, Arabian Ranches 3-bed villa/apt 155,000–195,000 12,900–16,300 AED Emirates Hills, Meadows Villa 220,000–350,000 18,300–29,200 AED Palm Jumeirah Villa / Penthouse 350,000+ 29,200+ AED Important: Dubai rent is typically paid upfront in 1–4 cheques per year. Monthly payment is rare and more expensive. Before moving, you need enough in your account to cover the first year's rent in full. 
 ## 2. School Fees
-School fees are as significant as rent. KHDA Outstanding schools vary by year group. If you're looking to offset some of this cost, see our Dubai school scholarships guide . School category Annual fees (AED/child) Monthly equiv. KHDA Acceptable / Good 18,000–35,000 1,500–2,900 AED KHDA Very Good 35,000–55,000 2,900–4,600 AED KHDA Outstanding 55,000–90,000 4,600–7,500 AED Premium IB (DIA, GEMS Wellington) 80,000–105,000 6,700–8,800 AED Fees are typically paid in three terms (September, January, April). KHDA caps annual fee increases based on inspection rating — Outstanding schools are generally limited to 3–5% annual rises. 
+School fees are as significant as rent. KHDA Outstanding schools vary by year group. If you're looking to offset some of this cost, see our Dubai school scholarships guide . School category Annual fees (AED/child) Monthly equiv. KHDA Acceptable / Good 18,000–35,000 1,500–2,900 AED KHDA Very Good 35,000–55,000 2,900–4,600 AED KHDA Outstanding 55,000–90,000 4,600–7,500 AED Premium IB (DIA, GEMS Wellington) 80,000–105,000 6,700–8,800 AED Fees are typically paid in three terms (September, January, April). KHDA decides whether schools can raise their fees each year. For 2026–27, it announced no tuition fee increase at private schools in Dubai. Extras such as transport, uniforms and trips are not covered by the freeze. 
 ## 3. Groceries and Dining
 Supermarket shopping in Dubai is slightly more expensive than Turkey but less so than most people expect. Lulu Hypermarket and Carrefour are the main chains with reasonable prices. Turkish products (olive oil, cheese, tea) are available but carry an import premium. Monthly grocery estimate for a family of four: Mostly home cooking: 2,000–3,000 AED 1–2 restaurant meals per week included: 3,000–4,500 AED Frequent dining out / fine dining: 5,000+ AED Casual restaurant: 100–200 AED for two. Mid-range: 200–400 AED. Fine dining: 400–800 AED. Fast food (McDonald's, KFC): 40–70 AED per person. 
 ## 4. Transport
@@ -1110,56 +1110,151 @@ Fee bands are one input — your child's academic profile, EAL needs and waiting
 
 ---
 
-## Dubai School Holiday Dates 2026–2027
+## Dubai School Holiday Dates 2026–27 & 2027–28
 
 URL: https://www.edualist.com/en/blog/dubai-school-holidays/
 Language: English
 Published: 2026-09-26
-Updated: 2026-09-26
+Updated: 2026-12-23
 
-Dubai school holiday dates Dubai school calendar 2026-2027 UAE public holidays Dubai term dates 
-### 2026–2027 Term Calendar (General Framework)
-Term 1 (Autumn) ~27 Aug – 18 Dec 2026 · Half-term: ~25–29 Oct Winter Break ~19 Dec 2026 – 3 Jan 2027 (approx. 2 weeks) Term 2 (Spring) ~4 Jan – 20 Mar 2027 · Half-term: ~14–18 Feb Spring Break ~21 Mar – 5 Apr 2027 (approx. 2 weeks) Term 3 (Summer) ~6 Apr – 25 Jun 2027 · No half-term break Summer Holiday ~26 Jun – 26 Aug 2027 (approx. 9 weeks) When do schools open in Dubai? Dubai international schools typically open at the end of August or beginning of September (~27 August 2026); the school year ends in late June (~26 June 2027). The summer holiday is approximately 9 weeks (July–August). Important: The dates above are based on KHDA's framework from previous years. Always confirm your school's exact holiday calendar directly with the school or via KHDA's official website at the start of each academic year. 
-## Dubai School Holiday Dates 2026–2027
-Dubai international schools operate on a three-term calendar in 2026–2027: Term 1 September–December 2026, Term 2 January–March 2027, Term 3 April–June 2027. Each term includes a mid-term half-term break of approximately one week; the summer holiday covers roughly nine weeks in July–August. KHDA publishes a framework calendar annually; individual schools may vary by a few days within that framework. In this article: Term dates · half-term breaks · UAE public holidays · Ramadan impact · curriculum differences · planning trips to Turkey 
+## 2026–2027 Calendar (Current Academic Year)
+
+- Term 1: 31 Aug – 11 Dec 2026
+- October mid-term break: 12–18 Oct 2026 (Ministry-curriculum schools; others may differ)
+- Winter break: 14 Dec 2026 – 3 Jan 2027 · classes resume 4 Jan
+- Term 2: 4 Jan – 2 Apr 2027
+- Spring break: 5–11 Apr 2027 · classes resume 12 Apr
+- Term 3: 12 Apr – 2 Jul 2027
+- Summer holiday: 3 Jul – 29 Aug 2027 (about 8 weeks)
+
+When do schools reopen after winter break? Winter break began on 14 December 2026 and classes resume on Monday 4 January 2027. The last day of the 2026–27 school year is 2 July 2027.
+
+## 2027–2028 Calendar
+
+- Term 1: 30 Aug – 10 Dec 2027
+- October mid-term break: 11–17 Oct 2027 (other curricula may differ)
+- Winter break: 13 Dec 2027 – 2 Jan 2028 · classes resume 3 Jan
+- Term 2: 3 Jan – 24 Mar 2028
+- Spring break: 27 Mar – 2 Apr 2028 · classes resume 3 Apr
+- Term 3: 3 Apr – 30 Jun 2028
+- Summer holiday: 1 Jul – 27 Aug 2028 (about 8 weeks)
+
+When does the next school year start? September-start private schools in Dubai open on 30 August 2027 for 2027–28, and the year ends on 30 June 2028.
+
+Important: The 2026–27 dates come from the KHDA academic calendar, and the 2027–28 dates from the UAE Ministry of Education's three-year calendar announcement. Schools outside the Ministry curriculum may split the October break between October and February. Indian, Pakistani and Bangladeshi curriculum schools follow a different calendar. Confirm with your school before you book flights.
+
+## How the Dubai School Calendar Works
+
+September-start private schools in Dubai share one calendar: a three-week winter break from mid-December, a one-week spring break around early April and a summer holiday of about eight weeks from early July. KHDA states that all private schools must follow the approved start and end dates and the winter, spring and summer breaks. October and February mid-term breaks can vary by school.
+
+In this article: Term dates · half-term breaks · UAE public holidays · Ramadan impact · curriculum differences · planning trips to Turkey
+
 ## The Three-Term Structure: Overview
-All private international schools in Dubai operate under KHDA (Knowledge and Human Development Authority) oversight. KHDA sets the minimum number of teaching days (185) and the general holiday framework each year. Within this framework, the academic year is divided into three terms. 
-## UAE Public Holidays 2026–2027
-International schools in the UAE observe both fixed (Gregorian) and variable (Hijri calendar) public holidays. Fixed holidays are straightforward to plan around; Islamic calendar holidays can shift ±1–2 days depending on moon sighting. 
-### Fixed Public Holidays
-Prophet's Birthday (Mawlid) ~September 2026 (Hijri, variable) Commemoration Day 30 November 2026 (fixed) UAE National Day 2–3 December 2026 (fixed) New Year's Day 1 January 2027 (fixed) Eid Al Fitr ~9–12 March 2027 (variable, 3 days) Eid Al Adha ~17–20 May 2027 (variable, 3 days) Islamic New Year (Muharram 1) ~27 June 2027 (variable) 
+
+All private international schools in Dubai operate under KHDA (Knowledge and Human Development Authority) oversight. The UAE government issues the calendar, and September-start schools must provide at least 185 school days. Most schools divide the year into three terms.
+
+## UAE Public Holidays 2026–27 and 2027–28
+
+Schools close on the days in the official UAE public holiday list. National Day and New Year's Day are fixed. Islamic holidays depend on the moon sighting, so the dates below are estimates and can move by 1–2 days. A holiday that falls on a weekend is not moved to another day.
+
+## Public Holiday Dates
+
+- UAE National Day: 2–3 December 2026 · 2–3 December 2027
+- New Year's Day: 1 January 2027 · 1 January 2028
+- Eid Al Fitr: ~9–11 March 2027 · ~26–28 February 2028
+- Arafah Day and Eid Al Adha: ~15–18 May 2027 · ~4–7 May 2028
+- Islamic New Year (1 Muharram): ~6 June 2027 · ~25 May 2028
+- Prophet's Birthday (Mawlid): ~14 August 2027 · ~3 August 2028 (during summer holidays)
+
+Commemoration Day (30 November) is not on the official public holiday list.
+
 ## Ramadan: How Does It Affect Schools?
-In 2026–2027, Ramadan falls approximately 7 February – 8 March 2027 — within Term 2. International schools do not close for Ramadan; however, KHDA requires shortened school days throughout the month. 
-### Typical School Day During Ramadan
-School hours shorten by ~1.5–2 hours (e.g., 07:30–13:00) Canteens stay open; non-Muslim students can eat in designated areas Sports events and field trips are typically suspended Homework loads reduce; major exams are generally not scheduled during Ramadan For expat families: since Ramadan 2027 falls in the second half of Term 2, the academic pace slows noticeably. If your child has important assessments in that period, preparation before Ramadan begins is advisable. 
+
+Ramadan falls approximately 8 February – 8 March in 2027 and 28 January – 25 February in 2028, within Term 2 in both years. International schools do not close for Ramadan; however, KHDA requires shortened school days throughout the month.
+
+## Typical School Day During Ramadan
+
+- School hours shorten by ~1.5–2 hours (e.g., 07:30–13:00)
+- Canteens stay open; non-Muslim students can eat in designated areas
+- Sports events and field trips are typically suspended
+- Homework loads reduce; major exams are generally not scheduled during Ramadan
+
+For expat families: since Ramadan falls in Term 2 in both years, the academic pace slows noticeably. If your child has important assessments in that period, preparation before Ramadan begins is advisable.
+
 ## Calendar Differences by Curriculum
-The KHDA framework applies to all schools, but individual schools may adjust by a few days based on their curriculum needs. 
-### British Curriculum Schools
-Schools like GEMS, Repton and Dubai British School follow the KHDA calendar most closely. The three-term plus half-term format mirrors the England system — familiar for British families and straightforward for expat families to adapt to. 
-### American Curriculum Schools
-American curriculum schools (e.g., American School of Dubai) tend to use a semester system. Start dates may differ by a few days; US-specific holidays like Thanksgiving (November) may be observed. Summer break may begin in mid-June rather than late June. 
-### IB Schools
-IB schools typically follow either a British or American term structure. IB exams (May) fall within Term 3; the pace from April onwards is intensive due to exam preparation. 
+
+The start and end of the year and the winter and spring breaks are binding. Mid-term breaks and school event days vary by school. April-start schools have a separate calendar.
+
+## British Curriculum Schools
+
+The three-term plus half-term format mirrors the England system — familiar for British families and straightforward for expat families to adapt to.
+
+## American Curriculum Schools
+
+American curriculum schools (e.g., American School of Dubai) tend to use a semester system. The shared holiday dates apply to them too, while mid-term days and the internal calendar may differ.
+
+## IB Schools
+
+IB schools typically follow either a British or American term structure. IB exams (May) fall within Term 3; the pace from April onwards is intensive due to exam preparation.
+
 ## Planning Turkey Visits — Tips for Turkish Families
-One of the most frequent questions from expat families in Dubai: "When can we visit Turkey?" Dubai and Turkey school calendars don't align perfectly — so planning is genuinely important. 
-### Best Windows for Turkey Visits
-October half-term (~1 week) Short but doable; Istanbul flights can be expensive — book early Winter break – late Dec / early Jan (~2 weeks) Most popular window; overlaps with New Year — book flights early Spring break – late Mar / early Apr (~2 weeks) Ideal; good weather, may overlap with Eid Al Fitr Eid Al Adha – mid-May (~3–4 days) Short but workable for a quick visit; Turkey is busy Summer holiday – Jul–Aug (~9 weeks) Main window; most families spend the whole summer in Turkey Practical tip: Dubai schools start around 27 August while Turkish schools start around 11 September — a gap of roughly 10 days. Some families use this window to extend their Turkey trip into late August. 
+
+One of the most frequent questions from expat families in Dubai: "When can we visit Turkey?" Dubai and Turkey school calendars don't align perfectly — so planning is genuinely important.
+
+## Best Windows for Turkey Visits
+
+- October break (up to 1 week): Short but doable; Istanbul flights can be expensive — book early
+- Winter break – mid-Dec / early Jan (3 weeks): Most popular window; overlaps with New Year — book flights early
+- Spring break – 5–11 Apr 2027 · 27 Mar – 2 Apr 2028 (1 week): Good weather, but short: book flights early
+- Eid Al Adha – May (~4 days): Short but workable for a quick visit; Turkey is busy
+- Summer holiday – Jul–Aug (~8 weeks): Main window; most families spend the whole summer in Turkey
+
+Practical tip: Dubai schools open on 30 August in 2027, while schools in Turkey usually open in September. Book your summer return flight around the Dubai date.
+
 ## How to Get Your School's Exact Calendar
-The KHDA framework gives a roadmap, but individual schools may vary by a few days. Here's how to confirm exact dates: The school's official website — "School Calendar" section (usually updated in August) The "Parent Handbook" or "Welcome Pack" given during registration The school's parent portal (MySchool, GEMS Connect or similar) KHDA's official site: khda.ae → Private Schools → Academic Calendar 
-### Which Dubai school is right for your family?
-The calendar matters, but it's not the only factor in school selection. KHDA rating, curriculum fit, fee structure and class availability all play a role. Let's assess them together in a free consultation. Book a Free Session 
+
+The shared calendar gives the main dates, but mid-term breaks and event days vary by school. Here's how to confirm exact dates:
+
+- The school's official website — "School Calendar" section (usually updated in August)
+- The "Parent Handbook" or "Welcome Pack" given during registration
+- The school's parent portal (MySchool, GEMS Connect or similar)
+- KHDA's official page: academic calendar for Dubai private schools
+
 ## Why the Holiday Calendar Matters for School Selection
-The holiday calendar may seem like a minor detail, but it can directly affect your school choice — especially in these situations: 
-### Settling In for Young Children
-For children aged 3–6, the length of the first term matters for adjustment. Term 1 at 16 weeks is the longest; the October half-term is the mid-run break. Some families prefer the American calendar with shorter interim periods for exactly this reason. 
-### Planning Burden for Working Parents
-For dual-income families, half-term breaks (especially the one-week October break) can create a genuine logistics challenge. Plan around school holiday cover — childcare, extended family or school holiday programmes. 
-### Families with Strong Turkey Ties
-For families who want regular contact with grandparents in Turkey, the winter break falling in late December / early January is a major advantage — it aligns almost perfectly with Turkey's New Year school holiday week. Author Ozlem Cimen International education consultant and founder of Edualist. Over 20 years as a teacher, department head and administrator at TED Istanbul College, ENKA Schools and IICS; raised her own children in international schools across 5 countries. About Ozlem Cimen → All guides on this topic Schools in Dubai Dubai Education System Explained: KHDA 2026 Dubai's KHDA Outstanding Schools 2026: Full List What Is a KHDA Rating? Ratings Explained Dubai School Registration 2026: Guide & Checklist When Does Dubai School Registration Open? 2026–27 How to Apply to a Dubai School 2026: Step by Step Dubai School Waiting Lists: How & When to Apply CAT4 Test Dubai: What It Is & How to Prepare Is There a Turkish School in Dubai? (2026 Guide) Top 10 International Schools in Dubai (2026) 
+
+The holiday calendar may seem like a minor detail, but it can directly affect your school choice — especially in these situations:
+
+## Settling In for Young Children
+
+For children aged 3–6, the length of the first term matters for adjustment. Term 1, at about 15 weeks, is the longest; the October half-term is the mid-run break. Some families prefer the American calendar with shorter interim periods for exactly this reason.
+
+## Planning Burden for Working Parents
+
+For dual-income families, half-term breaks (especially the one-week October break) can create a genuine logistics challenge. Plan around school holiday cover — childcare, extended family or school holiday programmes.
+
+## Families with Strong Turkey Ties
+
+For families who want regular contact with grandparents in Turkey, the three-week winter break is a major advantage. Schools in Turkey usually start their own mid-year break in the second half of January, so in most years the two do not overlap.
+
+Still choosing a school? Term dates are one part of the decision, and fees are another: compare them in our Dubai school fees guide, or ask a school selection consultant in Dubai to help you shortlist.
+
 ## Frequently Asked Questions
-When are school holidays in Dubai? Dubai international schools have three main holiday periods: Winter break (~2 weeks, late Dec–early Jan), Spring break (~2 weeks, late Mar–early Apr) and Summer holiday (~9 weeks, Jul–Aug). Each term also includes a one-week half-term break, plus UAE public holidays. Is there a half-term break in Dubai schools? Yes. Term 1 has a half-term break in late October and Term 2 has one in mid-February — each approximately one week. Term 3 has no half-term break. Do schools close for Ramadan in Dubai? No. International schools in Dubai stay open throughout Ramadan, but school hours are shortened by KHDA decision. Major exams and sports events are generally not scheduled during this period. Ramadan 2027 falls approximately 7 February – 8 March. Do holiday dates differ by curriculum? The KHDA framework calendar is binding for all schools. Schools may vary by a few days within it. American curriculum schools may differ slightly at term starts or the beginning of summer; British and IB schools tend to follow the KHDA calendar very closely. Always check your school's website for exact dates. 
-### Start school selection early
-KHDA Outstanding schools typically open their application windows in September–November. Alongside holiday planning, application timing deserves equal attention. In a free consultation, we can plan both together. Book a Free Session WhatsApp
+
+**When are school holidays in Dubai?**
+
+In 2026–27, winter break runs from 14 December 2026 to 3 January 2027 and spring break from 5 to 11 April 2027. The last school day is 2 July 2027 and the next school year starts on 30 August 2027. UAE public holidays and mid-term breaks, which vary by school, come on top.
+
+**Is there a half-term break in Dubai schools?**
+
+Yes. Ministry-curriculum schools have an October break on 12–18 October 2026 and 11–17 October 2027. Other private schools may split it between October and February, up to five school days in total. Ask your school for its exact days.
+
+**Do schools close for Ramadan in Dubai?**
+
+No. International schools in Dubai stay open throughout Ramadan, but school hours are shortened by KHDA decision. Major exams and sports events are generally not scheduled during this period. Ramadan falls approximately 8 February – 8 March in 2027 and 28 January – 25 February in 2028.
+
+**Do holiday dates differ by curriculum?**
+
+The start and end of the year and the winter and spring breaks are the same for all September-start private schools. Mid-term breaks and event days can differ. Indian, Pakistani and Bangladeshi curriculum schools follow a different calendar.
 
 ---
 
@@ -1981,7 +2076,7 @@ This is precisely where EduEntry comes in. EduEntry is a platform that connects 
 ### What Students Gain Through EduEntry
 Real project experience: Taking on responsibilities in a company environment, understanding team dynamics Computational thinking practice: Learning to structure ambiguous and complex problems English in professional contexts: Using the language that international schools demand — in its real setting CV and references: The strongest differentiator for Turkish students in university applications Motivation and school engagement: The answer to "why am I studying this?" becomes concrete Recall the PISA 2025 data: 68% of students in Turkey report applying additional effort when work becomes challenging — compared to the OECD average of 60%. Turkish students' perseverance exceeds the OECD norm. The problem is not perseverance — it is the absence of meaningful goals and experiences to channel it into. 
 ## A Note for Turkish Families in Dubai
-Over 5,000 Turkish students attend international schools in Dubai. Most are in KHDA Outstanding or Very Good-rated schools — academically, they are on solid ground. But in university applications, competing with peers from Singapore, India and the UK, grades alone are not enough. Dubai's business ecosystem — from startups to multinationals, from tech firms to logistics giants — offers internship opportunities that match global standards. EduEntry makes this ecosystem accessible specifically for Turkish students. Direct implication from PISA 2025 data: 79% of students in Turkey say they want to contribute to protecting the environment in their future jobs (OECD: 62%). Turkish students are looking for meaning. Platforms like EduEntry give that search a concrete frame: "I am applying what I learn in a real job." 
+According to officials we have spoken with, more than 5,000 Turkish students attend international schools in Dubai. Most are in KHDA Outstanding or Very Good-rated schools — academically, they are on solid ground. But in university applications, competing with peers from Singapore, India and the UK, grades alone are not enough. Dubai's business ecosystem — from startups to multinationals, from tech firms to logistics giants — offers internship opportunities that match global standards. EduEntry makes this ecosystem accessible specifically for Turkish students. Direct implication from PISA 2025 data: 79% of students in Turkey say they want to contribute to protecting the environment in their future jobs (OECD: 62%). Turkish students are looking for meaning. Platforms like EduEntry give that search a concrete frame: "I am applying what I learn in a real job." 
 ## A Practical Framework for Parents
 1 Can your child give a concrete answer to "why does school matter"? If not, absenteeism and motivation problems are inevitable. Work experience answers that question. 2 Are the subjects being learned connected to real problems? Computational thinking comes from real projects, not textbooks. PISA 2025 confirmed this numerically. 3 What will differentiate your child in a university application? Among British, American and Singaporean peers, the strongest differentiator for Turkish students is real work experience and strong references. 4 How risky is "let's wait until university" for internships? Students who start early arrive at university having already completed the initial learning curve. Late starters go through that curve during their degree years. 5 Have you explored EduEntry ? Internship programmes in Dubai and international environments, aligned with the academic calendar, designed for Turkish students. 
 ## Conclusion: Reading PISA Correctly
@@ -2667,7 +2762,7 @@ Updated: 2026-06-14
 
 14 June 2026 Ozlem Cimen 6 min read Updated: 24 June 2026 
 # Is There a Turkish School in Dubai? (2026 Guide)
-Short Answer No. There is no school in Dubai that follows the Turkish Ministry of National Education (MEB) curriculum. Turkish state schools exist in Qatar, Kuwait and Azerbaijan — but not in Dubai. That said, over 5,000 Turkish students attend Dubai's international schools , and weekend Turkish language classes are available through the Turkish Consulate General. When you decide to move to Dubai, one of the first questions that comes to mind is: "Which school will I send my child to?" And the question that follows almost immediately: "Is there a Turkish school in Dubai?" I've heard this from dozens of Turkish families. I was surprised myself when I first learned the answer. Because Dubai has Indian schools, Pakistani schools, French schools. But there isn't a single school teaching the Turkish curriculum. In this post, I'll walk you through this reality — and more importantly, what to do about it. Ozlem Cimen — A note from your coach When we moved to Dubai, I had to face this reality head on. Everything I learned through that process, I'm sharing with you now — so you're not caught off guard. 
+Short Answer No. There is no school in Dubai that follows the Turkish Ministry of National Education (MEB) curriculum. Turkish state schools exist in Qatar, Kuwait and Azerbaijan — but not in Dubai. That said, according to officials we have spoken with, more than 5,000 Turkish students attend Dubai's international schools , and weekend Turkish language classes are available through the Turkish Consulate General. When you decide to move to Dubai, one of the first questions that comes to mind is: "Which school will I send my child to?" And the question that follows almost immediately: "Is there a Turkish school in Dubai?" I've heard this from dozens of Turkish families. I was surprised myself when I first learned the answer. Because Dubai has Indian schools, Pakistani schools, French schools. But there isn't a single school teaching the Turkish curriculum. In this post, I'll walk you through this reality — and more importantly, what to do about it. Ozlem Cimen — A note from your coach When we moved to Dubai, I had to face this reality head on. Everything I learned through that process, I'm sharing with you now — so you're not caught off guard. 
 ## Yes, There Is No Turkish School in Dubai
 I want to be clear: as of now, there is no school in Dubai teaching the Turkish Ministry of National Education (MEB) curriculum. There are Turkish schools in Qatar, Kuwait, and Azerbaijan — but not in Dubai. What does this mean in practice? When your child starts school in Dubai, they won't receive Turkish-language education. Turkish history, Turkish literature, mathematics in Turkish — none of these will be part of the school curriculum. Is this a disaster? No. But being caught unprepared creates unnecessary stress for both you and your child. I experienced that unpreparedness firsthand. 
 ## So What Is Available in Dubai?
