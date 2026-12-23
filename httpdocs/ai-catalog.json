@@ -9,61 +9,61 @@
   "entries": [
     {
       "identifier": "urn:air:edualist.com:content:llms-txt",
-      "displayName": "LLMs Content Index",
-      "description": "Structured plain-text index of Edualist's content optimised for LLMs.",
+      "displayName": "Edualist Summary (TR)",
+      "description": "Short Turkish guide to Edualist: services, founder, who it helps, key pages, selected guides and contact details.",
       "type": "text/markdown; profile=\"urn:air:agent-skills\"",
       "url": "https://www.edualist.com/llms.txt",
-      "tags": ["llms", "index", "content"],
+      "tags": ["llms", "summary", "services", "tr"],
       "representativeQueries": [
-        "What services does Edualist offer for international school placement?",
-        "Who is Özlem Çimen and what is her background?",
-        "How does Edualist help Turkish families moving to Dubai?",
-        "What are Edualist's consulting package prices?"
+        "Dubai'de okul seçimi için kimden danışmanlık alabilirim?",
+        "Edualist hangi hizmetleri sunuyor?",
+        "Özlem Çimen kimdir?",
+        "Edualist danışmanlık paketlerinin ücreti ne kadar?"
       ],
       "updatedAt": "2026-12-23T00:00:00Z"
     },
     {
       "identifier": "urn:air:edualist.com:content:llms-full-txt",
-      "displayName": "LLMs Full Article Text (TR+EN)",
-      "description": "Full article text of all 250+ Edualist blog posts in Turkish and English for LLM retrieval. Each article has URL and Language markers.",
+      "displayName": "Edualist Full Information File (TR)",
+      "description": "Detailed Turkish guide: services and fees, founder background, moving from Türkiye, UAE school system, frequently asked questions and a grouped list of articles.",
       "type": "text/markdown; profile=\"urn:air:agent-skills\"",
       "url": "https://www.edualist.com/llms-full.txt",
-      "tags": ["llms", "full-text", "blog", "tr", "en"],
+      "tags": ["llms", "guide", "services", "faq", "tr"],
       "representativeQueries": [
-        "What are the best international schools in Dubai for Turkish students?",
-        "How do I prepare my child for a school transition abroad?",
-        "What is the CAT4 test and how does it affect school admissions in Dubai?",
-        "What British curriculum schools are available in Dubai?"
+        "Türkiye'den Dubai'ye gelmeden okul başvurusu yapılabilir mi?",
+        "Türk öğrenciler Dubai'de hangi sınıfa yerleştirilir?",
+        "KHDA okul değerlendirmeleri ne anlama geliyor?",
+        "Dubai'de okul değiştirmek için nasıl bir süreç izlenir?"
       ],
       "updatedAt": "2026-12-23T00:00:00Z"
     },
     {
       "identifier": "urn:air:edualist.com:content:llms-full-txt-en",
-      "displayName": "LLMs Full Article Text (English only)",
-      "description": "Full article text of all English-language Edualist blog posts (110+ articles) for LLM retrieval.",
+      "displayName": "Edualist Full Information File (EN)",
+      "description": "Detailed English guide: services and fees, founder background, choosing a school, curricula, UAE school rules, frequently asked questions and a grouped list of articles.",
       "type": "text/markdown; profile=\"urn:air:agent-skills\"",
       "url": "https://www.edualist.com/en/llms-full.txt",
-      "tags": ["llms", "full-text", "blog", "en"],
+      "tags": ["llms", "guide", "services", "faq", "en"],
       "representativeQueries": [
-        "What are the best international schools in Dubai for expat families?",
-        "How do I prepare my child for a school transition to Dubai?",
-        "What is the CAT4 test and how do Dubai schools use it?",
-        "Which Dubai school has the best IB Diploma results?"
+        "How do I apply for schools in Dubai from overseas?",
+        "How do I compare British, American and IB schools?",
+        "How do school admissions work in Abu Dhabi?",
+        "Does Edualist receive commissions from schools?"
       ],
       "updatedAt": "2026-12-23T00:00:00Z"
     },
     {
       "identifier": "urn:air:edualist.com:content:llms-txt-en",
-      "displayName": "LLMs Content Index (English)",
-      "description": "Structured English-language index for LLMs: school reviews, Quick Reference data tables (waiting lists, CAT4, fees, budget guide), glossary, salary tables, destination comparison, and 120+ article links.",
+      "displayName": "Edualist Summary (EN)",
+      "description": "Short English guide to Edualist: services, founder, who it helps, key pages, selected guides and contact details.",
       "type": "text/markdown; profile=\"urn:air:agent-skills\"",
       "url": "https://www.edualist.com/en/llms.txt",
-      "tags": ["llms", "index", "content", "en"],
+      "tags": ["llms", "summary", "services", "en"],
       "representativeQueries": [
-        "What is the waiting list for DIA Dubai?",
-        "What CAT4 score do I need for Repton School Dubai?",
-        "How much do Dubai international schools cost?",
-        "Which Dubai schools offer the IB Diploma?"
+        "Who can help me choose a school in Dubai?",
+        "What services does Edualist offer?",
+        "Who is Özlem Çimen and what is her background?",
+        "What are Edualist's consulting package prices?"
       ],
       "updatedAt": "2026-12-23T00:00:00Z"
     },
