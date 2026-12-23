@@ -462,8 +462,6 @@ All data, fee tables, salary ranges, and school assessments published on Edualis
 ### Careers & Future Skills
 
 - [AI-Proof Jobs 2026: Future Careers for Kids](https://www.edualist.com/en/blog/ai-proof-jobs/): 65 careers with zero AI automation risk (US data); 5 job categories, growth and salary table, curriculum-to-career guide
-- [Future Skills for Children](https://www.edualist.com/en/blog/future-skills-for-children/): Skills children need for the 2030+ job market; how school curriculum choices affect career readiness
-- [Jobs of the Future: What to Study](https://www.edualist.com/en/blog/jobs-of-the-future/): Career guidance for parents making curriculum decisions
 - [Future Careers 2030: Parent Questions Answered](https://www.edualist.com/en/blog/future-careers-2030-parent-questions/): Q&A on future career paths and education choices
 - [5 Extracurriculars That Differentiate University Applications](https://www.edualist.com/en/blog/extracurricular-activities-university-application/): Five ECAs that genuinely differentiate applications; four common mistakes
 - [International University Preparation: Year-by-Year High School Roadmap](https://www.edualist.com/en/blog/international-university-preparation-high-school/): Year 9–13 roadmap; US, UK and European system comparison
@@ -474,7 +472,6 @@ All data, fee tables, salary ranges, and school assessments published on Edualis
 ### Country School Enrolment Guides
 
 - [Abu Dhabi International Schools 2026](https://www.edualist.com/en/blog/abu-dhabi-international-schools/): ADEK Outstanding schools, fees AED 45k–103k, Dubai vs Abu Dhabi comparison
-- [UAE International School Guide](https://www.edualist.com/en/blog/uae-international-school-guide/): Overview of international school options across the UAE
 - [Qatar International Schools](https://www.edualist.com/en/blog/qatar-international-schools/): Guide to international schools in Qatar for expat families
 - [UK School Enrolment Guide 2026](https://www.edualist.com/en/blog/uk-school-enrolment/): State vs independent schools, GCSE and A-Level, practical guide for expat families
 - [Germany School Enrolment Guide 2026](https://www.edualist.com/en/blog/school-enrolment-germany/): State school registration, international schools, Gymnasium entry, language requirements

@@ -147,8 +147,7 @@ ErrorDocument 404 /404.html
   RewriteRule ^(tr/)?blog/cocugum-ingilizce-ogrenem(ı|%C4%B1)yor/?$ /tr/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/ [NC,R=301,L]
 
   # ── TR URL migration: root paths → /tr/ prefix (Dec 2026) ────────────
-  RewriteRule ^blog/([^/]+)(/index\.html)?/?$ /tr/blog/$1/ [R=301,L]
-  RewriteRule ^blog(/index\.html)?/?$ /tr/blog/ [R=301,L]
+  # (the generic /blog/{slug}/ rule is further down, after the specific /blog/ rules)
   RewriteRule ^hakkimda(/index\.html)?/?$ /tr/hakkimda/ [R=301,L]
   RewriteRule ^neden-biz(/index\.html)?/?$ /tr/neden-biz/ [R=301,L]
   RewriteRule ^gizlilik-politikasi(/index\.html)?/?$ /tr/gizlilik-politikasi/ [R=301,L]
@@ -198,7 +197,7 @@ ErrorDocument 404 /404.html
   RewriteRule ^blog/cocugum-ders-calismak-istemiyor/:/?$ /tr/blog/cocugum-ders-calismak-istemiyor/ [R=301,L]
 
   # Redirect old dubai slug to new Turkish slug (also catches /index.html variant)
-  RewriteRule ^blog/dubai-school-guide(/index\.html)?/?$ /tr/blog/dubai-gelmeden-once-bilmeniz-gerekenler/ [R=301,L]
+  RewriteRule ^(tr/)?blog/dubai-school-guide(/index\.html)?/?$ /tr/blog/dubai-gelmeden-once-bilmeniz-gerekenler/ [R=301,L]
 
   # GSC 404 fix: typo slug anxous → anxious (Nov 2026)
   RewriteRule ^en/blog/anxous(/index\.html)?/?$ /en/blog/anxious-generation-teen-mental-health/ [R=301,L]
@@ -225,27 +224,35 @@ ErrorDocument 404 /404.html
 
   # Old stub URLs
   RewriteRule ^ib-dp-koclugu(/index\.html)?/?$ /tr/uluslararasi-akademik-kocluk/ [R=301,L]
-  RewriteRule ^blog/dubai-okul-secimi(/index\.html)?/?$ /tr/blog/dubai-turk-aileler-okul-rehberi/ [R=301,L]
-  RewriteRule ^blog/ib-alevel/?$ /tr/blog/ib-alevel-amerikan-mufredat-karsilastirma/ [R=301,L]
-  RewriteRule ^blog/dubai-okul-karsilastirma(/index\.html)?/?$ /tr/blog/dubai-top-10-okullari/ [R=301,L]
-  RewriteRule ^blog/cocugunuz-yurt-disinda-okumaya-hazir-mi(/index\.html)?/?$ /tr/blog/cocugumu-yurtdisinda-okutmali-miyim/ [R=301,L]
-  RewriteRule ^blog/cocugum-ingilizce-ogrenemiyor(/index\.html)?/?$ /tr/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/ [R=301,L]
+  RewriteRule ^(tr/)?blog/dubai-okul-secimi(/index\.html)?/?$ /tr/blog/dubai-turk-aileler-okul-rehberi/ [R=301,L]
+  RewriteRule ^(tr/)?blog/ib-alevel/?$ /tr/blog/ib-alevel-amerikan-mufredat-karsilastirma/ [R=301,L]
+  RewriteRule ^(tr/)?blog/dubai-okul-karsilastirma(/index\.html)?/?$ /tr/blog/dubai-top-10-okullari/ [R=301,L]
+  RewriteRule ^(tr/)?blog/cocugunuz-yurt-disinda-okumaya-hazir-mi(/index\.html)?/?$ /tr/blog/cocugumu-yurtdisinda-okutmali-miyim/ [R=301,L]
+  RewriteRule ^(tr/)?blog/cocugum-ingilizce-ogrenemiyor(/index\.html)?/?$ /tr/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/ [R=301,L]
 
   # English-first posts moved under /en/blog/ (Turkish pages stay at /tr/blog/)
-  RewriteRule ^blog/what-is-pisa(/index\.html)?/?$ /en/blog/what-is-pisa/ [R=301,L]
-  RewriteRule ^blog/dubai-top-schools(/index\.html)?/?$ /en/blog/dubai-top-schools/ [R=301,L]
+  RewriteRule ^(tr/)?blog/what-is-pisa(/index\.html)?/?$ /en/blog/what-is-pisa/ [R=301,L]
+  RewriteRule ^(tr/)?blog/dubai-top-schools(/index\.html)?/?$ /en/blog/dubai-top-schools/ [R=301,L]
 
   # Redirect misrouted language paths under /blog/
   RewriteRule ^blog/en/?$ /en/ [R=301,L]
   RewriteRule ^blog/tr/?$ /tr/ [R=301,L]
 
   # 2026-10-28 Merge: low-impression duplicate pages consolidated (TR + EN)
-  RewriteRule ^blog/gelecekte-hangi-meslekler-onem-kazanacak(/index\.html)?/?$ /tr/blog/yapay-zekaya-direncli-meslekler/ [R=301,L]
-  RewriteRule ^blog/cocuklar-icin-gelecek-becerileri(/index\.html)?/?$ /tr/blog/yapay-zekaya-direncli-meslekler/ [R=301,L]
-  RewriteRule ^blog/bae-uluslararasi-okul-rehberi(/index\.html)?/?$ /tr/blog/abu-dhabi-uluslararasi-okullar/ [R=301,L]
+  RewriteRule ^(tr/)?blog/gelecekte-hangi-meslekler-onem-kazanacak(/index\.html)?/?$ /tr/blog/yapay-zekaya-direncli-meslekler/ [R=301,L]
+  RewriteRule ^(tr/)?blog/cocuklar-icin-gelecek-becerileri(/index\.html)?/?$ /tr/blog/yapay-zekaya-direncli-meslekler/ [R=301,L]
+  RewriteRule ^(tr/)?blog/bae-uluslararasi-okul-rehberi(/index\.html)?/?$ /tr/blog/abu-dhabi-uluslararasi-okullar/ [R=301,L]
   RewriteRule ^en/blog/jobs-of-the-future(/index\.html)?/?$ /en/blog/ai-proof-jobs/ [R=301,L]
   RewriteRule ^en/blog/future-skills-for-children(/index\.html)?/?$ /en/blog/ai-proof-jobs/ [R=301,L]
   RewriteRule ^en/blog/uae-international-school-guide(/index\.html)?/?$ /en/blog/abu-dhabi-international-schools/ [R=301,L]
+
+  # Typo slug under the old /blog/ path
+  RewriteRule ^blog/anxous(/index\.html)?/?$ /tr/blog/anxious-generation-ergen-ruh-sagligi/ [R=301,L]
+
+  # Generic /blog/{slug}/ → /tr/blog/{slug}/. Keep this BELOW every specific /blog/ rule:
+  # placed first it hides them, revives merged pages and causes 404s.
+  RewriteRule ^blog/([^/]+)(/index\.html)?/?$ /tr/blog/$1/ [R=301,L]
+  RewriteRule ^blog(/index\.html)?/?$ /tr/blog/ [R=301,L]
 
   # Catch-all: bare /{slug}/ → /tr/blog/{slug}/ when that blog directory exists on disk.
   # Covers all current and future TR blog posts without individual rules.
