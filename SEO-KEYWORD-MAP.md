@@ -148,8 +148,8 @@
 | /tr/blog/dubai-okul-burs-imkanlari/ | Dubai okul bursu | Dubai burs imkânları, scholarship | Informational | E (Fees) | P3 | Not reviewed |
 | /tr/blog/dubai-ozel-okul-mu-devlet-okulu-mu/ | Dubai özel okul mu devlet okulu mu | Dubai devlet okulu, özel okul farkı | Informational | A (Selection) | P3 | Not reviewed |
 | /tr/blog/turkiyeden-dubaya-tasima-cocuk-okul/ | Türkiye'den Dubai'ye taşınma okul | Çocukla taşınma rehberi, okul planlaması | Informational | F (Relocation) | P2 | Optimised |
-| /tr/blog/dubai-turk-aileler-okul-rehberi/ | Dubai Türk aileler okul rehberi | Türk çocuklar Dubai okul, Türk expat okul | Informational | A (Selection) | P2 | Optimised |
-| /tr/blog/dubai-turk-okulu-var-mi/ | Dubai Türk okulu var mı | Türkçe eğitim Dubai, Türk dili Dubai | Informational | A (Selection) | P3 | Optimised |
+| /tr/blog/dubai-turk-aileler-okul-rehberi/ | Dubai Türk aileler okul seçimi | Türk çocuklar Dubai okul, Türk expat okul | Informational | A (Selection) | P2 | Optimised |
+| /tr/blog/dubai-turk-okulu-var-mi/ | Dubai Türk okulu | Dubai'de Türk okulu var mı, Türkçe eğitim Dubai, denklik | Informational | A (Selection) | P1 | Optimised |
 | /tr/blog/dubai-mi-abu-dhabi-mi-yasam-maliyeti/ | Dubai mi Abu Dhabi mi yaşam maliyeti | İki şehir karşılaştırma, okul ücretleri | Informational | F (Relocation) | P2 | Needs improvement |
 | /tr/blog/dubai-tasima-takvimi-2027/ | Dubai'ye taşınma takvimi 2027 | Türk aileler taşınma adımları, vize okul | Informational | F (Relocation) | P2 | Optimised |
 
@@ -195,6 +195,10 @@
 | Abu Dhabi okul danışmanlığı | /tr/abu-dhabi/ and /tr/blog/abu-dhabi-okul-danismanligi/ | Blog post targets informational; landing page targets commercial. Differentiated by intent. Add CTA from blog → /tr/abu-dhabi/ |
 | BAE okul danışmanlığı | / (root) and /tr/ | Root is canonical; /tr/ canonicalises to root. No issue. |
 | UAE school admissions consultant | /en/ and /en/international-school-consulting/ | /en/ targets UAE-wide homepage brand; /en/international-school-consulting/ targets broader international (UK, Germany, etc.) — differentiated by geography |
+| Dubai Türk okulu | dubai-turk-okulu-var-mi, dubai-turk-okulu-arayanlara, dubai-turk-aileler-okul-rehberi, dubai-okul-kayit-rehberi | Owner: dubai-turk-okulu-var-mi. Second page merged (301); other two shortened to a link (2026-12-23) |
+| Çocuğun güçlü yönleri | cocugumun-guclu-yonleri, cocugunuzun-guclu-yonleri | Owner: cocugumun-guclu-yonleri. Second page merged (301, 2026-12-23) |
+| Dubai en iyi 10 okul / en iyi okullar | dubai-top-10-okullari, dubai-en-iyi-uluslararasi-okullar | Top 10 owns "en iyi 10"; the other owns "KHDA Outstanding" and "uluslararası okullar" (2026-12-23) |
+| Dubai okul tatilleri / kayıt sezonu | dubai-okul-tatil-tarihleri, dubai-okul-kayit-sezonu-ne-zaman-baslar | Term dates only on the holiday page; season page covers application windows (2026-12-23) |
 
 ---
 
@@ -305,6 +309,12 @@
 | 2026-12-23 | Old /blog/ addresses | Dubai | 404 fix | 9 addresses gave 404 after the /tr/ move | 301 to the right page | Same rule-order cause |
 | 2026-12-23 | Sitemap, hreflang, internal links | Dubai / Abu Dhabi | Clean-up | llms files in sitemap; links to redirected pages; three EN pages paired with merged TR pages | Removed, updated, unpaired | About 35 articles now link to rarely linked pages |
 | 2026-12-23 | All TR/EN pairs, sitemap.xml, /abu-dhabi/ | Dubai / Abu Dhabi | hreflang and sitemap | x-default differed within pairs; sitemap language data differed from pages | x-default is the TR page on every pair; sitemap matches pages; /abu-dhabi/ 301 to /tr/abu-dhabi/ | lastmod updated for pages whose main content changed |
+| 2026-12-23 | /tr/blog/dubai-turk-okulu-var-mi/ + dubai-turk-okulu-arayanlara | Dubai | Merge, rewrite | Two pages for one search; YÖK named for school diplomas | One page; 301; MEB list cited; denklik corrected | EN page searching-for-turkish-school-dubai unpaired |
+| 2026-12-23 | /tr/blog/cocugumun-guclu-yonleri/ + cocugunuzun-guclu-yonleri | General | Merge | Two pages for one search | One page; 301; 30 examples, 20 weaknesses, 4 cognitive areas moved | EN page child-strengths-and-weaknesses unpaired |
+| 2026-12-23 | dubai-okul-kayit-rehberi, dubai-top-10-okullari, dubai-en-iyi-uluslararasi-okullar, dubai-turk-aileler-okul-rehberi, abu-dhabi-uluslararasi-okullar | Dubai / Abu Dhabi | Titles, H1, content | Overlapping intents; wrong term dates; invented KHDA filter | One owner per search; dates and filter corrected | — |
+| 2026-12-23 | dubai-okul-tatil-tarihleri, dubai-egitim-sistemi, dubai-okul-ucretleri-2026 | Dubai | New sections | — | Okul saatleri; eğitim dili; uygun fiyatlı okullar | Existing fee data only |
+| 2026-12-23 | 11 TR and 4 EN pages with fee increase claims | Dubai / Abu Dhabi | Content correction | "Outstanding 3–5%" | KHDA Education Cost Index rule; no increase 2026–27; ADEK approval rule | KHDA, Gulf News, Lexis Middle East |
+| 2026-12-23 | 24 titles over 60 characters and 22 descriptions | Dubai / Abu Dhabi | Meta update | Too long or too short | Titles ≤60, descriptions 135–160 | — |
 
 ---
 
