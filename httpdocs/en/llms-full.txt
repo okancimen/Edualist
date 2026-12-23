@@ -40,7 +40,7 @@ Updated: 2026-11-22
 
 Curriculum choice = university pathway choice. Three curricula in Dubai:
 
-IB (Most Flexible): UK Russell Group (38+ Oxbridge competitive), Canada (UBC, Toronto, McGill), Australia (direct ATAR conversion), Netherlands/Europe, US (Common App + SAT/ACT). Dubai strong IB schools: Repton (avg 36), Brighton College, Jumeirah College, JESS, GEMS Wellington, Greenfield, Swiss International, Raffles, DIA.
+IB (Most Flexible): UK Russell Group (38+ Oxbridge competitive), Canada (UBC, Toronto, McGill), Australia (direct ATAR conversion), Netherlands/Europe, US (Common App + SAT/ACT). Dubai strong IB schools: Repton (avg 36), JESS, GEMS Wellington, Greenfield, Swiss International, Raffles, DIA.
 
 A-Level/British (Strongest for UK): 3 A-Levels + UCAS, all UK universities including Oxbridge. Canada/Australia accept. USA: SAT/ACT required additionally. Dubai: Repton, Kings', DBS, Jumeirah College, Brighton.
 
@@ -3466,7 +3466,7 @@ A: According to Edualist's November 2026 research, Abu Dhabi is approximately 14
 A: According to Edualist, the choice depends primarily on work location. If the job is in Abu Dhabi, commuting to Dubai for school is impractical (1–1.5 hours each way). Key differences: Dubai has 200+ international schools vs Abu Dhabi's 60+; Dubai has a larger Turkish community (~80,000 vs ~15,000); Abu Dhabi is quieter, more residential, lower housing cost. Both cities have KHDA/ADEK Outstanding schools with IB and British curricula. Neither is clearly better — the right city is where the job is.
 
 **Q: What are the best schools in Abu Dhabi?**
-A: Abu Dhabi's top ADEK-rated schools include: British School Al Khubairat (BSAK) — British, oldest in Abu Dhabi; Cranleigh Abu Dhabi — British, boarding option; Repton Abu Dhabi — British/IB; American Community School (ACS) — American AP; GEMS World Academy Abu Dhabi — IB Full. Abu Dhabi fees are broadly similar to Dubai: AED 40,000–90,000/year for top-rated schools. ADEK inspection reports are available at adek.gov.ae.
+A: Abu Dhabi's top ADEK-rated schools include: British School Al Khubairat (BSAK) — British, oldest in Abu Dhabi; Cranleigh Abu Dhabi — British; Repton Abu Dhabi — British/IB; American Community School (ACS) — American AP; GEMS World Academy Abu Dhabi — IB Full. Abu Dhabi fees are broadly similar to Dubai: AED 40,000–90,000/year for top-rated schools. ADEK inspection reports are available at adek.gov.ae.
 
 Dubai vs Abu Dhabi cost of living 2026: rent, school fees, transport and monthly family budget side by side. Abu Dhabi is ~14% cheaper — but that
 
@@ -3668,7 +3668,7 @@ Both DESS and DESC hold KHDA Outstanding ratings — placing them in the top tie
 
 ## Fees 2026–27 (Approximate)
 
-Fee ranges are approximate based on available data. Always verify current fees directly with DESS (dess.ae) and DESC (desc.ae) before making decisions. Registration and uniform costs are charged separately.
+Fee ranges are approximate based on available data. Always verify current fees directly with DESS and DESC (dess.sch.ae) before making decisions. Registration and uniform costs are charged separately.
 > Fee comparison context: At the IGCSE level, DESC charges approximately AED 50,000–54,000 versus Repton's AED 95,000 and GEMS Wellington's approximately AED 80,000–85,000 for equivalent year groups — both also KHDA Outstanding. The not-for-profit structure creates a genuine pricing difference of 40–50% at comparable quality levels.
 
 ## Curriculum and Academic Pathway
@@ -3709,7 +3709,7 @@ They are especially well-suited to:
 - Apply early:Waiting lists at DESS in particular can extend 1–2 years for popular year groups.
 - Assessment:Age-appropriate entrance assessment; Y7+ entry to DESC includes an assessment of English and mathematics.
 - Priority:Siblings of current students typically receive priority.
-- Contact:DESS — dess.ae; DESC — desc.ae
+- Contact:dess.sch.ae
 
 ## FAQ
 
@@ -3717,7 +3717,7 @@ They are especially well-suited to:
 A: Both Dubai English Speaking School (DESS) and Dubai English Speaking College (DESC) hold KHDA Outstanding ratings — placing them in the top tier of Dubai's 200+ private schools.
 
 **Q: What are the fees at DESS and DESC?**
-A: DESS (primary) fees are approximately AED 23,000–38,000 per year. DESC (secondary and sixth form) fees are approximately AED 42,000–58,000 per year. These are significantly lower than other KHDA Outstanding schools — Repton charges AED 81,000–103,000 for the same year groups. Always verify current fees directly with the schools at dess.ae and desc.ae.
+A: DESS (primary) fees are approximately AED 23,000–38,000 per year. DESC (secondary and sixth form) fees are approximately AED 42,000–58,000 per year. These are significantly lower than other KHDA Outstanding schools — Repton charges AED 81,000–103,000 for the same year groups. Always verify current fees directly with the schools at dess.sch.ae.
 
 **Q: Do DESS and DESC offer the IB Diploma?**
 A: No. Both schools follow the British National Curriculum, with IGCSE at Y10–Y11 and A-Levels at Y12–Y13. If the IB Diploma is a priority, consider Dubai International Academy, GEMS World Academy or Raffles World Academy.
@@ -3799,7 +3799,7 @@ GWA is especially well-suited to:
 - Apply early:GWA fills quickly, particularly at primary entry points. Contact the admissions office well in advance of your planned start date.
 - Assessment:Age-appropriate entrance assessment; Y7+ entry includes academic testing and may include an interview.
 - English:As an IB school where English is the primary language of instruction, a reasonable English level is expected at secondary entry.
-- Contact:gemsworld.com
+- Contact:gemsworldacademy-dubai.com
 
 ## FAQ
 
@@ -3810,7 +3810,7 @@ A: GEMS World Academy Dubai holds a KHDA Outstanding rating — placing it in th
 A: GWA is a full IB World School: Primary Years Programme (PYP, ages 3–11), Middle Years Programme (MYP, ages 11–16) and IB Diploma Programme (DP, ages 16–18). There is no British or American curriculum option.
 
 **Q: How much are the fees at GEMS World Academy Dubai?**
-A: Approximately AED 55,000–105,000 per year depending on year group, with IB Diploma year groups at the upper end. Always verify current fees directly with the school at gemsworld.com.
+A: Approximately AED 55,000–105,000 per year depending on year group, with IB Diploma year groups at the upper end. Always verify current fees directly with the school at gemsworldacademy-dubai.com.
 
 **Q: How does GEMS World Academy compare to Dubai International Academy?**
 A: Both are KHDA Outstanding full IB schools. DIA (Emirates Hills) has a slightly longer IB track record in Dubai. GWA (Al Barsha South) offers newer facilities and GEMS Education group resources. Both produce strong IB results. Location, campus feel and community culture are the main differentiating factors.
@@ -3879,7 +3879,7 @@ Raffles is a particularly strong choice for:
 - Apply early:As a smaller school, Raffles fills quickly. Contact admissions well ahead of your planned entry date.
 - Assessment:Age-appropriate entrance assessment at all year groups. Secondary entry includes academic testing.
 - IB background:Students entering MYP from non-IB backgrounds can transition successfully, but expect an adjustment period of approximately one term. The school's admissions team can advise on specific preparation.
-- Contact:rafflesworldacademy.com
+- Contact:rwadubai.com
 
 ## FAQ
 
@@ -3890,7 +3890,7 @@ A: Raffles World Academy holds a KHDA Outstanding rating — one of only 23 Duba
 A: Raffles is a full IB World School: Primary Years Programme (PYP, ages 3–11), Middle Years Programme (MYP, ages 11–16) and IB Diploma Programme (DP, ages 16–18). No British or American curriculum is offered.
 
 **Q: How much are the fees at Raffles World Academy Dubai?**
-A: Approximately AED 48,000–90,000 per year depending on year group. Raffles is generally priced below GEMS World Academy while offering comparable IB quality. Verify current fees directly at rafflesworldacademy.com.
+A: Approximately AED 48,000–90,000 per year depending on year group. Raffles is generally priced below GEMS World Academy while offering comparable IB quality. Verify current fees directly at rwadubai.com.
 
 **Q: How does Raffles compare to GEMS World Academy?**
 A: Both are KHDA Outstanding full IB schools. Raffles (Umm Suqeim 3) is independent with a more intimate community feel, typically at somewhat lower fees. GEMS World Academy (Al Barsha South) benefits from larger facilities and GEMS group resources. Both produce strong IB results. The choice often comes down to preferred scale, location and budget.
@@ -5422,7 +5422,7 @@ PYP (ages 3–11), MYP (11–16), Diploma Programme (16–18). Full IB continuum
 
 ## Approximate Fees
 
-EY ~AED 26,000–32,000 → DP ~AED 54,000–62,000. Confirm current fees at greenfield.ae.
+EY ~AED 26,000–32,000 → DP ~AED 54,000–62,000. Confirm current fees at gischool.ae.
 
 ---
 
@@ -5445,7 +5445,7 @@ British National Curriculum → IGCSE (Y10–Y11) → A-Level (Y12–Y13). No IB
 
 ## Approximate Fees
 
-EY1–EY2 ~AED 22,000–28,000 → A-Level ~AED 52,000–58,000. Confirm at gemswinchesterschooldubai.com.
+EY1–EY2 ~AED 22,000–28,000 → A-Level ~AED 52,000–58,000. Confirm at gemswinchesterschool-dubai.com.
 
 ---
 
@@ -5842,7 +5842,7 @@ GP dentist, 5 years' experience, 30,000 AED/month + performance bonus ~5,000 AED
 
 ## How to Find Healthcare Jobs in Dubai
 
-- DHA Jobs Portal (jobs.dha.gov.ae) — Official channel for public sector positions.
+- DHA Jobs Portal (dha.gov.ae) — Official channel for public sector positions.
 - LinkedIn — "Dubai doctor", "DHA specialist" or "Dubai nurse" searches; follow HR profiles of large private hospitals.
 - Bayt.com — MENA's largest jobs platform; use the Healthcare / Medical category.
 - GulfTalent — Specialist platform for mid-to-senior healthcare roles.
@@ -6134,7 +6134,7 @@ Scenario is for a family of 4 with 2 children. School choice is typically the mo
 
 ### Tech-Focused Channels
 
-- DIFC FinTech Hive (fintechhive.ae): Job listings and networking events within the DIFC fintech ecosystem.
+- DIFC FinTech Hive: Job listings and networking events within the DIFC fintech ecosystem.
 - Area 2071 (area2071.ae): Dubai future initiatives platform; startup career listings.
 - GITEX Global (October, Dubai): The year's largest MENA tech fair; unparalleled environment for networking and company discovery.
 - Hays UAE, Michael Page UAE, Robert Half: Recruitment consultancies for senior tech roles.
@@ -6279,7 +6279,7 @@ Dubai Boarding Schools Guide 2026: Fees and Options for Expat Families
 
 Dubai boarding schools Repton boarding Dubai boarding school Dubai fees 2026 UAE boarding schools expat boarding school Dubai
 
-Quick Summary — Boarding in Dubai: Boarding schools in Dubai: Very limited — Repton School Dubai is the most established option Repton boarding cost: AED 66,500 (weekly) or AED 72,000 (full) per year, on top of tuition Total annual cost at Repton: AED 123,000–175,000 (boarding + tuition) UAE alternatives: Cranleigh Abu Dhabi, Brighton College Abu Dhabi UK boarding: £35,000–55,000/year — better value for 13+ students targeting UK universities Best for: Families with travel-heavy roles, split-location households, or UK university aspirations
+Quick Summary — Boarding in Dubai: Boarding schools in Dubai: Very limited — Repton School Dubai is the most established option Repton boarding cost: AED 66,500 (weekly) or AED 72,000 (full) per year, on top of tuition Total annual cost at Repton: AED 123,000–175,000 (boarding + tuition) UAE alternatives: none confirmed in Abu Dhabi UK boarding: £35,000–55,000/year — better value for 13+ students targeting UK universities Best for: Families with travel-heavy roles, split-location households, or UK university aspirations
 
 Summary Dubai is overwhelmingly a day-school city. Most international schools operate Monday–Friday with school buses, and the majority of families live within practical commuting distance of their chosen school. As a result, formal boarding provision is rare: only a handful of schools across the UAE offer residential accommodation, and within Dubai itself, Repton School is the primary established option. This guide covers what Dubai boarding actually looks like, what it costs, and when UAE-wide or UK boarding is the better fit for an expat family's circumstances.
 
@@ -6318,24 +6318,7 @@ Repton Boarding — Strengths KHDA Outstanding rating (10 consecutive years) Est
 
 ## UAE Boarding Schools Outside Dubai
 
-If boarding is a firm requirement and Dubai options feel limited, two Abu Dhabi schools offer stronger boarding programmes, with more established residential communities.
-
-| School | Location | Curriculum | Boarding type | Approx. boarding fee |
-|---|---|---|---|---|
-| Cranleigh Abu Dhabi | Abu Dhabi | British (IGCSE / A-Level) | Full & weekly | AED 70,000–85,000/year |
-| Brighton College Abu Dhabi | Abu Dhabi | British (IGCSE / A-Level) | Weekly boarding | AED 60,000–75,000/year |
-
-Both Cranleigh and Brighton College Abu Dhabi are newer schools (opened 2014 and 2013 respectively) but have built established boarding communities. The drive from Dubai to Abu Dhabi is approximately 90–120 minutes, which makes weekend visits practical. Both schools follow the British curriculum through IGCSE and A-Level, aligning with most Dubai-based British curriculum families.
-
-
-### Cranleigh Abu Dhabi
-
-Cranleigh is the sister school of Cranleigh School in Surrey (one of the UK's established independent schools). The Abu Dhabi campus opened in 2014 and has consistently grown its boarding community. Pastoral care follows the UK house system model. The school has earned strong inspection ratings from ADEK (Abu Dhabi Education and Knowledge).
-
-
-### Brighton College Abu Dhabi
-
-Brighton College Abu Dhabi follows its UK parent school's ethos closely. Brighton College UK is consistently ranked among the top UK independent schools, and the Abu Dhabi campus benefits from shared curriculum resources and teacher development. Weekly boarding is available; the school community is smaller and considered more personal than Cranleigh.
+We could not confirm boarding at any Abu Dhabi school. Cranleigh Abu Dhabi and Brighton College Abu Dhabi are often mentioned as boarding options, but independent school guides list both as day schools. Ask each school directly before you plan around boarding there.
 
 
 ## When UK Boarding Makes More Sense

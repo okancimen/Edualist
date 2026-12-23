@@ -169,7 +169,7 @@ Updated: 2026-06-23
 
 ## Cranleigh Abu Dhabi
 
-            İngiltere'deki Surrey'in prestijli Cranleigh School'unun Abu Dhabi kampüsü. A-Level ve GCSE müfredatıyla çalışıyor, yatılı eğitim seçeneği de mevcut. Akademik başarı oranları yüksek; özellikle İngiltere üniversitelerine giriş için güçlü bir zemin oluşturuyor. Ücret: 65.000–90.000 AED.
+            İngiltere'deki Surrey'in prestijli Cranleigh School'unun Abu Dhabi kampüsü. A-Level ve GCSE müfredatıyla çalışıyor. Akademik başarı oranları yüksek; özellikle İngiltere üniversitelerine giriş için güçlü bir zemin oluşturuyor. Ücret: 65.000–90.000 AED.
 
             
 
@@ -4367,7 +4367,7 @@ Updated: 2026-11-22
 
 Curriculum choice = university pathway choice. Three curricula in Dubai:
 
-IB (Most Flexible): UK Russell Group (38+ Oxbridge competitive), Canada (UBC, Toronto, McGill), Australia (direct ATAR conversion), Netherlands/Europe, US (Common App + SAT/ACT). Dubai strong IB schools: Repton (avg 36), Brighton College, Jumeirah College, JESS, GEMS Wellington, Greenfield, Swiss International, Raffles, DIA.
+IB (Most Flexible): UK Russell Group (38+ Oxbridge competitive), Canada (UBC, Toronto, McGill), Australia (direct ATAR conversion), Netherlands/Europe, US (Common App + SAT/ACT). Dubai strong IB schools: Repton (avg 36), JESS, GEMS Wellington, Greenfield, Swiss International, Raffles, DIA.
 
 A-Level/British (Strongest for UK): 3 A-Levels + UCAS, all UK universities including Oxbridge. Canada/Australia accept. USA: SAT/ACT required additionally. Dubai: Repton, Kings', DBS, Jumeirah College, Brighton.
 
@@ -4393,7 +4393,7 @@ Yayın tarihi: 2026-11-22
 
 Müfredat seçimi = üniversite yolu seçimi. Dubai'deki 3 ana müfredat:
 
-IB (En Esnek): UK Russell Group (38+ puan Oxbridge için rekabetçi), Kanada (UBC, Toronto, McGill), Avustralya (ATAR dönüşümü doğrudan), Hollanda/Avrupa, ABD (Common App + SAT/ACT). Dubai güçlü IB okulları: Repton (avg 36), Brighton College, Jumeirah College, GEMS Wellington, JESS, Swiss International, Raffles, DIA.
+IB (En Esnek): UK Russell Group (38+ puan Oxbridge için rekabetçi), Kanada (UBC, Toronto, McGill), Avustralya (ATAR dönüşümü doğrudan), Hollanda/Avrupa, ABD (Common App + SAT/ACT). Dubai güçlü IB okulları: Repton (avg 36), GEMS Wellington, JESS, Swiss International, Raffles, DIA.
 
 A-Level/British (UK için en güçlü): 3 A-Level + UCAS, Oxbridge dahil tüm UK üniversiteleri. Kanada ve Avustralya kabul eder. ABD için SAT/ACT ek sınav gerekir. Dubai okulları: Repton, Kings', DBS, Jumeirah College, Brighton.
 
@@ -5686,7 +5686,7 @@ Dubai'ye taşınmaya karar verdiğinizde ilk çarpan gerçeklerden biri bu oluyo
               Belgeleri eksiksiz hazırlayın — Eksik belge = liste dışında kalma. Aşağıdaki tabloya bakın.
 
             - 4
-              Okullarla düzenli iletişimde kalın — Ayda bir kez admissions@okul.ae adresine kısa bir e-posta gönderin. "Hâlâ ilgileniyoruz, durumunuzu güncel tutmamızı ister misiniz?" tonu işe yarar.
+              Okullarla düzenli iletişimde kalın — Ayda bir kez okulun kayıt ofisine kısa bir e-posta gönderin. "Hâlâ ilgileniyoruz, durumunuzu güncel tutmamızı ister misiniz?" tonu işe yarar.
 
             - 5
               Kabul geldiğinde hızlı hareket edin — Okullar genellikle kabul için 48–72 saat süre verir. Yavaş yanıt veren aileler yerini kaybedebilir.
@@ -19240,7 +19240,7 @@ Language: Turkish
 Published: 2026-10-08
 Updated: 2026-10-08
 
-Dubai'deki Türk Toplumu: Nerede, Ne Kadar? Dubai, dünya genelinde en kozmopolit şehirlerden biridir. Yaklaşık 3,5 milyon nüfusun %88'inden fazlası expatlardan oluşmaktadır. Türk toplumu bu mozaiğin önemli bir parçasını oluşturmaktadır. Türklerin Dubai'de yoğunlaştığı bölgeler arasında Jumeirah, Al Barsha, Arabian Ranches, Business Bay ve JVC (Jumeirah Village Circle) öne çıkmaktadır. Bu bölgelerde Türk restoranlar, Türk marketler, Türk topluluk grupları ve düzenli Türkçe etkinlikler bulmak mümkündür. Dubai'deki Türk topluluğu, kendi içinde çeşitli bölümlerden oluşur: iş dünyasında bağımsız girişimciler, büyük şirketlerin yöneticileri, serbest meslek sahipleri ve uluslararası kuruluşlarda çalışanlar. Bu çeşitlilik, Türk çocukların hem Türk hem de global sosyal çevrelerle temas halinde büyümesine imkân tanır. Dubai'de Türkçe Okul Var mı? Bu, bana en sık sorulan sorulardan biridir. Kısa yanıt: Türk devlet müfredatı uygulayan akredite bir Türk okulu Dubai'de bulunmamaktadır. Türkiye'deki MEB (Milli Eğitim Bakanlığı) müfredatını takip eden ve diploma geçerliliği olan bir okul Dubai'de yoktur. Bu, bazı Türk aileleri için şaşırtıcı bir gerçektir; özellikle Türkiye'ye kesin dönüş planı olan aileler için önemli bir değerlendirme unsurudur. Peki alternatifler nelerdir? Dubai'deki Türk aileler çocuklarını şu üç ana müfredattan birine kayıt ediyor: British müfredatı (GCSE/A-Level): En yaygın tercih. Türk çocuklar bu sistemde başarıyla uyum sağlıyor; İngiltere, Avustralya, BAE ve birçok Avrupa üniversitesiyle uyumlu. IB (International Baccalaureate): Giderek artan talep. Çok kültürlü aile yapısına ve uluslararası kariyer hedeflerine en uygun müfredat. Türkçe'yi IB Group 1 kapsamında okutma imkânı mevcuttur. Amerikan müfredatı (AP/SAT): ABD veya Kuzey Amerika üniversitelerini hedefleyen aileler için tercih edilir. Dubai'de GEMS DAA bu sistemin en güçlü temsilcisidir. Bu müfredatların ayrıntılı karşılaştırması için IB, A-Level ve Amerikan müfredatı karşılaştırması yazımı okuyabilirsiniz. Türk Aileler İçin Müfredat Seçimi: Hangi Durum Neyi Gerektirir? Türk aileler için müfredat seçimini belirleyen en kritik faktör uzun vadeli planlamadır. Üç farklı aile senaryosu üzerinden düşünelim: Senaryo A: Dubai'de uzun vadeli (5+ yıl) veya kalıcı yaşam planı Bu durumda IB veya British müfredatı en uygun seçenektir. Çocuğun akademik hayatı Dubai veya başka bir uluslararası sistemde şekillenecekse, en geniş üniversite geçerliliğine sahip müfredatı seçmek kritik önem taşır. IB Diploma, Harvard'dan Tokyo Üniversitesi'ne, ETH Zürich'ten NYU Abu Dhabi'ye kadar 5.000'den fazla kurumda tanınmaktadır. Senaryo B: 3–5 yıl Dubai, sonra Türkiye veya Avrupa Bu senaryo en karmaşık planlamayı gerektirir. Türkiye'ye dönüş hedefi varsa, çocuğun gelecekte YKS (Yükseköğretim Kurumları Sınavı) kapsamında Türkiye üniversitelerine başvurma ihtimali göz önünde bulundurulmalıdır. Bazı aileler bu hedefe yönelik olarak çocuğu British sistem altında eğitirken evde düzenli matematik ve Türkçe takviyesi yapıyor; bazıları ise IB sistemini tercih edip Türkiye'ye dönüş senaryosundan vazgeçiyor. Her iki yaklaşım da geçerli — önemli olan kararı bilinçli vermek. Senaryo C: 1–2 yıl geçici konaklama Bu durumda okul değiştirmenin yaratacağı akademik kopukluk en aza indirilmelidir. Çocuğun Türkiye'deki okul sistemine en yakın müfredat yapısına sahip bir okul seçmek adaptasyonu kolaylaştırır. Kısa süreli konaklama için British veya IB sistemi, Türkiye'ye dönüşte üniversite sınavı bağlantısı açısından en az zorlu geçişi sağlar. Türk Çocuklar İçin Dubai'de Okul Seçiminde Öne Çıkan Faktörler Yıllarca Türk ailelerle çalışırken şu faktörlerin okul seçimini en çok etkilediğini gözlemledim: 1. Türk Öğrenci Topluluğunun Varlığı Dubai'nin büyük uluslararası okullarında her zaman Türk öğrenci mevcuttur. Ancak bazı okullarda Türk topluluk diğerlerine göre çok daha büyüktür. DIA Emirates Hills, Nord Anglia International School ve JESS Dubai'de en fazla Türk öğrenciye ev sahipliği yapan okullar arasında sayılabilir. Türk öğrenci topluluğunun güçlü olması şu avantajları sağlar: çocuğun sosyal uyum sürecini hızlandırır, aile olarak sosyal bağ kurmanızı kolaylaştırır ve Türkçe iletişim ortamı yaratır. Öte yandan bazı aileler çocuğunun "yalnızca Türklerle" takılmasını endişeyle izliyor — bu gerçek bir risktir. Dengeli bir sosyal çevre için okul içi aktivite çeşitliliği önemlidir. 2. EAL Desteği Türkiye'deki Türkçe ağırlıklı okuldan gelen çocuklar için İngilizce akademik dil başlangıçta ciddi bir bariyer oluşturabilir. EAL (English as an Additional Language) desteği sunan okullar bu geçiş sürecini çok daha yönetilebilir kılar. Okul ziyaretinde mutlaka şunu sorun: "EAL desteği nasıl sunuluyor — sınıf içi destek mi, ayrı gruplar mı, bireysel program mı?" EAL desteğinin kalitesi okuldan okula büyük farklılık gösterebilir. 3. Akademik Güçlü Yanların Sürdürülmesi Türk eğitim sisteminden gelen çocuklar, özellikle matematik ve fen bilimlerinde, uluslararası akranlarının önünde başlayabilir. Bu avantajın değerlendirileceği bir okul ortamı seçmek önemlidir. Differentiation (farklılaştırılmış öğretim) kapasitesi güçlü olan okullar, zaten ileri seviyedeki öğrencileri yeterince zorlayabilir. 4. Türkçe Korunması İçin Okul Desteği IB müfredatı kapsamında Türkçe'yi dil A (ana dil) olarak seçmek bazı okullarda mümkündür. Bu seçenek hem Türkçe akademik okuryazarlığı hem de IB Diploma puanını destekler. Okul görüşmesinde "Language A: Turkish" seçeneğinin mevcut olup olmadığını mutlaka sorun. Dubai'de Türkçenin Korunması: Pratik Stratejiler Dubai'de büyüyen Türk çocukların karşılaştığı en yaygın dil dinamiği şudur: okulda ve sosyal hayatta İngilizce hızla baskın hale gelir; Türkçe ise ev dili olarak kalmaya başlar ve zamanla zayıflar. Pek çok Türk aileyle yaptığım görüşmelerde karşılaştığım tipik tablo: ilk yıl çocuk hâlâ akıcı Türkçe konuşuyor; üç yıl sonra Türkçe cümle yapısı bozuluyor, Türkçe kelime dağarcığı daralıyor; beş yıl sonra bazı çocuklar Türkçe okuyup yazamıyor. Bu süreç kaçınılmaz değildir — ama bilinçli çaba gerektirir. Evde Türkçe Ortamı Oluşturmak "Evde Türkçe konuşacağız" kararı çoğu zaman yeterli olmaz. Etkin bir strateji için: Bir ebeveyn, bir dil kuralı (OPOL): Her ebeveyn çocukla yalnızca kendi dilinde konuşur. Türk ebeveynler evde daima Türkçe kullanır. Türkçe dijital içerik: Çocuğun izlediği çizgi filmler, podcast'ler ve YouTube kanallarının bir kısmını Türkçeye ayırın. Türkçe okuma rutini: Haftada en az iki gece Türkçe kitap okuma alışkanlığı. Türkiye'deki yayınevlerinin Dubai'ye ulaşan seçenekleri veya e-kitap platformları bu konuda yardımcı olabilir. Türkçe yazma pratiği: Büyükanne-büyükbabaya düzenli mektup veya mesaj yazma. Bu hem yazma becerisi hem de aile bağını güçlendirir. Topluluk ve Sosyal Bağlar Üzerinden Türkçe Dubai'deki Türk topluluk grupları ve etkinliklerine katılın; çocuğunuzun Türkçe konuştuğu akran çevresi oluşmasını sağlayın. Türkiye ziyaretlerini düzenli yapın. Büyükanne ve büyükbabanın "tek iletişim kanalının" Türkçe olması, çocuk için güçlü bir motivasyon kaynağı oluşturur. Türk topluluk etkinliklerine düzenli katılım, çocuğun Türk kimliğini yaşayan bir şey olarak deneyimlemesini sağlar. Profesyonel Türkçe Dil Desteği Eğer çocuğunuzun Türkçesi gerilediyse veya ileri düzey Türkçe akademik yeterliliği hedefleniyorsa, online Türkçe dil dersleri değerli bir yatırımdır. Türkiye merkezli pek çok dil eğitmeni çocuklara yönelik online Türkçe dil programı sunmaktadır. Dubai'deki Türk Çocuklar: Kimlik ve Kültür "Üçüncü Kültür Çocukları" (Third Culture Kids – TCK) kavramı, birden fazla ülkede büyüyen çocukları tanımlar. Dubai'de büyüyen Türk çocuklar bu kategoriye girer: ne yalnızca Türk, ne yalnızca Emirati, ne de tamamen İngilizce kültürüne ait hissedebilirler. Bu kimlik karmaşası, özellikle ergenlik döneminde yoğunlaşabilir. "Ben Türk müyüm, Dubai'li miyim?" sorusu pek çok Türk genç tarafından dile getiriliyor. Bu soruyu bastırmak değil, onaylamak ve zenginleştirmek önemlidir: "Her iki kültürden de değerler taşıyorsun; bu bir eksik değil, çok büyük bir güç." Üçüncü Kültür Çocukları hakkında daha kapsamlı bir rehber için Üçüncü Kültür Çocukları (TCK) Rehberi yazımı inceleyebilirsiniz. Türk Ailelerin En Çok Tercih Ettiği Okullar: Gözlem Notları Danışmanlık pratiğimdeki gözlemlerime dayanarak, Dubai'deki Türk aileler arasında en sık gündeme gelen okulları şu şekilde özetleyebilirim: DIA Emirates Hills (IB) KHDA Outstanding, tam IB zinciri (PYP + MYP + Diploma). Türk ailelerin prestij odaklı tercihlerinin başında geliyor. Yüksek pass rate ve güçlü üniversite yerleştirme sicili. Dezavantaj: en yüksek ücret bandında ve bekleme listesi uzun. Nord Anglia International School (British/IB) KHDA Outstanding, IB Diploma + IGCSE seçeneği. Çok uluslu yapısı ve küçük sınıf gruplarıyla Türk aileler arasında çok olumlu geri bildirim alan bir okul. MIT ve Juilliard iş birlikleri sanat ve STEM meraklısı Türk çocuklar için ayrıca çekici. JESS — Jumeirah English Speaking School (British) KHDA Outstanding, IB PYP uygulaması, secondary'de British müfredatı. Jumeirah bölgesindeki Türk ailelerin önde gelen tercihlerinden. Sıcak topluluk ortamı ve köklü okul kültürü sık dile getirilen artılar. Kings' School Dubai ve Al Barsha (British) KHDA Outstanding. Türk aileler tarafından "topluluk hissi güçlü" olarak tanımlanan bu okul, küçük sınıfları ve öğrenciye bireysel yaklaşımıyla öne çıkıyor. Birden fazla Türk ailenin aynı okuldaki deneyimini paylaştığım için bu okulun gerçekten sıcak bir aile ortamı yarattığını söyleyebilirim. Repton School Dubai (British) KHDA Outstanding, İngiliz özel okul geleneğini Dubai'ye taşıyan köklü kurum. Akademik kalite ve öğrenci refahı dengesini önemseven Türk aileler için güçlü bir seçenek. Ücretler yüksek ama akademik çıktılar da buna paralel. Bu beş okulu — Repton, GEMS Wellington, Nord Anglia, JESS ve DIA'yı — müfredat, ücret ve öğrenci profiline göre karşılaştırmak için Dubai okul karşılaştırma rehberimizi okuyun. Türk Ailelerin Sık Yaptığı Hatalar Yıllarca Türk ailelerle çalışırken belirli hataların tekrarlandığını gördüm. Bunları paylaşmak istiyorum: 1. Okul araştırmasını çok geç başlatmak Dubai'ye taşınma kararı netleştikten sonra "sonra bakarız" yaklaşımı, en çok istenen okullarda yer bulamamakla sonuçlanabilir. Outstanding okulların bekleme listeleri 6–24 ay arasında uzanabilmektedir. 2. Yalnızca okul prestijine bakmak "En iyi okul" her zaman çocuğunuz için en doğru okul değildir. Akademik koçluk sürecimde çok prestijli okullarda mutsuz olan çocuklar ile daha mütevazı okullarda çiçek gibi açan çocuklar gördüm. Çocuğunuzun öğrenme stili, kişilik yapısı ve sosyal ihtiyaçları okul seçiminin ayrılmaz parçalarıdır. 3. Türkçe korunmasını ertelemek "Şimdilik İngilizceyi yerleştirsin, sonra Türkçeye döneriz" yaklaşımı neredeyse hiçbir zaman işe yaramaz. Dil korunması tutarlı bir süreç ister; daha sonra "geri dönmek" ileri yaşta çok daha zordur. İlk günden itibaren bilinçli bir Türkçe stratejisi oluşturun. 4. Sosyal entegrasyonu akademik hedefe feda etmek Özellikle okul değiştirme kararlarında bazı aileler çocuğun sosyal çevresini ve dostluklarını tamamen görmezden gelerek yalnızca akademik değerlendirme yapıyor. Bir çocuğun uzun vadeli mutluluğu ve akademik performansı, sağlıklı sosyal ilişkilerle doğrudan bağlantılıdır. Pratik Kaynaklar: Dubai'deki Türk Ailelerin Başvuracağı Yerler Topluluk Grupları Facebook, WhatsApp ve Instagram'daki "Dubai Türk Aileler", "Dubai Türk Expat" gibi gruplar, yeni taşınan aileler için değerli bir bilgi kaynağı ve sosyal ağdır. Bu gruplar aracılığıyla okul deneyimlerini paylaşan ailelerle bağlantı kurabilirsiniz. Dubai Türk Büyükelçiliği ve Konsolosluk Resmi belgeler, Türk vatandaşlık işlemleri ve eğitimle ilgili konularda Dubai'deki Türk Başkonsolosluğu bilgi sağlayabilir. Türkçe dil ve kültür eğitimi programları için de başvurulabilecek bir noktadır. KHDA Resmi Web Sitesi Okul seçiminde en güvenilir bağımsız kaynak olan KHDA okul denetim raporlarına khda.gov.ae üzerinden erişebilirsiniz. Okul adını aratarak son denetim raporunu indirebilirsiniz. Sonuç: Dubai'de Türk Çocuk Yetiştirmek Bilinçli Seçimler Gerektirir Dubai, Türk aileler için olağanüstü fırsatlar sunan bir şehirdir. Uluslararası eğitim kalitesi, çok kültürlü sosyal ortam, güvenli yaşam koşulları ve ekonomik imkânlar bu şehri pek çok Türk aile için cazip kılmaktadır. Ancak bu fırsatların gerçek bir değer yaratması için bilinçli seçimler gerekmektedir: doğru okul, doğru müfredat, Türkçenin aktif olarak korunması ve çocuğunuzun kültürel kimliğinin desteklenmesi. Yirmi yılı aşkın eğitim danışmanlığı deneyimimle şunu söyleyebilirim: Dubai'de başarılı bir eğitim yolculuğu çıkaran Türk çocuklar, destekleyici ve planlı bir aile ortamının ürünüdür. Okul önemlidir — ama ailenin bilinçli tavrı daha da kritiktir. Çocuğunuz için Dubai'de doğru okulu ve eğitim yolunu birlikte belirlemek istiyorsanız, ücretsiz bir görüşme için benimle iletişime geçebilirsiniz.
+Dubai'deki Türk Toplumu: Nerede, Ne Kadar? Dubai, dünya genelinde en kozmopolit şehirlerden biridir. Yaklaşık 3,5 milyon nüfusun %88'inden fazlası expatlardan oluşmaktadır. Türk toplumu bu mozaiğin önemli bir parçasını oluşturmaktadır. Türklerin Dubai'de yoğunlaştığı bölgeler arasında Jumeirah, Al Barsha, Arabian Ranches, Business Bay ve JVC (Jumeirah Village Circle) öne çıkmaktadır. Bu bölgelerde Türk restoranlar, Türk marketler, Türk topluluk grupları ve düzenli Türkçe etkinlikler bulmak mümkündür. Dubai'deki Türk topluluğu, kendi içinde çeşitli bölümlerden oluşur: iş dünyasında bağımsız girişimciler, büyük şirketlerin yöneticileri, serbest meslek sahipleri ve uluslararası kuruluşlarda çalışanlar. Bu çeşitlilik, Türk çocukların hem Türk hem de global sosyal çevrelerle temas halinde büyümesine imkân tanır. Dubai'de Türkçe Okul Var mı? Bu, bana en sık sorulan sorulardan biridir. Kısa yanıt: Türk devlet müfredatı uygulayan akredite bir Türk okulu Dubai'de bulunmamaktadır. Türkiye'deki MEB (Milli Eğitim Bakanlığı) müfredatını takip eden ve diploma geçerliliği olan bir okul Dubai'de yoktur. Bu, bazı Türk aileleri için şaşırtıcı bir gerçektir; özellikle Türkiye'ye kesin dönüş planı olan aileler için önemli bir değerlendirme unsurudur. Peki alternatifler nelerdir? Dubai'deki Türk aileler çocuklarını şu üç ana müfredattan birine kayıt ediyor: British müfredatı (GCSE/A-Level): En yaygın tercih. Türk çocuklar bu sistemde başarıyla uyum sağlıyor; İngiltere, Avustralya, BAE ve birçok Avrupa üniversitesiyle uyumlu. IB (International Baccalaureate): Giderek artan talep. Çok kültürlü aile yapısına ve uluslararası kariyer hedeflerine en uygun müfredat. Türkçe'yi IB Group 1 kapsamında okutma imkânı mevcuttur. Amerikan müfredatı (AP/SAT): ABD veya Kuzey Amerika üniversitelerini hedefleyen aileler için tercih edilir. Dubai'de GEMS DAA bu sistemin en güçlü temsilcisidir. Bu müfredatların ayrıntılı karşılaştırması için IB, A-Level ve Amerikan müfredatı karşılaştırması yazımı okuyabilirsiniz. Türk Aileler İçin Müfredat Seçimi: Hangi Durum Neyi Gerektirir? Türk aileler için müfredat seçimini belirleyen en kritik faktör uzun vadeli planlamadır. Üç farklı aile senaryosu üzerinden düşünelim: Senaryo A: Dubai'de uzun vadeli (5+ yıl) veya kalıcı yaşam planı Bu durumda IB veya British müfredatı en uygun seçenektir. Çocuğun akademik hayatı Dubai veya başka bir uluslararası sistemde şekillenecekse, en geniş üniversite geçerliliğine sahip müfredatı seçmek kritik önem taşır. IB Diploma, Harvard'dan Tokyo Üniversitesi'ne, ETH Zürich'ten NYU Abu Dhabi'ye kadar 5.000'den fazla kurumda tanınmaktadır. Senaryo B: 3–5 yıl Dubai, sonra Türkiye veya Avrupa Bu senaryo en karmaşık planlamayı gerektirir. Türkiye'ye dönüş hedefi varsa, çocuğun gelecekte YKS (Yükseköğretim Kurumları Sınavı) kapsamında Türkiye üniversitelerine başvurma ihtimali göz önünde bulundurulmalıdır. Bazı aileler bu hedefe yönelik olarak çocuğu British sistem altında eğitirken evde düzenli matematik ve Türkçe takviyesi yapıyor; bazıları ise IB sistemini tercih edip Türkiye'ye dönüş senaryosundan vazgeçiyor. Her iki yaklaşım da geçerli — önemli olan kararı bilinçli vermek. Senaryo C: 1–2 yıl geçici konaklama Bu durumda okul değiştirmenin yaratacağı akademik kopukluk en aza indirilmelidir. Çocuğun Türkiye'deki okul sistemine en yakın müfredat yapısına sahip bir okul seçmek adaptasyonu kolaylaştırır. Kısa süreli konaklama için British veya IB sistemi, Türkiye'ye dönüşte üniversite sınavı bağlantısı açısından en az zorlu geçişi sağlar. Türk Çocuklar İçin Dubai'de Okul Seçiminde Öne Çıkan Faktörler Yıllarca Türk ailelerle çalışırken şu faktörlerin okul seçimini en çok etkilediğini gözlemledim: 1. Türk Öğrenci Topluluğunun Varlığı Dubai'nin büyük uluslararası okullarında her zaman Türk öğrenci mevcuttur. Ancak bazı okullarda Türk topluluk diğerlerine göre çok daha büyüktür. DIA Emirates Hills, Nord Anglia International School ve JESS Dubai'de en fazla Türk öğrenciye ev sahipliği yapan okullar arasında sayılabilir. Türk öğrenci topluluğunun güçlü olması şu avantajları sağlar: çocuğun sosyal uyum sürecini hızlandırır, aile olarak sosyal bağ kurmanızı kolaylaştırır ve Türkçe iletişim ortamı yaratır. Öte yandan bazı aileler çocuğunun "yalnızca Türklerle" takılmasını endişeyle izliyor — bu gerçek bir risktir. Dengeli bir sosyal çevre için okul içi aktivite çeşitliliği önemlidir. 2. EAL Desteği Türkiye'deki Türkçe ağırlıklı okuldan gelen çocuklar için İngilizce akademik dil başlangıçta ciddi bir bariyer oluşturabilir. EAL (English as an Additional Language) desteği sunan okullar bu geçiş sürecini çok daha yönetilebilir kılar. Okul ziyaretinde mutlaka şunu sorun: "EAL desteği nasıl sunuluyor — sınıf içi destek mi, ayrı gruplar mı, bireysel program mı?" EAL desteğinin kalitesi okuldan okula büyük farklılık gösterebilir. 3. Akademik Güçlü Yanların Sürdürülmesi Türk eğitim sisteminden gelen çocuklar, özellikle matematik ve fen bilimlerinde, uluslararası akranlarının önünde başlayabilir. Bu avantajın değerlendirileceği bir okul ortamı seçmek önemlidir. Differentiation (farklılaştırılmış öğretim) kapasitesi güçlü olan okullar, zaten ileri seviyedeki öğrencileri yeterince zorlayabilir. 4. Türkçe Korunması İçin Okul Desteği IB müfredatı kapsamında Türkçe'yi dil A (ana dil) olarak seçmek bazı okullarda mümkündür. Bu seçenek hem Türkçe akademik okuryazarlığı hem de IB Diploma puanını destekler. Okul görüşmesinde "Language A: Turkish" seçeneğinin mevcut olup olmadığını mutlaka sorun. Dubai'de Türkçenin Korunması: Pratik Stratejiler Dubai'de büyüyen Türk çocukların karşılaştığı en yaygın dil dinamiği şudur: okulda ve sosyal hayatta İngilizce hızla baskın hale gelir; Türkçe ise ev dili olarak kalmaya başlar ve zamanla zayıflar. Pek çok Türk aileyle yaptığım görüşmelerde karşılaştığım tipik tablo: ilk yıl çocuk hâlâ akıcı Türkçe konuşuyor; üç yıl sonra Türkçe cümle yapısı bozuluyor, Türkçe kelime dağarcığı daralıyor; beş yıl sonra bazı çocuklar Türkçe okuyup yazamıyor. Bu süreç kaçınılmaz değildir — ama bilinçli çaba gerektirir. Evde Türkçe Ortamı Oluşturmak "Evde Türkçe konuşacağız" kararı çoğu zaman yeterli olmaz. Etkin bir strateji için: Bir ebeveyn, bir dil kuralı (OPOL): Her ebeveyn çocukla yalnızca kendi dilinde konuşur. Türk ebeveynler evde daima Türkçe kullanır. Türkçe dijital içerik: Çocuğun izlediği çizgi filmler, podcast'ler ve YouTube kanallarının bir kısmını Türkçeye ayırın. Türkçe okuma rutini: Haftada en az iki gece Türkçe kitap okuma alışkanlığı. Türkiye'deki yayınevlerinin Dubai'ye ulaşan seçenekleri veya e-kitap platformları bu konuda yardımcı olabilir. Türkçe yazma pratiği: Büyükanne-büyükbabaya düzenli mektup veya mesaj yazma. Bu hem yazma becerisi hem de aile bağını güçlendirir. Topluluk ve Sosyal Bağlar Üzerinden Türkçe Dubai'deki Türk topluluk grupları ve etkinliklerine katılın; çocuğunuzun Türkçe konuştuğu akran çevresi oluşmasını sağlayın. Türkiye ziyaretlerini düzenli yapın. Büyükanne ve büyükbabanın "tek iletişim kanalının" Türkçe olması, çocuk için güçlü bir motivasyon kaynağı oluşturur. Türk topluluk etkinliklerine düzenli katılım, çocuğun Türk kimliğini yaşayan bir şey olarak deneyimlemesini sağlar. Profesyonel Türkçe Dil Desteği Eğer çocuğunuzun Türkçesi gerilediyse veya ileri düzey Türkçe akademik yeterliliği hedefleniyorsa, online Türkçe dil dersleri değerli bir yatırımdır. Türkiye merkezli pek çok dil eğitmeni çocuklara yönelik online Türkçe dil programı sunmaktadır. Dubai'deki Türk Çocuklar: Kimlik ve Kültür "Üçüncü Kültür Çocukları" (Third Culture Kids – TCK) kavramı, birden fazla ülkede büyüyen çocukları tanımlar. Dubai'de büyüyen Türk çocuklar bu kategoriye girer: ne yalnızca Türk, ne yalnızca Emirati, ne de tamamen İngilizce kültürüne ait hissedebilirler. Bu kimlik karmaşası, özellikle ergenlik döneminde yoğunlaşabilir. "Ben Türk müyüm, Dubai'li miyim?" sorusu pek çok Türk genç tarafından dile getiriliyor. Bu soruyu bastırmak değil, onaylamak ve zenginleştirmek önemlidir: "Her iki kültürden de değerler taşıyorsun; bu bir eksik değil, çok büyük bir güç." Üçüncü Kültür Çocukları hakkında daha kapsamlı bir rehber için Üçüncü Kültür Çocukları (TCK) Rehberi yazımı inceleyebilirsiniz. Türk Ailelerin En Çok Tercih Ettiği Okullar: Gözlem Notları Danışmanlık pratiğimdeki gözlemlerime dayanarak, Dubai'deki Türk aileler arasında en sık gündeme gelen okulları şu şekilde özetleyebilirim: DIA Emirates Hills (IB) KHDA Outstanding, tam IB zinciri (PYP + MYP + Diploma). Türk ailelerin prestij odaklı tercihlerinin başında geliyor. Yüksek pass rate ve güçlü üniversite yerleştirme sicili. Dezavantaj: en yüksek ücret bandında ve bekleme listesi uzun. Nord Anglia International School (British/IB) KHDA Outstanding, IB Diploma + IGCSE seçeneği. Çok uluslu yapısı ve küçük sınıf gruplarıyla Türk aileler arasında çok olumlu geri bildirim alan bir okul. MIT ve Juilliard iş birlikleri sanat ve STEM meraklısı Türk çocuklar için ayrıca çekici. JESS — Jumeirah English Speaking School (British) KHDA Outstanding, IB PYP uygulaması, secondary'de British müfredatı. Jumeirah bölgesindeki Türk ailelerin önde gelen tercihlerinden. Sıcak topluluk ortamı ve köklü okul kültürü sık dile getirilen artılar. Kings' School Dubai ve Al Barsha (British) KHDA Outstanding. Türk aileler tarafından "topluluk hissi güçlü" olarak tanımlanan bu okul, küçük sınıfları ve öğrenciye bireysel yaklaşımıyla öne çıkıyor. Birden fazla Türk ailenin aynı okuldaki deneyimini paylaştığım için bu okulun gerçekten sıcak bir aile ortamı yarattığını söyleyebilirim. Repton School Dubai (British) KHDA Outstanding, İngiliz özel okul geleneğini Dubai'ye taşıyan köklü kurum. Akademik kalite ve öğrenci refahı dengesini önemseven Türk aileler için güçlü bir seçenek. Ücretler yüksek ama akademik çıktılar da buna paralel. Bu beş okulu — Repton, GEMS Wellington, Nord Anglia, JESS ve DIA'yı — müfredat, ücret ve öğrenci profiline göre karşılaştırmak için Dubai okul karşılaştırma rehberimizi okuyun. Türk Ailelerin Sık Yaptığı Hatalar Yıllarca Türk ailelerle çalışırken belirli hataların tekrarlandığını gördüm. Bunları paylaşmak istiyorum: 1. Okul araştırmasını çok geç başlatmak Dubai'ye taşınma kararı netleştikten sonra "sonra bakarız" yaklaşımı, en çok istenen okullarda yer bulamamakla sonuçlanabilir. Outstanding okulların bekleme listeleri 6–24 ay arasında uzanabilmektedir. 2. Yalnızca okul prestijine bakmak "En iyi okul" her zaman çocuğunuz için en doğru okul değildir. Akademik koçluk sürecimde çok prestijli okullarda mutsuz olan çocuklar ile daha mütevazı okullarda çiçek gibi açan çocuklar gördüm. Çocuğunuzun öğrenme stili, kişilik yapısı ve sosyal ihtiyaçları okul seçiminin ayrılmaz parçalarıdır. 3. Türkçe korunmasını ertelemek "Şimdilik İngilizceyi yerleştirsin, sonra Türkçeye döneriz" yaklaşımı neredeyse hiçbir zaman işe yaramaz. Dil korunması tutarlı bir süreç ister; daha sonra "geri dönmek" ileri yaşta çok daha zordur. İlk günden itibaren bilinçli bir Türkçe stratejisi oluşturun. 4. Sosyal entegrasyonu akademik hedefe feda etmek Özellikle okul değiştirme kararlarında bazı aileler çocuğun sosyal çevresini ve dostluklarını tamamen görmezden gelerek yalnızca akademik değerlendirme yapıyor. Bir çocuğun uzun vadeli mutluluğu ve akademik performansı, sağlıklı sosyal ilişkilerle doğrudan bağlantılıdır. Pratik Kaynaklar: Dubai'deki Türk Ailelerin Başvuracağı Yerler Topluluk Grupları Facebook, WhatsApp ve Instagram'daki "Dubai Türk Aileler", "Dubai Türk Expat" gibi gruplar, yeni taşınan aileler için değerli bir bilgi kaynağı ve sosyal ağdır. Bu gruplar aracılığıyla okul deneyimlerini paylaşan ailelerle bağlantı kurabilirsiniz. Türkiye Cumhuriyeti Dubai Başkonsolosluğu Resmi belgeler, Türk vatandaşlık işlemleri ve eğitimle ilgili konularda Dubai'deki Türk Başkonsolosluğu bilgi sağlayabilir. Türkçe dil ve kültür eğitimi programları için de başvurulabilecek bir noktadır. KHDA Resmi Web Sitesi Okul seçiminde en güvenilir bağımsız kaynak olan KHDA okul denetim raporlarına khda.gov.ae üzerinden erişebilirsiniz. Okul adını aratarak son denetim raporunu indirebilirsiniz. Sonuç: Dubai'de Türk Çocuk Yetiştirmek Bilinçli Seçimler Gerektirir Dubai, Türk aileler için olağanüstü fırsatlar sunan bir şehirdir. Uluslararası eğitim kalitesi, çok kültürlü sosyal ortam, güvenli yaşam koşulları ve ekonomik imkânlar bu şehri pek çok Türk aile için cazip kılmaktadır. Ancak bu fırsatların gerçek bir değer yaratması için bilinçli seçimler gerekmektedir: doğru okul, doğru müfredat, Türkçenin aktif olarak korunması ve çocuğunuzun kültürel kimliğinin desteklenmesi. Yirmi yılı aşkın eğitim danışmanlığı deneyimimle şunu söyleyebilirim: Dubai'de başarılı bir eğitim yolculuğu çıkaran Türk çocuklar, destekleyici ve planlı bir aile ortamının ürünüdür. Okul önemlidir — ama ailenin bilinçli tavrı daha da kritiktir. Çocuğunuz için Dubai'de doğru okulu ve eğitim yolunu birlikte belirlemek istiyorsanız, ücretsiz bir görüşme için benimle iletişime geçebilirsiniz.
 
 ---
 
@@ -20393,7 +20393,7 @@ GP diş hekimi, 5 yıl deneyim, maaş: 30.000 AED/ay + performans primi ~5.000 A
 
 ### Platformlar ve kanallar
 
-- DHA Jobs Portal (jobs.dha.gov.ae): Kamu sektörü pozisyonları için resmi başvuru kanalı.
+- DHA Jobs Portal (dha.gov.ae): Kamu sektörü pozisyonları için resmi başvuru kanalı.
 - LinkedIn: "Dubai doctor", "DHA specialist" veya "Dubai nurse" aramaları; büyük özel hastanelerin HR profilleri takip edilebilir.
 - Bayt.com: MENA bölgesinin en büyük iş platformu; sağlık ilanları için "Healthcare / Medical" kategorisi.
 - GulfTalent: Orta-üst kademe sağlık pozisyonları için uzman platform.
@@ -20695,7 +20695,7 @@ Senaryo 2 çocuklu, 4 kişilik aile içindir. Dubai okul ücretleri için ayrı 
 
 ### Teknoloji Odaklı Kanallar
 
-- DIFC FinTech Hive (fintechhive.ae): DIFC fintech ekosistemindeki iş ilanları ve ağ kurma etkinlikleri.
+- DIFC FinTech Hive: DIFC fintech ekosistemindeki iş ilanları ve ağ kurma etkinlikleri.
 - Area 2071 (area2071.ae): Dubai gelecek girişimleri platformu; startup kariyer ilanları.
 - GITEX Global (Ekim, Dubai): Yılın en büyük MENA teknoloji fuarı; ağ kurma ve şirket keşfi için eşsiz ortam.
 - Hays UAE, Michael Page UAE, Robert Half: Kıdemli teknoloji rolleri için işe alım danışmanlık firmaları.
@@ -21109,7 +21109,7 @@ Dubai Yatılı Okul Rehberi 2027: Ücretler ve Expat Aileler İçin Seçenekler
 
 Dubai yatılı okul Repton Dubai yatılı Dubai boarding school ücret 2026 BAE yatılı okul expat yatılı okul Dubai
 
-Hızlı Özet — Dubai'de Yatılı Eğitim: Dubai'de yatılı okul: Çok sınırlı — Repton School Dubai en köklü seçenek Repton yatılı ücreti: 66.500 AED/yıl (haftalık) veya 72.000 AED/yıl (tam), öğrenim ücretine ek Repton toplam yıllık maliyet: 123.000–175.000 AED (1.678.950–2.388.750 TL) BAE alternatifleri: Cranleigh Abu Dhabi, Brighton College Abu Dhabi İngiltere yatılı: 35.000–55.000 £/yıl (yaklaşık 160.000–250.000 AED) — 13+ öğrenciler için değerlendirin En uygun profil: Uzun seyahatli görev, ikiye bölünmüş aile ya da İngiltere üniversitesi hedefi olan aileler 1 AED = 13,65 TL (Ekim 2026)
+Hızlı Özet — Dubai'de Yatılı Eğitim: Dubai'de yatılı okul: Çok sınırlı — Repton School Dubai en köklü seçenek Repton yatılı ücreti: 66.500 AED/yıl (haftalık) veya 72.000 AED/yıl (tam), öğrenim ücretine ek Repton toplam yıllık maliyet: 123.000–175.000 AED (1.678.950–2.388.750 TL) BAE alternatifleri: Abu Dabi'de doğrulanmış yatılı okul yok İngiltere yatılı: 35.000–55.000 £/yıl (yaklaşık 160.000–250.000 AED) — 13+ öğrenciler için değerlendirin En uygun profil: Uzun seyahatli görev, ikiye bölünmüş aile ya da İngiltere üniversitesi hedefi olan aileler 1 AED = 13,65 TL (Ekim 2026)
 
 Özet Dubai'de eğitim büyük ölçüde gündüzlü bir okul modeline dayanmaktadır. Uluslararası okulların çoğu Pazartesi–Cuma arasında hizmet verir ve bölgede okul servisleri gelişmiştir. Bu nedenle yatılı seçenek sunan okul sayısı yok denecek kadar azdır: Dubai'nin tamamında Repton School, BAE genelinde ise yalnızca birkaç okul yatılı program yürütmektedir. Bu rehberde Dubai'de yatılı eğitimin ne anlama geldiğini, maliyetini ve aile koşullarınıza göre en mantıklı seçeneği ele alıyorum.
 
@@ -21148,14 +21148,7 @@ Repton Yatılı — Güçlü Yönler KHDA Outstanding (10 üst üste dönem) Kö
 
 ## Dubai Dışında BAE Yatılı Okul Seçenekleri
 
-Yatılı eğitim kesin bir gereklilikse ve Dubai seçenekleri yetersiz kalıyorsa, Abu Dabi'deki iki okul daha güçlü ve köklü yatılı topluluklara sahiptir.
-
-| Okul | Şehir | Müfredat | Yatılı Tipi | Yaklaşık Yatılı Ücreti |
-|---|---|---|---|---|
-| Cranleigh Abu Dhabi | Abu Dabi | İngiliz (IGCSE / A-Level) | Tam & haftalık | 70.000–85.000 AED/yıl |
-| Brighton College Abu Dhabi | Abu Dabi | İngiliz (IGCSE / A-Level) | Haftalık yatılı | 60.000–75.000 AED/yıl |
-
-Her iki okul da görece yenidir (Cranleigh 2014, Brighton College 2013 açılışı) ancak köklü yatılı topluluklar geliştirmiştir. Dubai–Abu Dabi mesafesi yaklaşık 90–120 dakika olduğundan hafta sonu ziyaretleri pratiktir. Her iki okul da IGCSE ve A-Level ile İngiliz müfredatı izlemektedir.
+Abu Dabi'de yatılı eğitim sunan bir okulu doğrulayamadık. Cranleigh Abu Dhabi ve Brighton College Abu Dhabi sıkça yatılı seçenek olarak anılır, ancak bağımsız okul rehberleri ikisini de gündüzlü okul olarak listeliyor. Planınızı buna göre yapmadan önce okula doğrudan sorun.
 
 
 ## Ne Zaman İngiltere Yatılı Okulunu Değerlendirmelisiniz?
@@ -21210,7 +21203,7 @@ MID-PAGE CTA
 
 ## Sık Sorulan Sorular
 
-Dubai'de tam yatılı okul var mı? Çok az. Repton School Dubai, emirlikteki en köklü yatılı programıdır ve haftalık ile tam yatılı seçenekler sunar. Öğrenim ücretine ek yatılı ücreti 66.500–72.000 AED/yıldır. Repton Dubai'de yatılı ücreti ne kadar? Haftalık yatılı 66.500 AED/yıl (907.725 TL), tam yatılı 72.000 AED/yıl (982.800 TL). Öğrenim ücreti (57.178–102.753 AED/yıl) buna dahil değildir. Toplam yıllık maliyet 123.000–175.000 AED arasındadır. Dubai yakınında BAE'de yatılı okul var mı? Evet. Abu Dabi'de Cranleigh Abu Dhabi ve Brighton College Abu Dhabi yatılı seçenek sunmaktadır. Dubai'ye mesafe ~90–120 dakikadır. Ne zaman İngiltere yatılı okulunu değerlendirmeliyim? Çocuğunuz 13+ yaşında ve İngiltere üniversitesini hedefliyorsa. İngiltere yatılı maliyeti yıllık 35.000–55.000 £ (160.000–250.000 AED) olup üniversite yerleştirme, pastoral altyapı ve sosyal ağ açısından BAE yatılıya kıyasla belirgin avantajlar sunar. Yatılı okula kaçıncı sınıfta başlanabilir? Repton Dubai, 7. Sınıf (11–12 yaş) itibarıyla yatılı öğrenci kabul eder. İngiltere yatılı okulları genellikle 9. Sınıf (13+ yaş) için tam yatılı kontenjan açmaktadır.
+Dubai'de tam yatılı okul var mı? Çok az. Repton School Dubai, emirlikteki en köklü yatılı programıdır ve haftalık ile tam yatılı seçenekler sunar. Öğrenim ücretine ek yatılı ücreti 66.500–72.000 AED/yıldır. Repton Dubai'de yatılı ücreti ne kadar? Haftalık yatılı 66.500 AED/yıl (907.725 TL), tam yatılı 72.000 AED/yıl (982.800 TL). Öğrenim ücreti (57.178–102.753 AED/yıl) buna dahil değildir. Toplam yıllık maliyet 123.000–175.000 AED arasındadır. Dubai yakınında BAE'de yatılı okul var mı? Abu Dabi'de yatılı eğitim sunan bir okulu doğrulayamadık. Cranleigh Abu Dhabi ve Brighton College Abu Dhabi sıkça yatılı seçenek olarak anılır, ancak bağımsız okul rehberleri ikisini de gündüzlü okul olarak listeliyor. Planınızı buna göre yapmadan önce okula doğrudan sorun. Ne zaman İngiltere yatılı okulunu değerlendirmeliyim? Çocuğunuz 13+ yaşında ve İngiltere üniversitesini hedefliyorsa. İngiltere yatılı maliyeti yıllık 35.000–55.000 £ (160.000–250.000 AED) olup üniversite yerleştirme, pastoral altyapı ve sosyal ağ açısından BAE yatılıya kıyasla belirgin avantajlar sunar. Yatılı okula kaçıncı sınıfta başlanabilir? Repton Dubai, 7. Sınıf (11–12 yaş) itibarıyla yatılı öğrenci kabul eder. İngiltere yatılı okulları genellikle 9. Sınıf (13+ yaş) için tam yatılı kontenjan açmaktadır.
 
 
 
@@ -23066,7 +23059,7 @@ DESS ve DESC, her ikisi de KHDA Outstanding notuna sahiptir — Dubai'nin 200'ü
 
 ## Ücretler 2026–27 (Yaklaşık)
 
-Ücret aralıkları mevcut verilere dayalı tahmini değerlerdir. Güncel rakamları karar vermeden önce mutlaka dess.ae ve desc.ae adreslerinden doğrulayınız. Kayıt ve kıyafet maliyetleri ayrıca talep edilir.
+Ücret aralıkları mevcut verilere dayalı tahmini değerlerdir. Güncel rakamları karar vermeden önce mutlaka dess.sch.ae adresinden doğrulayınız. Kayıt ve kıyafet maliyetleri ayrıca talep edilir.
 
 ## Müfredat ve Akademik Yol
 
@@ -23115,7 +23108,7 @@ Danışmanlık görüşmelerimizde DESS ve DESC, iki önceliği olan aileler sö
 - Erken başvurun: Özellikle DESS'teki bekleme listeleri, popüler yıl grupları için 1–2 yıla uzayabilir.
 - Değerlendirme: Yaşa uygun giriş değerlendirmesi; DESC'e Y7+ girişinde İngilizce ve matematik değerlendirmesi yapılır.
 - Öncelik: Mevcut öğrencilerin kardeşleri genellikle öncelikli değerlendirilir.
-- İletişim: DESS — dess.ae; DESC — desc.ae
+- İletişim: dess.sch.ae
 DESS ve DESC, ödevini yapmış ailelerle görüşmelerimizde tekrar tekrar gündeme gelir. Repton ve GEMS Wellington'a bakmışlar, KHDA Outstanding rozetini görmüşler, sonra DESS ve DESC'in de Outstanding olduğunu — ama yarı fiyata — keşfediyorlar. Kar amacı gütmeyen yapı yalnızca yasal bir ayrıntı değil: okulun kültürünü gerçekten değiştiriyor. Öğretmenler daha uzun kalıyor, kararlar ticari değil eğitimsel gerekçelerle alınıyor ve veliler kendilerini daha fazla dahil hissediyor. Doğru aile için — özellikle İngiliz müfredat yolunu ve topluluk duygusunu ön plana koyanlar için — bunlar gerçekten mükemmel okullardır. Dubai'nin en iyi okullarına genel bakış için tıklayın.
 Edualist'in kurucusu ve uluslararası eğitim danışmanı. TED İstanbul Koleji, ENKA Okulları ve IICS'de öğretmen, bölüm başkanı ve okul lideri olarak 20+ yıllık deneyim; kendi çocuklarını 5 ülkede uluslararası okullarda büyüttü.
 Özlem Çimen Hakkında →
@@ -23126,7 +23119,7 @@ Her iki okul da KHDA Outstanding notuna sahiptir. Bu, Dubai'deki 200'den fazla �
 
 ## DESS ve DESC ücretleri ne kadar?
 
-DESS (ilkokul) yıllık ücretleri yaklaşık 23.000–38.000 AED'dir. DESC (ortaokul ve lise) ücretleri yaklaşık 42.000–58.000 AED'dir. Repton aynı yıl grupları için 81.000–103.000 AED istemektedir. Güncel rakamları dess.ae ve desc.ae adreslerinden mutlaka doğrulayınız.
+DESS (ilkokul) yıllık ücretleri yaklaşık 23.000–38.000 AED'dir. DESC (ortaokul ve lise) ücretleri yaklaşık 42.000–58.000 AED'dir. Repton aynı yıl grupları için 81.000–103.000 AED istemektedir. Güncel rakamları dess.sch.ae adresinden mutlaka doğrulayınız.
 
 ## DESS ve DESC IB Diploma sunuyor mu?
 
@@ -24920,7 +24913,7 @@ GP diş hekimi, 5 yıl deneyim, maaş: 30.000 AED/ay + performans primi ~5.000 A
 
 ## Platformlar ve kanallar
 
-- DHA Jobs Portal (jobs.dha.gov.ae): Kamu sektörü pozisyonları için resmi başvuru kanalı.
+- DHA Jobs Portal (dha.gov.ae): Kamu sektörü pozisyonları için resmi başvuru kanalı.
 - LinkedIn: "Dubai doctor", "DHA specialist" veya "Dubai nurse" aramaları; büyük özel hastanelerin HR profilleri takip edilebilir.
 - Bayt.com: MENA bölgesinin en büyük iş platformu; sağlık ilanları için "Healthcare / Medical" kategorisi.
 - GulfTalent: Orta-üst kademe sağlık pozisyonları için uzman platform.
@@ -25030,7 +25023,7 @@ Senaryo 2 çocuklu, 4 kişilik aile içindir. Dubai okul ücretleri için ayrı 
 
 ## Teknoloji Odaklı Kanallar
 
-- DIFC FinTech Hive (fintechhive.ae): DIFC fintech ekosistemindeki iş ilanları ve ağ kurma etkinlikleri.
+- DIFC FinTech Hive: DIFC fintech ekosistemindeki iş ilanları ve ağ kurma etkinlikleri.
 - Area 2071 (area2071.ae): Dubai gelecek girişimleri platformu; startup kariyer ilanları.
 - GITEX Global (Ekim, Dubai): Yılın en büyük MENA teknoloji fuarı; ağ kurma ve şirket keşfi için eşsiz ortam.
 - Hays UAE, Michael Page UAE, Robert Half: Kıdemli teknoloji rolleri için işe alım danışmanlık firmaları.
@@ -26900,7 +26893,7 @@ Dubai'de Türk Aileler ve Okul Seçimi
 
 ## Dubai'de MEB onaylı Türk okulu var mı?
 
-Hayır. Dubai'de resmi anlamda MEB akreditasyonu olan bir Türk okulu bulunmamaktadır. Türkiye Büyükelçiliği bazı Türkçe destek imkânları sunuyor; birkaç özel kurum sınırlı sayıda öğrenciye Türkçe ders veriyor. Ama tam müfredat, tam okul — mevcut değil. Türk aileler çocuklarını KHDA denetimli uluslararası okullara kaydettiriyor.
+Hayır. Dubai'de resmi anlamda MEB akreditasyonu olan bir Türk okulu bulunmamaktadır. Türkçe ders imkânları için Türkiye'nin Dubai Başkonsolosluğu'na danışabilirsiniz; birkaç özel kurum sınırlı sayıda öğrenciye Türkçe ders veriyor. Ama tam müfredat, tam okul — mevcut değil. Türk aileler çocuklarını KHDA denetimli uluslararası okullara kaydettiriyor.
 
 ## Dubai'deki uluslararası okulda çocuğum Türkçesini kaybeder mi?
 
@@ -27180,7 +27173,7 @@ Updated: 2026-11-14
 - Dubai'de yatılı okul: Çok sınırlı — Repton School Dubai en köklü seçenek
 - Repton yatılı ücreti: 66.500 AED/yıl (haftalık) veya 72.000 AED/yıl (tam), öğrenim ücretine ek
 - Repton toplam yıllık maliyet: 123.000–175.000 AED (1.678.950–2.388.750 TL)
-- BAE alternatifleri: Cranleigh Abu Dhabi, Brighton College Abu Dhabi
+- BAE alternatifleri: Abu Dabi'de doğrulanmış yatılı okul yok
 - İngiltere yatılı: 35.000–55.000 £/yıl (yaklaşık 160.000–250.000 AED) — 13+ öğrenciler için değerlendirin
 - En uygun profil: Uzun seyahatli görev, ikiye bölünmüş aile ya da İngiltere üniversitesi hedefi olan aileler
 1 AED = 13,65 TL (Ekim 2026)
@@ -27215,8 +27208,7 @@ TL karşılığı (1 AED = 13,65 TL): Toplam yıllık maliyet yaklaşık 1.930.0
 
 ## Dubai Dışında BAE Yatılı Okul Seçenekleri
 
-Yatılı eğitim kesin bir gereklilikse ve Dubai seçenekleri yetersiz kalıyorsa, Abu Dabi'deki iki okul daha güçlü ve köklü yatılı topluluklara sahiptir.
-Her iki okul da görece yenidir (Cranleigh 2014, Brighton College 2013 açılışı) ancak köklü yatılı topluluklar geliştirmiştir. Dubai–Abu Dabi mesafesi yaklaşık 90–120 dakika olduğundan hafta sonu ziyaretleri pratiktir. Her iki okul da IGCSE ve A-Level ile İngiliz müfredatı izlemektedir.
+Abu Dabi'de yatılı eğitim sunan bir okulu doğrulayamadık. Cranleigh Abu Dhabi ve Brighton College Abu Dhabi sıkça yatılı seçenek olarak anılır, ancak bağımsız okul rehberleri ikisini de gündüzlü okul olarak listeliyor. Planınızı buna göre yapmadan önce okula doğrudan sorun.
 
 ## Ne Zaman İngiltere Yatılı Okulunu Değerlendirmelisiniz?
 
@@ -27247,7 +27239,7 @@ Dubai ve BAE'deki yatılı okul başvuruları genellikle gündüzlü başvurular
 Yatılı kontenjanlar gündüzlü yerlerden daha kısıtlı olduğundan en az 6–9 ay önceden başvurun. Repton Dubai yatılı kontenjanları özellikle rekabetçidir.
 Çok az. Repton School Dubai, emirlikteki en köklü yatılı programıdır ve haftalık ile tam yatılı seçenekler sunar. Öğrenim ücretine ek yatılı ücreti 66.500–72.000 AED/yıldır.
 Haftalık yatılı 66.500 AED/yıl (907.725 TL), tam yatılı 72.000 AED/yıl (982.800 TL). Öğrenim ücreti (57.178–102.753 AED/yıl) buna dahil değildir. Toplam yıllık maliyet 123.000–175.000 AED arasındadır.
-Evet. Abu Dabi'de Cranleigh Abu Dhabi ve Brighton College Abu Dhabi yatılı seçenek sunmaktadır. Dubai'ye mesafe ~90–120 dakikadır.
+Abu Dabi'de yatılı eğitim sunan bir okulu doğrulayamadık. Cranleigh Abu Dhabi ve Brighton College Abu Dhabi sıkça yatılı seçenek olarak anılır, ancak bağımsız okul rehberleri ikisini de gündüzlü okul olarak listeliyor. Planınızı buna göre yapmadan önce okula doğrudan sorun.
 Çocuğunuz 13+ yaşında ve İngiltere üniversitesini hedefliyorsa. İngiltere yatılı maliyeti yıllık 35.000–55.000 £ (160.000–250.000 AED) olup üniversite yerleştirme, pastoral altyapı ve sosyal ağ açısından BAE yatılıya kıyasla belirgin avantajlar sunar.
 Repton Dubai, 7. Sınıf (11–12 yaş) itibarıyla yatılı öğrenci kabul eder. İngiltere yatılı okulları genellikle 9. Sınıf (13+ yaş) için tam yatılı kontenjan açmaktadır.
 Dubai'nin En İyi 10 Okulu 2026
@@ -28336,7 +28328,7 @@ GWA özellikle şunlara uygun:
 - Erken başvuru yapın: GWA özellikle ilkokul giriş kademelerinde hızla dolmaktadır. Planlanan başlangıç tarihinizden çok önce kabul birimiyle iletişime geçin.
 - Değerlendirme: Yaşa uygun giriş değerlendirmesi; Y7 ve üzeri için akademik test ve mülakat süreci uygulanabilir.
 - İngilizce: Öğretim dili ağırlıklı olarak İngilizce olduğundan ortaöğretim kademesi için yeterli İngilizce düzeyi beklenmektedir.
-- İletişim: gemsworld.com
+- İletişim: gemsworldacademy-dubai.com
 GEMS World Academy hakkında soru soran ailelere her zaman şunu sorarım: "Çocuğunuzun daha önce IB tarzı öğrenme deneyimi var mı?" Yanıt evetse — başka bir okulda PYP, proje tabanlı öğrenme, öz yönelimli çalışma alışkanlığı — GWA büyük olasılıkla iyi bir seçimdir. Yanıt hayırsa ve çocuk son derece yapılandırılmış geleneksel bir müfredattan geliyorsa, MYP ve hatta PYP'e geçiş bir uyum dönemi gerektirebilir. IB bir felsefedir, yalnızca bir müfredat değil; GWA bunu tüm kademelerde eksiksiz uygular. Doğru çocuk için bu güçlü bir özellik. Dubai aileleri için IB okul seçim rehberimizi okuyun.
 Edualist'in kurucusu ve uluslararası eğitim danışmanı. TED İstanbul Koleji, ENKA Okulları ve IICS'de öğretmen, bölüm başkanı ve okul lideri olarak 20+ yıllık deneyim; kendi çocuklarını 5 ülkede uluslararası okullarda büyüttü.
 Özlem Çimen Hakkında →
@@ -28351,7 +28343,7 @@ GWA, tam bir IB World School'dur: Primary Years Programme (PYP, 3–11 yaş), Mi
 
 ## GEMS World Academy Dubai'nin ücretleri ne kadardır?
 
-Yıl grubuna göre yaklaşık AED 55.000–105.000 (yaklaşık 750.000–1.433.000 TL) arasındadır; IB Diploma yılları bu aralığın üst sınırındadır. Güncel ücretleri her zaman doğrudan gemsworld.com üzerinden teyit edin.
+Yıl grubuna göre yaklaşık AED 55.000–105.000 (yaklaşık 750.000–1.433.000 TL) arasındadır; IB Diploma yılları bu aralığın üst sınırındadır. Güncel ücretleri her zaman doğrudan gemsworldacademy-dubai.com üzerinden teyit edin.
 
 ## GEMS World Academy ile Dubai International Academy arasındaki fark nedir?
 
@@ -29311,10 +29303,10 @@ Bölge notu: Umm Hurair, Bur Dubai / Oud Metha aksında — Jumeirah veya Marina
 
 ## Başvuru ve Giriş Değerlendirmesi
 
-- Başvuru kanalı: Kings Academies online portal (kingsacademies.ae) üzerinden
+- Başvuru kanalı: kings-edu.com üzerinden
 - Giriş değerlendirmesi: Yaşa uygun akademik test; erken yıllar (EYFS/KS1) için informal gözlem ve oyun temelli değerlendirme
 - Secondary girişlerde: Academic test + okul referansları; Y7+ için İngilizce ve matematik yetkinlik değerlendirmesi
-- Bekleme listesi: Popüler kademelerde (özellikle Foundation ve Y1–Y3) bekleme listesi oluşabiliyor; güncel kontenjan için doğrudan admissions@kingsacademies.ae ile iletişime geçin
+- Bekleme listesi: Popüler kademelerde (özellikle Foundation ve Y1–Y3) bekleme listesi oluşabiliyor; güncel kontenjan için doğrudan okulla iletişime geçin
 - Başvuru zamanlaması: Kayıt açılışı genellikle bir önceki yılın Ocak–Mart döneminde başlar
 Başvuru sürecinin tüm adımları için Dubai okul başvurusu rehberimize ve belge onay süreçleri için Dubai okul kaydı rehberimize bakabilirsiniz.
 Kings' School, danışmanlık sürecimde en sık "size göre hangi okul?" sorusunun cevabı olarak karşıma çıkan okulların başında geliyor. Büyük isimlerden etkilenen aileler için Repton veya GEMS Wellington'ı önce düşünmek doğal — ama aile ziyaret yaptıktan sonra Kings'in sıcaklığının nasıl fark yarattığını fark ediyorlar. Eğer çocuğunuz yurt dışı okul deneyimine yeni başlıyorsa ve "tutunma" hem akademik hem duygusal olarak kritikse, Kings' güçlü bir başlangıç noktasıdır.
@@ -29368,7 +29360,7 @@ Köklü Türk veli topluluğu, yeni gelen ailelere hızlı adaptasyon desteği s
 
 ## Kings' School Dubai'ye başvuru nasıl yapılır?
 
-Başvurular kingsacademies.ae üzerinden online yapılmaktadır. Popüler kademelerde bekleme listesi oluşabilmektedir; en güncel kontenjan bilgisi için admissions@kingsacademies.ae ile iletişime geçin.
+Başvurular kings-edu.com üzerinden online yapılmaktadır. Popüler kademelerde bekleme listesi oluşabilmektedir; en güncel kontenjan bilgisi için okulla iletişime geçin.
 
 ## Kings' School Dubai'nin veli memnuniyeti nasıl?
 
@@ -29376,7 +29368,7 @@ WhichSchoolAdvisor'da 4.2/5 puan ve %86 tavsiye oranı. Özellikle öğretmen ka
 
 ## Kings' School Dubai dışında başka Kings' kampüsü var mı?
 
-Evet. Kings Academies grubunun Dubai'de Umm Hurair ve Al Barsha kampüsleri mevcuttur. Grup, BAE'de başka emirliklerde de okullar işletmektedir. Dubai'deki iki kampüsün her ikisi de kapsam ve yaş aralığı bakımından birbirinden farklıdır.
+Evet. Kings' grubunun Dubai'de Umm Hurair ve Al Barsha kampüsleri mevcuttur. Grup, BAE'de başka emirliklerde de okullar işletmektedir. Dubai'deki iki kampüsün her ikisi de kapsam ve yaş aralığı bakımından birbirinden farklıdır.
 
 ## Kings' doğru seçim mi? Birlikte değerlendirelim.
 
@@ -29711,7 +29703,7 @@ Türk aileler içindeki referans ağları konusunda: Nord Anglia, Kings' veya JE
 
 - Başvuru kanalı: Nord Anglia Dubai admissions portalı — nordanglia.com/dubai üzerinden
 - Giriş değerlendirmesi: Yaşa uygun akademik test; EYFS için informal gözlem; Secondary girişlerde İngilizce + Matematik testi ve okul referansı
-- Bekleme listesi: Popüler kademelerde bekleme oluşabiliyor; en güncel bilgi için admissions@naisduabi.com ile iletişime geçin
+- Bekleme listesi: Popüler kademelerde bekleme oluşabiliyor; en güncel bilgi için nordangliaeducation.com/nas-dubai üzerinden okulla iletişime geçin
 - Post-16 başvurusu: Year 11 sonuçları ve okul başarı geçmişi değerlendirme kriterleri arasında
 - Zamanlama: Bir sonraki yıl için başvurular genellikle Ocak–Mart döneminde başlar
 Başvuru adımları için Dubai okul başvurusu rehberimize , belge onayları için Dubai okul kaydı rehberimize bakabilirsiniz.
@@ -30026,7 +30018,7 @@ Raffles özellikle şunlara çok uygun:
 - Erken başvuru yapın: Daha küçük bir okul olarak Raffles hızla dolmaktadır. Planlanan başlangıç tarihinizden çok önce kabul birimiyle iletişime geçin.
 - Değerlendirme: Tüm yıl gruplarında yaşa uygun giriş değerlendirmesi; ortaöğretim kademesi için akademik test uygulanmaktadır.
 - IB dışı geçmiş: MYP kademesine IB dışı müfredattan gelen öğrenciler başarıyla geçiş yapabilir; ancak yaklaşık bir dönemlik uyum süreci bekleyebilirler. Okulun kabul ekibi belirli hazırlık önerileri konusunda yönlendirebilir.
-- İletişim: rafflesworldacademy.com
+- İletişim: rwadubai.com
 Raffles, bir aile tam IB programını istediğinde, araştırmasını yapmış olduğunda ve "ama çok büyük bir yer istemiyoruz" demeye devam ettiğinde önerdiğim okuldur. Bağımsız yapı kültürü gerçek anlamda değiştirir — Raffles'taki kararlar, 60 okul genelinde optimizasyon yapan bir bölge yönetim ekibi tarafından değil, eğitimi önemseyen insanlar tarafından alınır. Jumeirah / Umm Suqeim koridorundaki IB kararlı aileler için çoğunlukla en iyi yanıt budur. IB sonuçları kendi kendine konuşur, topluluk atmosferi ise hem zincir okulları hem de Raffles'ı deneyimlemiş veliler tarafından sürekli güçlü bir özellik olarak öne çıkarılır. Dubai aileleri için tam IB okul seçim rehberimize bakın.
 Edualist'in kurucusu ve uluslararası eğitim danışmanı. TED İstanbul Koleji, ENKA Okulları ve IICS'de öğretmen, bölüm başkanı ve okul lideri olarak 20+ yıllık deneyim; kendi çocuklarını 5 ülkede uluslararası okullarda büyüttü.
 Özlem Çimen Hakkında →
@@ -30041,7 +30033,7 @@ Raffles, tam bir IB World School'dur: Primary Years Programme (PYP, 3–11 yaş)
 
 ## Raffles World Academy Dubai'nin ücretleri ne kadardır?
 
-Yıl grubuna göre yaklaşık AED 48.000–90.000 (yaklaşık 655.000–1.228.000 TL) arasındadır. Raffles, benzer IB kalitesini genellikle GEMS World Academy'nin biraz altında bir fiyatla sunar. Güncel ücretleri rafflesworldacademy.com üzerinden teyit edin.
+Yıl grubuna göre yaklaşık AED 48.000–90.000 (yaklaşık 655.000–1.228.000 TL) arasındadır. Raffles, benzer IB kalitesini genellikle GEMS World Academy'nin biraz altında bir fiyatla sunar. Güncel ücretleri rwadubai.com üzerinden teyit edin.
 
 ## Raffles GEMS World Academy ile nasıl karşılaştırılır?
 
@@ -30326,7 +30318,7 @@ Safa'yı önermediğim profiller: Geniş ders dışı etkinlik çeşitliliği ar
 
 Safa Community School, Kings' ve JESS ile birlikte Türk ve Orta Doğu kökenli expat aileler arasında en yüksek referans oranına sahip okullardandır. Bu bir tesadüf değil: küçük topluluk ortamı, sıcak öğretmen-veli ilişkisi ve kişisel ilgi, özellikle yurt dışına ilk geçiş yapan ailelerin aradığı kaliteyle örtüşüyor.
 EAL (İngilizce Ek Dil) desteği mevcuttur ve küçük sınıf yapısı sayesinde bireysel EAL desteğ i daha kolay uygulanabilmektedir. EAL desteğini ve çocuğunuzun gerçek akademik seviyesini değerlendirme konusunda rehberlerimize bakabilirsiniz.
-- Başvuru kanalı: safaschool.ae — admissions bölümü
+- Başvuru kanalı: safacommunityschool.com — admissions bölümü
 - Giriş değerlendirmesi: Yaşa uygun akademik test; EYFS için informal gözlem
 - Bekleme listesi: Popüler kademelerde oluşuyor — erken başvuru önemli
 - Zamanlama: Bir sonraki yıl için başvurular genellikle Ocak–Mart arasında açılıyor
@@ -30378,7 +30370,7 @@ Her ikisi de KHDA Outstanding ve Türk aileler arasında çok referans görüyor
 
 ## Safa Community School'a başvurusu nasıl yapılır?
 
-safaschool.ae üzerinden başvurulur. Yaşa uygun giriş değerlendirmesi var; popüler kademelerde bekleme listesi oluşabiliyor. Bir sonraki yıl için başvurular Ocak–Mart arasında açılıyor.
+safacommunityschool.com üzerinden başvurulur. Yaşa uygun giriş değerlendirmesi var; popüler kademelerde bekleme listesi oluşabiliyor. Bir sonraki yıl için başvurular Ocak–Mart arasında açılıyor.
 
 ## Safa Community School Türk Ailelerin Gözünden: Ne Beklemeli?
 

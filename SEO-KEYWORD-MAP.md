@@ -276,6 +276,10 @@
 | 2026-12-23 | TR pages sitewide | Dubai / Abu Dhabi | Asset path fix | Relative CSS, image and script paths broken by the /tr/ migration | Root-absolute paths; remaining dead internal links repointed | No keyword changes |
 | 2026-12-23 | About, Dubai, Abu Dhabi, consulting and coaching pages (TR + EN) | Dubai / Abu Dhabi | Fact correction | ~100 / 100+ families, 47 reviews, IICS in Dubai | 68 families, 94 students placed, 6 reviews, IICS in Istanbul plus two years working in Dubai | Founder confirmed; no keyword changes |
 | 2026-12-23 | SEN guides (TR + EN) and articles mentioning family numbers | Dubai / UAE | Content correction | Advice to disclose after acceptance; "hundreds of families" | Share needs before accepting a place; "dozens of families" | Wording approved; no keyword changes |
+| 2026-12-23 | 76 salary, fee, cost and school review articles (TR + EN) | Dubai / Abu Dhabi | Source links | No or few official sources | Official sources box: school fee pages, KHDA, ADEK, MOHRE | No keyword changes |
+| 2026-12-23 | University placement, boarding, Turkish school and Turkish families guides (TR + EN), plus Abu Dhabi schools (TR) | Dubai / Abu Dhabi | Fact correction | Brighton College Dubai and Jumeirah College listed as IB; Abu Dhabi boarding; Turkish "embassy" in Dubai | A-Level schools; boarding unconfirmed; Consulate General in Dubai | Boarding guide meta descriptions updated |
+| 2026-12-23 | FAQ pages sitewide | Dubai / Abu Dhabi | FAQ update | Schema questions or answers differed from visible FAQ | Schema matches visible FAQ | No keyword changes |
+| 2026-12-23 | School reviews and pages with missing images | Dubai | Link and asset fixes | Non-existent school web and email addresses; missing thumbnails and fonts | Verified school websites; existing thumbnails and fonts | No keyword changes |
 
 ---
 
