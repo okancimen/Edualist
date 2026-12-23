@@ -293,6 +293,7 @@
 | 2026-12-23 | Six merged Turkish articles (/tr/blog/): dubai-okul-karsilastirma, bae-uluslararasi-okul-rehberi, cocugunuz-yurt-disinda-okumaya-hazir-mi, cocugum-ingilizce-ogrenemiyor, gelecekte-hangi-meslekler-onem-kazanacak, cocuklar-icin-gelecek-becerileri | Dubai / Abu Dhabi | Redirect | Live again after the /tr/ move | 301 to the articles they were merged into | Listing cards and internal links updated; generic /blog/ rule must stay below the specific rules |
 | 2026-12-23 | Old /blog/ addresses | Dubai | 404 fix | 9 addresses gave 404 after the /tr/ move | 301 to the right page | Same rule-order cause |
 | 2026-12-23 | Sitemap, hreflang, internal links | Dubai / Abu Dhabi | Clean-up | llms files in sitemap; links to redirected pages; three EN pages paired with merged TR pages | Removed, updated, unpaired | About 35 articles now link to rarely linked pages |
+| 2026-12-23 | All TR/EN pairs, sitemap.xml, /abu-dhabi/ | Dubai / Abu Dhabi | hreflang and sitemap | x-default differed within pairs; sitemap language data differed from pages | x-default is the TR page on every pair; sitemap matches pages; /abu-dhabi/ 301 to /tr/abu-dhabi/ | lastmod updated for pages whose main content changed |
 
 ---
 

@@ -254,6 +254,9 @@ ErrorDocument 404 /404.html
   RewriteRule ^blog/([^/]+)(/index\.html)?/?$ /tr/blog/$1/ [R=301,L]
   RewriteRule ^blog(/index\.html)?/?$ /tr/blog/ [R=301,L]
 
+  # Bare /abu-dhabi/ → Turkish Abu Dhabi page (same as /dubai/)
+  RewriteRule ^abu-dhabi/?$ https://www.edualist.com/tr/abu-dhabi/ [R=301,L]
+
   # Catch-all: bare /{slug}/ → /tr/blog/{slug}/ when that blog directory exists on disk.
   # Covers all current and future TR blog posts without individual rules.
   # Must come before the trailing-slash rule so it fires first.

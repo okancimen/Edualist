@@ -39,6 +39,7 @@ URLS = [
     "https://www.edualist.com/tr/",
     "https://www.edualist.com/en/",
     "https://www.edualist.com/tr/dubai/",
+    "https://www.edualist.com/dubai/",  # eski adres — Google 301 yönlendirmesini görsün
     "https://www.edualist.com/tr/abu-dhabi/",
     "https://www.edualist.com/en/abu-dhabi/",
     "https://www.edualist.com/en/dubai/",
