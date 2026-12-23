@@ -35,7 +35,7 @@ function sourceBlock($input) {
         'first_landing' => 'Ilk giris sayfasi', 'first_source' => 'Ilk kaynak', 'cta' => 'Tiklanan buton', 'package' => 'Paket',
     ];
     $a   = isset($input['attribution']) && is_array($input['attribution']) ? $input['attribution'] : [];
-    $out = "\n\n--- Kayit bilgisi ---\nLead ID: ED-" . date('ymd') . '-' . strtoupper(bin2hex(random_bytes(3)));
+    $out = "\n\n--- Kayit bilgisi ---\nLead ID: ED-" . date('ymd') . '-' . strtoupper(substr(md5(uniqid(mt_rand(), true)), 0, 6));
     foreach ($labels as $key => $label) {
         if (!isset($a[$key]) || !is_string($a[$key]) || $a[$key] === '') { continue; }
         $out .= "\n$label: " . substr(preg_replace('~[^\w ./\-]~', '', $a[$key]), 0, 120);
