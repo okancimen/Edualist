@@ -7793,7 +7793,7 @@ Updated: 2026-06-25
 
           
             Özet
-            Dubai'ye taşınmayı düşünen Türk aileler için en sık sorulan soru: "Aylık ne harcarsınız?" Bu yazıda kira, okul, market, ulaşım, sağlık ve faturalar dahil üç farklı aile senaryosunu gerçek 2026 rakamlarıyla karşılaştırıyoruz. Kısa cevap: 2 çocuklu orta segment bir aile için 22.000–32.000 AED/ay (278.000–405.000 TL) — ama vergisiz maaş avantajı bu rakamı beklenenden çok daha erişilebilir kılıyor.
+            Dubai'ye taşınmayı düşünen Türk aileler için en sık sorulan soru: "Aylık ne harcarsınız?" Bu yazıda kira, okul, market, ulaşım, sağlık ve faturalar dahil üç farklı aile senaryosunu gerçek 2026 rakamlarıyla karşılaştırıyoruz. Kısa cevap: 2 çocuklu orta segment bir aile için 22.000–32.000 AED/ay (300.000–437.000 TL) — ama vergisiz maaş avantajı bu rakamı beklenenden çok daha erişilebilir kılıyor.
 
           
 
@@ -7823,11 +7823,11 @@ Updated: 2026-06-25
               
             
             
-              JVC, DSO, Al Barsha2+180.000–100.0006.600–8.300 AED83.000–105.000
-              JVC, JLT, Motor City3+1110.000–140.0009.200–11.700 AED116.000–148.000
-              Jumeirah, Arabian Ranches3+1 villa/apt155.000–195.00012.900–16.300 AED163.000–206.000
-              Emirates Hills, MeadowsVilla220.000–350.00018.300–29.200 AED231.000–369.000
-              Palm JumeirahVilla / Penthouse350.000+29.200+ AED369.000+
+              JVC, DSO, Al Barsha2+180.000–100.0006.600–8.300 AED90.000–113.000
+              JVC, JLT, Motor City3+1110.000–140.0009.200–11.700 AED126.000–160.000
+              Jumeirah, Arabian Ranches3+1 villa/apt155.000–195.00012.900–16.300 AED176.000–222.000
+              Emirates Hills, MeadowsVilla220.000–350.00018.300–29.200 AED250.000–399.000
+              Palm JumeirahVilla / Penthouse350.000+29.200+ AED399.000+
             
           
           
@@ -7851,15 +7851,15 @@ Updated: 2026-06-25
               
             
             
-              KHDA Acceptable / Good18.000–35.0001.500–2.900 AED228.000–443.000
-              KHDA Very Good35.000–55.0002.900–4.600 AED443.000–696.000
-              KHDA Outstanding55.000–90.0004.600–7.500 AED696.000–1.139.000
+              KHDA Acceptable / Good18.000–35.0001.500–2.900 AED246.000–478.000
+              KHDA Very Good35.000–55.0002.900–4.600 AED478.000–751.000
+              KHDA Outstanding55.000–90.0004.600–7.500 AED751.000–1.229.000
               Premium IB (DIA, GEMS Wellington)80.000–105.0006.700–8.800 AED1.012.000–1.328.000
             
           
           
 
-          Ücretler genellikle 3 dönemde ödenir (Eylül, Ocak, Nisan). KHDA, okulların yıllık artış oranını denetim notu ile sınırlar — Outstanding okullarda artış genellikle %3–5 ile kısıtlıdır.
+          Ücretler genellikle 3 dönemde ödenir (Eylül, Ocak, Nisan). Okulların ücretlerini artırıp artıramayacağına her yıl KHDA karar verir. 2026–2027 için Dubai'deki özel okullarda öğrenim ücreti artışı olmayacağını duyurdu. Servis, üniforma ve gezi gibi ek giderler bu kararın dışındadır.
 
           
 
@@ -7975,7 +7975,7 @@ Updated: 2026-06-25
               DEWA + internet900 AED1.500 AED2.500 AED
               Eğlence / giyim / diğer1.000 AED2.000 AED4.000 AED
               TOPLAM18.700 AED32.000 AED50.500 AED
-              ≈ TL/ay236.000 TL405.000 TL639.000 TL
+              ≈ TL/ay255.000 TL437.000 TL689.000 TL
             
           
           
@@ -7988,14 +7988,14 @@ Updated: 2026-06-25
 
 ## 8. Vergisiz Maaş: Rakamların Arkasındaki Gerçek
 
-          Bu tabloya bakıp "orta segment 405.000 TL/ay çok yüksek" diyebilirsiniz. Ama bir an için vergi hesabını yapın.
+          Bu tabloya bakıp "orta segment 437.000 TL/ay çok yüksek" diyebilirsiniz. Ama bir an için vergi hesabını yapın.
 
-          Türkiye'de 405.000 TL/ay harcayabilmek için ne kadar brüt kazanmanız gerekiyor? Gelir vergisi, SGK ve damga vergisi sonrasında net 405.000 TL için brüt yaklaşık 600.000–650.000 TL kazanmanız şart.
+          Türkiye'de 437.000 TL/ay harcayabilmek için ne kadar brüt kazanmanız gerekiyor? Gelir vergisi, SGK ve damga vergisi sonrasında net 437.000 TL için brüt yaklaşık 625.000–670.000 TL kazanmanız şart.
 
           Dubai'de 32.000 AED/ay harcamak için ne kadar kazanmanız gerekiyor? Tam olarak 32.000 AED. Çünkü gelir vergisi sıfır. Kazandığınızın tamamı net.
 
           
-            Reel maliyet karşılaştırması: Orta segment Dubai yaşamı için ihtiyacınız olan brüt maaş Türkiye'deki muadilinin yaklaşık %50'si — sadece vergisizlik sayesinde. Üstelik TL enflasyonundan bağımsız, AED bazında sabit bir bütçeyle yaşıyorsunuz.
+            Reel maliyet karşılaştırması: Orta segment Dubai yaşamı için ihtiyacınız olan brüt maaş Türkiye'deki muadilinin yaklaşık üçte ikisi — sadece vergisizlik sayesinde. Üstelik TL enflasyonundan bağımsız, AED bazında sabit bir bütçeyle yaşıyorsunuz.
           
 
           
