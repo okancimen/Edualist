@@ -83,7 +83,8 @@
 | Best schools in Abu Dhabi | /en/blog/abu-dhabi-international-schools/ | EN | Needs improvement |
 | Dubai vs Abu Dhabi schools | /en/blog/dubai-vs-abu-dhabi-cost-of-living/ | EN | Needs improvement |
 | KHDA school ratings | /en/blog/what-is-a-khda-rating/ | EN | Optimised |
-| Dubai school admissions process | /en/blog/dubai-school-registration/ | EN | Optimised |
+| Dubai school admissions / how to apply | /en/blog/how-to-apply-dubai-school/ | EN | Optimised |
+| Dubai school registration (KHDA steps, timeline) | /en/blog/dubai-school-registration/ | EN | Optimised |
 | Dubai IB schools | /en/blog/dubai-ib-school-selection/ | EN | Optimised |
 | International school consultant | /en/international-school-consulting/ | EN | Needs improvement |
 | Academic coaching Dubai | /en/academic-coaching/ | EN | Optimised |
@@ -96,7 +97,7 @@
 
 | URL | Language | Geography | Primary Keyword | Secondary Keywords | Intent | Cluster | Priority | Status |
 |---|---|---|---|---|---|---|---|---|
-| / | TR | UAE | BAE okul danışmanlığı | Dubai okul danışmanlığı, Abu Dhabi okul danışmanlığı, BAE eğitim danışmanlığı, Türk eğitim danışmanı | Commercial | — | P1 | Optimised 2026-12-21 |
+| /tr/ | TR | UAE | BAE okul danışmanlığı | Dubai okul danışmanlığı, Abu Dhabi okul danışmanlığı, BAE eğitim danışmanlığı, Türk eğitim danışmanı | Commercial | — | P1 | Optimised 2026-12-21 |
 | /tr/ | TR | UAE | BAE okul danışmanlığı | Dubai okul danışmanlığı, Abu Dhabi okul danışmanlığı | Commercial | — | P1 | Optimised 2026-12-21 |
 | /en/ | EN | UAE | UAE school admissions consultant | Dubai school consultancy, Abu Dhabi school consultancy, UAE school placement | Commercial | — | P1 | Optimised 2026-12-21 |
 | /tr/dubai/ | TR | Dubai | Dubai okul danışmanlığı | Dubai okul kayıt danışmanlığı, Dubai KHDA, Dubai uluslararası okul, Dubai Türkçe danışmanlık | Commercial | — | P1 | Optimised 2026-12-21 |
@@ -165,7 +166,8 @@
 | URL | Primary Keyword | Secondary Keywords | Intent | Cluster | Priority | Status |
 |---|---|---|---|---|---|---|
 | /en/blog/dubai-school-fees-2026/ | Dubai school fees 2026 | Dubai tuition costs, school fee comparison | Informational | E (Fees) | P2 | Optimised |
-| /en/blog/dubai-school-registration/ | Dubai school registration | Admissions process, required documents | Informational | B (Admissions) | P2 | Optimised |
+| /en/blog/dubai-school-registration/ | Dubai school registration | KHDA registration steps, when to start, waiting lists | Informational | B (Admissions) | P2 | Optimised |
+| /en/blog/how-to-apply-dubai-school/ | Dubai school admissions | How to apply, application form, assessment day, offer | Informational | B (Admissions) | P2 | Optimised |
 | /en/blog/dubai-khda-outstanding-schools/ | KHDA Outstanding schools Dubai | Best schools Dubai, KHDA ratings | Informational | E (Ratings) | P3 | Optimised |
 | /en/blog/dubai-international-schools-khda-fees-2026/ | Dubai international schools KHDA fees | KHDA rating guide, school comparison | Informational | E (Fees/Ratings) | P2 | Optimised |
 | /en/blog/dubai-ib-school-selection/ | Choosing an IB school in Dubai | IB schools Dubai, IB vs British curriculum | Informational | C (Curricula) | P3 | Optimised |
@@ -283,6 +285,11 @@
 | 2026-12-23 | 16 Dubai school reviews (TR + EN) | Dubai | Fee correction | — | — | Fee tables, summaries, FAQs and descriptions now use the schools' own published fees (GEMS World Academy and Jumeirah College: 2025–26) |
 | 2026-12-23 | Fee, comparison and relocation articles, blog cards, llms files (TR + EN) | Dubai | Fee correction | — | — | One official range per school; TL at 13.65; false comparisons removed |
 | 2026-12-23 | GEMS Founders and Safa reviews (TR + EN) | Dubai | Fact correction | GEMS Founders School Dubai 2026: Fees, AP Programme & Expat… | GEMS Founders School Dubai 2026: Fees, KHDA & Expat Guide | Founders is a British school rated Very Good, not American with AP; Safa has its own sixth form |
+| 2026-12-23 | Turkish homepage | UAE | Canonical | / as canonical; / served Turkish content | /tr/ is the only canonical Turkish homepage; / is a language router (302) | Canonical, hreflang, sitemap, breadcrumbs and logo links aligned. Do not switch back |
+| 2026-12-23 | Footer sitewide (TR + EN) | Dubai / Abu Dhabi | Internal links | Few links to city pages | Links to both city consultancy pages | 24 articles also link to service pages in the text |
+| 2026-12-23 | 102 articles (TR + EN) | Dubai / Abu Dhabi | Title and description | Titles or descriptions cut off with "…" | Complete titles (max 60) and descriptions (max 160) | Includes high-impression pages: holidays, fees, IB scores, Robert Koleji, international school |
+| 2026-12-23 | /en/blog/how-to-apply-dubai-school/ and /en/blog/dubai-school-registration/ | Dubai | Keyword separation | Both targeted admissions | First owns "admissions / how to apply"; second owns "registration, KHDA steps, timeline" | Pages link to each other |
+| 2026-12-23 | /tr/blog/robert-kolej-ucreti-2026/ | Türkiye / Dubai | Fact correction | 2026-27 prices labelled 2027-28 | Labelled 2026-27 | Title now leads with "fiyatı" |
 
 ---
 
@@ -294,7 +301,7 @@
 |---|---|---|---|---|---|---|---|---|---|
 | Dubai okul danışmanlığı | /tr/dubai/ | AE, TR | TR | — | — | — | — | Requires GSC data | Monitor |
 | Abu Dhabi okul danışmanlığı | /tr/abu-dhabi/ | AE | TR | — | — | — | — | Requires GSC data | New page — build authority |
-| BAE okul danışmanlığı | / | AE, TR | TR | — | — | — | — | Requires GSC data | Monitor |
+| BAE okul danışmanlığı | /tr/ | AE, TR | TR | — | — | — | — | Requires GSC data | Monitor |
 | Dubai school admissions consultant | /en/dubai/ | AE, GB | EN | — | — | — | — | Requires GSC data | Monitor |
 | Abu Dhabi school admissions consultant | /en/abu-dhabi/ | AE, GB | EN | — | — | — | — | Requires GSC data | New page — build authority |
 | UAE school admissions consultant | /en/ | AE, GB | EN | — | — | — | — | Requires GSC data | Monitor |

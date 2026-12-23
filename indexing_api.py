@@ -115,7 +115,7 @@ URLS = [
     "https://www.edualist.com/tr/blog/turkiye-dubai-okul-ucreti-karsilastirma/",
 
     # 23 Aralık 2026 — TR stil/görsel yolu düzeltmesi, görünür SSS, kurucu bilgileri ve SEN tavsiyesi güncellemesi
-    "https://www.edualist.com/",
+    "https://www.edualist.com/tr/",
     "https://www.edualist.com/en/about/",
     "https://www.edualist.com/en/abu-dhabi/",
     "https://www.edualist.com/en/academic-coaching/",
@@ -309,7 +309,7 @@ URLS = [
     "https://www.edualist.com/en/international-school-consulting/",
 
     # 21 Aralık 2026 — Section 1 SEO: canonical / → TR root, hreflang parity, blog badge fix
-    "https://www.edualist.com/",
+    "https://www.edualist.com/tr/",
     "https://www.edualist.com/tr/",
 
     # 21 Aralık 2026 — /en/eduentry/ new landing page
@@ -339,7 +339,7 @@ URLS = [
     # 19 Aralık 2026 — alternateName Ozlem Cimen; /en/ title→Expat Families; root title fix; /tr/ desc→real queries
     "https://www.edualist.com/hakkimda/",
     "https://www.edualist.com/en/",
-    "https://www.edualist.com/",
+    "https://www.edualist.com/tr/",
     "https://www.edualist.com/tr/",
     # 19 Aralık 2026 — CTR fix: okul-ucretleri-karsilastirma description now includes %147 stat and country list
     "https://www.edualist.com/okul-ucretleri-karsilastirma/",
