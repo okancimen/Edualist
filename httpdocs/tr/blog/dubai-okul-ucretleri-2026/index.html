@@ -11,8 +11,8 @@
   <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
   <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.section{padding:4rem 0;position:relative}.section-bg-alt{background-color:var(--bg-warm-secondary)}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-secondary{background:0 0;color:var(--primary);border:1.5px solid var(--primary)}.btn-secondary:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a.active,.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a.active::after,.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight:hover{background:rgba(219,175,46,.2)}.nav-links a.nav-blog-highlight::after{display:none}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07);border-color:rgba(11,33,58,.3)}html[lang=tr] .lang-btn[data-lang=tr]{display:none!important}html[lang=en] .lang-btn[data-lang=en]{display:none!important}.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}@media (prefers-reduced-motion:no-preference){@supports ((animation-timeline:view()) and (animation-range:entry)){@keyframes revealUp{from{opacity:0;transform:translateY(40px)}}.scroll-reveal{animation:revealUp auto linear both;animation-timeline:view();animation-range:entry 10% cover 40%;will-change:transform,opacity}}}.reveal-init{opacity:0;transform:translateY(30px);will-change:transform,opacity;transition:opacity .8s cubic-bezier(.25, 1, .5, 1),transform .8s cubic-bezier(.25, 1, .5, 1)}.reveal-active{opacity:1;transform:translateY(0)}@media (max-width:768px){.section{padding:2.5rem 0}.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}.blog-post-hero{padding:120px 0 50px;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.85) 0,hsla(35,20%,96%,.95) 100%),url('/assets/hero-bg.webp') no-repeat center center/cover}.blog-back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);font-size:.875rem;font-weight:600;text-decoration:none;margin-bottom:2rem}.blog-post-main{padding:3.5rem 0 1.5rem}.blog-post-article{max-width:760px;margin:0 auto}.blog-post-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--text-muted);margin-bottom:1rem}.blog-post-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem, 4vw, 2.8rem);font-weight:700;color:var(--primary);line-height:1.25;margin-bottom:2.5rem}.blog-post-body{font-size:1.05rem;line-height:1.85;color:var(--text-dark)}.blog-summary{background:rgba(11,33,58,.04);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1rem 1.25rem;margin:1.25rem 0 1.75rem;font-size:.95rem;line-height:1.65;color:var(--text-dark)}.blog-callout{background:hsla(43,60%,95%,.85);border-left:3px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:.95rem;line-height:1.7;color:var(--text-dark)}.blog-post-body p{margin-bottom:1.25rem}.blog-post-body h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;font-weight:700;color:var(--primary);margin:2.5rem 0 .9rem;padding-bottom:.4rem;border-bottom:2px solid hsla(43,60%,52%,.25)}.blog-post-body h3{font-size:1.15rem;font-weight:600;color:var(--primary);margin:1.75rem 0 .6rem}.blog-seo-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.75rem}.blog-seo-tag{background:hsla(43,60%,52%,.1);color:var(--primary);font-size:.78rem;font-weight:500;padding:.25rem .7rem;border-radius:50px;border:1px solid hsla(43,60%,52%,.2)}.blog-verdict{background:hsla(212,66%,13%,.03);border:1px solid hsla(212,66%,13%,.08);border-radius:var(--radius-md);padding:1.5rem;margin:1.75rem 0}.blog-verdict h3{font-size:1rem;font-weight:700;margin-bottom:1rem;color:var(--primary)}.blog-verdict-row{display:flex;gap:1rem;padding:.6rem 0;border-bottom:1px solid hsla(212,66%,13%,.06);font-size:.92rem;align-items:flex-start}.blog-verdict-row:last-child{border-bottom:none}.blog-verdict-label{font-weight:600;min-width:200px;flex-shrink:0;color:var(--primary)}.blog-verdict-val{color:var(--text-muted)}.blog-verdict-dot{width:8px;height:8px;background:var(--accent);border-radius:50%;margin-top:.45rem;flex-shrink:0}.blog-faq{margin:2.5rem 0}.blog-faq h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem;margin-bottom:1.5rem}.faq-item{border-bottom:1px solid hsla(212,66%,13%,.08);padding:1.1rem 0}.faq-q{font-size:1rem;font-weight:600;color:var(--primary);margin-bottom:.5rem}.faq-a{font-size:.93rem;color:var(--text-muted);line-height:1.7}.blog-post-cta{padding:2rem 2.5rem;border-radius:var(--radius-lg);margin:2.5rem 0}.blog-post-cta h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;font-weight:700;color:var(--primary);margin-bottom:.6rem}.blog-post-cta p{color:var(--text-muted);margin-bottom:1.25rem;font-size:.97rem}.blog-related-section{padding:3rem 0 4rem;background:var(--bg-warm-secondary)}.blog-related-section h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:2rem;color:var(--primary);margin-bottom:2rem;text-align:center}.blog-related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}@media (max-width:900px){.blog-related-grid{grid-template-columns:1fr 1fr}}@media (max-width:600px){.blog-related-grid{grid-template-columns:1fr}.blog-verdict-row{flex-direction:column;gap:.3rem}.blog-verdict-label{min-width:unset}}.blog-related-card{display:block;border-radius:var(--radius-md);overflow:hidden;background:#fff;box-shadow:var(--shadow-sm);transition:var(--transition-smooth)}.blog-related-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}.blog-related-card img{width:100%;height:160px;object-fit:cover}.blog-related-card-body{padding:1rem}.blog-related-card-title{font-size:.95rem;font-weight:600;color:var(--primary);line-height:1.4;margin-bottom:.4rem}.blog-related-card-meta{font-size:.78rem;color:var(--text-muted)}.fee-table{width:100%;border-collapse:collapse;font-size:.92rem;margin:1.5rem 0}.fee-table th{background:var(--primary);color:#fff;padding:.75rem 1rem;text-align:left;font-weight:600;font-size:.85rem}.fee-table td{padding:.65rem 1rem;border-bottom:1px solid hsla(212,66%,13%,.08)}.fee-table tr:nth-child(even) td{background:hsla(212,66%,13%,.02)}.fee-table tr:hover td{background:hsla(43,60%,52%,.08)}.fee-table td:first-child{font-weight:600;color:var(--primary)}.footer{background:var(--primary);color:var(--text-light);padding:4rem 0 2rem}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;margin-bottom:3rem}@media (max-width:768px){.footer-grid{grid-template-columns:1fr;gap:2rem}}.footer-bio-col h3{font-family:var(--font-serif);font-size:1.6rem;font-weight:600;margin-bottom:1rem;color:var(--text-light)}.footer-bio-text{font-size:.92rem;color:rgba(255,255,255,.7);line-height:1.7}.footer-links-col h4,.footer-contact-col h4{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;font-weight:600;color:var(--accent);margin-bottom:1rem}.footer-links{list-style:none;display:flex;flex-direction:column;gap:.6rem}.footer-links a{font-size:.9rem;color:rgba(255,255,255,.75);transition:color .2s}.footer-links a:hover{color:var(--accent)}.footer-contact-list{list-style:none;display:flex;flex-direction:column;gap:.75rem}.footer-contact-item{display:flex;align-items:flex-start;gap:.75rem;font-size:.9rem;color:rgba(255,255,255,.75)}.footer-contact-item svg{flex-shrink:0;stroke:var(--accent);margin-top:.1rem}.footer-contact-item a{color:rgba(255,255,255,.75);transition:color .2s}.footer-contact-item a:hover{color:var(--accent)}.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:rgba(255,255,255,.5);flex-wrap:wrap;gap:.75rem}.whatsapp-sticky{position:fixed;bottom:1.5rem;right:1.5rem;width:56px;height:56px;background:#25d366;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;box-shadow:0 4px 16px rgba(37,211,102,.4);z-index:900;transition:transform .2s,box-shadow .2s}.whatsapp-sticky:hover{transform:scale(1.08)}.whatsapp-sticky-label{position:absolute;right:64px;background:#25d366;color:#fff;font-size:.8rem;font-weight:600;padding:.3rem .75rem;border-radius:50px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}.whatsapp-sticky:hover .whatsapp-sticky-label{opacity:1}</style>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dubai Okul Fiyatları 2027-28: Tam Ücret Tablosu | Edualist</title>
-  <meta name="description" content="Dubai okul ücretleri: ilkokul 400k–1,2M TL, lise 800k–2,5M TL/yıl. Müfredat bazlı tam ücret tablosu ve Türkiye özel okul karşılaştırması.">
+  <title>Dubai Okul Fiyatları 2026-27: Ücret Tablosu | Edualist</title>
+  <meta name="description" content="Dubai okul fiyatları okuldan okula çok değişiyor. Yıllık ücretleri müfredat ve KHDA notuna göre karşılaştırın, bütçenize uyan okulları birlikte seçelim.">
   <meta name="author" content="Özlem Çimen – Edualist">
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
   <link rel="canonical" href="https://www.edualist.com/tr/blog/dubai-okul-ucretleri-2026/">
@@ -25,16 +25,16 @@
   <meta property="og:type" content="article">
   <meta property="og:locale" content="tr_TR">
   <meta property="og:locale:alternate" content="en_US">
-  <meta property="og:title" content="Dubai Okul Ücretleri 2027–28: Türkiye Karşılaştırması + Tam Tablo">
+  <meta property="og:title" content="Dubai Okul Fiyatları 2026-27: Ücret Tablosu">
   <meta property="og:description" content="İstanbul, İzmir ve Ankara'dan Dubai'ye taşınan aileler için: Outstanding 65k–100k AED, müfredatlara göre tam fiyat tablosu, Türkiye özel okul karşılaştırması.">
   <meta property="og:url" content="https://www.edualist.com/tr/blog/dubai-okul-ucretleri-2026/">
   <meta property="og:image" content="https://www.edualist.com/assets/blog/thumb-dubai-okul-ucretleri-2026.webp">
   <meta property="article:published_time" content="2026-09-27">
-  <meta property="article:modified_time"  content="2026-12-07">
+  <meta property="article:modified_time"  content="2026-12-23">
   <meta property="article:author" content="Özlem Çimen">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Dubai International School Fees 2027–2028: Full Price Table by KHDA Grade">
-  <meta name="twitter:description" content="Dubai school fees 2026-27: Outstanding schools 65k–100k AED, Good schools 25k–50k AED. Fee table by curriculum and KHDA grade.">
+  <meta name="twitter:title" content="Dubai Okul Fiyatları 2026-27: Ücret Tablosu">
+  <meta name="twitter:description" content="Dubai okul fiyatları okuldan okula çok değişiyor. Yıllık ücretleri müfredat ve KHDA notuna göre karşılaştırın, bütçenize uyan okulları birlikte seçelim.">
   <meta name="twitter:image" content="https://www.edualist.com/assets/blog/thumb-dubai-okul-ucretleri-2026.webp">
 
   <script type="application/ld+json">
@@ -99,7 +99,7 @@
       "name": "Dubai'de okul ücreti ne kadar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "2026–27'de yıllık 25.000–100.000 AED (yaklaşık 316.000–1.265.000 TL). KHDA Outstanding okullarda 65.000–100.000 AED, Good okullarda 25.000–45.000 AED. Servis, ünifroma ve aktiviteler ekstra."
+        "text": "2026–27'de yıllık 25.000–100.000 AED (yaklaşık 341.000–1.365.000 TL). KHDA Outstanding okullarda 65.000–100.000 AED, Good okullarda 25.000–45.000 AED. Servis, üniforma ve aktiviteler ekstra."
       }
     },
     {
@@ -115,7 +115,7 @@
       "name": "Dubai'de okul ücretleri her yıl ne kadar artıyor?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "KHDA, her okulun yıllık ücret artışını denetler. Artış oranı okul performansına göre belirlenir ve duyurulur. Türkiye'deki %40–70 sürpriz artışların aksine Dubai'de öngörülebilir bir bant içinde kalır."
+        "text": "KHDA, her okulun yıllık ücret artışını denetler. Artış oranı okul performansına göre belirlenir ve duyurulur. KHDA, 2026–2027'de öğrenim ücretlerinin artmayacağını duyurdu. Servis ve üniforma gibi ek giderler bu kararın dışındadır."
       }
     },
     {
@@ -203,10 +203,10 @@
         <span>✍️ <a href="/tr/hakkimda/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Özlem Çimen</a></span>
         <span>⏱ <span>8 dk okuma</span></span>
         <span>🏷️ <span>Dubai · Okul Ücretleri</span></span>
-        <span>Güncellendi: 13 Kasım 2026</span>
+        <span>Güncellendi: 23 Aralık 2026</span>
       </div>
       <h1 class="blog-post-title">
-        <span>Dubai Okul Ücretleri 2027–2028:<br>KHDA ve Müfredada Göre Fiyat Tablosu</span>
+        <span>Dubai Okul Ücretleri 2026–2027:<br>KHDA ve Müfredada Göre Fiyat Tablosu</span>
       </h1>
     </div>
   </section>
@@ -224,7 +224,7 @@
 
         <div class="blog-post-body">
 
-          <h2>Dubai Okul Ücretleri 2027–2028: KHDA Notuna Göre</h2>
+          <h2>Dubai Okul Ücretleri 2026–2027: KHDA Notuna Göre</h2>
 
           <p>Dubai'de uluslararası okul ücretleri 2026–27'de yıllık <strong>25.000–100.000 AED</strong> aralığında değişir. KHDA Outstanding okullarda 65.000–100.000 AED, Very Good okullarda 40.000–65.000 AED, Good okullarda 25.000–45.000 AED'dir. Bu rakamlar yalnızca öğrenim ücretini kapsar; servis, üniformalar ve aktiviteler hariçtir.</p>
 
@@ -250,25 +250,25 @@
                 <td>Outstanding ⭐⭐⭐</td>
                 <td>~23 okul</td>
                 <td>65.000–100.000 AED</td>
-                <td>822.000–1.265.000 TL</td>
+                <td>887.000–1.365.000 TL</td>
               </tr>
               <tr>
                 <td>Very Good ⭐⭐</td>
                 <td>~72 okul</td>
                 <td>40.000–65.000 AED</td>
-                <td>506.000–822.000 TL</td>
+                <td>546.000–887.000 TL</td>
               </tr>
               <tr>
                 <td>Good ⭐</td>
                 <td>~64 okul</td>
                 <td>25.000–45.000 AED</td>
-                <td>316.000–569.000 TL</td>
+                <td>341.000–614.000 TL</td>
               </tr>
               <tr>
                 <td>Acceptable</td>
                 <td>~30 okul</td>
                 <td>15.000–30.000 AED</td>
-                <td>190.000–379.000 TL</td>
+                <td>205.000–410.000 TL</td>
               </tr>
             </tbody>
           </table>
@@ -277,7 +277,7 @@
             <strong>KHDA ücret artış kuralı:</strong> KHDA, her okulun yıllık ücret artışını denetler ve sınırlar. Okul performans puanına göre belirlenen artış oranı, Türkiye'deki gibi %40–70 sürpriz artışların önüne geçer. Bu, Dubai'yi bütçe planlaması açısından daha öngörülür kılan en önemli faktördür.
           </div>
 
-          <h2>Müfredatlara Göre Dubai Okul Ücretleri 2027</h2>
+          <h2>Müfredatlara Göre Dubai Okul Ücretleri 2026–27</h2>
 
           <table class="fee-table">
             <thead>
@@ -316,7 +316,7 @@
             </tbody>
           </table>
 
-          <h2>Popüler Okullarda 2027–28 Ücret Örnekleri</h2>
+          <h2>Popüler Okullarda 2026–27 Ücret Örnekleri</h2>
 
           <div style="overflow-x:auto;margin:2rem 0">
           <table style="width:100%;border-collapse:collapse;font-size:.9rem">
@@ -561,9 +561,13 @@
           </table>
           </div>
 
-          <p>Outstanding okul için <strong>gerçek yıllık toplam</strong>: 80.000–115.000 AED (~3,04 milyon–4,37 milyon TL @ 38 TL/AED). Good okul için: 30.000–55.000 AED (~1.140.000–2.090.000 TL).</p>
+          <p>Outstanding okul için <strong>gerçek yıllık toplam</strong>: 80.000–115.000 AED (yaklaşık 1,09–1,57 milyon TL, 1 AED = 13,65 TL). Good okul için: 30.000–55.000 AED (yaklaşık 410.000–751.000 TL).</p>
 
           <h2>KHDA Ücret Artış Sistemi: Yıllık Artış Ne Kadar?</h2>
+
+          <div class="blog-callout">
+            <strong>2026–2027'de ücret artışı yok:</strong> KHDA, Mayıs 2026'da Dubai'deki özel okulların 2026–2027 öğrenim ücretlerini artırmayacağını <a href="https://gulfnews.com/uae/education/dubai-announces-no-private-school-fee-hike-for-202627-khda-confirms-1.500550081" target="_blank" rel="noopener noreferrer" style="color:var(--accent-hover);text-decoration:underline">duyurdu</a>. Karar öğrenim ücretini kapsıyor; servis, üniforma, gezi ve aktivite gibi ek giderler değişebilir. 2027–2028 için kesin ücretleri okulunuzdan ve KHDA'dan doğrulayın.
+          </div>
 
           <p>Dubai'de okul ücret artışlarını anlamak, 5 yıllık bütçe planlaması yapacak aileler için kritik öneme sahiptir. KHDA, her akademik yıl öncesinde okulların uygulayabileceği azami artış oranını belirler ve kamuoyuyla paylaşır.</p>
 
@@ -746,7 +750,7 @@
 
             <div class="faq-item">
               <p class="faq-q">Dubai'de okul ücreti ne kadar?</p>
-              <p class="faq-a">2026–27'de yıllık 25.000–100.000 AED (yaklaşık 316.000–1.265.000 TL). KHDA Outstanding okullarda 65.000–100.000 AED, Good okullarda 25.000–45.000 AED. Servis, ünifroma ve aktiviteler ekstra.</p>
+              <p class="faq-a">2026–27'de yıllık 25.000–100.000 AED (yaklaşık 341.000–1.365.000 TL). KHDA Outstanding okullarda 65.000–100.000 AED, Good okullarda 25.000–45.000 AED. Servis, üniforma ve aktiviteler ekstra.</p>
             </div>
 
             <div class="faq-item">
@@ -756,7 +760,7 @@
 
             <div class="faq-item">
               <p class="faq-q">Dubai'de okul ücretleri her yıl ne kadar artıyor?</p>
-              <p class="faq-a">KHDA, her okulun yıllık ücret artışını denetler. Artış oranı okul performansına göre belirlenir ve duyurulur. Türkiye'deki %40–70 sürpriz artışların aksine Dubai'de öngörülebilir bir bant içinde kalır.</p>
+              <p class="faq-a">KHDA, her okulun yıllık ücret artışını denetler. Artış oranı okul performansına göre belirlenir ve duyurulur. KHDA, 2026–2027'de öğrenim ücretlerinin artmayacağını duyurdu. Servis ve üniforma gibi ek giderler bu kararın dışındadır.</p>
             </div>
 
             <div class="faq-item">

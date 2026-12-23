@@ -266,6 +266,11 @@
 
 | Date | URL | Geography | Change Type | Previous Title | New Title | Notes |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | /tr/blog/dubai-okul-tatil-tarihleri/, /en/blog/dubai-school-holidays/ | Dubai | Content correction | — | — | 2026-27 dates from KHDA, 2027-28 from the UAE Ministry announcement; public holidays corrected; titles kept |
+| 2026-12-23 | /tr/blog/dubai-okul-ucretleri-2026/ | Dubai | Content correction, meta update | Dubai Okul Fiyatları 2027-28: Tam Ücret Tablosu \| Edualist | Dubai Okul Fiyatları 2026-27: Ücret Tablosu \| Edualist | Year labels, TL amounts at 13,65, 2026-27 fee freeze added |
+| 2026-12-23 | /tr/blog/dubai-turk-okulu-var-mi/, /en/blog/turkish-school-in-dubai/ and 4 pages with the same figure | Dubai | Content correction | — | — | "5.000'den fazla" students attributed to officials, removed from descriptions |
+| 2026-12-23 | /en/blog/dubai-cost-of-living-2026/ | Dubai | Content correction | — | — | Exchange rate 13.65; 2026-27 fee freeze replaces the unsourced 3–5% claim |
+| 2026-12-23 | /tr/blog/dubai-yasam-maliyeti-2026/ | Dubai | Content correction | — | — | 32.000 AED converted at 13,65 (was 38) |
 | 2026-12-23 | All pages | UAE | Measurement, consent, conversion | — | — | One shared file (assets/measure.js) for consent, GA4, Ads and Clarity; WhatsApp texts match page topic; Abu Dhabi forms fixed; `/#contact` links to consulting pages corrected; independence line added to /tr/ and /en/; EN coaching buttons point to the English EduEntry page; enquiry form added to both coaching pages; WhatsApp number corrected on the school transfer pages. No titles, URLs or keywords changed. See measurement/GUIDE.md |
 | 2026-12-21 | / | UAE | Meta update | Dubai & BAE Okul Danışmanlığı \| Türk Aileler İçin \| Edualist | Dubai & Abu Dhabi Okul Danışmanlığı \| BAE \| Edualist | Added Abu Dhabi to title |
 | 2026-12-21 | /tr/ | UAE | Meta update | Uluslararası Okul Danışmanlığı \| Türk Aileler \| Edualist | Dubai & Abu Dhabi Okul Danışmanlığı \| Edualist | Re-focused on primary KW |
