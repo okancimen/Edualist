@@ -195,6 +195,7 @@
 | Abu Dhabi okul danışmanlığı | /tr/abu-dhabi/ and /tr/blog/abu-dhabi-okul-danismanligi/ | Blog post targets informational; landing page targets commercial. Differentiated by intent. Add CTA from blog → /tr/abu-dhabi/ |
 | BAE okul danışmanlığı | / (root) and /tr/ | Root is canonical; /tr/ canonicalises to root. No issue. |
 | UAE school admissions consultant | /en/ and /en/international-school-consulting/ | /en/ targets UAE-wide homepage brand; /en/international-school-consulting/ targets broader international (UK, Germany, etc.) — differentiated by geography |
+| International school consultant Dubai | /en/dubai/ and /en/international-school-consulting/ | /en/dubai/ owns all Dubai consultant searches; the consulting page owns multi-country searches (2026-12-24) |
 | Dubai Türk okulu | dubai-turk-okulu-var-mi, dubai-turk-okulu-arayanlara, dubai-turk-aileler-okul-rehberi, dubai-okul-kayit-rehberi | Owner: dubai-turk-okulu-var-mi. Second page merged (301); other two shortened to a link (2026-12-23) |
 | Çocuğun güçlü yönleri | cocugumun-guclu-yonleri, cocugunuzun-guclu-yonleri | Owner: cocugumun-guclu-yonleri. Second page merged (301, 2026-12-23) |
 | Dubai en iyi 10 okul / en iyi okullar | dubai-top-10-okullari, dubai-en-iyi-uluslararasi-okullar | Top 10 owns "en iyi 10"; the other owns "KHDA Outstanding" and "uluslararası okullar" (2026-12-23) |
@@ -270,6 +271,10 @@
 
 | Date | URL | Geography | Change Type | Previous Title | New Title | Notes |
 |---|---|---|---|---|---|---|
+| 2026-12-24 | /en/international-school-consulting/ | International | Title, description, H1, intro | International School Consulting: UK, Germany, Dubai & Europe \| Edualist | International School Consultant: UK, Europe & UAE \| Edualist | Multi-country focus; links to both UAE city pages; ADEK added to the UAE card |
+| 2026-12-24 | /en/dubai/ | Dubai | Intro | — | — | Owns "international school consultant Dubai"; title unchanged |
+| 2026-12-24 | 27 English Dubai articles, 5 Turkish articles | Dubai | Internal links | — | — | One contextual link each to /en/dubai/ or /tr/dubai/ |
+| 2026-12-24 | 9 English country and general articles | International | Internal links | — | — | One contextual link each to /en/international-school-consulting/ |
 | 2026-12-23 | /tr/dubai/ | Dubai | Meta, H1, FAQ, packages section | Dubai Okul Danışmanlığı — KHDA, Kayıt & Seçim \| Edualist | Dubai Okul Danışmanlığı: Türk Aileler İçin \| Edualist | 3 new FAQs; prices shown; broken package link fixed |
 | 2026-12-23 | /tr/abu-dhabi/ | Abu Dhabi | Meta, H1, FAQ, packages and areas sections | Abu Dhabi Okul Danışmanlığı ve Kayıt \| Edualist | Abu Dhabi Okul Danışmanlığı: Türk Aileler İçin \| Edualist | 1 new FAQ; schools by area; prices shown |
 | 2026-12-23 | 37 Turkish Dubai articles | Dubai | Internal links | — | — | One contextual link each to /tr/dubai/ or /tr/dubai/okul-degistirme/ |
