@@ -2,7 +2,7 @@
 
 > Edualist, Dubai merkezli bağımsız bir eğitim danışmanlığıdır. Türk ailelere Dubai'de ve Abu Dhabi'de okul seçimi, okul başvurusu, kayıt, okul değiştirme ve akademik koçluk konularında Türkçe destek verir. Bu dosya hizmetleri, kurucunun deneyimini, BAE eğitim sistemini ve ailelerin sık sorduğu soruları ayrıntılı olarak açıklar.
 
-Son güncelleme: 2026-12-23
+Son güncelleme: 2026-12-24
 Kısa sürüm: https://www.edualist.com/llms.txt
 İngilizce sürüm: https://www.edualist.com/en/llms-full.txt
 
@@ -339,6 +339,7 @@ WhatsApp'tan +971 50 270 9379 numarasına yazabilir, ozlem@edualist.com adresine
 
 ### Okul başvurusu ve kayıt
 
+- [Dubai'de okul danışmanı gerekli mi?](https://www.edualist.com/tr/blog/dubai-okul-danismani-gerekli-mi/): Ne zaman gerekli, ücretler ve sorulacak sorular
 - [Dubai okul kaydı rehberi](https://www.edualist.com/tr/blog/dubai-okul-kayit-rehberi/): Şartlar ve belgeler
 - [Dubai'de okul başvurusu](https://www.edualist.com/tr/blog/dubai-okul-basvuru-nasil-yapilir/): Form ve değerlendirme günü
 - [2027-28 başvuru takvimi](https://www.edualist.com/tr/blog/dubai-okul-basvuru-takvimi-2027/): Aylara göre yapılacaklar

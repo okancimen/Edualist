@@ -35,6 +35,10 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 24 Aralık 2026 — YENİ: okul danışmanı gerekli mi (TR + EN)
+    "https://www.edualist.com/tr/blog/dubai-okul-danismani-gerekli-mi/",
+    "https://www.edualist.com/en/blog/do-you-need-a-school-consultant-in-dubai/",
+
     # 24 Aralık 2026 — düzeltilen sayfalar: yaş sınırı, apostil, KHDA/ADEK, kurucu ve paket bilgileri
     "https://www.edualist.com/tr/",
     "https://www.edualist.com/en/",

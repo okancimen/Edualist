@@ -2,7 +2,7 @@
 
 > Edualist is an independent education consultancy based in Dubai. It supports international and Turkish families with school selection, admissions, school transfers and academic coaching in Dubai and Abu Dhabi. This file describes its services, its founder's experience, how schooling works in the UAE and the questions parents ask most.
 
-Last updated: 2026-12-23
+Last updated: 2026-12-24
 Short version: https://www.edualist.com/en/llms.txt
 Turkish version: https://www.edualist.com/llms-full.txt
 
@@ -320,6 +320,7 @@ Message +971 50 270 9379 on WhatsApp, email ozlem@edualist.com or use the [consu
 ### Admissions
 
 - [How to apply to a Dubai school](https://www.edualist.com/en/blog/how-to-apply-dubai-school/): Step by step
+- [Do you need a school consultant in Dubai?](https://www.edualist.com/en/blog/do-you-need-a-school-consultant-in-dubai/): When to apply alone, costs and questions to ask
 - [Dubai school registration](https://www.edualist.com/en/blog/dubai-school-registration/): Documents and timeline
 - [Application timeline for 2027](https://www.edualist.com/en/blog/dubai-school-application-timeline-2027/): When to apply
 - [Waiting lists](https://www.edualist.com/en/blog/dubai-school-waiting-list/): How they work
