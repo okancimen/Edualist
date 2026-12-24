@@ -62,6 +62,10 @@ URLS = [
     "https://www.edualist.com/tr/blog/dubai-okul-kayit-rehberi/",
     "https://www.edualist.com/en/blog/",
 
+    # 24 Aralık 2026 — sohbet asistanının adı Edua oldu: okul bulucu sayfaları (TR + EN)
+    "https://www.edualist.com/tr/dubai-okul-bulucu-edubot/",
+    "https://www.edualist.com/en/ai-school-finder-dubai/",
+
     # 24 Aralık 2026 — Jumeirah Golf Estates bölümü ve okul bilgisi düzeltmeleri (TR + EN)
     "https://www.edualist.com/tr/blog/dubai-semt-rehberi/",
     "https://www.edualist.com/en/blog/dubai-neighbourhood-school-guide/",

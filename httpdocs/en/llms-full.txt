@@ -147,7 +147,7 @@ Fees are fixed and paid once (December 2026). They do not include application, r
 ### 3.8 Free resources
 
 - **First call:** 20 minutes, free and without obligation.
-- **[EduBot school finder](https://www.edualist.com/en/ai-school-finder-dubai/):** An AI tool that answers general questions about Dubai schools. It does not replace personal advice.
+- **[Edua school finder](https://www.edualist.com/en/ai-school-finder-dubai/):** An AI tool that answers general questions about Dubai schools. It does not replace personal advice.
 - **[EduEntry assessment](https://www.edualist.com/en/eduentry/):** A free online academic assessment for ages 6 to 17.
 - **Monthly online session:** A free live meeting where parents can ask questions. Registration is on the [home page](https://www.edualist.com/en/#webinar).
 

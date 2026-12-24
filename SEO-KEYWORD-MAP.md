@@ -112,8 +112,8 @@
 | /en/about/ | EN | — | Ozlem Cimen international education consultant | Edualist founder, education expert Dubai | Brand | — | P3 | Not reviewed |
 | /tr/neden-biz/ | TR | UAE | Neden Edualist | Bağımsız okul danışmanlığı, komisyonsuz okul danışmanı | Brand | — | P2 | Not reviewed |
 | /en/why-edualist/ | EN | UAE | Why Edualist | Independent school consultant, commission-free school advice | Brand | — | P2 | Not reviewed |
-| /tr/dubai-okul-bulucu-edubot/ | TR | Dubai | Dubai okul bulucu | EduBot okul önerisi, yapay zeka okul seçimi | Tool | — | P3 | Not reviewed |
-| /en/ai-school-finder-dubai/ | EN | Dubai | Dubai school finder AI | EduBot school finder, AI school recommendation | Tool | — | P3 | Not reviewed |
+| /tr/dubai-okul-bulucu-edubot/ | TR | Dubai | Dubai okul bulucu | Edua okul önerisi, yapay zeka okul seçimi | Tool | — | P3 | Not reviewed |
+| /en/ai-school-finder-dubai/ | EN | Dubai | Dubai school finder AI | Edua school finder, AI school recommendation | Tool | — | P3 | Not reviewed |
 | /en/eduentry/ | EN | UAE | EduEntry academic assessment | International academic assessment, school readiness test | Tool | — | P3 | Not reviewed |
 
 ### 3.2 TR Blog Articles — Dubai Cluster

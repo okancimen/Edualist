@@ -15,13 +15,13 @@ Written 23 December 2026. Baseline period: 25 November to 22 December 2026.
 | Consulting page form | No message if sending failed | Family would think it had been sent | Error message shown | Done |
 | WhatsApp | 220 links tracked by hand | 78 pages had no tracking; 4 links had broken text; 5 pages had an invisible button; 15 had a second, hidden button | One rule for every link; texts match the page topic | Done |
 | Email, language, package, pricing, service events | None | Not measured | Added | Done |
-| EduBot | `chatbot_open` counted as a key event | Opening the window is not a conversation | `edubot_start` when the visitor clicks into the chat | Done, approximate |
+| Edua | `chatbot_open` counted as a key event | Opening the window is not a conversation | `edubot_start` when the visitor clicks into the chat | Done, approximate |
 | Personal data in web addresses | Full address sent to Google | An email in a link's query string would have been sent | Unknown query parameters are removed before Analytics and Ads see them | Done |
 | Coaching pages (TR, EN) | No enquiry form; package buttons left the site | Enquiries could not be measured | Form added; package buttons lead to it with the package selected. EduEntry assessment buttons unchanged | Done |
 | School transfer pages | A different WhatsApp number | Enquiries went to another phone | Now +971 50 270 9379 | Done |
-| Floating WhatsApp button | Missing on 38 articles; hidden behind EduBot on 4 | No quick way to write from those pages | On all 312 pages | Done |
+| Floating WhatsApp button | Missing on 38 articles; hidden behind Edua on 4 | No quick way to write from those pages | On all 312 pages | Done |
 | Top menu | See-through while scrolling on 18 articles; phone menu did not open on 14 pages; language button did nothing or led to the wrong page on about 30 | Hard to read and to move around | Solid on all 312 pages; every phone menu opens; language buttons lead to the matching page | Done |
-| EduBot button | No styling on 14 pages; click did nothing on 142 articles | Visitors could not open the chat | Floats and opens on 310 pages; the two school finder pages have the chat built in instead | Done |
+| Edua button | No styling on 14 pages; click did nothing on 142 articles | Visitors could not open the chat | Floats and opens on 310 pages; the two school finder pages have the chat built in instead | Done |
 | Phone layout | 36 of 312 pages were wider than a phone screen, including both homepages and coaching pages | The WhatsApp button was partly or fully off screen | All 312 pages fit a 390-pixel screen | Done |
 | Booking tool, downloadable guides | None on the site | `consultation_booked` and `guide_download` have nothing to measure | Not added | Not applicable |
 
@@ -43,7 +43,7 @@ Sent only after the visitor accepts cookies. One click produces one event.
 | `view_service` | Service page seen, once per page per visit | none | No |
 | `cta_click` | Other sales buttons (city pages, coaching, EduEntry) | `link_target`, `cta_location` | No |
 | `language_switch` | TR/EN button | `to_language` | No |
-| `chatbot_open`, `edubot_start` | EduBot opened / visitor clicked into it | `cta_location` | No |
+| `chatbot_open`, `edubot_start` | Edua opened / visitor clicked into it | `cta_location` | No |
 
 Older events kept: `eduentry_cta_click`, `coaching_cta_click`, `blog_eduentry_click`, `blog_eduentry_sample_report`, `blog_scroll_depth`, `blog_read_complete`, `pricing_tab_click`, `webinar_dialog_open`.
 Retired: `consultation_form_submit`, `consult_form_submit`, `dubai_form_submit`, `abudhabi_form_submit`, `abudhabi_en_form_submit` (now `generate_lead`), `blog_cta_click`, `blog_dubai_cta_click`.

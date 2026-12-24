@@ -244,12 +244,12 @@
   }
   doc.addEventListener("click", onClick, true);
 
-  // EduBot runs in a frame on another domain, so its messages can't be read. The visitor
+  // Edua runs in a frame on another domain, so its messages can't be read. The visitor
   // clicking into the chat is the closest signal that a conversation has started.
   window.addEventListener("blur", function () {
     setTimeout(function () {
       var f = doc.activeElement;
-      if (f && f.tagName === "IFRAME" && /ai-edualist-com|chat-widget/.test(f.src) && started)
+      if (f && f.tagName === "IFRAME" && /\/\/ai\.edualist\.com/.test(f.src) && started)
         oncePerSession("edubot", function () { track("edubot_start", { cta_location: f.closest(".chatbot-popup") ? "floating_button" : "page_body" }); });
     }, 0);
   });
@@ -263,7 +263,7 @@
     more: "Gizlilik politikası", url: "/tr/gizlilik-politikasi/", yes: "Kabul et", no: "Reddet", settings: "Çerez ayarları"
   };
   var bar;
-  function lift() {   // keep the WhatsApp and EduBot buttons reachable above the bar
+  function lift() {   // keep the WhatsApp and Edua buttons reachable above the bar
     doc.documentElement.style.setProperty("--ed-bar", bar ? bar.offsetHeight + "px" : "0px");
   }
   function openBar() {
