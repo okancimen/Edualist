@@ -35,6 +35,28 @@ URLS = [
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 24 Aralık 2026 — düzeltilen sayfalar: yaş sınırı, apostil, KHDA/ADEK, kurucu ve paket bilgileri
+    "https://www.edualist.com/tr/",
+    "https://www.edualist.com/en/",
+    "https://www.edualist.com/tr/dubai/",
+    "https://www.edualist.com/en/dubai/",
+    "https://www.edualist.com/en/abu-dhabi/",
+    "https://www.edualist.com/tr/hakkimda/",
+    "https://www.edualist.com/en/about/",
+    "https://www.edualist.com/tr/uluslararasi-akademik-kocluk/",
+    "https://www.edualist.com/en/academic-coaching/",
+    "https://www.edualist.com/tr/neden-biz/",
+    "https://www.edualist.com/en/why-edualist/",
+    "https://www.edualist.com/en/blog/abu-dhabi-international-schools/",
+    "https://www.edualist.com/en/blog/dubai-school-enrollment-documents-guide/",
+    "https://www.edualist.com/en/blog/dubai-school-year-groups/",
+    "https://www.edualist.com/tr/blog/abu-dhabi-okul-danismanligi/",
+    "https://www.edualist.com/tr/blog/abu-dhabi-uluslararasi-okullar/",
+    "https://www.edualist.com/tr/blog/dubai-okul-kaydi-apostil-rehberi/",
+    "https://www.edualist.com/tr/blog/dubai-okul-yil-grubu-kayit-yasi/",
+    "https://www.edualist.com/tr/blog/",
+    "https://www.edualist.com/tr/blog/khda-notu-nedir/",
+
     # 23 Aralık 2026 — /tr/ ana sayfa, şehir sayfaları, yeni başlık ve açıklamalar
     "https://www.edualist.com/tr/",
     "https://www.edualist.com/en/",
