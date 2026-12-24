@@ -43,6 +43,12 @@ function sourceBlock($input) {
     return $out;
 }
 
+// Spam trap: measure.js adds a field people never see. If it is filled in, refuse the message.
+// The form then shows its normal error, which points a real person to WhatsApp or email.
+if (isset($input['attribution']) && is_array($input['attribution']) && !empty($input['attribution']['extra'])) {
+    jsonOut(false, 'Mail delivery failed');
+}
+
 $consultations = ['consultation', 'dubai-consultation', 'abudhabi-consultation', 'abudhabi-en-consultation', 'coaching'];
 
 if (in_array($type, $consultations, true)) {

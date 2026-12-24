@@ -77,6 +77,22 @@
     if (!read("sessionStorage", SESSION_KEY)) write("sessionStorage", SESSION_KEY, here);
   }
 
+  // Spam trap: a field people never see. Automatic form fillers complete it and mail.php then refuses the message.
+  function trapValue() {
+    var v = "";
+    doc.querySelectorAll(".ed-extra input").forEach(function (i) { v = v || i.value; });
+    return v.slice(0, 60);
+  }
+  function addTraps() {
+    doc.querySelectorAll("form").forEach(function (f) {
+      if (!f.querySelector('input[type="email"]') || f.querySelector(".ed-extra")) return;
+      var d = doc.createElement("div"); d.className = "ed-extra"; d.setAttribute("aria-hidden", "true");
+      d.style.cssText = "position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden";
+      d.innerHTML = '<input type="text" name="ed_extra" tabindex="-1" autocomplete="off" data-lpignore="true" data-1p-ignore>';
+      f.appendChild(d);
+    });
+  }
+
   // Added to enquiry emails. Without consent it only describes the current page.
   window.edAttribution = function () {
     var ok = granted(), first = ok && read("localStorage", FIRST_KEY), now = (ok && read("sessionStorage", SESSION_KEY)) || here;
@@ -85,7 +101,8 @@
       page: path, language: lang, service: ctx.service_type, emirate: ctx.emirate || "",
       landing: now.landing, source: now.source, medium: now.medium, campaign: now.campaign || "",
       first_landing: first ? first.landing : "", first_source: first ? first.source + " / " + first.medium : "",
-      cta: cta.cta_location || "", "package": cta.package_type || ""
+      cta: cta.cta_location || "", "package": cta.package_type || "",
+      extra: trapValue()
     };
   };
 
@@ -286,6 +303,7 @@
 
   if (granted()) start(false);
   function ready() {
+    addTraps();
     if (!decision()) openBar();
     doc.querySelectorAll(".footer-bottom").forEach(function (f) {
       var d = doc.createElement("div"), b = doc.createElement("button");
