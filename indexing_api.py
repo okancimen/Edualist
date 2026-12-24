@@ -33,7 +33,34 @@ INDEXNOW_ENDPOINTS = [
 URLS = [
     # 🔝 En son değişen sayfalar — daima en üste ekle (quota önceliği: ilk işlenenler önce gönderilir)
     # Kural: yeni veya güncellenen URL'leri bu satırın hemen altına ekle; eski girdileri silme.
+    # Reddedilenler: çalıştırmadan sonra kota nedeniyle reddedilen güncel sayfaları en üste taşı.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
+
+    # 24 Aralık 2026 kotasında reddedilen güncel sayfalar — bir sonraki çalıştırmada önce gönderilsin
+    "https://www.edualist.com/en/academic-coaching/",
+    "https://www.edualist.com/en/blog/international-education-cost/",
+    "https://www.edualist.com/en/blog/international-school-interview-questions/",
+    "https://www.edualist.com/en/blog/jess-dubai-review/",
+    "https://www.edualist.com/en/blog/jumeirah-college-dubai-review/",
+    "https://www.edualist.com/en/blog/raffles-world-academy-dubai-review/",
+    "https://www.edualist.com/en/blog/relocating-to-dubai-from-uk-schools/",
+    "https://www.edualist.com/en/blog/relocating-to-dubai-from-us-schools/",
+    "https://www.edualist.com/en/blog/repton-school-dubai-review/",
+    "https://www.edualist.com/en/blog/school-enrolment-france/",
+    "https://www.edualist.com/en/blog/school-enrolment-germany/",
+    "https://www.edualist.com/en/blog/school-enrolment-italy/",
+    "https://www.edualist.com/en/blog/school-enrolment-netherlands/",
+    "https://www.edualist.com/en/blog/uk-school-enrolment/",
+    "https://www.edualist.com/en/blog/what-is-a-khda-rating/",
+    "https://www.edualist.com/en/blog/what-is-an-international-school/",
+    "https://www.edualist.com/en/blog/year-6-to-year-7-transition-dubai/",
+    "https://www.edualist.com/tr/blog/cat4-ornek-sorular/",
+    "https://www.edualist.com/tr/blog/cat4-sinavi-nedir/",
+    "https://www.edualist.com/tr/blog/eal-nedir/",
+    "https://www.edualist.com/tr/blog/turkiyeden-dubaya-tasima-cocuk-okul/",
+    "https://www.edualist.com/tr/blog/uluslararasi-okul-mulakat-sorulari/",
+    "https://www.edualist.com/tr/blog/dubai-okul-kayit-rehberi/",
+    "https://www.edualist.com/en/blog/",
 
     # 24 Aralık 2026 — Jumeirah Golf Estates bölümü ve okul bilgisi düzeltmeleri (TR + EN)
     "https://www.edualist.com/tr/blog/dubai-semt-rehberi/",
