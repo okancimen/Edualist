@@ -138,9 +138,9 @@
     .nav-links a.nav-blog-highlight::after{display:none}
     .nav-count-badge{display:inline-block;background:var(--gold);color:var(--navy);font-size:.7rem;font-weight:700;padding:.1rem .4rem;border-radius:10px;margin-left:.3rem;vertical-align:middle}
     .nav-controls{display:flex;align-items:center;gap:1rem}
-    .lang-toggle{display:flex;background-color:rgba(26,39,68,.06);padding:4px;border-radius:50px;border:1px solid rgba(26,39,68,.08)}
-    .lang-btn{background:none;border:none;padding:5px 12px;font-size:.82rem;font-weight:600;color:var(--navy);opacity:.6;cursor:pointer;border-radius:50px;transition:.15s}
-    .lang-btn.active{background-color:var(--navy);color:#fff;opacity:1}
+    .lang-toggle{display:flex}
+    .lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);color:#0b213a;cursor:pointer;border-radius:6px;align-items:center;text-decoration:none}
+    
     .nav-cta-btn{background-color:var(--navy);color:#fff;font-family:var(--font-sans);font-weight:500;padding:.75rem 1.5rem;border-radius:8px;text-decoration:none;font-size:.9rem;transition:background-color .2s,transform .2s;white-space:nowrap}
     .nav-cta-btn:hover{background-color:var(--navy2);transform:translateY(-1px)}
     .menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}
@@ -272,6 +272,7 @@
   <style id="nav-breakpoint">@media(max-width:1100px){.menu-toggle{display:flex}.nav-controls .nav-cta-btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:#f7f9fc;border-bottom:1px solid rgba(26,39,68,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:0 8px 24px rgba(26,39,68,.08);transform:translateY(-120%);opacity:0;transition:.4s cubic-bezier(.25,1,.5,1);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}}</style>
   <style>.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}@media (max-width:1100px){.header-scrolled{background-color:#fff!important}}@media (max-width:480px){.nav-container{padding:0 1.25rem}.nav-controls{gap:1rem}.lang-btn{white-space:nowrap;padding:5px 8px;font-size:.85rem}}</style>
   <style>.chatbot-btn{position:fixed;bottom:1.75rem;left:1.75rem;z-index:9999;display:flex;align-items:center;gap:.6rem;background:var(--primary);color:#fff;border:none;cursor:pointer;padding:.75rem 1.25rem .75rem 1rem;border-radius:50px;box-shadow:0 4px 20px rgba(11,33,58,.4);font-size:.95rem;font-weight:600;font-family:inherit;transition:transform .2s ease,box-shadow .2s ease}.chatbot-btn::before{content:"";position:absolute;inset:0;border-radius:inherit;background:rgba(219,175,46,.4);opacity:0;animation:chatbot-pulse 1.8s ease-out 1.6s 2;pointer-events:none}.chatbot-btn:hover{transform:translateY(-3px);box-shadow:0 8px 28px rgba(11,33,58,.55)}.chatbot-btn svg{flex-shrink:0;color:var(--accent)}@keyframes chatbot-pulse{0%{transform:scale(1);opacity:.6}70%{transform:scale(1.5);opacity:0}100%{transform:scale(1.5);opacity:0}}@media (prefers-reduced-motion:reduce){.chatbot-btn{animation:none}.chatbot-btn::before{animation:none}}.chatbot-popup{position:fixed;bottom:5.5rem;left:1.75rem;z-index:9998;width:418px;height:540px;background:#fff;border-radius:16px;box-shadow:0 12px 48px rgba(11,33,58,.25);display:flex;flex-direction:column;overflow:hidden;animation:chatbot-pop-in .2s ease}.chatbot-popup[hidden]{display:none!important}@keyframes chatbot-pop-in{from{opacity:0;transform:scale(.93) translateY(10px)}to{opacity:1;transform:scale(1) translateY(0)}}.chatbot-popup-header{display:flex;align-items:center;justify-content:space-between;padding:.85rem 1rem;background:var(--primary);color:#fff;font-weight:600;font-size:.9rem;flex-shrink:0}.chatbot-popup-close{background:0 0;border:none;color:#fff;cursor:pointer;font-size:1.1rem;padding:.1rem .35rem;line-height:1;border-radius:4px;opacity:.75;transition:opacity .15s,background .15s}.chatbot-popup-close:hover{opacity:1;background:rgba(255,255,255,.15)}.chatbot-iframe{flex:1;width:100%;border:none}@media (max-width:480px){.chatbot-btn{width:48px;height:48px;padding:0;gap:0;border-radius:50%;justify-content:center}.chatbot-btn-label{display:none}.chatbot-popup{left:.75rem;right:.75rem;width:auto;bottom:5rem;height:72vh}}</style>
+  <style>.header-nav{background-color:#fff}</style>
 </head>
 <body>
 
@@ -289,10 +290,7 @@
         <li><a href="/en/#contact">Contact</a></li>
       </ul>
       <div class="nav-controls">
-        <div class="lang-toggle">
-          <button class="lang-btn" onclick="location.href='/tr/cocugunuzun-potansiyeli/'" aria-label="Türkçe">🇹🇷 TR</button>
-          <button class="lang-btn active" aria-label="English">🇬🇧 EN</button>
-        </div>
+        <div class="lang-toggle"><a href="/tr/cocugunuzun-potansiyeli/" class="lang-btn lang-globe" hreflang="tr" lang="tr" aria-label="Türkçe" title="Türkçe" style="display:flex;padding:9px" onclick="try{localStorage.setItem('edualist_lang','tr')}catch(e){}document.cookie='edualist_lang=tr;path=/;max-age=31536000;samesite=lax'"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.8 2.7 4.2 5.9 4.2 9.5s-1.4 6.8-4.2 9.5c-2.8-2.7-4.2-5.9-4.2-9.5s1.4-6.8 4.2-9.5z"/></svg></a></div>
         <a href="https://eduentry.com/en/auth/register" class="nav-cta-btn">Free Assessment →</a>
         <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
           <span></span><span></span><span></span>
