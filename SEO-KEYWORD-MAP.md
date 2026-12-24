@@ -1,6 +1,6 @@
 # SEO Keyword Map — Edualist.com
 
-**Last updated:** 2026-12-21
+**Last updated:** 2026-12-24
 **Maintained by:** This file must be updated whenever a page is created, modified, removed or redirected.
 
 ---
@@ -133,6 +133,7 @@
 | /tr/blog/dubai-okul-kaydi-apostil-rehberi/ | Dubai okul kaydı apostil | Transfer certificate, Emirates ID, KHDA | Informational | B (Admissions) | P2 | Optimised |
 | /tr/blog/dubai-okul-seciminde-5-hata/ | Dubai okul seçiminde hatalar | Yanlış okul seçimi, dikkat edilecekler | Informational | A (Selection) | P3 | Not reviewed |
 | /tr/blog/dubai-semt-okul-haritasi/ | Dubai semt okul haritası | Dubai mahalle okul seçimi, bölgeye göre okul | Informational | A (Selection) | P3 | Optimised |
+| /tr/blog/dubai-semt-rehberi/ | Dubai semt rehberi | JBR hangi okul, JVC hangi okullar var, Jumeirah Golf Estates okul | Informational | A (Selection) | P3 | Optimised |
 | /tr/blog/dubai-okul-karsilastirma/ | Dubai okul karşılaştırması | Repton, GEMS, Nord Anglia karşılaştırma | Informational | A (Selection) | P3 | Redirected to /tr/blog/dubai-top-10-okullari/ |
 | /tr/blog/dubai-ib-okul-secimi/ | Dubai IB okulları | IB okul seçimi, IB müfredatı Dubai | Informational | C (Curricula) | P3 | Optimised |
 | /tr/blog/dubai-ib-okullari-mezun-basarisi/ | Dubai IB okulları mezun başarısı | IB puan ortalamaları, üniversite kabul | Informational | C (Curricula) | P3 | Optimised |
@@ -173,6 +174,7 @@
 | /en/blog/dubai-ib-school-selection/ | Choosing an IB school in Dubai | IB schools Dubai, IB vs British curriculum | Informational | C (Curricula) | P3 | Optimised |
 | /en/blog/dubai-school-comparison/ | Dubai school comparison | Repton vs GEMS vs Nord Anglia | Informational | A (Selection) | P3 | Optimised |
 | /en/blog/what-is-a-khda-rating/ | KHDA school rating explained | KHDA Outstanding Very Good difference | Informational | E (Ratings) | P3 | Optimised |
+| /en/blog/dubai-neighbourhood-school-guide/ | Dubai neighbourhood school guide | Where to live in Dubai by school, schools near Jumeirah Golf Estates | Informational | A (Selection) | P3 | Optimised |
 | /en/blog/cat4-test-preparation-dubai/ | CAT4 preparation Dubai | CAT4 test scores, how to prepare | Informational | D (Assessments) | P3 | Optimised |
 | /en/blog/dubai-school-application-timeline-2027/ | Dubai school application timeline | Application deadlines, registration season | Informational | B (Admissions) | P2 | Optimised |
 | /en/blog/before-moving-to-dubai/ | Moving to Dubai with children | School research before relocation | Informational | F (Relocation) | P2 | Optimised |
@@ -272,6 +274,7 @@
 
 | Date | URL | Geography | Change Type | Previous Title | New Title | Notes |
 |---|---|---|---|---|---|---|
+| 2026-12-24 | /tr/blog/dubai-semt-rehberi/ and /en/blog/dubai-neighbourhood-school-guide/ | Dubai | New section and content correction | — | — | Jumeirah Golf Estates added as area 8; Victory Heights located in Dubai Sports City; TR: Dubai British School Jumeirah Park runs to Y13, fees for both schools corrected (2025–26) |
 | 2026-12-24 | /tr/blog/dubai-okul-danismani-gerekli-mi/ and /en/blog/do-you-need-a-school-consultant-in-dubai/ | Dubai | New articles | — | Dubai'de Okul Danışmanı Gerekli mi? Ücretler \| Edualist / Do You Need a School Consultant in Dubai? Costs \| Edualist | Informational; links to /tr/dubai/ and /en/dubai/ |
 | 2026-12-24 | /en/international-school-consulting/ | International | Title, description, H1, intro | International School Consulting: UK, Germany, Dubai & Europe \| Edualist | International School Consultant: UK, Europe & UAE \| Edualist | Multi-country focus; links to both UAE city pages; ADEK added to the UAE card |
 | 2026-12-24 | /en/dubai/ | Dubai | Intro | — | — | Owns "international school consultant Dubai"; title unchanged |
