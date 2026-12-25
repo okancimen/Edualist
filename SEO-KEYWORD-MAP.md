@@ -276,6 +276,7 @@
 
 | Date | URL | Geography | Change Type | Previous Title | New Title | Notes |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | 12 Dubai school reviews (TR+EN) and the guide pages that name them | Dubai | Facts corrected | — | — | KHDA 2023–24: ASD Good; Brighton, GEMS World Academy, Raffles, Sunmarke, NLCS, GEMS Wellington Al Khail Very Good (not Outstanding); Safa and Dubai British School Jumeirah Park Outstanding. Nord Anglia and Safa are in Al Barsha South; JESS Jumeirah is primary only and JESS offers IB/BTEC, not A-Level, after GCSE; Kings' has no IB and its Dubai campus (Umm Suqeim 3) is primary only. Check these before writing any new comparison |
 | 2026-12-25 | Greenfield, GEMS Winchester, Emirates International reviews (TR+EN) | Dubai | Facts corrected | — | — | Greenfield: KHDA Very Good, Dubai Investments Park, opened 2007, AED 34,470–82,865. Winchester: Dubailand since 2020. Emirates: both campuses KHDA Very Good. Cards and mentions on other pages updated too |
 | 2026-12-25 | /tr/blog/ and /en/blog/ school reviews | Dubai | Picture facts corrected | — | — | Locations, fees and logos in review pictures now match the articles; own pictures for Emirates International, Greenfield and GEMS Winchester; DESS & DESC card fees corrected to AED 43k–91k. Do not put fees on pictures |
 | 2026-12-25 | /tr/blog/ (Sunmarke, GEMS Founders, Jumeirah College) | Dubai | Picture facts corrected | — | — | Pictures now match the articles: Sunmarke and GEMS Founders KHDA Very Good, Founders is a British school, Jumeirah College teaches GCSE and A-Level |
