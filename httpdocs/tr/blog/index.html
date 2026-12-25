@@ -21,7 +21,6 @@
 </style>
 <style id="blog-redesign">
 .blog-listing-hero{background:var(--bg-warm-secondary)!important;padding:120px 0 50px!important}
-@media(max-width:640px){.blog-listing-hero{padding:120px 0 40px!important}}
 .blog-hero-text .section-subtitle{text-transform:none!important;letter-spacing:0!important;font-size:.85rem!important;font-weight:500!important;color:var(--text-muted)!important;padding-left:.75rem;border-left:2px solid var(--primary);margin-bottom:1rem!important;display:inline-block}
 .blog-card.glass{background:#fff!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border:1px solid var(--border-card)!important;border-top:3px solid var(--primary)!important;border-radius:8px!important;box-shadow:none!important}
 .blog-card.glass:hover{transform:none!important;background:var(--bg-warm)!important;box-shadow:var(--shadow-sm)!important}
@@ -35,7 +34,11 @@
 .blog-card-featured .blog-card-title span{font-size:1.9rem!important;line-height:1.25!important}
 .blog-card-featured .blog-card-excerpt span{font-size:.95rem!important;line-height:1.7!important}
 @media(max-width:768px){.blog-card-featured{flex-direction:column!important;grid-column:unset!important}.blog-card-featured .blog-card-thumb{width:100%;min-height:220px}}
-.topic-nav-card:hover{border-color:var(--primary)!important;background:hsla(212,66%,13%,.05)!important;box-shadow:0 4px 16px hsla(212,66%,13%,.1)!important;transform:translateY(-2px)}
+.blog-listing-hero{padding:118px 0 26px!important}
+.blog-listing-section{padding-top:1.5rem!important}
+.blog-popular{display:flex;flex-wrap:wrap;gap:.35rem 1.5rem;margin:1rem 0 1.75rem;font-size:.9rem}.blog-popular p{margin:0;font-weight:700;color:var(--primary)}.blog-popular a{color:var(--accent-hover);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.blog-popular{flex-direction:column}}
+.blog-cta-banner[hidden],.blog-section-divider[hidden]{display:none!important}
 </style>
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -57,7 +60,7 @@
   <script src="/assets/measure.js?v=20261225" defer></script>
 
   <title>Blog — Yurt Dışı &amp; Uluslararası Okul Rehberleri | Edualist</title>
-  <meta name="description" content="Dubai ve yurt dışı okul seçimi, IB geçişi, KHDA analizi, müfredat karşılaştırması üzerine 144 bağımsız rehber. Özlem Çimen — Edualist.">
+  <meta name="description" content="Türk aileler için bağımsız okul rehberleri: Dubai ve Abu Dhabi okulları, ücretler, KHDA ve ADEK notları, IB ve kayıt süreci. Rehberleri inceleyin.">
   <link rel="canonical" href="https://www.edualist.com/tr/blog/">
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
   <link rel="alternate" hreflang="tr" href="https://www.edualist.com/tr/blog/">
@@ -88,547 +91,919 @@
   "name": "Edualist Blog — Uluslararası Eğitim Rehberleri",
   "description": "Türk aileler için yurt dışı okul seçimi, müfredat karşılaştırması ve eğitim geçişi üzerine kapsamlı rehberler.",
   "url": "https://www.edualist.com/tr/blog/",
-  "numberOfItems": 90,
+  "numberOfItems": 152,
   "itemListElement": [
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "WEF ve Big 4'e Göre Çocuklar İçin 4 Kritik Gelecek Becerisi",
-      "url": "https://www.edualist.com/tr/blog/yapay-zekaya-direncli-meslekler/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Geleceğin Meslekleri: Ebeveynlerin En Çok Sorduğu 8 Soru",
-      "url": "https://www.edualist.com/tr/blog/gelecegin-meslekleri-ebeveyn-sorulari/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Yapay Zekaya Dirençli 65 Meslek: Amerika Kariyer Enstitüsü Araştırması",
-      "url": "https://www.edualist.com/tr/blog/yapay-zekaya-direncli-meslekler/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 4,
-      "name": "Bir Çocuğun Güçlü Yönleri Nelerdir? 24 VIA Örneği",
-      "url": "https://www.edualist.com/tr/blog/cocugumun-guclu-yonleri/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 5,
-      "name": "Dubai Okul Ücretleri 2026–2027: KHDA ve Müfredada Göre Fiyat Tablosu",
-      "url": "https://www.edualist.com/tr/blog/dubai-okul-ucretleri-2026/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 6,
-      "name": "Katar'da Uluslararası Okul Kaydı 2026: Doha Rehberi",
-      "url": "https://www.edualist.com/tr/blog/katar-okul-kayit-rehberi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 7,
-      "name": "Dubai Okul Tatil Tarihleri 2026–2027",
-      "url": "https://www.edualist.com/tr/blog/dubai-okul-tatil-tarihleri/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 8,
-      "name": "KHDA Notu Nedir? Outstanding ile Very Good Farkı",
-      "url": "https://www.edualist.com/tr/blog/khda-notu-nedir/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 9,
-      "name": "EAL Nedir? Dubai Uluslararası Okullarında İngilizce Dil Desteği",
-      "url": "https://www.edualist.com/tr/blog/eal-nedir/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 10,
-      "name": "Dubai'de Okul Kayıt Sezonu Ne Zaman Başlar? 2026–2027 Takvim Rehberi",
-      "url": "https://www.edualist.com/tr/blog/dubai-okul-kayit-sezonu-ne-zaman-baslar/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 11,
-      "name": "IB Diploma ile Üniversite Başvurusu: Ülke Ülke Puan Eşikleri 2026",
-      "url": "https://www.edualist.com/tr/blog/ib-diploma-universite-basvuru/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 12,
-      "name": "PISA Nedir? PISA 2025 Puanı Nasıl Hesaplanır ve Türkiye Sonuçları",
-      "url": "https://www.edualist.com/tr/blog/pisa-nedir/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 13,
-      "name": "Almanya'da Türk Okulu Var Mı? (2026 Güncel Rehber)",
-      "url": "https://www.edualist.com/tr/blog/almanyada-turk-okulu-var-mi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 14,
-      "name": "Robert Kolej Ücreti 2026-27: Özel Okul Ücretleri ve Alternatifler",
-      "url": "https://www.edualist.com/tr/blog/robert-kolej-ucreti-2026/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 15,
-      "name": "PISA 2025 ve Erken İş Deneyimi: Türk Öğrenciler İçin Eksik Halka",
-      "url": "https://www.edualist.com/tr/blog/pisa-2025-erken-is-deneyimi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 16,
-      "name": "CAT4 Sınavı Nedir? Dubai Okullarında Başvuru ve Hazırlık Rehberi",
-      "url": "https://www.edualist.com/tr/blog/cat4-sinavi-nedir/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 17,
-      "name": "PISA 2025 Türkiye Sonuçları: Rakamlar İyimser Ama Endişe Gerçek",
-      "url": "https://www.edualist.com/tr/blog/pisa-2025-turkiye-sonuclari/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 18,
-      "name": "Dubai Okul Bekleme Listesi: Nasıl Girilir, Ne Zaman Başvurulur?",
-      "url": "https://www.edualist.com/tr/blog/dubai-okul-bekleme-listesi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 19,
-      "name": "Dubai'de Türk Okulu Var mı? 2027 Rehberi",
-      "url": "https://www.edualist.com/tr/blog/dubai-turk-okulu-var-mi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 20,
-      "name": "Türkiye'deki Özel Okullardan Dubai Uluslararası Okullarına Geçiş: Kapsamlı Rehber",
-      "url": "https://www.edualist.com/tr/blog/turkiye-ozel-okuldan-dubai-uluslararasi-okula-gecis/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 21,
-      "name": "International School Nedir? Türk Aileler İçin Eksiksiz Rehber",
-      "url": "https://www.edualist.com/tr/blog/international-school-nedir/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 22,
       "name": "Dubai'de Eğitim Sistemi Nasıl Çalışır? KHDA, Müfredatlar ve Okul Türleri",
       "url": "https://www.edualist.com/tr/blog/dubai-egitim-sistemi/"
     },
     {
       "@type": "ListItem",
-      "position": 23,
-      "name": "Dubai'deki Başarılı Türk Öğrenciler Ne Yapıyor? 5–14 Yaş Rehberi",
-      "url": "https://www.edualist.com/tr/blog/dubai-basarili-turk-ogrenciler/"
+      "position": 2,
+      "name": "Dubai'de Okul Danışmanı Gerekli mi? Ücretler ve Seçenekler",
+      "url": "https://www.edualist.com/tr/blog/dubai-okul-danismani-gerekli-mi/"
     },
     {
       "@type": "ListItem",
-      "position": 24,
-      "name": "The Anxious Generation Bölüm 1: Dijital Çağda Ergen Ruh Sağlığı",
-      "url": "https://www.edualist.com/tr/blog/anxious-generation-ergen-ruh-sagligi/"
+      "position": 3,
+      "name": "Dubai EAL Destekli Okullar 2026-2027",
+      "url": "https://www.edualist.com/tr/blog/dubai-eal-destekli-okullar/"
     },
     {
       "@type": "ListItem",
-      "position": 25,
-      "name": "Dijital Dünyada Büyümek: Oyun Temelli Çocukluğun Çöküşü (The Anxious Generation Bölüm 2)",
-      "url": "https://www.edualist.com/tr/blog/anxious-generation-oyun-temelli-cocukluk/"
+      "position": 4,
+      "name": "Dubai'de IB Öğrencileri için Akademik Koçluk",
+      "url": "https://www.edualist.com/tr/blog/dubai-ib-ogrencileri-akademik-kocluk/"
     },
     {
       "@type": "ListItem",
-      "position": 26,
-      "name": "Dubai'de Yaşam Maliyeti 2026: Türk Aileler İçin Gerçek Rakamlar",
-      "url": "https://www.edualist.com/tr/blog/dubai-yasam-maliyeti-2026/"
+      "position": 5,
+      "name": "Dubai'de Yıl Ortası Okul Kaydı 2026-2027",
+      "url": "https://www.edualist.com/tr/blog/dubai-okul-yil-ortasi-kayit/"
     },
     {
       "@type": "ListItem",
-      "position": 27,
-      "name": "İspanya'da Uluslararası Okul: Madrid ve Barselona Rehberi 2026",
-      "url": "https://www.edualist.com/tr/blog/ispanya-okul-kayit-rehberi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 28,
-      "name": "Dubai'de Hangi Semtte Oturun? Okula Göre Bölge Rehberi 2026",
-      "url": "https://www.edualist.com/tr/blog/dubai-semt-rehberi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 29,
-      "name": "İngiltere'de Devlet mi Özel mi? Türk Ailelerin Okul Kararı",
-      "url": "https://www.edualist.com/tr/blog/ingiltere-devlet-ozel-okul/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 30,
-      "name": "Dubai'de Okul Bursu Var Mı? 2026 Türk Aileler İçin Kapsamlı Rehber",
-      "url": "https://www.edualist.com/tr/blog/dubai-okul-burs-imkanlari/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 31,
-      "name": "Abu Dhabi Uluslararası Okulları: Aile Rehberi",
-      "url": "https://www.edualist.com/tr/blog/abu-dhabi-uluslararasi-okullar/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 32,
-      "name": "Dubai'de Okul Başvurusu Nasıl Yapılır? Adım Adım Kılavuz",
-      "url": "https://www.edualist.com/tr/blog/dubai-okul-basvuru-nasil-yapilir/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 33,
-      "name": "Uluslararası Okul Mülakatında Gerçekten Sorulan Sorular",
-      "url": "https://www.edualist.com/tr/blog/uluslararasi-okul-mulakat-sorulari/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 34,
-      "name": "Türkiye'nin En Pahalı Okulları mı, Dubai'nin En İyileri mi? 2026 Ücret ve Kalite Karşılaştırması",
-      "url": "https://www.edualist.com/tr/blog/turkiye-dubai-okul-ucreti-karsilastirma/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 35,
-      "name": "Çocuğunuz Dünyayla Yarışıyor: Dünya Ortalamasındaki Yeri Nerede? Ücretsiz Bir Test Keşfettik",
-      "url": "https://www.edualist.com/tr/blog/eduentry-uluslararasi-akademik-degerlendirme-nedir/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 36,
-      "name": "Türkiye Eğitim Sistemi Neden Yetmiyor?",
-      "url": "https://www.edualist.com/tr/blog/turkiye-egitim-sistemi-neden-yetmiyor/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 37,
-      "name": "Türkiye Her Yıl 46.000 Çocuğunu Yurt Dışına Gönderiyor",
-      "url": "https://www.edualist.com/tr/blog/turkiye-yilda-46000-cocugunu-yurt-disina-gonderiyor/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 38,
-      "name": "Çocuğum Lisedeyken Yurt Dışına Taşınsak Nasıl Adapte Olur?",
-      "url": "https://www.edualist.com/tr/blog/lise-yurt-disi-tasinma-adaptasyon/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 39,
-      "name": "\"Kızım Sınıfın Zemininde Yatıyordu\" — Yanlış Okulu Seçmenin Bedeli",
-      "url": "https://www.edualist.com/tr/blog/kizim-sinifin-zemininde-yatiyordu/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 40,
-      "name": "\"Oğlum 3 Yıl Gerideydi\" — Müdürün Odasında Nefes Alamadığım Gün",
-      "url": "https://www.edualist.com/tr/blog/oglumun-ingilizcesi-iyiydi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 41,
-      "name": "Türk Eğitim Sisteminden Uluslararası Okula Geçiş: Her Ailenin Yaşadığı 7 Zorluk",
-      "url": "https://www.edualist.com/tr/blog/turk-egitim-sisteminden-uluslararasi-okula-gecis/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 42,
-      "name": "Dubai'nin En İyi Uluslararası Okulları: KHDA Outstanding Listesi",
-      "url": "https://www.edualist.com/tr/blog/dubai-en-iyi-uluslararasi-okullar/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 43,
-      "name": "Uluslararası Okul Mülakatı Nasıl Geçilir?",
-      "url": "https://www.edualist.com/tr/blog/uluslararasi-okul-mulakati-nasil-gecilir/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 44,
-      "name": "Kanada'da Okul Kayıt Süreci: Türk Aileler İçin Adım Adım Rehber",
-      "url": "https://www.edualist.com/tr/blog/kanada-okul-kayit-rehberi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 45,
-      "name": "Üçüncü Kültür Çocuğu (TCK): Kimlik, Avantajlar ve Zorluklar",
-      "url": "https://www.edualist.com/tr/blog/ucuncu-kultur-cocugu-tck-rehberi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 46,
-      "name": "Çocuğumu Yurt Dışında Okutmalı Mıyım?",
-      "url": "https://www.edualist.com/tr/blog/cocugumu-yurtdisinda-okutmali-miyim/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 47,
-      "name": "Yurt Dışı Eğitim Ne Kadara Mal Olur?",
-      "url": "https://www.edualist.com/tr/blog/yurtdisi-egitim-maliyet-karsilastirma/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 48,
-      "name": "IB mi, A-Level mi, Amerikan Sistemi mi?",
-      "url": "https://www.edualist.com/tr/blog/ib-alevel-amerikan-mufredat-karsilastirma/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 49,
-      "name": "İngilizcesi Yetersiz Çocuk Dubai Okuluna Nasıl Uyum Sağlar?",
-      "url": "https://www.edualist.com/tr/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 50,
-      "name": "Dubai'ye Gelmeden Önce Bilmeniz Gerekenler",
-      "url": "https://www.edualist.com/tr/blog/dubai-gelmeden-once-bilmeniz-gerekenler/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 51,
-      "name": "İngiltere'de Okul Kayıt Süreci: Türk Aileler İçin Adım Adım Rehber",
-      "url": "https://www.edualist.com/tr/blog/ingiltere-okul-kayit-rehberi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 52,
-      "name": "Fransa'da Okul Kayıt Süreci: Türk Aileler İçin Adım Adım Rehber",
-      "url": "https://www.edualist.com/tr/blog/fransa-okul-kayit-rehberi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 53,
-      "name": "Hollanda'da Okul Kayıt Süreci: Türk Aileler İçin Adım Adım Rehber",
-      "url": "https://www.edualist.com/tr/blog/hollanda-okul-kayit-rehberi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 54,
-      "name": "İtalya'da Okul Kayıt Süreci: Türk Aileler İçin Adım Adım Rehber",
-      "url": "https://www.edualist.com/tr/blog/italya-okul-kayit-rehberi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 55,
-      "name": "Almanya'da Okul Kayıt Süreci: Türk Aileler İçin Adım Adım Rehber",
-      "url": "https://www.edualist.com/tr/blog/almanya-okul-kayit-rehberi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 56,
-      "name": "Dubai Okul Kaydı Nasıl Yapılır? 2027 Rehberi",
-      "url": "https://www.edualist.com/tr/blog/dubai-okul-kayit-rehberi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 57,
-      "name": "Lise Öğrencisi Nasıl İş Deneyimi Edinir? Üniversiteye Fark Yaratan 5 Yol",
-      "url": "https://www.edualist.com/tr/blog/lise-ogrencisi-staj-is-deneyimi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 58,
-      "name": "Herkes Piyano Çalıyor — Üniversite Başvurusunda Hangi Aktiviteler Gerçekten Fark Yaratır?",
-      "url": "https://www.edualist.com/tr/blog/universitede-fark-yaratan-aktiviteler/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 59,
-      "name": "Her Yaz Programı Eşit Değil: Üniversiteye Katkısı Olan Programı Nasıl Seçersin?",
-      "url": "https://www.edualist.com/tr/blog/lise-ogrencisi-yaz-programlari/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 60,
-      "name": "Türkiye'den Yurt Dışına: Global Üniversitelere Hazırlık Lisede Ne Zaman Başlamalı?",
-      "url": "https://www.edualist.com/tr/blog/yurt-disi-universite-hazirlik-lisede/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 61,
-      "name": "Her Çocuk Aynı Yöntemle Öğrenemez: Farklılaştırılmış Öğretim Nedir?",
-      "url": "https://www.edualist.com/tr/blog/farklilastirilmis-ogretim-nedir/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 62,
-      "name": "LGS Sürecinde \"Ders Çalış\" Savaşlarını Bitirmenin 3 Yolu",
-      "url": "https://www.edualist.com/tr/blog/lgs-surecinde-ders-calis-savaslari/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 63,
-      "name": "Başarılı Öğrenciler IB Programında Neden Zorlanıyor?",
-      "url": "https://www.edualist.com/tr/blog/basarili-ogrenciler-ib-de-neden-zorlanir/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 64,
-      "name": "Eğitim Koçu Ne Yapar? Özel Öğretmen mi, Koç mu?",
-      "url": "https://www.edualist.com/tr/blog/egitim-kocu-ne-yapar/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 65,
-      "name": "Akademik Koç Nedir? Özel Öğretmen ve Okul Rehberinden Farkı",
-      "url": "https://www.edualist.com/tr/blog/akademik-koc-nedir/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 66,
-      "name": "IB'ye Geçişte Akademik Koçluk: İlk 3 Ay Neden Kritiktir?",
-      "url": "https://www.edualist.com/tr/blog/ib-gecisinde-akademik-kocluk/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 67,
-      "name": "Dubai'de Expat Çocuklar için Akademik Destek: Aileler için Tam Rehber",
-      "url": "https://www.edualist.com/tr/blog/dubai-expat-cocuk-akademik-destek/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 68,
-      "name": "Çocuğum Uluslararası Okula Geçiyor: Ailelerin Yaptığı 5 Kritik Hata",
-      "url": "https://www.edualist.com/tr/blog/cocugum-uluslararasi-okula-geciyor/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 69,
-      "name": "Özel Ders mi, Akademik Koç mu? Farkı Bilen Ebeveyn Doğru Seçer",
-      "url": "https://www.edualist.com/tr/blog/ozel-ders-mi-akademik-koc-mu/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 70,
-      "name": "Çocuğum IB'ye Başlıyor: İlk Yılda Ne Beklemeli, Ne Yapmalı?",
-      "url": "https://www.edualist.com/tr/blog/cocugum-ib-ye-basliyor/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 71,
-      "name": "Çocuğum Akademik Olarak Geride Kalıyor: Sebebi ve Çözümü",
-      "url": "https://www.edualist.com/tr/blog/cocugum-akademik-olarak-geride-kaliyor/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 72,
-      "name": "Çocuğum Motivasyonunu Kaybetti: 3 Tip, 4 Haftalık Plan",
-      "url": "https://www.edualist.com/tr/blog/cocugum-motivasyonunu-kaybetti/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 73,
-      "name": "Çocuğum Sınav Kaygısı Yaşıyor: Sebep ve Çözüm",
-      "url": "https://www.edualist.com/tr/blog/cocugum-sinav-kaygisi-yasiyor/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 74,
-      "name": "Çocuğum Okul Değiştiriyor: 8 Haftalık Geçiş Planı",
-      "url": "https://www.edualist.com/tr/blog/cocugum-okul-degistiriyor/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 75,
-      "name": "Çocuğum Ders Çalışmak İstemiyor: 3 Yıl Sonra Anladım Neden",
-      "url": "https://www.edualist.com/tr/blog/cocugum-ders-calismak-istemiyor/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 76,
-      "name": "Öğretmeni \"Tembel\" Dedi — Yıllarca İnandım",
-      "url": "https://www.edualist.com/tr/blog/ogretmen-tembel-dedi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 77,
-      "name": "Çocuğum İngilizce Öğrenemiyor: 4 Sebep, Çözüm",
-      "url": "https://www.edualist.com/tr/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 78,
-      "name": "Dubai'de IB Okulu Nasıl Seçilir? Aileler İçin Tam Rehber",
-      "url": "https://www.edualist.com/tr/blog/dubai-ib-okul-secimi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 79,
-      "name": "Türkiye'den Dubai'ye Taşınma: Çocuğun Okul Geçişi",
-      "url": "https://www.edualist.com/tr/blog/turkiyeden-dubaya-tasima-cocuk-okul/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 80,
-      "name": "Dubai'de Özel Okul mu, Devlet Okulu mu? Expatlar İçin Gerçekler",
-      "url": "https://www.edualist.com/tr/blog/dubai-ozel-okul-mu-devlet-okulu-mu/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 81,
-      "name": "Dubai'de Türk Aileler İçin Okul Seçimi 2027",
-      "url": "https://www.edualist.com/tr/blog/dubai-turk-aileler-okul-rehberi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 82,
-      "name": "Dubai IB Okulları: Top 10 ve Mezunların Küresel Başarısı",
-      "url": "https://www.edualist.com/tr/blog/dubai-ib-okullari-mezun-basarisi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 83,
-      "name": "Dubai AP Okulları 2026: En İyi 10 Amerikan Müfredatı Rehberi",
-      "url": "https://www.edualist.com/tr/blog/dubai-amerikan-mufredat-ap-okullari/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 84,
-      "name": "Dubai İngiliz Okulları: Top 10 A-Level ve Mezunların Küresel Başarısı",
-      "url": "https://www.edualist.com/tr/blog/dubai-ingiliz-okullari-a-level/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 85,
-      "name": "Çocuğumun Güçlü Yönleri Nelerdir? Karakter Profili ve 24 Örnek",
-      "url": "https://www.edualist.com/tr/blog/cocugumun-guclu-yonleri/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 86,
-      "name": "Dubai'de Lise Seçimi: IB Diploma mı, A-Level mı? Müfredat ve Okul Rehberi 2026",
-      "url": "https://www.edualist.com/tr/blog/dubai-lise-secimi/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 87,
-      "name": "Abu Dhabi Okul Ücretleri 2026-2027: ADEK Not Sistemine Göre Top 15 Okul",
-      "url": "https://www.edualist.com/tr/blog/abu-dhabi-okul-ucretleri-2026-2027/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 88,
+      "position": 6,
       "name": "Dubai Okul Ücretleri Kaç TL? 2026 AED/TL Hesabı ile Gerçek Maliyet",
       "url": "https://www.edualist.com/tr/blog/dubai-okul-ucretleri-tl/"
     },
     {
       "@type": "ListItem",
-      "position": 89,
+      "position": 7,
       "name": "Dubai'de Türk Aileler Hangi Semtte Oturuyor? 2027 Mahalle ve Okul Rehberi",
       "url": "https://www.edualist.com/tr/blog/dubai-turk-toplulugu-mahalleler/"
     },
     {
       "@type": "ListItem",
-      "position": 90,
+      "position": 8,
       "name": "Dubai'de Türkçe Nasıl Korunur? 7 Uzman Stratejisi",
       "url": "https://www.edualist.com/tr/blog/dubai-turkce-dil-koruma/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Dubai British Okulları 2027: Kapsamlı Seçim Rehberi",
+      "url": "https://www.edualist.com/tr/blog/dubai-british-okullari-rehberi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Yurt Dışına Taşınırken Okul Seçimi: Adım Adım Rehber",
+      "url": "https://www.edualist.com/tr/blog/yurt-disina-tasinirken-okul-secimi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Abu Dhabi Okul Danışmanlığı: Türk Aileler İçin Rehber 2027",
+      "url": "https://www.edualist.com/tr/blog/abu-dhabi-okul-danismanligi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Dubai'de Nerede Oturmalıyım? Semtler ve Okul Haritası 2026",
+      "url": "https://www.edualist.com/tr/blog/dubai-semt-okul-haritasi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "İngilizce Bilmeden Dubai'de Okul: EAL Desteği ve İlk Yıl Rehberi",
+      "url": "https://www.edualist.com/tr/blog/ingilizce-bilmeden-dubai-okul/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Dubai ve BAE İkamet Vizesi Rehberi 2026: Çalışma, Bağımlı ve Golden Visa",
+      "url": "https://www.edualist.com/tr/blog/dubai-ikamet-vize/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Dubai'de Öğretmen Maaşları 2026-27: Sınıf Öğretmeninden Müdüre Tam Rehber",
+      "url": "https://www.edualist.com/tr/blog/dubai-maaslar-ogretmen/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Dubai CAT4 Sınavına Nasıl Hazırlanılır? Adım Adım Rehber 2026",
+      "url": "https://www.edualist.com/tr/blog/cat4-hazirligi-dubai/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Dubai'ye Taşınma Takvimi 2027: Türk Aileler İçin 7 Adım",
+      "url": "https://www.edualist.com/tr/blog/dubai-tasima-takvimi-2027/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Dubai'de Özel Eğitim Rehberi: Disleksi, ADHD ve Otizm",
+      "url": "https://www.edualist.com/tr/blog/dubai-ozel-egitim-sen-rehberi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Dubai Okulları ve Üniversite Başarısı: IB, British ve Amerikan",
+      "url": "https://www.edualist.com/tr/blog/dubai-okul-universite-yerlesim/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Çocuğum IB'ye Hazır mı? 8 Soruda Değerlendirme Testi",
+      "url": "https://www.edualist.com/tr/blog/cocugum-ib-ye-hazir-mi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "Abu Dhabi Okul Ücretleri 2026–2027: ADEK Notlu Top 15 Okul",
+      "url": "https://www.edualist.com/tr/blog/abu-dhabi-okul-ucretleri-2026-2027/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "Dubai Okul Kaydı: Apostil, Transfer Certificate, Emirates ID ve KHDA Sözleşmesi Rehberi",
+      "url": "https://www.edualist.com/tr/blog/dubai-okul-kaydi-apostil-rehberi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "DESS & DESC Dubai İncelemesi 2026: KHDA Outstanding, Ücretler ve Veli Yorumları",
+      "url": "https://www.edualist.com/tr/blog/dess-desc-dubai-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "name": "GEMS World Academy Dubai İncelemesi 2026: Tam IB Programı, Ücretler ve KHDA",
+      "url": "https://www.edualist.com/tr/blog/gems-world-academy-dubai-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "name": "Raffles World Academy Dubai İncelemesi 2026: IB, Ücretler ve KHDA Outstanding",
+      "url": "https://www.edualist.com/tr/blog/raffles-world-academy-dubai-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "name": "Jumeirah College Dubai İncelemesi 2026: Ücretler, KHDA ve Veli Yorumları",
+      "url": "https://www.edualist.com/tr/blog/jumeirah-college-dubai-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "name": "Safa Community School Dubai İncelemesi 2026: Ücretler, KHDA ve Veli Yorumları",
+      "url": "https://www.edualist.com/tr/blog/safa-community-school-dubai-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "name": "Nord Anglia International School Dubai İncelemesi 2026: Ücretler, KHDA ve Veli Yorumları",
+      "url": "https://www.edualist.com/tr/blog/nord-anglia-dubai-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "name": "Kings' School Dubai İncelemesi 2026: Ücretler, KHDA ve Veli Yorumları",
+      "url": "https://www.edualist.com/tr/blog/kings-school-dubai-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "name": "Dubai British School Emirates Hills İncelemesi 2026: Ücretler, KHDA ve Veli Yorumları",
+      "url": "https://www.edualist.com/tr/blog/dubai-british-school-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "name": "Sunmarke School Dubai İncelemesi 2026: A-Level + IB Çift Seçenek, Ücretler ve KHDA",
+      "url": "https://www.edualist.com/tr/blog/sunmarke-school-dubai-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
+      "name": "Dubai International Academy İncelemesi 2026: Ücretler, KHDA ve Veli Yorumları",
+      "url": "https://www.edualist.com/tr/blog/dubai-international-academy-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
+      "name": "Dubai College İncelemesi 2026: Ücretler, KHDA ve Veli Yorumları",
+      "url": "https://www.edualist.com/tr/blog/dubai-college-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 34,
+      "name": "American School of Dubai İncelemesi 2026: Ücretler, KHDA ve Veli Yorumları",
+      "url": "https://www.edualist.com/tr/blog/american-school-of-dubai-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 35,
+      "name": "GEMS Wellington International School İncelemesi 2026: Ücretler, KHDA ve Veli Yorumları",
+      "url": "https://www.edualist.com/tr/blog/gems-wellington-dubai-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 36,
+      "name": "Repton School Dubai İncelemesi 2026: Ücretler, KHDA ve Veli Yorumları",
+      "url": "https://www.edualist.com/tr/blog/repton-school-dubai-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 37,
+      "name": "JESS Dubai İncelemesi 2026: Ücretler, KHDA ve Veli Yorumları",
+      "url": "https://www.edualist.com/tr/blog/jess-dubai-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 38,
+      "name": "GEMS Dubai American Academy (DAA) İncelemesi 2026: Ücretler, KHDA ve Veli Yorumları",
+      "url": "https://www.edualist.com/tr/blog/gems-dubai-american-academy-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 39,
+      "name": "GEMS Jumeirah Primary School Dubai İncelemesi 2026: Ücretler, KHDA ve Veli Yorumları",
+      "url": "https://www.edualist.com/tr/blog/gems-jumeirah-primary-school-dubai-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 40,
+      "name": "GEMS Founders School Dubai İncelemesi 2026: Ücretler, KHDA ve Veli Yorumları",
+      "url": "https://www.edualist.com/tr/blog/gems-founders-school-dubai-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 41,
+      "name": "Brighton College Dubai İncelemesi 2026: Ücretler, KHDA ve Veli Yorumları",
+      "url": "https://www.edualist.com/tr/blog/brighton-college-dubai-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 42,
+      "name": "Emirates International School Dubai İncelemesi 2026: IB, Ücretler ve KHDA",
+      "url": "https://www.edualist.com/tr/blog/emirates-international-school-dubai-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 43,
+      "name": "Greenfield International School Dubai İncelemesi 2026: IB, Ücretler ve KHDA",
+      "url": "https://www.edualist.com/tr/blog/greenfield-international-school-dubai-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 44,
+      "name": "GEMS Winchester School Dubai İncelemesi 2026: İngiliz Müfredat, Ücretler ve KHDA",
+      "url": "https://www.edualist.com/tr/blog/gems-winchester-school-dubai-incelemesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 45,
+      "name": "Dubai mi, Abu Dhabi mi? 2026 Yaşam Maliyeti ve Aile Bütçesi Karşılaştırması",
+      "url": "https://www.edualist.com/tr/blog/dubai-mi-abu-dhabi-mi-yasam-maliyeti/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 46,
+      "name": "Çocuğum Özgüvensiz ve Çekingen: Güçlü Yönlerle Özgüven İnşası",
+      "url": "https://www.edualist.com/tr/blog/cocugum-ozguvensiz-ve-cekingen/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 47,
+      "name": "Çocuğum Telefona/Ekrana Bağımlı: Belirtiler ve İşe Yarayan Sınırlar",
+      "url": "https://www.edualist.com/tr/blog/cocugum-telefona-ekrana-bagimli/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 48,
+      "name": "Dubai'de Maaşlar 2026-27: Yazılım ve Teknoloji Sektörü Ücret Rehberi",
+      "url": "https://www.edualist.com/tr/blog/dubai-maaslar-yazilim-teknoloji/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 49,
+      "name": "Dubai'de Maaşlar 2026: Sağlık Sektörü Ücret Rehberi",
+      "url": "https://www.edualist.com/tr/blog/dubai-maaslar-saglik/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 50,
+      "name": "Dubai'de Maaşlar 2026: İnşaat ve Mimarlık Sektörü Ücret Rehberi",
+      "url": "https://www.edualist.com/tr/blog/dubai-maaslar-insaat-mimarlik/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 51,
+      "name": "Dubai'de Maaşlar 2026: Otelcilik, Turizm ve Havacılık Sektörü Ücret Rehberi",
+      "url": "https://www.edualist.com/tr/blog/dubai-maaslar-otelcilik-turizm-havayollari/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 52,
+      "name": "Dubai'de Maaşlar 2026: Finans, Muhasebe ve Hukuk Sektörü Ücret Rehberi",
+      "url": "https://www.edualist.com/tr/blog/dubai-maaslar-finans-muhasebe-hukuk/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 53,
+      "name": "CAT4 Örnek Sorular 2026: Her Pil İçin Soru Tipleri",
+      "url": "https://www.edualist.com/tr/blog/cat4-ornek-sorular/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 54,
+      "name": "Dubai Okul Gizli Maliyetler 2026: Öğrenim Ücretinin Ötesi",
+      "url": "https://www.edualist.com/tr/blog/dubai-okul-gizli-maliyetler/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 55,
+      "name": "Dubai'de Çocuğum Hangi Sınıfa Başlamalı? Yıl Grubu ve Kayıt Yaşı Rehberi",
+      "url": "https://www.edualist.com/tr/blog/dubai-okul-yil-grubu-kayit-yasi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 56,
+      "name": "Dubai'de İlkokuldan Ortaokula Geçiş: Başvuru Takvimi ve Okul Seçimi",
+      "url": "https://www.edualist.com/tr/blog/dubai-ilkokul-ortaokul-gecisi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 57,
+      "name": "Dubai Yatılı Okul Rehberi 2026: Repton, BAE ve İngiltere Seçenekleri",
+      "url": "https://www.edualist.com/tr/blog/dubai-yatili-okul-rehberi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 58,
+      "name": "Dubai'de Maaşlar 2026: Mühendislik ve IT Sektörü Ücret Rehberi",
+      "url": "https://www.edualist.com/tr/blog/dubai-maaslar-2026/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 59,
+      "name": "İngiltere'de Türk Okulu Var Mı? (2026 Güncel Rehber)",
+      "url": "https://www.edualist.com/tr/blog/ingilterede-turk-okulu-var-mi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 60,
+      "name": "İsviçre'de Okul Kaydı 2026: Türk Aileler İçin Rehber",
+      "url": "https://www.edualist.com/tr/blog/isvicre-okul-kayit-rehberi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 61,
+      "name": "ABD'de Okul Kaydı 2026: Türk Aileler İçin Rehber",
+      "url": "https://www.edualist.com/tr/blog/abd-okul-kayit-rehberi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 62,
+      "name": "Bir Çocuğun Güçlü Yönleri Nelerdir? 24 VIA Örneği",
+      "url": "https://www.edualist.com/tr/blog/cocugumun-guclu-yonleri/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 63,
+      "name": "Dijital Dünyada Büyümek: Çocuklarımız Gerçek Hayatı Nasıl Iskalamaya Başladı?",
+      "url": "https://www.edualist.com/tr/blog/anxious-generation-oyun-temelli-cocukluk/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 64,
+      "name": "Dubai İngiliz Okulları: Top 10 A-Level ve Mezunların Küresel Başarısı",
+      "url": "https://www.edualist.com/tr/blog/dubai-ingiliz-okullari-a-level/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 65,
+      "name": "Dubai AP Okulları 2026: En İyi 10 Amerikan Müfredatı Rehberi",
+      "url": "https://www.edualist.com/tr/blog/dubai-amerikan-mufredat-ap-okullari/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 66,
+      "name": "Dubai IB Okulları: Top 10 ve Mezunların Küresel Başarısı",
+      "url": "https://www.edualist.com/tr/blog/dubai-ib-okullari-mezun-basarisi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 67,
+      "name": "Dubai'de Lise Seçimi: IB mi, A-Level mi? 2026 Rehberi",
+      "url": "https://www.edualist.com/tr/blog/dubai-lise-secimi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 68,
+      "name": "Dubai'de IB Okulu Nasıl Seçilir? Aileler İçin Tam Rehber",
+      "url": "https://www.edualist.com/tr/blog/dubai-ib-okul-secimi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 69,
+      "name": "Özel okul ücretinde Türkiye 2. sırada — 10 ülke karşılaştırması",
+      "url": "https://www.edualist.com/tr/okul-ucretleri-karsilastirma/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 70,
+      "name": "Türkiye'den Dubai'ye Taşınma: Çocuğun Okul Geçişi",
+      "url": "https://www.edualist.com/tr/blog/turkiyeden-dubaya-tasima-cocuk-okul/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 71,
+      "name": "Dubai'de Özel Okul mu, Devlet Okulu mu? Expatlar İçin Gerçekler",
+      "url": "https://www.edualist.com/tr/blog/dubai-ozel-okul-mu-devlet-okulu-mu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 72,
+      "name": "Dubai'de Türk Aileler İçin Okul Seçimi 2027",
+      "url": "https://www.edualist.com/tr/blog/dubai-turk-aileler-okul-rehberi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 73,
+      "name": "Dubai'deki En İyi KHDA Dereceli Okullar ve Ücret Karşılaştırması (2026)",
+      "url": "https://www.edualist.com/tr/blog/dubai-khda-okul-dereceleri-ucret-karsilastirmasi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 74,
+      "name": "Çocuğumun Gerçek Akademik Seviyesini Nasıl Öğrenirim?",
+      "url": "https://www.edualist.com/tr/blog/cocugunuzun-gercek-akademik-seviyesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 75,
+      "name": "Çocuğum Motivasyonunu Kaybetti: 3 Tip, 4 Haftalık Plan",
+      "url": "https://www.edualist.com/tr/blog/cocugum-motivasyonunu-kaybetti/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 76,
+      "name": "Çocuğum Sınav Kaygısı Yaşıyor: Sebep ve Çözüm",
+      "url": "https://www.edualist.com/tr/blog/cocugum-sinav-kaygisi-yasiyor/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 77,
+      "name": "Çocuğum Okul Değiştiriyor: 8 Haftalık Geçiş Planı",
+      "url": "https://www.edualist.com/tr/blog/cocugum-okul-degistiriyor/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 78,
+      "name": "Geleceğin Meslekleri: Ebeveynlerin En Çok Sorduğu 8 Soru",
+      "url": "https://www.edualist.com/tr/blog/gelecegin-meslekleri-ebeveyn-sorulari/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 79,
+      "name": "Lise Öğrencisi Nasıl İş Deneyimi Edinir? Üniversiteye Fark Yaratan 5 Yol",
+      "url": "https://www.edualist.com/tr/blog/lise-ogrencisi-staj-is-deneyimi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 80,
+      "name": "Herkes Piyano Çalıyor — Üniversite Başvurusunda Hangi Aktiviteler Gerçekten Fark Yaratır?",
+      "url": "https://www.edualist.com/tr/blog/universitede-fark-yaratan-aktiviteler/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 81,
+      "name": "Her Yaz Programı Eşit Değil: Üniversiteye Katkısı Olan Programı Nasıl Seçersin?",
+      "url": "https://www.edualist.com/tr/blog/lise-ogrencisi-yaz-programlari/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 82,
+      "name": "Çocuğum Uluslararası Okula Geçiyor: Ailelerin Yaptığı 5 Kritik Hata",
+      "url": "https://www.edualist.com/tr/blog/cocugum-uluslararasi-okula-geciyor/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 83,
+      "name": "IB'de Zorlanıyorum: Akademik Koçla 3 Ayda Neler Değişiyor?",
+      "url": "https://www.edualist.com/tr/blog/ib-de-zorlaniyorum-akademik-koc/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 84,
+      "name": "Online Akademik Koçluk: Dubai Dışında da Mümkün mü?",
+      "url": "https://www.edualist.com/tr/blog/online-akademik-kocluk/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 85,
+      "name": "Özel Ders mi, Akademik Koç mu? Farkı Bilen Ebeveyn Doğru Seçer",
+      "url": "https://www.edualist.com/tr/blog/ozel-ders-mi-akademik-koc-mu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 86,
+      "name": "Çocuğum IB'ye Başlıyor: İlk Yılda Ne Beklemeli, Ne Yapmalı?",
+      "url": "https://www.edualist.com/tr/blog/cocugum-ib-ye-basliyor/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 87,
+      "name": "Çocuğum Akademik Olarak Geride Kalıyor: Sebebi ve Çözümü",
+      "url": "https://www.edualist.com/tr/blog/cocugum-akademik-olarak-geride-kaliyor/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 88,
+      "name": "Çocuğum Ders Çalışmak İstemiyor: 3 Yıl Sonra Anladım Neden",
+      "url": "https://www.edualist.com/tr/blog/cocugum-ders-calismak-istemiyor/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 89,
+      "name": "Öğretmeni \"Tembel\" Dedi — Yıllarca İnandım",
+      "url": "https://www.edualist.com/tr/blog/ogretmen-tembel-dedi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 90,
+      "name": "Türkiye'den Yurt Dışına: Global Üniversitelere Hazırlık Lisede Ne Zaman Başlamalı?",
+      "url": "https://www.edualist.com/tr/blog/yurt-disi-universite-hazirlik-lisede/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 91,
+      "name": "Her Çocuk Aynı Yöntemle Öğrenemez: Farklılaştırılmış Öğretim Nedir?",
+      "url": "https://www.edualist.com/tr/blog/farklilastirilmis-ogretim-nedir/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 92,
+      "name": "LGS Sürecinde \"Ders Çalış\" Savaşlarını Bitirmenin 3 Yolu",
+      "url": "https://www.edualist.com/tr/blog/lgs-surecinde-ders-calis-savaslari/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 93,
+      "name": "Başarılı Öğrenciler IB Programında Neden Zorlanıyor?",
+      "url": "https://www.edualist.com/tr/blog/basarili-ogrenciler-ib-de-neden-zorlanir/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 94,
+      "name": "Eğitim Koçu Ne Yapar? Özel Öğretmen mi, Koç mu?",
+      "url": "https://www.edualist.com/tr/blog/egitim-kocu-ne-yapar/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 95,
+      "name": "Akademik Koç Nedir? Özel Öğretmen ve Okul Rehberinden Farkı",
+      "url": "https://www.edualist.com/tr/blog/akademik-koc-nedir/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 96,
+      "name": "IB'ye Geçişte Akademik Koçluk: İlk 3 Ay Neden Kritiktir?",
+      "url": "https://www.edualist.com/tr/blog/ib-gecisinde-akademik-kocluk/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 97,
+      "name": "Dubai'de Expat Çocuklar için Akademik Destek: Aileler için Tam Rehber",
+      "url": "https://www.edualist.com/tr/blog/dubai-expat-cocuk-akademik-destek/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 98,
+      "name": "Yapay Zeka Çağında Öğrenciler Ne Öğrenmeli? 12–18 Yaş Rehberi",
+      "url": "https://www.edualist.com/tr/blog/yapay-zeka-caginda-ogrenciler-ne-ogrenmeli/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 99,
+      "name": "Yapay Zekaya Dirençli 65 Meslek: Amerika Kariyer Enstitüsü Araştırması",
+      "url": "https://www.edualist.com/tr/blog/yapay-zekaya-direncli-meslekler/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 100,
+      "name": "Dubai Okul Ücretleri 2026–2027: KHDA ve Müfredada Göre Fiyat Tablosu",
+      "url": "https://www.edualist.com/tr/blog/dubai-okul-ucretleri-2026/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 101,
+      "name": "Katar'da Uluslararası Okul Kaydı 2026: Doha Rehberi",
+      "url": "https://www.edualist.com/tr/blog/katar-okul-kayit-rehberi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 102,
+      "name": "Dubai Okul Tatil Tarihleri 2026–2027",
+      "url": "https://www.edualist.com/tr/blog/dubai-okul-tatil-tarihleri/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 103,
+      "name": "KHDA Notu Nedir? Outstanding ile Very Good Farkı",
+      "url": "https://www.edualist.com/tr/blog/khda-notu-nedir/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 104,
+      "name": "EAL Nedir? Dubai Uluslararası Okullarında İngilizce Dil Desteği",
+      "url": "https://www.edualist.com/tr/blog/eal-nedir/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 105,
+      "name": "Dubai'de Okul Kayıt Sezonu Ne Zaman Başlar? 2026–2027 Takvim Rehberi",
+      "url": "https://www.edualist.com/tr/blog/dubai-okul-kayit-sezonu-ne-zaman-baslar/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 106,
+      "name": "IB Diploma ile Üniversite Başvurusu: Ülke Ülke Puan Eşikleri 2026",
+      "url": "https://www.edualist.com/tr/blog/ib-diploma-universite-basvuru/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 107,
+      "name": "PISA Nedir? PISA 2025 Puanı Nasıl Hesaplanır ve Türkiye Sonuçları",
+      "url": "https://www.edualist.com/tr/blog/pisa-nedir/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 108,
+      "name": "Almanya'da Türk Okulu Var Mı? (2026 Güncel Rehber)",
+      "url": "https://www.edualist.com/tr/blog/almanyada-turk-okulu-var-mi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 109,
+      "name": "PISA 2025 ve Erken İş Deneyimi: Türk Öğrenciler İçin Eksik Halka",
+      "url": "https://www.edualist.com/tr/blog/pisa-2025-erken-is-deneyimi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 110,
+      "name": "Dubai Okul Bekleme Listesi: Nasıl Girilir, Ne Zaman Başvurulur?",
+      "url": "https://www.edualist.com/tr/blog/dubai-okul-bekleme-listesi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 111,
+      "name": "CAT4 Sınavı Nedir? Dubai Okullarında Başvuru ve Hazırlık Rehberi",
+      "url": "https://www.edualist.com/tr/blog/cat4-sinavi-nedir/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 112,
+      "name": "PISA 2025 Türkiye Sonuçları: Rakamlar İyimser Ama Endişe Gerçek",
+      "url": "https://www.edualist.com/tr/blog/pisa-2025-turkiye-sonuclari/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 113,
+      "name": "Türkiye'deki Özel Okullardan Dubai Uluslararası Okullarına Geçiş: Kapsamlı Rehber",
+      "url": "https://www.edualist.com/tr/blog/turkiye-ozel-okuldan-dubai-uluslararasi-okula-gecis/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 114,
+      "name": "International School Nedir? Türk Aileler İçin Eksiksiz Rehber",
+      "url": "https://www.edualist.com/tr/blog/international-school-nedir/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 115,
+      "name": "Robert Kolej Ücreti 2026-27: Özel Okul Ücretleri ve Alternatifler",
+      "url": "https://www.edualist.com/tr/blog/robert-kolej-ucreti-2026/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 116,
+      "name": "Dubai'deki Başarılı Türk Öğrenciler Ne Yapıyor? 5–14 Yaş Rehberi",
+      "url": "https://www.edualist.com/tr/blog/dubai-basarili-turk-ogrenciler/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 117,
+      "name": "The Anxious Generation Bölüm 1: Dijital Çağda Ergen Ruh Sağlığı",
+      "url": "https://www.edualist.com/tr/blog/anxious-generation-ergen-ruh-sagligi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 118,
+      "name": "Dubai'de Yaşam Maliyeti 2026: Türk Aileler İçin Gerçek Rakamlar",
+      "url": "https://www.edualist.com/tr/blog/dubai-yasam-maliyeti-2026/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 119,
+      "name": "İspanya'da Uluslararası Okul: Madrid ve Barselona Rehberi 2026",
+      "url": "https://www.edualist.com/tr/blog/ispanya-okul-kayit-rehberi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 120,
+      "name": "Dubai'de Hangi Semtte Oturun? Okula Göre Bölge Rehberi 2026",
+      "url": "https://www.edualist.com/tr/blog/dubai-semt-rehberi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 121,
+      "name": "İngiltere'de Devlet mi Özel mi? Türk Ailelerin Okul Kararı",
+      "url": "https://www.edualist.com/tr/blog/ingiltere-devlet-ozel-okul/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 122,
+      "name": "Dubai'de Okul Bursu Var Mı? 2026 Türk Aileler İçin Kapsamlı Rehber",
+      "url": "https://www.edualist.com/tr/blog/dubai-okul-burs-imkanlari/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 123,
+      "name": "Abu Dhabi Uluslararası Okulları: Aile Rehberi",
+      "url": "https://www.edualist.com/tr/blog/abu-dhabi-uluslararasi-okullar/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 124,
+      "name": "Dubai'de Okul Başvurusu Nasıl Yapılır? Adım Adım Kılavuz",
+      "url": "https://www.edualist.com/tr/blog/dubai-okul-basvuru-nasil-yapilir/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 125,
+      "name": "Uluslararası Okul Mülakatında Gerçekten Sorulan Sorular",
+      "url": "https://www.edualist.com/tr/blog/uluslararasi-okul-mulakat-sorulari/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 126,
+      "name": "Türkiye'nin En Pahalı Okulları mı, Dubai'nin En İyileri mi? 2026 Ücret ve Kalite Karşılaştırması",
+      "url": "https://www.edualist.com/tr/blog/turkiye-dubai-okul-ucreti-karsilastirma/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 127,
+      "name": "Türkiye Her Yıl 46.000 Çocuğunu Yurt Dışına Gönderiyor",
+      "url": "https://www.edualist.com/tr/blog/turkiye-yilda-46000-cocugunu-yurt-disina-gonderiyor/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 128,
+      "name": "Dubai'de Türk Okulu Var mı? 2027 Rehberi",
+      "url": "https://www.edualist.com/tr/blog/dubai-turk-okulu-var-mi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 129,
+      "name": "Çocuğunuz Dünyayla Yarışıyor: Dünya Ortalamasındaki Yeri Nerede? Ücretsiz Bir Test Keşfettik",
+      "url": "https://www.edualist.com/tr/blog/eduentry-uluslararasi-akademik-degerlendirme-nedir/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 130,
+      "name": "İngilizcesi Yetersiz Çocuk Dubai Okuluna Nasıl Uyum Sağlar?",
+      "url": "https://www.edualist.com/tr/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 131,
+      "name": "Türkiye Eğitim Sistemi Neden Yetmiyor?",
+      "url": "https://www.edualist.com/tr/blog/turkiye-egitim-sistemi-neden-yetmiyor/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 132,
+      "name": "Çocuğum Lisedeyken Yurt Dışına Taşınsak Nasıl Adapte Olur?",
+      "url": "https://www.edualist.com/tr/blog/lise-yurt-disi-tasinma-adaptasyon/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 133,
+      "name": "\"Kızım Sınıfın Zemininde Yatıyordu\" — Yanlış Okulu Seçmenin Bedeli",
+      "url": "https://www.edualist.com/tr/blog/kizim-sinifin-zemininde-yatiyordu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 134,
+      "name": "\"Oğlum 3 Yıl Gerideydi\" — Müdürün Odasında Nefes Alamadığım Gün",
+      "url": "https://www.edualist.com/tr/blog/oglumun-ingilizcesi-iyiydi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 135,
+      "name": "Türk Eğitim Sisteminden Uluslararası Okula Geçiş: Her Ailenin Yaşadığı 7 Zorluk",
+      "url": "https://www.edualist.com/tr/blog/turk-egitim-sisteminden-uluslararasi-okula-gecis/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 136,
+      "name": "Dubai'de Okul Seçerken Yapılan 5 Hata",
+      "url": "https://www.edualist.com/tr/blog/dubai-okul-seciminde-5-hata/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 137,
+      "name": "Dubai 2027-2028 Okul Başvurusu: Ekim'de Ne Yapmalısınız?",
+      "url": "https://www.edualist.com/tr/blog/dubai-okul-basvuru-takvimi-2027/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 138,
+      "name": "Dubai'nin En İyi Uluslararası Okulları: KHDA Outstanding Listesi",
+      "url": "https://www.edualist.com/tr/blog/dubai-en-iyi-uluslararasi-okullar/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 139,
+      "name": "Uluslararası Okul Mülakatı Nasıl Geçilir?",
+      "url": "https://www.edualist.com/tr/blog/uluslararasi-okul-mulakati-nasil-gecilir/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 140,
+      "name": "Kanada'da Okul Kayıt Süreci: Türk Aileler İçin Adım Adım Rehber",
+      "url": "https://www.edualist.com/tr/blog/kanada-okul-kayit-rehberi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 141,
+      "name": "Üçüncü Kültür Çocuğu (TCK): Kimlik, Avantajlar ve Zorluklar",
+      "url": "https://www.edualist.com/tr/blog/ucuncu-kultur-cocugu-tck-rehberi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 142,
+      "name": "Çocuğumu Yurt Dışında Okutmalı Mıyım?",
+      "url": "https://www.edualist.com/tr/blog/cocugumu-yurtdisinda-okutmali-miyim/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 143,
+      "name": "Yurt Dışı Eğitim Ne Kadara Mal Olur?",
+      "url": "https://www.edualist.com/tr/blog/yurtdisi-egitim-maliyet-karsilastirma/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 144,
+      "name": "Dubai'de GCSE Nedir? Türk Ailelerin Bilmesi Gereken Her Şey",
+      "url": "https://www.edualist.com/tr/blog/dubai-gcse-nedir/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 145,
+      "name": "IB mi, A-Level mi, Amerikan Sistemi mi?",
+      "url": "https://www.edualist.com/tr/blog/ib-alevel-amerikan-mufredat-karsilastirma/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 146,
+      "name": "Dubai'ye Gelmeden Önce Bilmeniz Gerekenler",
+      "url": "https://www.edualist.com/tr/blog/dubai-gelmeden-once-bilmeniz-gerekenler/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 147,
+      "name": "İngiltere'de Okul Kayıt Süreci: Türk Aileler İçin Adım Adım Rehber",
+      "url": "https://www.edualist.com/tr/blog/ingiltere-okul-kayit-rehberi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 148,
+      "name": "Fransa'da Okul Kayıt Süreci: Türk Aileler İçin Adım Adım Rehber",
+      "url": "https://www.edualist.com/tr/blog/fransa-okul-kayit-rehberi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 149,
+      "name": "Hollanda'da Okul Kayıt Süreci: Türk Aileler İçin Adım Adım Rehber",
+      "url": "https://www.edualist.com/tr/blog/hollanda-okul-kayit-rehberi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 150,
+      "name": "İtalya'da Okul Kayıt Süreci: Türk Aileler İçin Adım Adım Rehber",
+      "url": "https://www.edualist.com/tr/blog/italya-okul-kayit-rehberi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 151,
+      "name": "Almanya'da Okul Kayıt Süreci: Türk Aileler İçin Adım Adım Rehber",
+      "url": "https://www.edualist.com/tr/blog/almanya-okul-kayit-rehberi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 152,
+      "name": "Dubai Okul Kaydı Nasıl Yapılır? 2027 Rehberi",
+      "url": "https://www.edualist.com/tr/blog/dubai-okul-kayit-rehberi/"
     }
   ]
 }
@@ -685,7 +1060,7 @@
         </span>
         <h1 class="section-title" style="color:var(--primary)"><span>Dubai, Yurt Dışı ve Uluslararası Okul Rehberleri</span></h1>
         <p class="section-desc">
-          <span>Çocuğumun akademik gelişimi için ne yapmalıyım? Uluslararası okul seçimi, IB geçişi, akademik koçluk ve değerlendirme hakkında 101 bağımsız rehber.</span>
+          <span>Çocuğumun akademik gelişimi için ne yapmalıyım? Uluslararası okul seçimi, IB geçişi, akademik koçluk ve değerlendirme hakkında bağımsız rehberler.</span>
         </p>
         <p style="margin-top:1rem">
           <a href="/tr/cocugunuzun-potansiyeli/" style="display:inline-flex;align-items:center;gap:.4rem;color:var(--accent);font-weight:600;font-size:.95rem;">📖 Tüm konularda tek rehber: Çocuğunuzun Akademik Gelişimi →</a>
@@ -694,80 +1069,31 @@
     </div>
   </section>
 
-  <!-- TOPIC NAVIGATOR -->
-  <nav id="topic-nav" aria-label="Konu seçimi" style="background:#fff;border-top:1px solid hsla(212,66%,13%,.07);border-bottom:1px solid hsla(212,66%,13%,.07);padding:1.25rem 0;">
-    <div class="container">
-      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;">
-        <a data-topic="dubai" href="#blog-grid" class="topic-nav-card" style="transition:border-color .18s,background .18s,box-shadow .18s,transform .18s;display:flex;flex-direction:column;align-items:center;gap:.4rem;padding:1rem .75rem;border:1.5px solid hsla(212,66%,13%,.1);border-radius:10px;text-decoration:none;color:inherit;transition:border-color .18s,background .18s,box-shadow .18s;">
-          <strong style="font-size:.88rem;color:var(--primary);text-align:center;">Dubai</strong>
-          <span style="font-size:.72rem;color:var(--text-muted);">29 rehber</span>
-        </a>
-        <a data-topic="muefredat" href="#blog-grid" class="topic-nav-card" style="transition:border-color .18s,background .18s,box-shadow .18s,transform .18s;display:flex;flex-direction:column;align-items:center;gap:.4rem;padding:1rem .75rem;border:1.5px solid hsla(212,66%,13%,.1);border-radius:10px;text-decoration:none;color:inherit;transition:border-color .18s,background .18s,box-shadow .18s;">
-          <strong style="font-size:.88rem;color:var(--primary);text-align:center;">Müfredat & IB</strong>
-          <span style="font-size:.72rem;color:var(--text-muted);">IB · AP · A-Level</span>
-        </a>
-        <a data-topic="akademik-destek" href="#blog-grid" class="topic-nav-card" style="transition:border-color .18s,background .18s,box-shadow .18s,transform .18s;display:flex;flex-direction:column;align-items:center;gap:.4rem;padding:1rem .75rem;border:1.5px solid hsla(212,66%,13%,.1);border-radius:10px;text-decoration:none;color:inherit;transition:border-color .18s,background .18s,box-shadow .18s;">
-          <strong style="font-size:.88rem;color:var(--primary);text-align:center;">Akademik Destek</strong>
-          <span style="font-size:.72rem;color:var(--text-muted);">25 rehber</span>
-        </a>
-        <a data-topic="yurtdisi" href="#blog-grid" class="topic-nav-card" style="transition:border-color .18s,background .18s,box-shadow .18s,transform .18s;display:flex;flex-direction:column;align-items:center;gap:.4rem;padding:1rem .75rem;border:1.5px solid hsla(212,66%,13%,.1);border-radius:10px;text-decoration:none;color:inherit;transition:border-color .18s,background .18s,box-shadow .18s;">
-          <strong style="font-size:.88rem;color:var(--primary);text-align:center;">İncelemeler</strong>
-          <span style="font-size:.72rem;color:var(--text-muted);">Okul &amp; ülke</span>
-        </a>
-      </div>
-    </div>
-  </nav>
-
   <!-- BLOG GRID -->
   <section class="blog-listing-section">
     <div class="container">
-      <!-- EN ÇOK OKUNAN -->
-      <div style="background:hsla(212,66%,13%,.04);border:1px solid hsla(212,66%,13%,.1);border-radius:10px;padding:1.25rem 1.5rem;margin-bottom:2.5rem;">
-        <p style="font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:0 0 .9rem 0;">Bu ay en çok okunan</p>
-        <div style="display:flex;flex-direction:column;gap:.35rem;">
-          <a href="dubai-egitim-sistemi/" style="display:flex;align-items:center;gap:.9rem;text-decoration:none;color:inherit;padding:.45rem .5rem;border-radius:6px;">
-            <span style="font-size:.75rem;font-weight:800;color:var(--accent);min-width:1.2rem;text-align:center;flex-shrink:0;">1</span>
-            <img src="/assets/blog/thumb-dubai-egitim-sistemi-100.webp" alt="" width="56" height="32" loading="lazy" decoding="async" style="border-radius:4px;flex-shrink:0;object-fit:cover;width:56px;height:32px;">
-            <span style="font-size:.88rem;font-weight:600;color:var(--primary);line-height:1.35;">Dubai'de Eğitim Sistemi Nasıl Çalışır? KHDA, Müfredatlar ve Okul Türleri</span>
-          </a>
-          <a href="cocugumun-guclu-yonleri/" style="display:flex;align-items:center;gap:.9rem;text-decoration:none;color:inherit;padding:.45rem .5rem;border-radius:6px;">
-            <span style="font-size:.75rem;font-weight:800;color:var(--accent);min-width:1.2rem;text-align:center;flex-shrink:0;">2</span>
-            <img src="/assets/blog/thumb-cocugunuzun-guclu-yonleri-100.webp" alt="" width="56" height="32" loading="lazy" decoding="async" style="border-radius:4px;flex-shrink:0;object-fit:cover;width:56px;height:32px;">
-            <span style="font-size:.88rem;font-weight:600;color:var(--primary);line-height:1.35;">Bir Çocuğun Güçlü Yönleri Nelerdir? 24 VIA Örneği</span>
-          </a>
-          <a href="dubai-okul-tatil-tarihleri/" style="display:flex;align-items:center;gap:.9rem;text-decoration:none;color:inherit;padding:.45rem .5rem;border-radius:6px;">
-            <span style="font-size:.75rem;font-weight:800;color:var(--accent);min-width:1.2rem;text-align:center;flex-shrink:0;">3</span>
-            <img src="/assets/blog/thumb-dubai-100.webp" alt="" width="56" height="32" loading="lazy" decoding="async" style="border-radius:4px;flex-shrink:0;object-fit:cover;width:56px;height:32px;">
-            <span style="font-size:.88rem;font-weight:600;color:var(--primary);line-height:1.35;">Dubai Okul Tatil Tarihleri 2026–2027</span>
-          </a>
-          <a href="ib-alevel-amerikan-mufredat-karsilastirma/" style="display:flex;align-items:center;gap:.9rem;text-decoration:none;color:inherit;padding:.45rem .5rem;border-radius:6px;">
-            <span style="font-size:.75rem;font-weight:800;color:var(--accent);min-width:1.2rem;text-align:center;flex-shrink:0;">4</span>
-            <img src="/assets/blog/thumb-mufredat-100.webp" alt="" width="56" height="32" loading="lazy" decoding="async" style="border-radius:4px;flex-shrink:0;object-fit:cover;width:56px;height:32px;">
-            <span style="font-size:.88rem;font-weight:600;color:var(--primary);line-height:1.35;">IB mi, A-Level mi, Amerikan Sistemi mi?</span>
-          </a>
-          <a href="dubai-en-iyi-uluslararasi-okullar/" style="display:flex;align-items:center;gap:.9rem;text-decoration:none;color:inherit;padding:.45rem .5rem;border-radius:6px;">
-            <span style="font-size:.75rem;font-weight:800;color:var(--accent);min-width:1.2rem;text-align:center;flex-shrink:0;">5</span>
-            <img src="/assets/blog/thumb-dubai-okul-100.webp" alt="" width="56" height="32" loading="lazy" decoding="async" style="border-radius:4px;flex-shrink:0;object-fit:cover;width:56px;height:32px;">
-            <span style="font-size:.88rem;font-weight:600;color:var(--primary);line-height:1.35;">Dubai'nin En İyi Uluslararası Okulları: KHDA Outstanding Listesi</span>
-          </a>
-        </div>
-      </div>
-
-      <div style="margin-bottom:1.25rem;position:relative;">
+      <div style="margin-bottom:1rem;position:relative;">
         <input id="blogSearch" type="search" placeholder="Başlıkta ara… (örn. GEMS, IB, okul seçimi)" autocomplete="off" style="width:100%;padding:.65rem 1rem .65rem 2.5rem;font-family:inherit;font-size:.95rem;border:1.5px solid hsla(212,66%,13%,.18);border-radius:8px;background:#fff;color:var(--primary);outline:none;appearance:none;" aria-label="Blog yazılarında ara">
         <svg style="position:absolute;left:.75rem;top:50%;transform:translateY(-50%);pointer-events:none;opacity:.4;" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
       </div>
       <div class="blog-filter-bar" id="blogFilterBar" role="group" aria-label="Kategori filtrele">
-        <button class="blog-filter-btn active" data-filter="all">Tümü (112)</button>
-        <button class="blog-filter-btn" data-filter="dubai">Dubai (38)</button>
-        <button class="blog-filter-btn" data-filter="ib">IB (9)</button>
-        <button class="blog-filter-btn" data-filter="ap">AP (2)</button>
-        <button class="blog-filter-btn" data-filter="muefredat">Müfredat (14)</button>
-        <button class="blog-filter-btn" data-filter="okul-secimi">Okul Seçimi (35)</button>
-        <button class="blog-filter-btn" data-filter="akademik-destek">Akademik Destek (27)</button>
+        <button class="blog-filter-btn active" data-filter="all">Tümü (152)</button>
+        <button class="blog-filter-btn" data-filter="dubai">Dubai (79)</button>
+        <button class="blog-filter-btn" data-filter="abu-dhabi">Abu Dhabi (4)</button>
+        <button class="blog-filter-btn" data-filter="inceleme">Okul İncelemeleri (22)</button>
+        <button class="blog-filter-btn" data-filter="okul-secimi">Okul Seçimi (64)</button>
+        <button class="blog-filter-btn" data-filter="muefredat">Müfredat &amp; IB (27)</button>
+        <button class="blog-filter-btn" data-filter="akademik-destek">Akademik Destek (30)</button>
         <button class="blog-filter-btn" data-filter="yurtdisi">Yurt Dışı (22)</button>
-        <button class="blog-filter-btn" data-filter="kariyer">Kariyer (10)</button>
+        <button class="blog-filter-btn" data-filter="kariyer">Kariyer (9)</button>
       </div>
+      <div class="blog-popular">
+        <p>Bu ay en çok okunan</p>
+        <a href="dubai-egitim-sistemi/">Dubai'de Eğitim Sistemi Nasıl Çalışır?</a>
+        <a href="cocugumun-guclu-yonleri/">Bir Çocuğun Güçlü Yönleri Nelerdir?</a>
+        <a href="dubai-okul-tatil-tarihleri/">Dubai Okul Tatil Tarihleri 2026–2027</a>
+      </div>
+      <p id="blog-empty" hidden style="padding:1rem 0;color:var(--text-muted)">Aramanıza uygun yazı bulunamadı. Başka bir kelime deneyin.</p>
       <div class="blog-grid" id="blog-grid">
         <a href="dubai-egitim-sistemi/" data-tags="dubai" class="blog-card glass blog-card-featured">
           <div class="blog-card-thumb">
@@ -793,7 +1119,7 @@
             </span>
           </div>
         </a>
-        <a href="dubai-okul-danismani-gerekli-mi/" data-tags="dubai okul-secimi" class="blog-card glass scroll-reveal">
+        <a href="dubai-okul-danismani-gerekli-mi/" data-tags="dubai okul-secimi" class="blog-card glass">
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-dubai-okul-danismani-gerekli-mi-640.webp 640w, /assets/blog/thumb-dubai-okul-danismani-gerekli-mi.webp 800w" src="/assets/blog/thumb-dubai-okul-danismani-gerekli-mi.webp" alt="Üç okulun yanında kontrol listesi; okullardan biri seçilmiş" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🧭</span>
@@ -810,6 +1136,57 @@
               <span>Ne zaman kendiniz başvurabilirsiniz, danışmanlık ne zaman işe yarar, hazırlıksız başvurunun bedeli nedir? Ödeme yapmadan önce sorulacak 7 soru.</span>
             </div>
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
+          </div>
+        </a>
+        <a href="dubai-eal-destekli-okullar/" data-tags="dubai okul-secimi akademik-destek" class="blog-card glass">
+          <div class="blog-card-thumb">
+            <img srcset="/assets/blog/thumb-eal-nedir-640.webp 640w, /assets/blog/thumb-eal-nedir.webp 800w" src="/assets/blog/thumb-eal-nedir.webp" alt="Dubai EAL destekli okullar" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span>20 Aralık 2026</span>
+              <span><span>8 dk</span></span>
+            </div>
+            <div class="blog-card-title">
+              <span>Dubai EAL Destekli Okullar 2026-2027</span>
+            </div>
+            <div class="blog-card-excerpt">
+              <span>İngilizcesi zayıf çocuklar için EAL desteği sunan Dubai okulları, CAT4 stratejisi ve adaptasyon süreci.</span>
+            </div>
+          </div>
+        </a>
+        <a href="dubai-ib-ogrencileri-akademik-kocluk/" data-tags="dubai ib akademik-destek muefredat" class="blog-card glass">
+          <div class="blog-card-thumb">
+            <img srcset="/assets/blog/thumb-ib-hazirlik-degerlendirme-640.webp 640w, /assets/blog/thumb-ib-hazirlik-degerlendirme.webp 800w" src="/assets/blog/thumb-ib-hazirlik-degerlendirme.webp" alt="Dubai'de IB öğrencileri için akademik koçluk" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span>20 Aralık 2026</span>
+              <span><span>8 dk</span></span>
+            </div>
+            <div class="blog-card-title">
+              <span>Dubai'de IB Öğrencileri için Akademik Koçluk</span>
+            </div>
+            <div class="blog-card-excerpt">
+              <span>IB Diploma öğrencileri için akademik koçluk: kapsamı, ücreti ve özel dersten farkı.</span>
+            </div>
+          </div>
+        </a>
+        <a href="dubai-okul-yil-ortasi-kayit/" data-tags="dubai okul-secimi" class="blog-card glass">
+          <div class="blog-card-thumb">
+            <img srcset="/assets/blog/thumb-dubai-kayit-sureci-640.webp 640w, /assets/blog/thumb-dubai-kayit-sureci.webp 800w" src="/assets/blog/thumb-dubai-kayit-sureci.webp" alt="Dubai'de yıl ortası okul kaydı" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span>20 Aralık 2026</span>
+              <span><span>7 dk</span></span>
+            </div>
+            <div class="blog-card-title">
+              <span>Dubai'de Yıl Ortası Okul Kaydı 2026-2027</span>
+            </div>
+            <div class="blog-card-excerpt">
+              <span>2. veya 3. dönemde taşınan aileler için: hangi okullar açık, hangi sınıflar daha esnek?</span>
+            </div>
           </div>
         </a>
         <a href="dubai-okul-ucretleri-tl/" data-tags="dubai okul-secimi" class="blog-card glass">
@@ -850,6 +1227,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
+        <div class="blog-cta-banner" style="grid-column:1/-1;background:var(--primary);color:#fff;border-radius:12px;padding:1.5rem 2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin:.25rem 0;"><p style="margin:0;font-size:1rem;font-weight:600;line-height:1.5;">Çocuğunuz için doğru okulu birlikte belirleyelim. İlk görüşme ücretsiz.</p><a href="/tr/#contact" style="display:inline-block;background:var(--accent);color:var(--primary);padding:.6rem 1.4rem;border-radius:8px;font-weight:700;text-decoration:none;white-space:nowrap;font-size:.9rem;">Ücretsiz görüşme planla →</a></div>
         <a href="dubai-turkce-dil-koruma/" data-tags="dubai akademik-destek" class="blog-card glass">
           <div class="blog-card-thumb">
             <img src="/assets/blog/thumb-dubai.webp" alt="Dubai'de Türkçe Nasıl Korunur?" loading="lazy" decoding="async" width="800" height="450">
@@ -876,7 +1254,7 @@
           </div>
           <div class="blog-card-body">
             <div class="blog-card-meta">
-              <span>17 Aralık 2026 · 17 December 2026</span>
+              <span>17 Aralık 2026</span>
               <span><span>12 dk</span></span>
             </div>
             <div class="blog-card-title">
@@ -895,7 +1273,7 @@
           </div>
           <div class="blog-card-body">
             <div class="blog-card-meta">
-              <span>17 Aralık 2026 · 17 December 2026</span>
+              <span>17 Aralık 2026</span>
               <span><span>10 dk</span></span>
             </div>
             <div class="blog-card-title">
@@ -907,14 +1285,14 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="abu-dhabi-okul-danismanligi/" data-tags="yurtdisi okul-secimi" class="blog-card glass">
+        <a href="abu-dhabi-okul-danismanligi/" data-tags="okul-secimi abu-dhabi" class="blog-card glass">
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-abudhabi-640.webp 640w, /assets/blog/thumb-abudhabi.webp 800w" src="/assets/blog/thumb-abudhabi.webp" alt="Abu Dhabi Okul Danışmanlığı: Türk Aileler İçin Rehber 2027" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏛️</span>
           </div>
           <div class="blog-card-body">
             <div class="blog-card-meta">
-              <span>17 Aralık 2026 · 17 December 2026</span>
+              <span>17 Aralık 2026</span>
               <span><span>10 dk</span></span>
             </div>
             <div class="blog-card-title">
@@ -964,7 +1342,24 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="dubai-maaslar-ogretmen/" data-tags="dubai" class="blog-card glass">
+        <a href="dubai-ikamet-vize/" data-tags="dubai tasima" class="blog-card glass" hidden>
+          <div class="blog-card-thumb">
+            <img srcset="/assets/blog/thumb-dubai-tasima-takvimi-640.webp 640w, /assets/blog/thumb-dubai-tasima-takvimi.webp 800w" src="/assets/blog/thumb-dubai-tasima-takvimi.webp" alt="Dubai ve BAE ikamet vizesi rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span>8 Aralık 2026</span>
+              <span><span>12 dk</span></span>
+            </div>
+            <div class="blog-card-title">
+              <span>Dubai ve BAE İkamet Vizesi Rehberi 2026: Çalışma, Bağımlı ve Golden Visa</span>
+            </div>
+            <div class="blog-card-excerpt">
+              <span>Dubai'ye taşınan Türk aileler için çalışma vizesi, bağımlı vize ve Golden Visa: şartlar ve belgeler.</span>
+            </div>
+          </div>
+        </a>
+        <a href="dubai-maaslar-ogretmen/" data-tags="dubai" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-dubai-maaslar-640.webp 640w, /assets/blog/thumb-dubai-maaslar.webp 800w" src="/assets/blog/thumb-dubai-maaslar.webp" alt="Dubai'de Öğretmen Maaşları 2026-27" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎓</span>
@@ -983,7 +1378,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="cat4-hazirligi-dubai/" data-tags="muefredat" class="blog-card glass">
+        <a href="cat4-hazirligi-dubai/" data-tags="muefredat" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-cat4-sinavi-nedir-640.webp 640w, /assets/blog/thumb-cat4-sinavi-nedir.webp 800w" src="/assets/blog/thumb-cat4-sinavi-nedir.webp" alt="Dubai CAT4 Hazırlığı Adım Adım Rehber" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🧠</span>
@@ -1002,7 +1397,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="dubai-tasima-takvimi-2027/" data-tags="dubai tasima" class="blog-card glass">
+        <a href="dubai-tasima-takvimi-2027/" data-tags="dubai tasima" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-dubai-tasima-takvimi-640.webp 640w, /assets/blog/thumb-dubai-tasima-takvimi.webp 800w" src="/assets/blog/thumb-dubai-tasima-takvimi.webp" alt="Dubai'ye Taşınma Takvimi 2027: Türk Aileler İçin 7 Adım" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">✈️</span>
@@ -1021,7 +1416,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="dubai-ozel-egitim-sen-rehberi/" data-tags="dubai akademik-destek" class="blog-card glass">
+        <a href="dubai-ozel-egitim-sen-rehberi/" data-tags="dubai akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-dubai-ozel-egitim-sen-640.webp 640w, /assets/blog/thumb-dubai-ozel-egitim-sen.webp 800w" src="/assets/blog/thumb-dubai-ozel-egitim-sen.webp" alt="Dubai'de Özel Eğitim Rehberi: Disleksi, ADHD ve Otizm" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">♿</span>
@@ -1033,7 +1428,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="dubai-okul-universite-yerlesim/" data-tags="okul-secimi muefredat ib" class="blog-card glass">
+        <a href="dubai-okul-universite-yerlesim/" data-tags="okul-secimi muefredat ib" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-dubai-okul-universite-640.webp 640w, /assets/blog/thumb-dubai-okul-universite.webp 800w" src="/assets/blog/thumb-dubai-okul-universite.webp" alt="Dubai Okulları ve Üniversite Başarısı: IB, British ve Amerikan" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎓</span>
@@ -1045,7 +1440,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="cocugum-ib-ye-hazir-mi/" data-tags="ib akademik-destek" class="blog-card glass">
+        <a href="cocugum-ib-ye-hazir-mi/" data-tags="ib akademik-destek muefredat" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-ib-hazirlik-degerlendirme-640.webp 640w, /assets/blog/thumb-ib-hazirlik-degerlendirme.webp 800w" src="/assets/blog/thumb-ib-hazirlik-degerlendirme.webp" alt="Çocuğum IB'ye Hazır mı? 8 Soruda Değerlendirme Testi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📋</span>
@@ -1057,7 +1452,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="abu-dhabi-okul-ucretleri-2026-2027/" data-tags="yurtdisi okul-secimi" class="blog-card glass">
+        <a href="abu-dhabi-okul-ucretleri-2026-2027/" data-tags="okul-secimi abu-dhabi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-abudhabi-640.webp 640w, /assets/blog/thumb-abudhabi.webp 800w" src="/assets/blog/thumb-abudhabi.webp" alt="Abu Dhabi Okul Ücretleri 2026-2027 ADEK Top 15" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏛</span>
@@ -1076,7 +1471,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="dubai-okul-kaydi-apostil-rehberi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="dubai-okul-kaydi-apostil-rehberi/" data-tags="dubai okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-dubai-okul-kaydi-apostil-rehberi-640.webp 640w, /assets/blog/thumb-dubai-okul-kaydi-apostil-rehberi.webp 800w" src="/assets/blog/thumb-dubai-okul-kaydi-apostil-rehberi.webp" alt="Dubai Okul Kaydı: Apostil, Transfer Certificate, Emirates ID ve KHDA Sözleşmesi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📄</span>
@@ -1095,11 +1490,11 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <div class="blog-section-divider" data-section-divider>
+        <div class="blog-section-divider" data-section-divider hidden>
           <h2>🏫 Okul İncelemeleri</h2>
-          <p>15 Dubai uluslararası okulu için bağımsız inceleme — KHDA, ücretler ve koçluk notları</p>
+          <p>22 Dubai uluslararası okulu için bağımsız inceleme — KHDA, ücretler ve koçluk notları</p>
         </div>
-        <a href="dess-desc-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="dess-desc-dubai-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-dess-desc-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-dess-desc-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-dess-desc-dubai-incelemesi.webp" alt="DESS &amp; DESC Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1118,7 +1513,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="gems-world-academy-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="gems-world-academy-dubai-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-gems-world-academy-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-gems-world-academy-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-gems-world-academy-dubai-incelemesi.webp" alt="GEMS World Academy Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1137,7 +1532,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="raffles-world-academy-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="raffles-world-academy-dubai-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-raffles-world-academy-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-raffles-world-academy-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-raffles-world-academy-dubai-incelemesi.webp" alt="Raffles World Academy Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1156,7 +1551,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="jumeirah-college-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="jumeirah-college-dubai-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-jumeirah-college-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-jumeirah-college-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-jumeirah-college-dubai-incelemesi.webp" alt="Jumeirah College Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1175,7 +1570,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="safa-community-school-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="safa-community-school-dubai-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-safa-community-school-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-safa-community-school-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-safa-community-school-dubai-incelemesi.webp" alt="Safa Community School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1194,7 +1589,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="nord-anglia-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="nord-anglia-dubai-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-nord-anglia-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-nord-anglia-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-nord-anglia-dubai-incelemesi.webp" alt="Nord Anglia International School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1213,7 +1608,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="kings-school-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="kings-school-dubai-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-kings-school-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-kings-school-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-kings-school-dubai-incelemesi.webp" alt="Kings' School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1232,7 +1627,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="dubai-british-school-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="dubai-british-school-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-dubai-british-school-incelemesi-640.webp 640w, /assets/blog/thumb-dubai-british-school-incelemesi.webp 800w" src="/assets/blog/thumb-dubai-british-school-incelemesi.webp" alt="Dubai British School Emirates Hills İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1251,7 +1646,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="sunmarke-school-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="sunmarke-school-dubai-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-sunmarke-school-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-sunmarke-school-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-sunmarke-school-dubai-incelemesi.webp" alt="Sunmarke School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1270,7 +1665,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="dubai-international-academy-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="dubai-international-academy-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-dubai-international-academy-incelemesi-640.webp 640w, /assets/blog/thumb-dubai-international-academy-incelemesi.webp 800w" src="/assets/blog/thumb-dubai-international-academy-incelemesi.webp" alt="Dubai International Academy İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1289,7 +1684,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="dubai-college-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="dubai-college-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-dubai-college-incelemesi-640.webp 640w, /assets/blog/thumb-dubai-college-incelemesi.webp 800w" src="/assets/blog/thumb-dubai-college-incelemesi.webp" alt="Dubai College İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1308,7 +1703,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="american-school-of-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="american-school-of-dubai-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-american-school-of-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-american-school-of-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-american-school-of-dubai-incelemesi.webp" alt="American School of Dubai İncelemesi 2026: Ücretler, KHDA, Veli Yorumları" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1327,7 +1722,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="gems-wellington-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="gems-wellington-dubai-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-gems-wellington-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-gems-wellington-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-gems-wellington-dubai-incelemesi.webp" alt="GEMS Wellington International School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1346,7 +1741,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="repton-school-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="repton-school-dubai-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-repton-school-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-repton-school-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-repton-school-dubai-incelemesi.webp" alt="Repton School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1365,7 +1760,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="jess-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="jess-dubai-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-jess-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-jess-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-jess-dubai-incelemesi.webp" alt="JESS Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1384,7 +1779,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="gems-dubai-american-academy-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="gems-dubai-american-academy-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-gems-dubai-american-academy-incelemesi-640.webp 640w, /assets/blog/thumb-gems-dubai-american-academy-incelemesi.webp 800w" src="/assets/blog/thumb-gems-dubai-american-academy-incelemesi.webp" alt="GEMS Dubai American Academy (DAA) İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1403,7 +1798,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="gems-jumeirah-primary-school-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="gems-jumeirah-primary-school-dubai-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-gems-jumeirah-primary-school-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-gems-jumeirah-primary-school-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-gems-jumeirah-primary-school-dubai-incelemesi.webp" alt="GEMS Jumeirah Primary School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1422,7 +1817,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="gems-founders-school-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="gems-founders-school-dubai-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-gems-founders-school-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-gems-founders-school-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-gems-founders-school-dubai-incelemesi.webp" alt="GEMS Founders School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1441,7 +1836,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="brighton-college-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="brighton-college-dubai-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-brighton-college-dubai-incelemesi-640.webp 640w, /assets/blog/thumb-brighton-college-dubai-incelemesi.webp 800w" src="/assets/blog/thumb-brighton-college-dubai-incelemesi.webp" alt="Brighton College Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1460,7 +1855,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="emirates-international-school-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="emirates-international-school-dubai-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img src="/assets/blog/thumb-dubai-okul.webp" alt="Emirates International School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1479,7 +1874,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="greenfield-international-school-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="greenfield-international-school-dubai-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img src="/assets/blog/thumb-dubai-okul.webp" alt="Greenfield International School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1498,7 +1893,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="gems-winchester-school-dubai-incelemesi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="gems-winchester-school-dubai-incelemesi/" data-tags="dubai okul-secimi inceleme" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img src="/assets/blog/thumb-dubai-okul.webp" alt="GEMS Winchester School Dubai İncelemesi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1517,11 +1912,11 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <div class="blog-section-divider" data-section-divider>
+        <div class="blog-section-divider" data-section-divider hidden>
           <h2>📚 Diğer Yazılar</h2>
           <p>Akademik koçluk, müfredat rehberleri, yurt dışı okul seçimi ve kariyer konularında makaleler</p>
         </div>
-        <a href="dubai-mi-abu-dhabi-mi-yasam-maliyeti/" data-tags="dubai" class="blog-card glass">
+        <a href="dubai-mi-abu-dhabi-mi-yasam-maliyeti/" data-tags="dubai abu-dhabi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-maliyet-640.webp 640w, /assets/blog/thumb-maliyet.webp 800w" src="/assets/blog/thumb-maliyet.webp" alt="Dubai mi Abu Dhabi mi? 2026 Yaşam Maliyeti Karşılaştırması" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💰</span>
@@ -1540,7 +1935,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="cocugum-ozguvensiz-ve-cekingen/" data-tags="akademik-destek" class="blog-card glass">
+        <a href="cocugum-ozguvensiz-ve-cekingen/" data-tags="akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img src="/assets/blog/thumb-cocugunuzun-guclu-yonleri.webp" srcset="/assets/blog/thumb-cocugunuzun-guclu-yonleri-640.webp 640w, /assets/blog/thumb-cocugunuzun-guclu-yonleri.webp 800w" alt="Çocuğum özgüvensiz ve çekingen: güçlü yönlerle özgüven inşası" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💪</span>
@@ -1559,7 +1954,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="cocugum-telefona-ekrana-bagimli/" data-tags="akademik-destek" class="blog-card glass">
+        <a href="cocugum-telefona-ekrana-bagimli/" data-tags="akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img src="/assets/blog/thumb-anxious-gen.webp" srcset="/assets/blog/thumb-anxious-gen-640.webp 640w, /assets/blog/thumb-anxious-gen.webp 800w" alt="Çocuğum telefona ekrana bağımlı: işe yarayan sınırlar" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📱</span>
@@ -1578,7 +1973,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="dubai-maaslar-yazilim-teknoloji/" data-tags="dubai" class="blog-card glass">
+        <a href="dubai-maaslar-yazilim-teknoloji/" data-tags="dubai" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-dubai-maaslar-yazilim-640.webp 640w, /assets/blog/thumb-dubai-maaslar-yazilim.webp 800w" src="/assets/blog/thumb-dubai-maaslar-yazilim.webp" alt="Dubai'de Yazılım ve Teknoloji Maaşları 2026-27" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💻</span>
@@ -1597,7 +1992,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="dubai-maaslar-saglik/" data-tags="dubai" class="blog-card glass">
+        <a href="dubai-maaslar-saglik/" data-tags="dubai" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-dubai-maaslar-saglik-640.webp 640w, /assets/blog/thumb-dubai-maaslar-saglik.webp 800w" src="/assets/blog/thumb-dubai-maaslar-saglik.webp" alt="Dubai'de Sağlık Sektörü Maaşları 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏥</span>
@@ -1616,7 +2011,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="dubai-maaslar-insaat-mimarlik/" data-tags="dubai" class="blog-card glass">
+        <a href="dubai-maaslar-insaat-mimarlik/" data-tags="dubai" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-dubai-maaslar-insaat-640.webp 640w, /assets/blog/thumb-dubai-maaslar-insaat.webp 800w" src="/assets/blog/thumb-dubai-maaslar-insaat.webp" alt="Dubai'de İnşaat ve Mimarlık Maaşları 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏗️</span>
@@ -1635,7 +2030,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="dubai-maaslar-otelcilik-turizm-havayollari/" data-tags="dubai" class="blog-card glass">
+        <a href="dubai-maaslar-otelcilik-turizm-havayollari/" data-tags="dubai" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-dubai-maaslar-640.webp 640w, /assets/blog/thumb-dubai-maaslar.webp 800w" src="/assets/blog/thumb-dubai-maaslar.webp" alt="Dubai'de Maaşlar 2026: Otelcilik, Turizm ve Havacılık Sektörü Ücret Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">✈️</span>
@@ -1654,7 +2049,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="dubai-maaslar-finans-muhasebe-hukuk/" data-tags="dubai" class="blog-card glass">
+        <a href="dubai-maaslar-finans-muhasebe-hukuk/" data-tags="dubai" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-dubai-maaslar-640.webp 640w, /assets/blog/thumb-dubai-maaslar.webp 800w" src="/assets/blog/thumb-dubai-maaslar.webp" alt="Dubai'de Maaşlar 2026: Finans, Muhasebe ve Hukuk Sektörü Ücret Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💼</span>
@@ -1673,7 +2068,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="cat4-ornek-sorular/" data-tags="muefredat" class="blog-card glass">
+        <a href="cat4-ornek-sorular/" data-tags="muefredat" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-cat4-sinavi-nedir-640.webp 640w, /assets/blog/thumb-cat4-sinavi-nedir.webp 800w" src="/assets/blog/thumb-cat4-sinavi-nedir.webp" alt="CAT4 Örnek Sorular 2026: 4 Pil İçin Soru Tipleri" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🧠</span>
@@ -1692,7 +2087,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="dubai-okul-gizli-maliyetler/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="dubai-okul-gizli-maliyetler/" data-tags="dubai okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-dubai-okul-ucretleri-2026-640.webp 640w, /assets/blog/thumb-dubai-okul-ucretleri-2026.webp 800w" src="/assets/blog/thumb-dubai-okul-ucretleri-2026.webp" alt="Dubai Okul Gizli Maliyetler 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💰</span>
@@ -1711,7 +2106,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="dubai-okul-yil-grubu-kayit-yasi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="dubai-okul-yil-grubu-kayit-yasi/" data-tags="dubai okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-dubai-kayit-sureci-640.webp 640w, /assets/blog/thumb-dubai-kayit-sureci.webp 800w" src="/assets/blog/thumb-dubai-kayit-sureci.webp" alt="Dubai'de Okul Yıl Grubu ve Kayıt Yaşı" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1730,7 +2125,7 @@
           </div>
         </a>
 
-        <a href="dubai-ilkokul-ortaokul-gecisi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="dubai-ilkokul-ortaokul-gecisi/" data-tags="dubai okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-gecis-640.webp 640w, /assets/blog/thumb-gecis.webp 800w" src="/assets/blog/thumb-gecis.webp" alt="Dubai'de İlkokuldan Ortaokula Geçiş" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎒</span>
@@ -1749,7 +2144,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="dubai-yatili-okul-rehberi/" data-tags="dubai okul-secimi" class="blog-card glass">
+        <a href="dubai-yatili-okul-rehberi/" data-tags="dubai okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-dubai-okul.webp 800w" src="/assets/blog/thumb-dubai-okul.webp" alt="Dubai Yatılı Okul Rehberi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏫</span>
@@ -1768,7 +2163,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="dubai-maaslar-2026/" data-tags="dubai" class="blog-card glass">
+        <a href="dubai-maaslar-2026/" data-tags="dubai" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-dubai-maaslar-640.webp 640w, /assets/blog/thumb-dubai-maaslar.webp 800w" src="/assets/blog/thumb-dubai-maaslar.webp" alt="Dubai'de Maaşlar 2026 — Mühendislik ve IT Sektörü Ücret Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">💰</span>
@@ -1787,7 +2182,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="ingilterede-turk-okulu-var-mi/" data-tags="yurtdisi" class="blog-card glass">
+        <a href="ingilterede-turk-okulu-var-mi/" data-tags="yurtdisi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-ingiltere-640.webp 640w, /assets/blog/thumb-ingiltere.webp 800w" src="/assets/blog/thumb-ingiltere.webp" alt="İngiltere'de Türk Okulu Var Mı? 2026 Güncel Rehber" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇬🇧</span>
@@ -1806,7 +2201,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="isvicre-okul-kayit-rehberi/" data-tags="yurtdisi" class="blog-card glass">
+        <a href="isvicre-okul-kayit-rehberi/" data-tags="yurtdisi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-isvicre-640.webp 640w, /assets/blog/thumb-isvicre.webp 800w" src="/assets/blog/thumb-isvicre.webp" alt="İsviçre'de Okul Kaydı 2026: Türk Aileler İçin Rehber" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇨🇭</span>
@@ -1825,7 +2220,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="abd-okul-kayit-rehberi/" data-tags="yurtdisi" class="blog-card glass">
+        <a href="abd-okul-kayit-rehberi/" data-tags="yurtdisi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-abd-640.webp 640w, /assets/blog/thumb-abd.webp 800w" src="/assets/blog/thumb-abd.webp" alt="ABD'de Okul Kaydı 2026: Türk Aileler İçin Rehber" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🇺🇸</span>
@@ -1906,7 +2301,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="dubai-amerikan-mufredat-ap-okullari/" data-tags="dubai ap" class="blog-card glass" hidden>
+        <a href="dubai-amerikan-mufredat-ap-okullari/" data-tags="dubai ap muefredat" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img src="/assets/blog/thumb-dubai-amerikan-mufredat-ap-okullari.webp" srcset="/assets/blog/thumb-dubai-amerikan-mufredat-ap-okullari-640.webp 640w, /assets/blog/thumb-dubai-amerikan-mufredat-ap-okullari.webp 800w" alt="Dubai AP okulları top 10 Amerikan müfredatı" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎓</span>
@@ -1925,7 +2320,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="dubai-ib-okullari-mezun-basarisi/" data-tags="dubai ib" class="blog-card glass" hidden>
+        <a href="dubai-ib-okullari-mezun-basarisi/" data-tags="dubai ib muefredat" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img src="/assets/blog/thumb-dubai-ib-okullari-mezun-basarisi.webp" srcset="/assets/blog/thumb-dubai-ib-okullari-mezun-basarisi.webp 800w" alt="Dubai IB okulları top 10 mezun başarısı" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏆</span>
@@ -1963,7 +2358,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="dubai-ib-okul-secimi/" data-tags="dubai ib okul-secimi" class="blog-card glass" hidden>
+        <a href="dubai-ib-okul-secimi/" data-tags="dubai ib okul-secimi muefredat" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img src="/assets/blog/thumb-dubai-ib-okul-secimi.webp" alt="Dubai'de IB okul seçimi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎓</span>
@@ -2095,7 +2490,7 @@
           </div>
         </a>
 
-        <div class="blog-cta-banner" style="grid-column:1/-1;background:var(--primary);color:#fff;border-radius:12px;padding:1.5rem 2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin:.25rem 0;"><p style="margin:0;font-size:1rem;font-weight:600;line-height:1.5;">Dubai'ye taşınıyorsunuz ve doğru okulu seçmek istiyorsunuz?</p><a href="/tr/#contact" style="display:inline-block;background:var(--accent);color:var(--primary);padding:.6rem 1.4rem;border-radius:8px;font-weight:700;text-decoration:none;white-space:nowrap;font-size:.9rem;">Ücretsiz görüşme planla →</a></div>
+        <div class="blog-cta-banner" hidden style="grid-column:1/-1;background:var(--primary);color:#fff;border-radius:12px;padding:1.5rem 2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin:.25rem 0;"><p style="margin:0;font-size:1rem;font-weight:600;line-height:1.5;">Dubai'ye taşınıyorsunuz ve doğru okulu seçmek istiyorsunuz?</p><a href="/tr/#contact" style="display:inline-block;background:var(--accent);color:var(--primary);padding:.6rem 1.4rem;border-radius:8px;font-weight:700;text-decoration:none;white-space:nowrap;font-size:.9rem;">Ücretsiz görüşme planla →</a></div>
         <a href="cocugum-motivasyonunu-kaybetti/" data-tags="akademik-destek" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img src="/assets/blog/thumb-cocugum-motivasyonunu-kaybetti.webp" alt="Çocuğum motivasyonunu kaybetti" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
@@ -2149,25 +2544,6 @@
             </div>
             <div class="blog-card-excerpt">
               <span>Okul değişikliği akademik kayıp riski taşır. 8 haftalık yapılandırılmış geçiş planı ile bu riski minimuma indirin.</span>
-            </div>
-            <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
-          </div>
-        </a>
-        <a href="ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/" data-tags="akademik-destek" class="blog-card glass" hidden>
-          <div class="blog-card-thumb">
-            <img src="/assets/blog/thumb-ingilizce-uyum.webp" alt="Çocuğum İngilizce öğrenemiyor" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
-            <span class="blog-card-flag">🗣️</span>
-          </div>
-          <div class="blog-card-body">
-            <div class="blog-card-meta">
-              <span>5 Ekim 2026</span>
-              <span><span>10 dk</span></span>
-            </div>
-            <div class="blog-card-title">
-              <span>Çocuğum İngilizce Öğrenemiyor: 4 Sebep, Çözüm</span>
-            </div>
-            <div class="blog-card-excerpt">
-              <span>İngilizce öğrenmede takılıp kalmak çoğunlukla yöntem değil, motivasyon ve bağlam sorunudur. 4 farklı sebebin her biri için farklı müdahale.</span>
             </div>
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
@@ -2267,7 +2643,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="ib-de-zorlaniyorum-akademik-koc/" data-tags="akademik-destek ib" class="blog-card glass" hidden>
+        <a href="ib-de-zorlaniyorum-akademik-koc/" data-tags="akademik-destek ib muefredat" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img src="/assets/blog/thumb-ib-gecisinde-akademik-kocluk.webp" alt="IB'de zorlanıyorum: akademik koçla 3 ayda neler değişiyor" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎓</span>
@@ -2324,7 +2700,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="cocugum-ib-ye-basliyor/" data-tags="ib akademik-destek" class="blog-card glass" hidden>
+        <a href="cocugum-ib-ye-basliyor/" data-tags="ib akademik-destek muefredat" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img src="/assets/blog/thumb-cocugum-ib-ye-basliyor.webp" alt="Çocuğum IB'ye başlıyor ilk yıl" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📗</span>
@@ -2457,7 +2833,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="basarili-ogrenciler-ib-de-neden-zorlanir/" data-tags="ib akademik-destek" class="blog-card glass" hidden>
+        <a href="basarili-ogrenciler-ib-de-neden-zorlanir/" data-tags="ib akademik-destek muefredat" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img src="/assets/blog/thumb-basarili-ogrenciler-ib-de-neden-zorlanir.webp" alt="Başarılı Öğrenciler IB'de Neden Zorlanır?" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📚</span>
@@ -2515,8 +2891,8 @@
           </div>
         </a>
 
-        <div class="blog-cta-banner" style="grid-column:1/-1;background:var(--primary);color:#fff;border-radius:12px;padding:1.5rem 2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin:.25rem 0;"><p style="margin:0;font-size:1rem;font-weight:600;line-height:1.5;">IB, A-Level mi, AP mi? Çocuğunuz için doğru müfredatı birlikte bulalım.</p><a href="/tr/#contact" style="display:inline-block;background:var(--accent);color:var(--primary);padding:.6rem 1.4rem;border-radius:8px;font-weight:700;text-decoration:none;white-space:nowrap;font-size:.9rem;">Ücretsiz görüşme planla →</a></div>
-        <a href="ib-gecisinde-akademik-kocluk/" data-tags="ib akademik-destek" class="blog-card glass" hidden>
+        <div class="blog-cta-banner" hidden style="grid-column:1/-1;background:var(--primary);color:#fff;border-radius:12px;padding:1.5rem 2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin:.25rem 0;"><p style="margin:0;font-size:1rem;font-weight:600;line-height:1.5;">IB, A-Level mi, AP mi? Çocuğunuz için doğru müfredatı birlikte bulalım.</p><a href="/tr/#contact" style="display:inline-block;background:var(--accent);color:var(--primary);padding:.6rem 1.4rem;border-radius:8px;font-weight:700;text-decoration:none;white-space:nowrap;font-size:.9rem;">Ücretsiz görüşme planla →</a></div>
+        <a href="ib-gecisinde-akademik-kocluk/" data-tags="ib akademik-destek muefredat" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img src="/assets/blog/thumb-ib-gecisinde-akademik-kocluk.webp" alt="IB'ye Geçişte Akademik Koçluk" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📘</span>
@@ -2550,25 +2926,6 @@
             </div>
             <div class="blog-card-excerpt">
               <span>Dubai'ye taşınan expat aileler için çocuklarının akademik adaptasyonu: 3 aşama, aile rolü ve koçluğun farkı.</span>
-            </div>
-            <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
-          </div>
-        </a>
-        <a href="yapay-zekaya-direncli-meslekler/" data-tags="kariyer" class="blog-card glass" hidden>
-          <div class="blog-card-thumb">
-            <img src="/assets/blog/thumb-yapay-zekaya-direncli-meslekler.webp" srcset="/assets/blog/thumb-yapay-zekaya-direncli-meslekler.webp 800w" alt="WEF Big 4 çocuklar için gelecek becerileri" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
-            <span class="blog-card-flag">📊</span>
-          </div>
-          <div class="blog-card-body">
-            <div class="blog-card-meta">
-              <span>28 Eylül 2026</span>
-              <span><span>15 dk</span></span>
-            </div>
-            <div class="blog-card-title">
-              <span>WEF ve Big 4'e Göre Çocuklar İçin 4 Kritik Gelecek Becerisi</span>
-            </div>
-            <div class="blog-card-excerpt">
-              <span>Teknik bilginin yarı ömrü 2.5 yıla düştü. Deloitte ve PwC'ye göre uyum sağlama yeteneği yeni #1 öncelik. Dijital okuryazarlık, STEAM, soft skills ve yeşil beceriler — kanıta dayalı rehber.</span>
             </div>
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
@@ -2725,7 +3082,7 @@
             <span class="blog-card-readmore"><span>Devamını Oku</span> →</span>
           </div>
         </a>
-        <a href="ib-diploma-universite-basvuru/" data-tags="ib kariyer" class="blog-card glass" hidden>
+        <a href="ib-diploma-universite-basvuru/" data-tags="ib kariyer muefredat" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-ib-diploma-universite-basvuru-640.webp 640w, /assets/blog/thumb-ib-diploma-universite-basvuru.webp 800w" src="/assets/blog/thumb-ib-diploma-universite-basvuru.webp" alt="IB Diploma ile Üniversite Başvurusu: Puan Eşikleri 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🎓</span>
@@ -2927,7 +3284,7 @@
           </div>
         </a>
 
-        <div class="blog-cta-banner" style="grid-column:1/-1;background:var(--primary);color:#fff;border-radius:12px;padding:1.5rem 2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin:.25rem 0;"><p style="margin:0;font-size:1rem;font-weight:600;line-height:1.5;">Çocuğunuzun akademik potansiyelini ölçmek ister misiniz?</p><a href="/tr/cocugunuzun-potansiyeli/" style="display:inline-block;background:var(--accent);color:var(--primary);padding:.6rem 1.4rem;border-radius:8px;font-weight:700;text-decoration:none;white-space:nowrap;font-size:.9rem;">Değerlendirmeyi başlat →</a></div>
+        <div class="blog-cta-banner" hidden style="grid-column:1/-1;background:var(--primary);color:#fff;border-radius:12px;padding:1.5rem 2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin:.25rem 0;"><p style="margin:0;font-size:1rem;font-weight:600;line-height:1.5;">Çocuğunuzun akademik potansiyelini ölçmek ister misiniz?</p><a href="/tr/cocugunuzun-potansiyeli/" style="display:inline-block;background:var(--accent);color:var(--primary);padding:.6rem 1.4rem;border-radius:8px;font-weight:700;text-decoration:none;white-space:nowrap;font-size:.9rem;">Değerlendirmeyi başlat →</a></div>
         <a href="robert-kolej-ucreti-2026/" data-tags="okul-secimi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-robert-kolej-ucreti-2026-640.webp 640w, /assets/blog/thumb-robert-kolej-ucreti-2026.webp 800w" src="/assets/blog/thumb-robert-kolej-ucreti-2026.webp" alt="Robert Kolej Ücreti 2026-27 ve Alternatifler" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
@@ -3115,7 +3472,7 @@
             </span>
           </div>
         </a>
-        <a href="abu-dhabi-uluslararasi-okullar/" data-tags="yurtdisi okul-secimi" class="blog-card glass" hidden>
+        <a href="abu-dhabi-uluslararasi-okullar/" data-tags="okul-secimi abu-dhabi" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-abudhabi-640.webp 640w, /assets/blog/thumb-abudhabi.webp 800w" src="/assets/blog/thumb-abudhabi.webp" alt="Abu Dhabi'de Uluslararası Okul Rehberi" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">🏛</span>
@@ -3577,7 +3934,7 @@
             </span>
           </div>
         </a>
-        <a href="dubai-gcse-nedir/" data-tags="ib ap muefredat" class="blog-card glass">
+        <a href="dubai-gcse-nedir/" data-tags="ib ap muefredat" class="blog-card glass" hidden>
           <div class="blog-card-thumb">
             <img srcset="/assets/blog/thumb-dubai-gcse-nedir-640.webp 640w, /assets/blog/thumb-dubai-gcse-nedir.webp 800w" src="/assets/blog/thumb-dubai-gcse-nedir.webp" alt="Dubai'de GCSE Nedir? Türk Ailelerin Rehberi 2026" loading="lazy" decoding="async" sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 3rem), 400px" width="800" height="450">
             <span class="blog-card-flag">📋</span>
@@ -3650,7 +4007,7 @@
           </div>
           <div class="blog-card-body">
             <div class="blog-card-meta">
-              <span>7 Haziran 2026 · 7 June 2026</span>
+              <span>7 Haziran 2026</span>
               <span>
                 <span>9 dk</span>
               </span>
@@ -3674,7 +4031,7 @@
           </div>
           <div class="blog-card-body">
             <div class="blog-card-meta">
-              <span>7 Haziran 2026 · 7 June 2026</span>
+              <span>7 Haziran 2026</span>
               <span><span>10 dk</span></span>
             </div>
             <div class="blog-card-title">
@@ -3695,7 +4052,7 @@
           </div>
           <div class="blog-card-body">
             <div class="blog-card-meta">
-              <span>7 Haziran 2026 · 7 June 2026</span>
+              <span>7 Haziran 2026</span>
               <span><span>9 dk</span></span>
             </div>
             <div class="blog-card-title">
@@ -3716,7 +4073,7 @@
           </div>
           <div class="blog-card-body">
             <div class="blog-card-meta">
-              <span>7 Haziran 2026 · 7 June 2026</span>
+              <span>7 Haziran 2026</span>
               <span><span>9 dk</span></span>
             </div>
             <div class="blog-card-title">
@@ -3737,7 +4094,7 @@
           </div>
           <div class="blog-card-body">
             <div class="blog-card-meta">
-              <span>7 Haziran 2026 · 7 June 2026</span>
+              <span>7 Haziran 2026</span>
               <span>
                 <span>10 dk</span>
               </span>
@@ -3761,7 +4118,7 @@
           </div>
           <div class="blog-card-body">
             <div class="blog-card-meta">
-              <span>7 Haziran 2026 · 7 June 2026</span>
+              <span>7 Haziran 2026</span>
               <span>
                 <span>8 dk</span>
               </span>
@@ -3779,7 +4136,7 @@
           </div>
         </a>
         <div id="load-more-wrap" style="grid-column:1/-1;text-align:center;padding:2rem 0 0.5rem;">
-          <button id="loadMoreBtn" class="btn btn-outline" style="min-width:220px;font-size:.95rem;">Daha Fazla Göster (90 yazı daha)</button>
+          <button id="loadMoreBtn" class="btn btn-outline" style="min-width:220px;font-size:.95rem;">Daha Fazla Göster (139 yazı daha)</button>
         </div>
 </div>
     </div>
@@ -3823,7 +4180,7 @@
             <li><a href="/tr/hakkimda/">Hakkımda</a></li>
             <li><a href="/tr/uluslararasi-okul-danismanligi/">Görüşme Planla</a></li>
             <li><a href="/tr/uluslararasi-akademik-kocluk/">Akademik Koçluk</a></li>
-            <li><a href="/tr/blog/">Blog <span class="nav-count-badge">95</span></a></li>
+            <li><a href="/tr/blog/">Blog <span class="nav-count-badge">152</span></a></li>
           </ul>
         </div>
         <div class="footer-contact-col">
@@ -3954,7 +4311,9 @@
 </script>
 <script>
 (function(){function _run(){
-  var BATCH=24;
+  var FIRST=13,BATCH=24;
+  // Same form for "İngilizce", "ingilizce" and "INGILIZCE"
+  function norm(s){return s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').trim();}
   var bar=document.getElementById('blogFilterBar');
   if(!bar)return;
   var cards=Array.from(document.querySelectorAll('.blog-card[data-tags]'));
@@ -3965,12 +4324,23 @@
   var loadMoreBtn=document.getElementById('loadMoreBtn');
   var activeFilter='all';
   var searchTerm='';
-  var visibleCount=BATCH;
+  var visibleCount=FIRST;
+  var titles=cards.map(function(c){return norm((c.querySelector('.blog-card-title span')||{textContent:''}).textContent);});
+  var emptyMsg=document.getElementById('blog-empty');
+  // Boxes between cards show only when a visible card follows them
+  var extras=ctaBanners.concat(dividers).map(function(el){
+    var n=cards.findIndex(function(c){return el.compareDocumentPosition(c)&Node.DOCUMENT_POSITION_FOLLOWING;});
+    return {el:el,next:n};
+  });
+  bar.querySelectorAll('[data-filter]').forEach(function(b){
+    var f=b.dataset.filter,n=f==='all'?cards.length:cards.filter(function(c){return (' '+c.dataset.tags+' ').includes(' '+f+' ');}).length;
+    b.textContent=b.textContent.replace(/\(\d+\)/,'('+n+')');
+  });
 
   function applyFilters(){
     var isDefault=activeFilter==='all'&&!searchTerm;
-    ctaBanners.forEach(function(b){b.hidden=!isDefault;});
-    dividers.forEach(function(d){d.hidden=!isDefault;});
+    extras.forEach(function(x){x.el.hidden=!isDefault||x.next<0||x.next>=visibleCount;});
+    if(emptyMsg)emptyMsg.hidden=true;
     if(isDefault){
       cards.forEach(function(c,i){c.hidden=i>=visibleCount;});
       if(loadMoreWrap){
@@ -3979,11 +4349,14 @@
         if(loadMoreBtn)loadMoreBtn.textContent='Daha Fazla Göster ('+rem+' yazı daha)';
       }
     }else{
-      cards.forEach(function(c){
+      var shown=0;
+      cards.forEach(function(c,i){
         var tagOk=activeFilter==='all'||(' '+c.dataset.tags+' ').includes(' '+activeFilter+' ');
-        var searchOk=!searchTerm||(c.querySelector('.blog-card-title span')||{textContent:''}).textContent.toLowerCase().includes(searchTerm);
+        var searchOk=!searchTerm||titles[i].includes(searchTerm);
         c.hidden=!(tagOk&&searchOk);
+        if(!c.hidden)shown++;
       });
+      if(emptyMsg)emptyMsg.hidden=shown>0;
       if(loadMoreWrap)loadMoreWrap.hidden=true;
     }
   }
@@ -4004,23 +4377,9 @@
     applyFilters();
   });
 
-  document.querySelectorAll('[data-topic]').forEach(function(el){
-    el.addEventListener('click',function(e){
-      e.preventDefault();
-      var f=el.dataset.topic;
-      bar.querySelectorAll('.blog-filter-btn').forEach(function(b){
-        b.classList.toggle('active',b.dataset.filter===f);
-      });
-      activeFilter=f;
-      applyFilters();
-      var grid=document.getElementById('blog-grid');
-      if(grid)grid.scrollIntoView({behavior:'smooth',block:'start'});
-    });
-  });
-
   if(searchInput){
     searchInput.addEventListener('input',function(){
-      searchTerm=this.value.trim().toLowerCase();
+      searchTerm=norm(this.value);
       applyFilters();
     });
   }
