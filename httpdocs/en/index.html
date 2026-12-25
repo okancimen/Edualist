@@ -55,6 +55,13 @@
   <noscript><link rel="stylesheet" href="/styles.css?v=17"></noscript>
 
   <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+  <style id="home-phone">@media (min-width:481px){body .chatbot-btn{left:auto;right:1.75rem;bottom:5.75rem}body .chatbot-popup{left:auto;right:12.5rem;bottom:1.75rem;width:418px;height:min(540px,calc(100vh - 140px))}}
+  @media (min-width:481px) and (max-width:660px){body .chatbot-popup{left:.75rem;right:.75rem;width:auto;bottom:9.75rem;height:calc(100vh - 270px)}}
+  @media (min-width:1101px){body .nav-links{gap:1rem}}@media (min-width:1101px) and (max-width:1400px){body .nav-links{gap:1rem}body .nav-links a{font-size:.82rem}}@media (min-width:1101px) and (max-width:1180px){body .nav-links{gap:.7rem}body .nav-links a{font-size:.78rem;letter-spacing:0}}
+  @media (max-width:640px){body .webinar-benefits{grid-template-columns:1fr}}
+  @media (max-width:480px){body{padding-bottom:calc(52px + env(safe-area-inset-bottom,0px))}body .whatsapp-sticky,body .chatbot-btn{bottom:0;width:50%;height:calc(52px + env(safe-area-inset-bottom,0px));padding:0 0 env(safe-area-inset-bottom,0px);gap:.5rem;border-radius:0;justify-content:center;box-shadow:0 -2px 12px rgba(11,33,58,.18)}body .whatsapp-sticky:hover,body .chatbot-btn:hover{transform:none}body .chatbot-btn{left:0}body .whatsapp-sticky{right:0;color:var(--primary)}body .whatsapp-sticky-label,body .chatbot-btn-label{display:inline}}</style>
+  <style id="home-sections">.blog-faq .faq-item+.faq-item{margin-top:.75rem}.seminar-banner{display:flex;align-items:center;justify-content:space-between;gap:1.5rem 2rem;flex-wrap:wrap;padding:1.75rem 2rem;border:1px solid hsla(43,60%,52%,.35);border-radius:var(--radius-md);background:hsla(43,60%,52%,.07)}.seminar-banner>div{flex:1;min-width:240px}.seminar-banner h2{font-size:1.6rem;margin-bottom:.4rem}.seminar-banner p{color:var(--text-muted);margin:0}
+  details.faq-item summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;cursor:pointer;list-style:none}details.faq-item summary::-webkit-details-marker{display:none}details.faq-item summary .faq-q{margin:0}details.faq-item summary::after{content:"+";flex-shrink:0;font-size:1.5rem;line-height:1;color:var(--accent-hover)}details.faq-item[open] summary::after{content:"\2212"}details.faq-item .faq-a{padding-top:.75rem}</style>
 </head>
 <body>
 
@@ -71,6 +78,8 @@
       <!-- Desktop Menu Links -->
       <nav>
         <ul class="nav-links" id="nav-menu">
+          <li><a href="/en/dubai/">Dubai Schools</a></li>
+          <li><a href="/en/abu-dhabi/">Abu Dhabi Schools</a></li>
           <li>
             <a href="/en/why-edualist/">
               <span>Why Us?</span>
@@ -147,13 +156,9 @@
           
           <h1>Independent School Admissions Consultancy in Dubai & Abu Dhabi</h1>
           
-          <p class="hero-desc">&ldquo;Navigating global education with an educator&rsquo;s mind and a mother&rsquo;s heart.&rdquo; Turning the overwhelm of school relocation into a clear, confident path for expat families moving internationally.</p>
-          
-          
-          <p class="hero-desc" style="font-size: 1.05rem; border-left: 2px solid var(--accent); padding-left: 1rem; margin-top: -1rem;">Moving your family internationally is one of the most consequential decisions you'll make — and finding the right school sits at the centre of it. Edualist gives expat families a clear, strategic roadmap so the school search doesn't derail the rest of the move.</p>
-          <p class="hero-desc">Founder Ozlem Cimen brings 25+ years in international education — TED Istanbul, ENKA, and IICS — and the lived experience of an expat mother who has navigated five countries with her own children. She knows this process from both sides of the desk. We work independently and take no commission from schools.</p>
+          <p class="hero-desc">&ldquo;Navigating global education with an educator&rsquo;s mind and a mother&rsquo;s heart.&rdquo; Personal support for expat families, from choosing a school to completing the application.</p>
 
-          <p class="hero-desc" style="font-size:0.88rem;color:var(--text-muted);margin-top:-0.5rem;"><strong style="color:var(--primary)">We place families in:</strong> 🇦🇪 Dubai &middot; 🇬🇧 UK &middot; 🇩🇪 Germany &middot; 🇫🇷 France &middot; 🇳🇱 Netherlands &middot; 🇮🇹 Italy &middot; 🇨🇦 Canada &nbsp;<a href="/en/international-school-consulting/" style="color:var(--accent);font-weight:600;white-space:nowrap">Country guide →</a></p>
+          <p class="hero-desc" style="font-size:1.05rem;margin-top:-1rem;margin-bottom:2rem">Founder Ozlem Cimen brings 25+ years in education and has moved through five countries with her own children. We work independently and take no commission from schools.</p>
 
           <div class="hero-ctas">
             <a href="#contact" class="btn btn-accent">
@@ -166,6 +171,8 @@
               <span>Our Services</span>
             </a>
           </div>
+
+          <p class="hero-desc" style="font-size:0.88rem;color:var(--text-muted);margin:1.5rem 0 0;"><strong style="color:var(--primary)">We place families in:</strong> 🇦🇪 Dubai &amp; Abu Dhabi &middot; 🇬🇧 UK &middot; 🇩🇪 Germany &middot; 🇫🇷 France &middot; 🇳🇱 Netherlands &middot; 🇮🇹 Italy &middot; 🇨🇦 Canada &nbsp;<a href="/en/international-school-consulting/" style="color:var(--accent);font-weight:600;white-space:nowrap">Country guide →</a></p>
         </div>
         
         <!-- Hero Right Side — Son Yazılar -->
@@ -394,7 +401,6 @@
               </td>
               <td class="col-pro">
                 <span class="price-cell">AED 7,000</span>
-                <span class="pricing-discount-badge">35% discount applied</span>
               </td>
             </tr>
           </thead>
@@ -707,145 +713,14 @@
   <!-- ==========================================
        MONTHLY FREE WEBINAR SECTION
        ========================================== -->
-  <section class="section" id="webinar">
+  <section class="section" id="webinar" style="padding:3rem 0">
     <div class="container">
-      <div class="webinar-grid">
-
-        <div class="webinar-info scroll-reveal">
-          <span class="section-subtitle">
-            
-            <span>Free Monthly Live Events</span>
-          </span>
-          <h2>Free Monthly Online Sessions</h2>
-
-          <p class="webinar-lead">This isn't a passive webinar — it's a <strong>live conversation</strong>. Ask your most pressing questions, get <strong>immediate, expert answers</strong>, and hear real stories from families who've navigated international school systems firsthand.</p>
-
-          <!-- Feature Benefit Cards -->
-          <div class="webinar-benefits">
-
-            <div class="webinar-benefit-card">
-              <div class="wb-icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
-              </div>
-              <div class="wb-text">
-                <h3>Ask Direct Questions</h3>
-                <p>No pre-screened topics — ask exactly what's on your mind during the live session and get a direct, honest response.</p>
-              </div>
-            </div>
-
-            <div class="webinar-benefit-card">
-              <div class="wb-icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-              </div>
-              <div class="wb-text">
-                <h3>Get Immediate Answers</h3>
-                <p>No waiting days for a callback — get clarity on admission timelines, KHDA ratings, and school lists in real time.</p>
-              </div>
-            </div>
-
-            <div class="webinar-benefit-card">
-              <div class="wb-icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
-              </div>
-              <div class="wb-text">
-                <h3>Hear From Other Parents</h3>
-                <p>Connect with families who've already made the move — share struggles, successes, and school experiences in a supportive community.</p>
-              </div>
-            </div>
-
-            <div class="webinar-benefit-card">
-              <div class="wb-icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
-              </div>
-              <div class="wb-text">
-                <h3>Expert Guidance, Zero Cost</h3>
-                <p>Benefit from Ozlem Cimen's 25+ years of experience in education with no fees, no strings attached.</p>
-              </div>
-            </div>
-
-          </div>
-
-          <!-- Social Proof Bar -->
-          <div class="webinar-social-proof">
-            <div class="wsp-item">
-              <span class="wsp-number">200+</span>
-              <span class="wsp-label">Families Joined</span>
-            </div>
-            <div class="wsp-divider"></div>
-            <div class="wsp-item">
-              <span class="wsp-number">12+</span>
-              <span class="wsp-label">Sessions Completed</span>
-            </div>
-            <div class="wsp-divider"></div>
-            <div class="wsp-item">
-              <span class="wsp-number">100%</span>
-              <span class="wsp-label">Free of Charge</span>
-            </div>
-          </div>
-
-          <div class="webinar-next-session glass">
-            <div class="webinar-next-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
-            </div>
-            <div class="webinar-next-details">
-              <h3>Next Session Topic:</h3>
-              <p class="webinar-topic">"Navigating International School Admissions: A Parent's Practical Timeline"</p>
-              <div class="webinar-time">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                
-                <span>Last Wednesday of every month at 20:00 (Dubai Time)</span>
-              </div>
-            </div>
-          </div>
+      <div class="seminar-banner">
+        <div>
+          <h2>Free Monthly Online Session</h2>
+          <p><strong>Next session: Wednesday 27 January 2027, 20:00 (Dubai time).</strong> Ask Ozlem Cimen your international school questions live.</p>
         </div>
-
-        <!-- Registration Form Card -->
-        <div class="webinar-reg-card glass scroll-reveal">
-          <h3 class="reg-title">
-            
-            <span>Register for Free</span>
-          </h3>
-
-          <form id="webinar-form" novalidate>
-            <div class="form-alert form-alert-success" id="webinar-alert">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <div>
-                
-                <span>You're registered! The joining details will be sent to your email address.</span>
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label for="webinar-name" class="form-label">
-                
-                <span>Full Name *</span>
-              </label>
-              <input type="text" id="webinar-name" class="form-control" placeholder="e.g. John Doe" required>
-            </div>
-
-            <div class="form-group">
-              <label for="webinar-email" class="form-label">
-                
-                <span>Email Address *</span>
-              </label>
-              <input type="email" id="webinar-email" class="form-control" placeholder="name@domain.com" required>
-            </div>
-
-            <div class="form-group">
-              <label for="webinar-phone" class="form-label">
-                
-                <span>WhatsApp Number *</span>
-              </label>
-              <input type="tel" id="webinar-phone" class="form-control" placeholder="+90 555 123 4567" required>
-            </div>
-
-            <button type="submit" class="btn btn-accent full-width" style="width: 100%; justify-content: center; margin-top: 1rem;">
-              
-              <span>Secure My Free Seat</span>
-            </button>
-          </form>
-        </div>
-
+        <a href="/en/free-webinar/" class="btn btn-outline">Secure My Free Seat →</a>
       </div>
     </div>
   </section>
@@ -859,30 +734,30 @@
         <h2 class="section-title">Frequently Asked Questions</h2>
       </div>
       <div class="blog-faq" style="max-width:780px;margin:0 auto;">
-        <div class="faq-item">
-          <h3 class="faq-q">Which countries does Edualist advise on for international school placement?</h3>
+        <details class="faq-item">
+          <summary><h3 class="faq-q">Which countries does Edualist advise on for international school placement?</h3></summary>
           <p class="faq-a">Edualist provides international school placement and adaptation support for families relocating worldwide, including Dubai &amp; UAE, UK, Canada, Germany, France, the Netherlands, Italy, and Singapore.</p>
-        </div>
-        <div class="faq-item">
-          <h3 class="faq-q">How much do international school fees in Dubai cost?</h3>
+        </details>
+        <details class="faq-item">
+          <summary><h3 class="faq-q">How much do international school fees in Dubai cost?</h3></summary>
           <p class="faq-a">Annual tuition fees at Dubai international schools range from AED 25,000 to over AED 120,000. When uniforms, books, transport, and activity fees are added, the true cost can be 20–30% above the advertised tuition price. Edualist prepares a school shortlist matched to the family's budget.</p>
-        </div>
-        <div class="faq-item">
-          <h3 class="faq-q">Is my child's English good enough for an international school?</h3>
+        </details>
+        <details class="faq-item">
+          <summary><h3 class="faq-q">Is my child's English good enough for an international school?</h3></summary>
           <p class="faq-a">Conversational English and academic English are very different skill sets. Many students described as 'good at English' struggle in an international school environment during the first term. Edualist assesses the child's EAL (English as an Additional Language) level before the move and plans targeted language coaching if needed.</p>
-        </div>
-        <div class="faq-item">
-          <h3 class="faq-q">At what age is transitioning to an international school easiest?</h3>
+        </details>
+        <details class="faq-item">
+          <summary><h3 class="faq-q">At what age is transitioning to an international school easiest?</h3></summary>
           <p class="faq-a">Primary school transitions (ages 6–10) typically produce the fastest language and social adaptation. Secondary and high school transitions (ages 11–17) require extra attention to curriculum differences and university planning, but with the right preparation a successful transition is achievable at any age.</p>
-        </div>
-        <div class="faq-item">
-          <h3 class="faq-q">Is the IB Diploma accepted by Turkish universities?</h3>
+        </details>
+        <details class="faq-item">
+          <summary><h3 class="faq-q">Is the IB Diploma accepted by Turkish universities?</h3></summary>
           <p class="faq-a">Yes. The IB Diploma is recognised by Turkey's YÖK (Council of Higher Education) and scores are used in the equivalency calculation for university admissions. It is also accepted by over 5,000 universities worldwide, making it the most portable curriculum for families who relocate frequently.</p>
-        </div>
-        <div class="faq-item">
-          <h3 class="faq-q">How do I get started with Edualist?</h3>
+        </details>
+        <details class="faq-item">
+          <summary><h3 class="faq-q">How do I get started with Edualist?</h3></summary>
           <p class="faq-a">The process begins with a free initial consultation. Ozlem Cimen evaluates the child's academic background, language level, and family goals, then prepares a personalised school shortlist and roadmap. To request a session, use the contact form on this page.</p>
-        </div>
+        </details>
       </div>
     </div>
   </section>
@@ -949,7 +824,7 @@
             <span>Request a Session</span>
           </h3>
           
-          <form id="consultation-form" novalidate>
+          <form id="consultation-form" data-contact="either" novalidate>
             <!-- Custom validation alert box -->
             <div class="form-alert form-alert-success" id="form-alert">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
@@ -959,21 +834,22 @@
               </div>
             </div>
             
+            <p id="contact-hint" style="font-size:.95rem;color:var(--text-muted);margin-bottom:1.25rem">Your name and either a phone number or an email is enough.</p>
             <div class="form-group-grid">
               <div class="form-group">
                 <label for="form-name" class="form-label">
                   
                   <span>Full Name *</span>
                 </label>
-                <input type="text" id="form-name" class="form-control" placeholder="e.g. John Doe" required>
+                <input type="text" id="form-name" class="form-control" placeholder="e.g. John Doe" autocomplete="name" required>
               </div>
               
               <div class="form-group">
                 <label for="form-email" class="form-label">
                   
-                  <span>Email Address *</span>
+                  <span>Email Address</span>
                 </label>
-                <input type="email" id="form-email" class="form-control" placeholder="name@domain.com" required>
+                <input type="email" id="form-email" class="form-control" placeholder="name@domain.com" autocomplete="email" aria-describedby="contact-hint">
               </div>
             </div>
             
@@ -981,9 +857,9 @@
               <div class="form-group">
                 <label for="form-phone" class="form-label">
                   
-                  <span>Phone Number *</span>
+                  <span>Phone / WhatsApp</span>
                 </label>
-                <input type="tel" id="form-phone" class="form-control" placeholder="+90 555 123 4567" required>
+                <input type="tel" id="form-phone" class="form-control" placeholder="+90 555 123 4567" autocomplete="tel" aria-describedby="contact-hint">
               </div>
               
               <div class="form-group">
@@ -993,6 +869,7 @@
                 </label>
                 <select id="form-relocation" class="form-control">
                   <option value="dubai">Dubai, UAE</option>
+                  <option value="abu-dhabi">Abu Dhabi, UAE</option>
                   <option value="abroad">Other Countries</option>
                 </select>
               </div>
@@ -1001,7 +878,7 @@
             <div class="form-group full-width">
               <label for="form-details" class="form-label">
                 
-                <span>Child’s Age, Grade Level & Educational History</span>
+                <span>Child’s Age, Grade Level & Educational History (optional)</span>
               </label>
               <textarea id="form-details" class="form-control" rows="4" placeholder="..."></textarea>
             </div>
@@ -1147,7 +1024,7 @@
   </div>
 
   <!-- Script File -->
-  <script src="/app.js?v=20261224b" defer></script>
+  <script src="/app.js?v=20261225" defer></script>
   <!-- Structured Data -->
   <script type="application/ld+json">
 {
@@ -1275,7 +1152,7 @@
       "@id": "https://www.edualist.com/en/#webpage",
       "url": "https://www.edualist.com/en/",
       "name": "Edualist — Independent International School Placement for Expat Families",
-      "dateModified": "2026-12-21T00:00:00+00:00",
+      "dateModified": "2026-12-25T00:00:00+00:00",
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [
@@ -1402,36 +1279,6 @@
 }
   </script>
 
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Event",
-  "name": "Free Monthly International School Consulting Webinar",
-  "description": "Live monthly online session with Ozlem Cimen — international school selection, curriculum comparison, and relocation guidance for expat families. Free, every last Wednesday of the month.",
-  "startDate": "2027-01-27T20:00:00+04:00",
-  "endDate": "2027-01-27T21:00:00+04:00",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
-  "isAccessibleForFree": true,
-  "location": {
-    "@type": "VirtualLocation",
-    "url": "https://www.edualist.com/en/#webinar"
-  },
-  "organizer": {
-    "@type": "Person",
-    "name": "Ozlem Cimen",
-    "url": "https://www.edualist.com/en/why-edualist/"
-  },
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD",
-    "availability": "https://schema.org/InStock",
-    "url": "https://www.edualist.com/en/#webinar"
-  },
-  "url": "https://www.edualist.com/en/#webinar"
-}
-</script>
 <script>
   window.setLang = function (l) {
     if (l === document.documentElement.lang) return;

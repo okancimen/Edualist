@@ -104,7 +104,8 @@
 | /en/dubai/ | EN | Dubai | Dubai school admissions consultant | Dubai school consultancy, Dubai KHDA, Dubai expat schools, independent school consultant Dubai | Commercial | — | P1 | Optimised 2026-12-21 |
 | /tr/abu-dhabi/ | TR | Abu Dhabi | Abu Dhabi okul danışmanlığı | Abu Dhabi okul kayıt danışmanlığı, Abu Dhabi ADEK, Abu Dhabi uluslararası okul, Abu Dhabi Türkçe danışmanlık | Commercial | — | P1 | Optimised 2026-12-21 |
 | /en/abu-dhabi/ | EN | Abu Dhabi | Abu Dhabi school admissions consultant | Abu Dhabi school consultancy, Abu Dhabi ADEK, Abu Dhabi expat schools, independent school consultant Abu Dhabi | Commercial | — | P1 | Optimised 2026-12-21 |
-| /tr/ucretsiz-seminer/ | TR | UAE | Uluslararası okul semineri | ücretsiz veli semineri, Dubai okul semineri | Informational / sign-up | — | P3 | Published 2026-12-25; no EN version |
+| /tr/ucretsiz-seminer/ | TR | UAE | Uluslararası okul semineri | ücretsiz veli semineri, Dubai okul semineri | Informational / sign-up | — | P3 | Published 2026-12-25 |
+| /en/free-webinar/ | EN | UAE | International school webinar | free webinar for parents, Dubai school webinar | Informational / sign-up | — | P3 | Published 2026-12-25 |
 | /tr/uluslararasi-okul-danismanligi/ | TR | International | Yurtdışı okul danışmanlığı | Türk aileler için yurt dışı okul, uluslararası okul yerleştirme | Commercial | — | P2 | Needs improvement |
 | /en/international-school-consulting/ | EN | International | International school consulting | International school placement, expat school consultant | Commercial | — | P2 | Needs improvement |
 | /tr/uluslararasi-akademik-kocluk/ | TR | UAE | Uluslararası akademik koçluk | IB akademik koçluk, Dubai akademik koç, uluslararası okul koçluk | Commercial | — | P2 | Not reviewed |
@@ -275,6 +276,7 @@
 
 | Date | URL | Geography | Change Type | Previous Title | New Title | Notes |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | /en/, /en/free-webinar/ | UAE | Homepage fixes, new page | — | Free International School Webinar for Parents \| Edualist | Same changes as /tr/: Dubai and Abu Dhabi in the menu, Abu Dhabi in the intro and form, discount badge removed, bottom bar on phones, tap-to-open FAQ, simpler form, shorter intro, webinar moved to its own page. No homepage title or H1 changes |
 | 2026-12-25 | /tr/ucretsiz-seminer/ | UAE | New page | — | Ücretsiz Uluslararası Okul Semineri \| Edualist | Seminar section and sign-up form moved here from /tr/; homepage keeps a banner. Homepage FAQ opens on tap; enquiry form needs a name and a phone or email |
 | 2026-12-25 | /tr/ | UAE | Homepage fixes | — | — | Abu Dhabi added to menu, intro text and enquiry form; unsupported 35% discount badge removed; seminar cards stack on phones; Edua and WhatsApp in a bottom bar on phones. No title, H1 or keyword changes |
 | 2026-12-24 | /tr/blog/dubai-semt-rehberi/ and /en/blog/dubai-neighbourhood-school-guide/ | Dubai | New section and content correction | — | — | Jumeirah Golf Estates added as area 8; Victory Heights located in Dubai Sports City; TR: Dubai British School Jumeirah Park runs to Y13, fees for both schools corrected (2025–26) |

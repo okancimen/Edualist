@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Consent, GA4, Google Ads, Clarity -->
+  <script src="/assets/measure.js?v=20261225" defer></script>
+  <meta charset="UTF-8">
+  <!-- Preconnect for ad tracking (saves ~300ms LCP per PSI) -->
+  <!-- Self-hosted fonts (Latin + Turkish subset): no third-party round trip -->
+  <link rel="preload" href="/assets/fonts/outfit-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-var-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-italic-tr.woff2" as="font" type="font/woff2" crossorigin>
+  <style id="fonts">@font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:optional;src:url(/assets/fonts/outfit-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 600;font-display:optional;src:url(/assets/fonts/cormorant-garamond-var-tr.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:optional;src:url(/assets/fonts/cormorant-garamond-italic-tr.woff2) format('woff2')}</style>
+
+  <!-- LCP image preloads: before inline CSS for earliest discovery -->
+  <style>:root{--primary:hsl(212, 66%, 13%);--primary-light:hsl(212, 66%, 22%);--primary-rgb:11,33,58;--accent:hsl(43, 60%, 52%);--accent-hover:hsl(43, 60%, 44%);--accent-rgb:219,175,46;--bg-warm:hsl(35, 40%, 98%);--bg-warm-secondary:hsl(35, 30%, 94%);--bg-card:hsla(212, 66%, 13%, 0.02);--border-card:hsla(212, 66%, 13%, 0.08);--text-dark:hsl(215, 25%, 15%);--text-muted:hsl(215, 15%, 20%);--text-light:hsl(35, 40%, 98%);--font-serif:'Cormorant Garamond',Georgia,serif;--font-sans:'Outfit',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--shadow-sm:0 4px 12px hsla(212, 66%, 13%, 0.03);--shadow-md:0 12px 32px hsla(212, 66%, 13%, 0.06);--shadow-lg:0 20px 48px hsla(212, 66%, 13%, 0.1);--radius-sm:6px;--radius-md:12px;--radius-lg:24px;--transition-smooth:color .4s cubic-bezier(.25,1,.5,1),background-color .4s cubic-bezier(.25,1,.5,1),opacity .4s cubic-bezier(.25,1,.5,1),transform .4s cubic-bezier(.25,1,.5,1),box-shadow .4s cubic-bezier(.25,1,.5,1),border-color .4s cubic-bezier(.25,1,.5,1);--transition-fast:color .2s ease,background-color .2s ease,opacity .2s ease,transform .2s ease,box-shadow .2s ease;scroll-behavior:smooth}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden}body{font-family:var(--font-sans);background-color:var(--bg-warm);color:var(--text-dark);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-serif);color:var(--primary);font-weight:600;line-height:1.2}a{text-decoration:none;color:inherit;transition:var(--transition-fast)}button,input,select,textarea{font-family:inherit;font-size:inherit}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-warm)}::-webkit-scrollbar-thumb{background:#bccadb;border-radius:var(--radius-sm);border:2px solid var(--bg-warm)}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}html[lang=tr] .en-only{display:none!important}html[lang=en] .tr-only{display:none!important}@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.container{width:100%;max-width:1200px;margin:0 auto;padding:0 1.5rem}.section{padding:4rem 0;position:relative}.section-bg-alt{background-color:var(--bg-warm-secondary)}.section-title-wrapper{text-align:center;margin-bottom:4rem;max-width:700px;margin-left:auto;margin-right:auto}.section-subtitle{font-size:1rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-weight:600;margin-bottom:.75rem;display:block}.section-title{font-size:3rem;margin-bottom:1.5rem;font-weight:600}.section-desc{font-size:1.15rem;color:var(--text-muted)}.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(120%);-webkit-backdrop-filter:blur(16px) saturate(120%);border:1px solid rgba(255,255,255,.4);box-shadow:var(--shadow-sm)}.glass-dark{background:rgba(11,33,58,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.08);color:var(--text-light)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 2rem;font-weight:500;border-radius:var(--radius-md);border:1px solid transparent;cursor:pointer;letter-spacing:.03em;transition:var(--transition-smooth);gap:.5rem}.btn-primary{background-color:var(--primary);color:var(--text-light);box-shadow:var(--shadow-sm)}.btn-primary:hover{background-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-accent{background-color:var(--accent);color:var(--primary);box-shadow:var(--shadow-sm);font-weight:600}.btn-accent:hover{background-color:var(--accent-hover);color:var(--text-light);transform:translateY(-2px);box-shadow:var(--shadow-md)}.btn-outline{background-color:transparent;color:var(--primary);border-color:var(--primary)}.btn-outline:hover{background-color:var(--primary);color:var(--text-light);transform:translateY(-2px)}.btn-outline-white{background-color:transparent;color:var(--text-light);border-color:var(--text-light)}.btn-outline-white:hover{background-color:var(--text-light);color:var(--primary);transform:translateY(-2px)}.btn-text{padding:.5rem 0;background:0 0;border:none;color:var(--primary);font-weight:600;cursor:pointer;position:relative;display:inline-flex;align-items:center;gap:.35rem}.btn-text::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .3s ease}.btn-text:hover{color:var(--accent)}.btn-text:hover::after{transform:scaleX(1);transform-origin:left}.header-nav{position:fixed;top:0;left:0;width:100%;height:100px;z-index:1000;transition:var(--transition-smooth)}.nav-container{display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 2rem;border-bottom:1px solid rgba(255,255,255,.2)}.logo{display:flex;align-items:center;gap:.75rem}.logo-icon{width:40px;height:40px;border-radius:var(--radius-sm);background-color:var(--primary);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-family:var(--font-serif);font-weight:700;box-shadow:var(--shadow-sm)}.logo-text{font-family:var(--font-serif);font-size:1.8rem;font-weight:700;letter-spacing:.05em;color:var(--primary)}.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}.nav-links a{font-size:1rem;font-weight:500;color:var(--primary);opacity:.85;letter-spacing:.02em;padding:.5rem 0;position:relative}.nav-links a.active,.nav-links a:hover{opacity:1;color:var(--accent-hover)}.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background-color:var(--accent);transform:scaleX(0);transition:transform .3s ease}.nav-links a.active::after,.nav-links a:hover::after{transform:scaleX(1)}.nav-links a.nav-blog-highlight{color:var(--accent);font-weight:600;background:rgba(219,175,46,.1);padding:.3rem .85rem;border-radius:999px;border:1px solid rgba(219,175,46,.3)}.nav-links a.nav-blog-highlight:hover{background:rgba(219,175,46,.2)}.nav-links a.nav-blog-highlight::after{display:none}.hero-blog-preview{padding:1.5rem 1.75rem}.hero-blog-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem}.hero-blog-label{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}.hero-blog-all{font-size:.8rem;color:var(--text-muted);text-decoration:none;transition:color .2s}.hero-blog-all:hover{color:var(--accent)}.hero-blog-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0}.hero-blog-item{border-top:1px solid var(--border);padding:.85rem 0}.hero-blog-item:first-child{border-top:none;padding-top:0}.hero-blog-item a{font-size:.92rem;font-weight:500;color:var(--text-primary);text-decoration:none;line-height:1.4;display:block;transition:color .2s}.hero-blog-item a:hover{color:var(--accent)}.hero-blog-item-meta{font-size:.75rem;color:var(--text-muted);margin-top:.2rem}.nav-controls{display:flex;align-items:center;gap:1.5rem}.lang-toggle{display:flex}.lang-btn{background:transparent;border:1px solid rgba(11,33,58,.15);padding:5px 11px;font-size:.9rem;font-weight:600;color:var(--primary);cursor:pointer;border-radius:var(--radius-sm);transition:var(--transition-fast);display:flex;align-items:center;gap:4px}.lang-btn:hover{background:rgba(11,33,58,.07);border-color:rgba(11,33,58,.3)}html[lang=tr] .lang-btn[data-lang=tr]{display:none!important}html[lang=en] .lang-btn[data-lang=en]{display:none!important}@supports ((animation-timeline:scroll()) and (animation-range:0% 100%)){@keyframes shrinkHeaderBg{to{opacity:1}}.header-nav::after{content:'';position:absolute;inset:0;z-index:-1;background:rgba(255,255,255,.92);box-shadow:0 4px 12px hsla(212,66%,13%,.03);border-bottom:1px solid rgba(11,33,58,.06);opacity:0;pointer-events:none;animation:shrinkHeaderBg auto linear both;animation-timeline:scroll(block root);animation-range:0px 100px}}.header-scrolled{background-color:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);border-bottom:1px solid rgba(11,33,58,.06)}.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:0 0;border:none;cursor:pointer;z-index:1001}.menu-toggle span{width:100%;height:2px;background-color:var(--primary);border-radius:2px;transition:var(--transition-fast)}.menu-toggle.active span:first-child{transform:translateY(8px) rotate(45deg)}.menu-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}.menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}.hero{position:relative;z-index:0;min-height:100vh;display:flex;align-items:center;padding-top:100px;overflow:hidden}.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 10% 20%,hsla(35,40%,98%,.55) 0,hsla(35,20%,96%,.65) 100%);z-index:1;pointer-events:none}.hero-bg-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none}.hero>.container{position:relative;z-index:2}.hero-grid{display:grid;grid-template-columns:1.2fr 0.8fr;gap:4rem;align-items:center}.hero-content{z-index:2}.hero-tag{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem 1rem;background-color:hsla(43,60%,52%,.12);border:1px solid hsla(43,60%,52%,.25);border-radius:50px;color:var(--primary-light);font-size:.9rem;font-weight:600;margin-bottom:1.5rem}.hero-tag svg{fill:var(--accent)}.hero h1{font-size:4rem;font-weight:700;margin-bottom:1.5rem;letter-spacing:-.01em}.hero-desc{font-size:1.25rem;color:var(--text-muted);margin-bottom:2.5rem;max-width:620px;line-height:1.5}.hero-ctas{display:flex;gap:1.5rem;align-items:center}.hero-visual{display:flex;justify-content:flex-end;position:relative;z-index:2}.hero-card{padding:2.5rem;border-radius:var(--radius-lg);max-width:400px;text-align:left;border:1px solid rgba(255,255,255,.6);box-shadow:var(--shadow-lg);position:relative;overflow:hidden}.hero-card::before{content:'';position:absolute;top:0;left:0;width:4px;height:100%;background-color:var(--accent)}.hero-card-quote{font-family:var(--font-serif);font-size:1.4rem;font-style:italic;color:var(--primary);margin-bottom:1.5rem;line-height:1.4}.hero-card-author{font-size:.95rem;font-weight:600;color:var(--text-dark)}.hero-card-role{font-size:.85rem;color:var(--text-muted)}@media (prefers-reduced-motion:no-preference){@supports ((animation-timeline:view()) and (animation-range:entry)){@keyframes revealUp{from{opacity:0;transform:translateY(40px)}}.scroll-reveal{animation:revealUp auto linear both;animation-timeline:view();animation-range:entry 10% cover 40%;will-change:transform,opacity}}}.reveal-init{opacity:0;transform:translateY(30px);will-change:transform,opacity;transition:opacity .8s cubic-bezier(.25, 1, .5, 1),transform .8s cubic-bezier(.25, 1, .5, 1)}.reveal-active{opacity:1;transform:translateY(0)}@media (max-width:1024px){.hero h1{font-size:3.2rem}.services-grid{grid-template-columns:1fr 1fr}.service-card:last-child{grid-column:span 2}.booking-grid,.webinar-grid{grid-template-columns:1fr;gap:3rem}.footer-grid{grid-template-columns:1fr 1fr;gap:3rem}.footer-bio-col{grid-column:span 2}}@media (max-width:768px){.section{padding:2.5rem 0}.section-title{font-size:2.25rem}.hero{min-height:auto;padding:140px 0 60px 0}.hero-grid{grid-template-columns:1fr;gap:3rem}.hero h1{font-size:2.5rem}.hero-visual{justify-content:center}.why-grid{grid-template-columns:1fr;gap:3rem}.about-grid{grid-template-columns:1fr;gap:3rem}.about-image{height:350px}.services-grid{grid-template-columns:1fr}.service-card:last-child{grid-column:span 1}.form-group-grid{grid-template-columns:1fr}.form-group.full-width{grid-column:span 1}.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}@media (max-width:480px){.hero-ctas{flex-direction:column;align-items:stretch}.why-badge-list{grid-template-columns:1fr;gap:1rem}.booking-form-wrap{padding:1.5rem}.footer-grid{grid-template-columns:1fr}.footer-bio-col{grid-column:span 1}.footer-bottom{flex-direction:column;gap:1rem;text-align:center}}@media (max-width:480px){.container{padding:0 1rem}.section{padding:2rem 0}.section-title{font-size:1.85rem}.hero{padding:110px 0 40px}.hero h1{font-size:1.95rem;line-height:1.15}.hero-desc{font-size:1.05rem;margin-bottom:1.75rem}.hero-stats{gap:1.25rem}.hero-stat-num{font-size:1.75rem}.service-card{padding:1.75rem 1.5rem}}.hero-h1-alt{font-family:var(--font-serif);color:var(--primary);font-weight:700;font-size:4rem;line-height:1.2;margin-bottom:1.5rem;letter-spacing:-.01em}@media(max-width:1024px){.hero-h1-alt{font-size:3.2rem}}@media(max-width:768px){.hero-h1-alt{font-size:2.5rem}}@media(max-width:480px){.hero-h1-alt{font-size:1.95rem;line-height:1.15}}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free International School Webinar for Parents | Edualist</title>
+
+  <!-- Canonical & Hreflang -->
+  <link rel="canonical" href="https://www.edualist.com/en/free-webinar/">
+  <link rel="alternate" hreflang="tr" href="https://www.edualist.com/tr/ucretsiz-seminer/">
+  <link rel="alternate" hreflang="en" href="https://www.edualist.com/en/free-webinar/">
+  <link rel="alternate" hreflang="x-default" href="https://www.edualist.com/tr/ucretsiz-seminer/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs content index">
+  <link rel="alternate" type="text/plain" href="/en/llms.txt" title="LLMs content index (English)">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" title="AI Resource Catalog">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Free monthly international school webinar for families moving to Dubai or Abu Dhabi. Ask Ozlem Cimen your questions live and online. Reserve your seat.">
+  <meta name="author" content="Ozlem Cimen – Edualist">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Edualist">
+  <meta property="og:title" content="Free International School Webinar for Parents | Edualist">
+  <meta property="og:description" content="Free monthly international school webinar for families moving to Dubai or Abu Dhabi. Ask Ozlem Cimen your questions live and online. Reserve your seat.">
+  <meta property="og:url" content="https://www.edualist.com/en/free-webinar/">
+  <meta property="og:image" content="https://www.edualist.com/assets/hero-bg-tr.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Edualist – Dubai and Abu Dhabi School Admissions Consultant">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="tr_TR">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free International School Webinar for Parents | Edualist">
+  <meta name="twitter:description" content="Free monthly international school webinar for families moving to Dubai or Abu Dhabi. Ask Ozlem Cimen your questions live and online. Reserve your seat.">
+  <meta name="twitter:image" content="https://www.edualist.com/assets/hero-bg-tr.webp">
+  <link rel="preload" as="style" fetchpriority="low" href="/styles.css?v=17">
+  <link rel="stylesheet" href="/styles.css?v=17" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="/styles.css?v=17"></noscript>
+
+  <style id="nav-breakpoint">@media (max-width:1100px){.menu-toggle{display:flex}.nav-controls .btn{display:none}.nav-links{position:fixed;top:100px;left:0;width:100%;background-color:var(--bg-warm);border-bottom:1px solid rgba(11,33,58,.08);flex-direction:column;padding:2rem 0;gap:1.5rem;box-shadow:var(--shadow-md);transform:translateY(-120%);opacity:0;transition:var(--transition-smooth);z-index:999}.nav-links.open{transform:translateY(0);opacity:1}.header-scrolled .nav-links{top:70px}}</style>
+  <style id="home-phone">@media (min-width:481px){body .chatbot-btn{left:auto;right:1.75rem;bottom:5.75rem}body .chatbot-popup{left:auto;right:12.5rem;bottom:1.75rem;width:418px;height:min(540px,calc(100vh - 140px))}}
+  @media (min-width:481px) and (max-width:660px){body .chatbot-popup{left:.75rem;right:.75rem;width:auto;bottom:9.75rem;height:calc(100vh - 270px)}}
+  @media (min-width:1101px){body .nav-links{gap:1rem}}@media (min-width:1101px) and (max-width:1400px){body .nav-links{gap:1rem}body .nav-links a{font-size:.82rem}}@media (min-width:1101px) and (max-width:1180px){body .nav-links{gap:.7rem}body .nav-links a{font-size:.78rem;letter-spacing:0}}
+  @media (max-width:640px){body .webinar-benefits{grid-template-columns:1fr}}
+  @media (max-width:480px){body{padding-bottom:calc(52px + env(safe-area-inset-bottom,0px))}body .whatsapp-sticky,body .chatbot-btn{bottom:0;width:50%;height:calc(52px + env(safe-area-inset-bottom,0px));padding:0 0 env(safe-area-inset-bottom,0px);gap:.5rem;border-radius:0;justify-content:center;box-shadow:0 -2px 12px rgba(11,33,58,.18)}body .whatsapp-sticky:hover,body .chatbot-btn:hover{transform:none}body .chatbot-btn{left:0}body .whatsapp-sticky{right:0;color:var(--primary)}body .whatsapp-sticky-label,body .chatbot-btn-label{display:inline}}</style>
+  <style>.webinar-info h1{font-size:clamp(2.1rem,4.5vw,3rem);margin-bottom:1.5rem;line-height:1.15}#webinar{padding-top:calc(100px + 3rem)}#webinar .container>p a{color:var(--accent-hover);text-decoration:underline;text-underline-offset:3px}</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Free Monthly International School Consulting Webinar",
+  "description": "Live monthly online session with Ozlem Cimen — international school selection, curriculum comparison, and relocation guidance for expat families. Free, every last Wednesday of the month.",
+  "startDate": "2027-01-27T20:00:00+04:00",
+  "endDate": "2027-01-27T21:00:00+04:00",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+  "isAccessibleForFree": true,
+  "location": {
+    "@type": "VirtualLocation",
+    "url": "https://www.edualist.com/en/free-webinar/"
+  },
+  "organizer": {
+    "@type": "Person",
+    "name": "Ozlem Cimen",
+    "url": "https://www.edualist.com/en/why-edualist/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://www.edualist.com/en/free-webinar/"
+  },
+  "url": "https://www.edualist.com/en/free-webinar/"
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.edualist.com/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Free Webinar",
+      "item": "https://www.edualist.com/en/free-webinar/"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+  <!-- ==========================================
+       NAVIGATION BAR
+       ========================================== -->
+  <header class="header-nav glass" id="navbar">
+    <div class="container nav-container">
+      <a href="/en/" class="logo" id="nav-logo">
+        <div class="logo-icon">E</div>
+        <span class="logo-text">Edualist</span>
+      </a>
+      
+      <!-- Desktop Menu Links -->
+      <nav>
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="/en/dubai/">Dubai Schools</a></li>
+          <li><a href="/en/abu-dhabi/">Abu Dhabi Schools</a></li>
+          <li>
+            <a href="/en/why-edualist/">
+              <span>Why Us?</span>
+            </a>
+          </li>
+          <li>
+            <a href="/en/why-edualist/#about">
+              <span>About</span>
+            </a>
+          </li>
+          <li>
+            <a href="/en/#services">
+              <span>Services</span>
+            </a>
+          </li>
+          <li>
+            <a href="/en/academic-coaching/">Coaching</a>
+          </li>
+          <li>
+            <a href="/en/blog/" class="nav-blog-highlight">Blog</a>
+          </li>
+          <li>
+            <a href="/en/#contact">
+              <span>Contact</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      
+      <!-- Controls (Lang switcher & CTA) -->
+      <div class="nav-controls">
+        <div class="lang-toggle"><a href="/tr/ucretsiz-seminer/" class="lang-btn lang-globe" hreflang="tr" lang="tr" aria-label="Türkçe" title="Türkçe" style="display:flex;padding:9px" onclick="try{localStorage.setItem('edualist_lang','tr')}catch(e){}document.cookie='edualist_lang=tr;path=/;max-age=31536000;samesite=lax'"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.8 2.7 4.2 5.9 4.2 9.5s-1.4 6.8-4.2 9.5c-2.8-2.7-4.2-5.9-4.2-9.5s1.4-6.8 4.2-9.5z"/></svg></a></div>
+        
+        <a href="/en/#contact" class="btn btn-primary" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">Book Now</a>
+        
+        <!-- Mobile Menu Toggle Button -->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+  <section class="section" id="webinar">
+    <div class="container">
+      <div class="webinar-grid">
+
+        <div class="webinar-info scroll-reveal">
+          <span class="section-subtitle">
+            
+            <span>Free Monthly Live Events</span>
+          </span>
+          <h1>Free International School Webinar for Parents</h1>
+
+          <p class="webinar-lead">Our monthly international school webinar is for families looking for a school in Dubai or Abu Dhabi. This isn't a passive webinar — it's a <strong>live conversation</strong>. Ask your most pressing questions, get <strong>immediate, expert answers</strong>, and hear real stories from families who've navigated international school systems firsthand.</p>
+
+          <!-- Feature Benefit Cards -->
+          <div class="webinar-benefits">
+
+            <div class="webinar-benefit-card">
+              <div class="wb-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+              </div>
+              <div class="wb-text">
+                <h3>Ask Direct Questions</h3>
+                <p>No pre-screened topics — ask exactly what's on your mind during the live session and get a direct, honest response.</p>
+              </div>
+            </div>
+
+            <div class="webinar-benefit-card">
+              <div class="wb-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              </div>
+              <div class="wb-text">
+                <h3>Get Immediate Answers</h3>
+                <p>No waiting days for a callback — get clarity on admission timelines, school ratings, and school lists in real time.</p>
+              </div>
+            </div>
+
+            <div class="webinar-benefit-card">
+              <div class="wb-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </div>
+              <div class="wb-text">
+                <h3>Hear From Other Parents</h3>
+                <p>Connect with families who've already made the move — share struggles, successes, and school experiences in a supportive community.</p>
+              </div>
+            </div>
+
+            <div class="webinar-benefit-card">
+              <div class="wb-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+              </div>
+              <div class="wb-text">
+                <h3>Expert Guidance, Zero Cost</h3>
+                <p>Benefit from Ozlem Cimen's 25+ years of experience in education with no fees, no strings attached.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Social Proof Bar -->
+          <div class="webinar-social-proof">
+            <div class="wsp-item">
+              <span class="wsp-number">200+</span>
+              <span class="wsp-label">Families Joined</span>
+            </div>
+            <div class="wsp-divider"></div>
+            <div class="wsp-item">
+              <span class="wsp-number">12+</span>
+              <span class="wsp-label">Sessions Completed</span>
+            </div>
+            <div class="wsp-divider"></div>
+            <div class="wsp-item">
+              <span class="wsp-number">100%</span>
+              <span class="wsp-label">Free of Charge</span>
+            </div>
+          </div>
+
+          <div class="webinar-next-session glass">
+            <div class="webinar-next-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+            </div>
+            <div class="webinar-next-details">
+              <h3>Next Session Topic:</h3>
+              <p class="webinar-topic">"Navigating International School Admissions: A Parent's Practical Timeline"</p>
+              <div class="webinar-time">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                
+                <span>Wednesday 27 January 2027 at 20:00 (Dubai time)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Registration Form Card -->
+        <div class="webinar-reg-card glass scroll-reveal">
+          <h3 class="reg-title">
+            
+            <span>Register for Free</span>
+          </h3>
+
+          <form id="webinar-form" novalidate>
+            <div class="form-alert form-alert-success" id="webinar-alert">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <div>
+                
+                <span>You're registered! The joining details will be sent to your email address.</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="webinar-name" class="form-label">
+                
+                <span>Full Name *</span>
+              </label>
+              <input type="text" id="webinar-name" class="form-control" placeholder="e.g. John Doe" required>
+            </div>
+
+            <div class="form-group">
+              <label for="webinar-email" class="form-label">
+                
+                <span>Email Address *</span>
+              </label>
+              <input type="email" id="webinar-email" class="form-control" placeholder="name@domain.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="webinar-phone" class="form-label">
+                
+                <span>WhatsApp Number *</span>
+              </label>
+              <input type="tel" id="webinar-phone" class="form-control" placeholder="+90 555 123 4567" required>
+            </div>
+
+            <button type="submit" class="btn btn-accent full-width" style="width: 100%; justify-content: center; margin-top: 1rem;">
+              
+              <span>Secure My Free Seat</span>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  
+    <div class="container" style="margin-top:3rem">
+      <p style="color:var(--text-muted);line-height:1.8;max-width:820px">Before the session, you may like to read about <a href="/en/dubai/">school admissions in Dubai</a>, <a href="/en/abu-dhabi/">school admissions in Abu Dhabi</a> and <a href="/en/blog/how-to-pass-international-school-interview/">preparing for an international school interview</a>. For advice about your own child, you can <a href="/en/#contact">book a free first consultation</a>.</p>
+    </div>
+  </section>
+  </main>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-bio-col">
+          <h3>Edualist</h3>
+          <p class="footer-bio-text">Ozlem Cimen guides families through international school selection, curriculum evaluation and student adaptation with over 25 years of education experience.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="/en/dubai/">Dubai School Consulting</a></li>
+            <li><a href="/en/abu-dhabi/">Abu Dhabi School Consulting</a></li>
+            <li><a href="/en/why-edualist/">Why Us?</a></li>
+            <li><a href="/en/about/">About</a></li>
+            <li><a href="/en/international-school-consulting/">Schedule Consultation</a></li>
+            <li><a href="/en/academic-coaching/">Academic Coaching</a></li>
+            <li><a href="/en/blog/">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div><a href="mailto:ozlem@edualist.com">ozlem@edualist.com</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <div><span>Dubai, United Arab Emirates</span></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <div><a href="https://www.linkedin.com/company/myedualist/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div><a href="https://www.instagram.com/myedualist" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Edualist. All Rights Reserved.</div>
+        <div><a href="/en/privacy-policy/" style="color:inherit;opacity:0.7">Privacy Policy</a></div>
+        <div>Designed for Excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       EXCLUSIVE OPPORTUNITY MODAL POPUP
+       ========================================== -->
+  <dialog class="opportunity-dialog glass" id="opp-dialog">
+    <button class="dialog-close" id="dialog-close" aria-label="Close Popup">&times;</button>
+    <div class="dialog-content">
+      <div class="dialog-badge">
+        
+        <span>Exclusive Live Event</span>
+      </div>
+      
+      <h3>Don't Miss Out! Countdown to Our Live Session</h3>
+      
+      <div class="countdown-display">
+        <div class="countdown-unit">
+          <div class="countdown-number" id="countdown-days">5</div>
+          <div class="countdown-label"><span>Days</span></div>
+        </div>
+        <div class="countdown-unit">
+          <div class="countdown-number" id="countdown-hours">0</div>
+          <div class="countdown-label"><span>Hours</span></div>
+        </div>
+        <div class="countdown-unit">
+          <div class="countdown-number" id="countdown-minutes">0</div>
+          <div class="countdown-label"><span>Minutes</span></div>
+        </div>
+        <div class="countdown-unit">
+          <div class="countdown-number" id="countdown-seconds">0</div>
+          <div class="countdown-label"><span>Seconds</span></div>
+        </div>
+      </div>
+      
+      <p class="dialog-text">Join our live interactive session with Ozlem Cimen on international school placements and timelines. Limited free seats are available to ensure high-quality Q&As. Secure your free invite now!</p>
+      
+      <div class="dialog-opportunity-badge">
+        <!-- Promo Tag SVG -->
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+        
+        <span>Free Registration (Limited Seats)</span>
+      </div>
+      
+      <button class="btn btn-accent full-width" id="dialog-cta" style="width: 100%; justify-content: center;">
+        
+        <span>Register Now for Free</span>
+      </button>
+    </div>
+  </dialog>
+
+  <!-- Sticky WhatsApp Button -->
+  <a href="https://api.whatsapp.com/send?phone=971502709379&text=Hello%2C%20I%20would%20like%20to%20learn%20more%20about%20Edualist%27s%20school%20admissions%20consultancy%20in%20Dubai%20and%20Abu%20Dhabi." target="_blank" rel="noopener noreferrer"
+     class="whatsapp-sticky" aria-label="Chat on WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.553 4.122 1.523 5.854L.057 23.57a.5.5 0 0 0 .611.611l5.718-1.466A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.9a9.9 9.9 0 0 1-5.042-1.377l-.361-.214-3.741.98.999-3.648-.235-.374A9.86 9.86 0 0 1 2.1 12C2.1 6.533 6.533 2.1 12 2.1S21.9 6.533 21.9 12 17.467 21.9 12 21.9z"/>
+    </svg>
+    <span class="whatsapp-sticky-label">WhatsApp</span>
+  </a>
+
+  <!-- AI Chatbot Button -->
+  <button class="chatbot-btn" id="chatbot-btn" aria-label="Edua">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <span class="chatbot-btn-label">Edua</span>
+  </button>
+
+  <!-- AI Chatbot Popup -->
+  <div class="chatbot-popup" id="chatbot-popup" hidden>
+    <div class="chatbot-popup-header">
+      <span>Edua</span>
+      <button class="chatbot-popup-close" id="chatbot-close" aria-label="Close">✕</button>
+    </div>
+    <iframe data-src="https://ai.edualist.com/" class="chatbot-iframe" title="Edua"></iframe>
+  </div>
+
+  <!-- Script File -->
+  <script src="/app.js?v=20261224b" defer></script>
+  <!-- Structured Data -->
+<script>
+  window.setLang = function (l) {
+    if (l === document.documentElement.lang) return;
+    try { localStorage.setItem('edualist_lang', l); } catch (e) {}
+    document.cookie = 'edualist_lang=' + l + ';path=/;max-age=31536000;samesite=lax';
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    location.href = alt ? new URL(alt.getAttribute('href'), location.href).pathname : '/' + l + '/';
+  };
+  document.querySelectorAll('.lang-btn').forEach(function (b) {
+    var l = b.getAttribute('data-lang') || (b.id === 'langEN' ? 'en' : b.id === 'langTR' ? 'tr' : '');
+    b.classList.toggle('active', l === document.documentElement.lang);
+    if (b.hasAttribute('data-lang')) b.addEventListener('click', function () { setLang(l); });
+  });
+</script>
+</body>
+</html>
