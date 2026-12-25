@@ -274,6 +274,7 @@
 
 | Date | URL | Geography | Change Type | Previous Title | New Title | Notes |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | /tr/ | UAE | Homepage fixes | — | — | Abu Dhabi added to menu, intro text and enquiry form; unsupported 35% discount badge removed; seminar cards stack on phones; Edua and WhatsApp in a bottom bar on phones. No title, H1 or keyword changes |
 | 2026-12-24 | /tr/blog/dubai-semt-rehberi/ and /en/blog/dubai-neighbourhood-school-guide/ | Dubai | New section and content correction | — | — | Jumeirah Golf Estates added as area 8; Victory Heights located in Dubai Sports City; TR: Dubai British School Jumeirah Park runs to Y13, fees for both schools corrected (2025–26) |
 | 2026-12-24 | /tr/blog/dubai-okul-danismani-gerekli-mi/ and /en/blog/do-you-need-a-school-consultant-in-dubai/ | Dubai | New articles | — | Dubai'de Okul Danışmanı Gerekli mi? Ücretler \| Edualist / Do You Need a School Consultant in Dubai? Costs \| Edualist | Informational; links to /tr/dubai/ and /en/dubai/ |
 | 2026-12-24 | /en/international-school-consulting/ | International | Title, description, H1, intro | International School Consulting: UK, Germany, Dubai & Europe \| Edualist | International School Consultant: UK, Europe & UAE \| Edualist | Multi-country focus; links to both UAE city pages; ADEK added to the UAE card |
