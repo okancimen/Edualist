@@ -10,7 +10,7 @@ Written 23 December 2026. Baseline period: 25 November to 22 December 2026.
 | GA4 `G-5KG3GY4CNJ`, Ads `AW-18221941570`, Clarity `yf8tc516c9` | About a dozen inline versions on 335 pages | Hard to keep consistent. No double loading was found | Same accounts, one file: `httpdocs/assets/measure.js` | Done |
 | Google Tag Manager | Not installed | None | Not added | No action |
 | Search Console | Domain property, verified | None | Unchanged | No action |
-| Consent | None. Tags started on the first scroll or tap; Clarity after 5 seconds | Policy mentioned only Google Analytics and called the data anonymous | Nothing loads before "Accept". Policies in both languages updated | Done, legal check advised |
+| Consent | None. Tags started on the first scroll or tap; Clarity after 5 seconds | Policy mentioned only Google Analytics and called the data anonymous | Since 25 Dec 2026 there is no cookie bar: tags run for everyone who has not chosen "Reject" in Cookie settings. To bring the bar back, set `ASK_CONSENT = true` in `measure.js` and restore the policy wording | Owner's decision, legal check advised |
 | Form events | A different event per form | Only `consultation_form_submit` was a key event, so other forms were missed | `generate_lead` for every enquiry form, after the server confirms | Done |
 | Consulting page form | No message if sending failed | Family would think it had been sent | Error message shown | Done |
 | WhatsApp | 220 links tracked by hand | 78 pages had no tracking; 4 links had broken text; 5 pages had an invisible button; 15 had a second, hidden button | One rule for every link; texts match the page topic | Done |
@@ -27,7 +27,7 @@ Written 23 December 2026. Baseline period: 25 November to 22 December 2026.
 
 ## 2. Events
 
-Sent only after the visitor accepts cookies. One click produces one event.
+Sent unless the visitor rejected cookies. One click produces one event.
 
 | Event | When | Extra parameters | Key event? |
 |---|---|---|---|
@@ -58,7 +58,7 @@ Every event also carries `page_language`, `page_path`, `page_type`, `service_typ
 2. Data display > Custom definitions > Create, scope **Event**, for each: `page_language`, `page_type`, `service_type`, `emirate`, `cta_location`, `lead_channel`, `package_type`. They only collect from the day they are created.
 3. Data collection and modification > Data collection: turn **off** user-provided data collection. The live tag shows automatic detection is active (`ec_mode=a`). It can send scrambled emails and phone numbers to Google, and the website cannot switch it off.
 4. Data collection and modification > Data retention: check it says **14 months**. The privacy policy promises this.
-5. Test: open `https://www.edualist.com/tr/dubai/?ga_debug=1`, accept cookies, and click WhatsApp. The event should appear in Admin > DebugView.
+5. Test: open `https://www.edualist.com/tr/dubai/?ga_debug=1`, and click WhatsApp. The event should appear in Admin > DebugView.
 
 **Google Ads:** Goals > Settings: turn off automatic enhanced conversions. Goals > Conversions: set the WhatsApp action and the blog button action (label `YZxyCOLI6cQcEMKG8_BD`) to **Secondary**. Both are clicks, not enquiries.
 
@@ -115,7 +115,7 @@ In the last 90 days Search Console listed almost no searches with "danışman" a
 | Step | Measured in | Exact or partial |
 |---|---|---|
 | Google impressions and clicks | Search Console | Exact |
-| Visit, service view, pricing view, button click | GA4 | Only visitors who accept cookies |
+| Visit, service view, pricing view, button click | GA4 | Everyone except visitors who rejected cookies or block tracking |
 | Enquiry form sent | Enquiry email with Lead ID | Exact |
 | WhatsApp conversation | Lead register, by hand | Exact if every chat is entered |
 | Qualified, consultation, customer, revenue | Lead register, by hand | Exact if kept up to date |

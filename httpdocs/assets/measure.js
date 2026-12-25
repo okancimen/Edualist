@@ -1,6 +1,6 @@
 /* Edualist measurement: consent, attribution and GA4 events in one place.
-   Uses the existing GA4, Google Ads and Clarity accounts. Nothing loads or is stored
-   until the visitor accepts. Never pass names, emails, phones or free text to track(). */
+   Uses the existing GA4, Google Ads and Clarity accounts. ASK_CONSENT decides whether
+   tags wait for the visitor to accept. Never pass names, emails, phones or free text to track(). */
 (function () {
   "use strict";
   if (window.edMeasure) return;
@@ -12,6 +12,10 @@
     whatsapp: ADS + "/UASSCN7p18QcEMKG8_BD"
   };
   var CONSENT_KEY = "edualist_consent", FIRST_KEY = "edualist_first", SESSION_KEY = "edualist_session", CTA_KEY = "edualist_cta";
+  // false (owner's decision, 25 Dec 2026): no cookie bar; tags run unless the visitor turned them off
+  // in "Cookie settings". true: show the bar and load nothing until "Accept". The privacy policy
+  // in both languages must match this setting.
+  var ASK_CONSENT = false;
   var CONSENT_DAYS = 180, FIRST_DAYS = 90, DAY = 864e5;
 
   var doc = document, loc = window.location, path = loc.pathname;
@@ -93,7 +97,7 @@
     });
   }
 
-  // Added to enquiry emails. Without consent it only describes the current page.
+  // Added to enquiry emails. With tags off it only describes the current page.
   window.edAttribution = function () {
     var ok = granted(), first = ok && read("localStorage", FIRST_KEY), now = (ok && read("sessionStorage", SESSION_KEY)) || here;
     var cta = (ok && read("sessionStorage", CTA_KEY)) || lastCta || {};
@@ -111,7 +115,10 @@
     var c = read("localStorage", CONSENT_KEY);
     return c && Date.now() - c.at < CONSENT_DAYS * DAY ? c.v : null;
   }
-  function granted() { return decision() === "granted"; }
+  function granted() {
+    var d = decision();
+    return ASK_CONSENT ? d === "granted" : d !== "denied";
+  }
 
   // ── tags ─────────────────────────────────────────────────────────────
   var started = false, loaded = false;
@@ -155,7 +162,7 @@
   }
 
   function track(name, params) {
-    if (!started) return;               // no consent, no event
+    if (!started) return;               // tags off, no event
     var p = { send_to: GA4 };
     for (var k in params || {}) if (params[k]) p[k] = params[k];
     gtag("event", name, p);
@@ -262,6 +269,9 @@
     label: "Çerez tercihi", text: "İzninizle, hangi sayfaların ailelere yardımcı olduğunu ve reklamlarımızın işe yarayıp yaramadığını görmek için çerez kullanıyoruz.",
     more: "Gizlilik politikası", url: "/tr/gizlilik-politikasi/", yes: "Kabul et", no: "Reddet", settings: "Çerez ayarları"
   };
+  if (!ASK_CONSENT) T.text = lang === "en"
+    ? "We use cookies to see which pages help families and whether our ads work. You can turn them off here."
+    : "Hangi sayfaların ailelere yardımcı olduğunu ve reklamlarımızın işe yarayıp yaramadığını görmek için çerez kullanıyoruz. Buradan kapatabilirsiniz.";
   var bar;
   function lift() {   // keep the WhatsApp and Edua buttons reachable above the bar
     doc.documentElement.style.setProperty("--ed-bar", bar ? bar.offsetHeight + "px" : "0px");
@@ -304,7 +314,7 @@
   if (granted()) start(false);
   function ready() {
     addTraps();
-    if (!decision()) openBar();
+    if (ASK_CONSENT && !decision()) openBar();
     doc.querySelectorAll(".footer-bottom").forEach(function (f) {
       var d = doc.createElement("div"), b = doc.createElement("button");
       b.type = "button"; b.className = "ed-cookie-link"; b.textContent = T.settings; b.style.cssText = "background:none;border:0;padding:0;font:inherit;color:inherit;opacity:.7;cursor:pointer;text-decoration:underline";
