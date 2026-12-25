@@ -36,6 +36,12 @@ URLS = [
     # Reddedilenler: çalıştırmadan sonra kota nedeniyle reddedilen güncel sayfaları en üste taşı.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 26 Aralık 2026 — Kent College Dubai yerine Repton; Repton Al Barsha notu düzeltildi
+    "https://www.edualist.com/tr/blog/dubai-ingiliz-okullari-a-level/",
+    "https://www.edualist.com/en/blog/dubai-british-schools-a-level/",
+    "https://www.edualist.com/tr/blog/repton-school-dubai-incelemesi/",
+    "https://www.edualist.com/en/blog/repton-school-dubai-review/",
+
     # 25 Aralık 2026 — yeni seminer sayfaları ve güncellenen ana sayfalar
     "https://www.edualist.com/tr/ucretsiz-seminer/",
     "https://www.edualist.com/tr/",
@@ -51,7 +57,6 @@ URLS = [
     "https://www.edualist.com/en/blog/emirates-international-school-dubai-review/",
 
     # 25 Aralık 2026 — KHDA notu, konum ve ücret düzeltmeleri
-    "https://www.edualist.com/en/blog/repton-school-dubai-review/",
     "https://www.edualist.com/tr/blog/gems-jumeirah-primary-school-dubai-incelemesi/",
     "https://www.edualist.com/en/blog/gems-jumeirah-primary-school-dubai-review/",
     "https://www.edualist.com/en/blog/nord-anglia-dubai-review/",
@@ -130,7 +135,6 @@ URLS = [
     "https://www.edualist.com/en/blog/turkey-vs-dubai-school-fees/",
     "https://www.edualist.com/tr/blog/dubai-eal-destekli-okullar/",
     "https://www.edualist.com/tr/blog/dubai-okul-yil-ortasi-kayit/",
-    "https://www.edualist.com/tr/blog/repton-school-dubai-incelemesi/",
     "https://www.edualist.com/tr/blog/turkiye-dubai-okul-ucreti-karsilastirma/",
 
     # 24 Aralık 2026 kotasında reddedilen güncel sayfalar — bir sonraki çalıştırmada önce gönderilsin
@@ -242,7 +246,6 @@ URLS = [
     "https://www.edualist.com/en/blog/academic-coaching-ib-students-dubai/",
     "https://www.edualist.com/en/blog/cat4-test-dubai/",
     "https://www.edualist.com/en/blog/cat4-test-preparation-dubai/",
-    "https://www.edualist.com/en/blog/dubai-british-schools-a-level/",
     "https://www.edualist.com/en/blog/dubai-college-review/",
     "https://www.edualist.com/en/blog/dubai-construction-architecture-salaries/",
     "https://www.edualist.com/en/blog/dubai-cost-of-living-2026/",
@@ -396,7 +399,6 @@ URLS = [
     "https://www.edualist.com/tr/blog/dubai-gelmeden-once-bilmeniz-gerekenler/",
     "https://www.edualist.com/tr/blog/dubai-ib-okullari-mezun-basarisi/",
     "https://www.edualist.com/tr/blog/dubai-ikamet-vize/",
-    "https://www.edualist.com/tr/blog/dubai-ingiliz-okullari-a-level/",
     "https://www.edualist.com/tr/blog/dubai-maaslar-2026/",
     "https://www.edualist.com/tr/blog/dubai-maaslar-finans-muhasebe-hukuk/",
     "https://www.edualist.com/tr/blog/dubai-maaslar-insaat-mimarlik/",
@@ -694,7 +696,6 @@ URLS = [
     "https://www.edualist.com/en/blog/international-school-interview-questions/",
 
     # 19 Kasım 2026 — Medium-term SERP: title 2026→2026-27, meta desc güncellendi (3 EN sayfa)
-    "https://www.edualist.com/en/blog/dubai-british-schools-a-level/",
     "https://www.edualist.com/en/blog/ib-diploma-university-requirements/",
     "https://www.edualist.com/en/blog/what-is-eal/",
 
@@ -820,7 +821,6 @@ URLS = [
     "https://www.edualist.com/en/blog/ib-diploma-university-requirements/",
     "https://www.edualist.com/en/blog/ai-proof-jobs/",
     "https://www.edualist.com/blog/international-school-nedir/",
-    "https://www.edualist.com/en/blog/dubai-british-schools-a-level/",
     "https://www.edualist.com/en/blog/dubai-school-holidays/",
     "https://www.edualist.com/blog/robert-kolej-ucreti-2026/",
     "https://www.edualist.com/en/blog/cat4-test-dubai/",
