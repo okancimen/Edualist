@@ -127,6 +127,11 @@ URLS = [
     "https://www.edualist.com/tr/blog/ib-alevel-amerikan-mufredat-karsilastirma/",
     "https://www.edualist.com/tr/blog/dubai-okul-ucretleri-tl/",
     "https://www.edualist.com/en/blog/dubai-school-university-destinations/",
+    "https://www.edualist.com/en/blog/turkey-vs-dubai-school-fees/",
+    "https://www.edualist.com/tr/blog/dubai-eal-destekli-okullar/",
+    "https://www.edualist.com/tr/blog/dubai-okul-yil-ortasi-kayit/",
+    "https://www.edualist.com/tr/blog/repton-school-dubai-incelemesi/",
+    "https://www.edualist.com/tr/blog/turkiye-dubai-okul-ucreti-karsilastirma/",
 
     # 24 Aralık 2026 kotasında reddedilen güncel sayfalar — bir sonraki çalıştırmada önce gönderilsin
     "https://www.edualist.com/en/academic-coaching/",
@@ -297,18 +302,14 @@ URLS = [
     "https://www.edualist.com/en/blog/dubai-vs-abu-dhabi-cost-of-living/",
     "https://www.edualist.com/en/blog/gems-founders-school-dubai-review/",
     "https://www.edualist.com/en/blog/sunmarke-school-dubai-review/",
-    "https://www.edualist.com/en/blog/turkey-vs-dubai-school-fees/",
     "https://www.edualist.com/tr/blog/dubai-ib-okullari-mezun-basarisi/",
     "https://www.edualist.com/tr/blog/dubai-international-academy-incelemesi/",
     "https://www.edualist.com/tr/blog/dubai-mi-abu-dhabi-mi-yasam-maliyeti/",
-    "https://www.edualist.com/tr/blog/dubai-okul-yil-ortasi-kayit/",
     "https://www.edualist.com/tr/blog/dubai-yasam-maliyeti-2026/",
     "https://www.edualist.com/tr/blog/dubai-yatili-okul-rehberi/",
     "https://www.edualist.com/tr/blog/gems-founders-school-dubai-incelemesi/",
-    "https://www.edualist.com/tr/blog/repton-school-dubai-incelemesi/",
     "https://www.edualist.com/tr/blog/robert-kolej-ucreti-2026/",
     "https://www.edualist.com/tr/blog/sunmarke-school-dubai-incelemesi/",
-    "https://www.edualist.com/tr/blog/turkiye-dubai-okul-ucreti-karsilastirma/",
 
     # 23 Aralık 2026 — TR stil/görsel yolu düzeltmesi, görünür SSS, kurucu bilgileri ve SEN tavsiyesi güncellemesi
     "https://www.edualist.com/tr/",
@@ -330,7 +331,6 @@ URLS = [
     "https://www.edualist.com/en/blog/how-to-pass-international-school-interview/",
     "https://www.edualist.com/en/blog/limited-english-child-dubai-school/",
     "https://www.edualist.com/tr/blog/cocugumu-yurtdisinda-okutmali-miyim/",
-    "https://www.edualist.com/tr/blog/dubai-eal-destekli-okullar/",
     "https://www.edualist.com/tr/blog/dubai-ozel-egitim-sen-rehberi/",
     "https://www.edualist.com/en/blog/dubai-special-education-sen-guide/",
     "https://www.edualist.com/en/blog/eduentry-international-assessment/",
@@ -360,7 +360,6 @@ URLS = [
     "https://www.edualist.com/tr/blog/cocugum-ib-ye-hazir-mi/",
     "https://www.edualist.com/tr/blog/dubai-ib-ogrencileri-akademik-kocluk/",
     "https://www.edualist.com/tr/blog/dubai-okul-universite-yerlesim/",
-    "https://www.edualist.com/tr/blog/dubai-okul-yil-ortasi-kayit/",
     "https://www.edualist.com/tr/blog/dubai-turk-aileler-okul-rehberi/",
     "https://www.edualist.com/tr/blog/ingiltere-devlet-ozel-okul/",
     "https://www.edualist.com/tr/blog/turkiye-egitim-sistemi-neden-yetmiyor/",
@@ -442,7 +441,6 @@ URLS = [
     "https://www.edualist.com/tr/blog/pisa-2025-turkiye-sonuclari/",
     "https://www.edualist.com/tr/blog/pisa-nedir/",
     "https://www.edualist.com/tr/blog/robert-kolej-ucreti-2026/",
-    "https://www.edualist.com/tr/blog/turkiye-dubai-okul-ucreti-karsilastirma/",
     "https://www.edualist.com/tr/blog/turkiye-ozel-okuldan-dubai-uluslararasi-okula-gecis/",
     "https://www.edualist.com/tr/blog/uluslararasi-okul-mulakat-sorulari/",
     "https://www.edualist.com/tr/blog/universitede-fark-yaratan-aktiviteler/",
@@ -494,8 +492,6 @@ URLS = [
     # 20 Aralık 2026 — FAQPage schema + Person sameAs (IICS/ENKA/TED) + Organization foundingDate
     "https://www.edualist.com/hakkimda/",
     "https://www.edualist.com/en/about/",
-    "https://www.edualist.com/tr/blog/dubai-okul-yil-ortasi-kayit/",
-    "https://www.edualist.com/tr/blog/dubai-eal-destekli-okullar/",
     "https://www.edualist.com/tr/blog/dubai-ib-ogrencileri-akademik-kocluk/",
     "https://www.edualist.com/en/blog/what-students-should-learn-for-ai-era/",
 
