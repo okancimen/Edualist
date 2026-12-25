@@ -43,6 +43,12 @@ URLS = [
     "https://www.edualist.com/en/",
     "https://www.edualist.com/tr/blog/",
     "https://www.edualist.com/en/blog/",
+    "https://www.edualist.com/tr/blog/greenfield-international-school-dubai-incelemesi/",
+    "https://www.edualist.com/en/blog/greenfield-international-school-dubai-review/",
+    "https://www.edualist.com/tr/blog/gems-winchester-school-dubai-incelemesi/",
+    "https://www.edualist.com/en/blog/gems-winchester-school-dubai-review/",
+    "https://www.edualist.com/tr/blog/emirates-international-school-dubai-incelemesi/",
+    "https://www.edualist.com/en/blog/emirates-international-school-dubai-review/",
 
     # 24 Aralık 2026 kotasında reddedilen güncel sayfalar — bir sonraki çalıştırmada önce gönderilsin
     "https://www.edualist.com/en/academic-coaching/",
@@ -302,9 +308,7 @@ URLS = [
     "https://www.edualist.com/en/blog/gems-founders-school-dubai-review/",
     "https://www.edualist.com/en/blog/gems-jumeirah-primary-school-dubai-review/",
     "https://www.edualist.com/en/blog/gems-wellington-dubai-review/",
-    "https://www.edualist.com/en/blog/gems-winchester-school-dubai-review/",
     "https://www.edualist.com/en/blog/gems-world-academy-dubai-review/",
-    "https://www.edualist.com/en/blog/greenfield-international-school-dubai-review/",
     "https://www.edualist.com/en/blog/",
     "https://www.edualist.com/en/blog/jess-dubai-review/",
     "https://www.edualist.com/en/blog/jumeirah-college-dubai-review/",
@@ -343,9 +347,7 @@ URLS = [
     "https://www.edualist.com/tr/blog/gems-founders-school-dubai-incelemesi/",
     "https://www.edualist.com/tr/blog/gems-jumeirah-primary-school-dubai-incelemesi/",
     "https://www.edualist.com/tr/blog/gems-wellington-dubai-incelemesi/",
-    "https://www.edualist.com/tr/blog/gems-winchester-school-dubai-incelemesi/",
     "https://www.edualist.com/tr/blog/gems-world-academy-dubai-incelemesi/",
-    "https://www.edualist.com/tr/blog/greenfield-international-school-dubai-incelemesi/",
     "https://www.edualist.com/tr/blog/",
     "https://www.edualist.com/tr/blog/jess-dubai-incelemesi/",
     "https://www.edualist.com/tr/blog/jumeirah-college-dubai-incelemesi/",
@@ -644,11 +646,8 @@ URLS = [
 
     # 17 Aralık 2026 — new TR+EN school reviews: EIS, Greenfield, GEMS Winchester
     "https://www.edualist.com/blog/emirates-international-school-dubai-incelemesi/",
-    "https://www.edualist.com/en/blog/emirates-international-school-dubai-review/",
     "https://www.edualist.com/blog/greenfield-international-school-dubai-incelemesi/",
-    "https://www.edualist.com/en/blog/greenfield-international-school-dubai-review/",
     "https://www.edualist.com/blog/gems-winchester-school-dubai-incelemesi/",
-    "https://www.edualist.com/en/blog/gems-winchester-school-dubai-review/",
 
     # 16 Aralık 2026 — new TR+EN post: yapay-zeka-caginda-ogrenciler-ne-ogrenmeli / what-students-should-learn-for-ai-era
     "https://www.edualist.com/blog/yapay-zeka-caginda-ogrenciler-ne-ogrenmeli/",

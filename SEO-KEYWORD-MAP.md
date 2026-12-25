@@ -276,6 +276,8 @@
 
 | Date | URL | Geography | Change Type | Previous Title | New Title | Notes |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | Greenfield, GEMS Winchester, Emirates International reviews (TR+EN) | Dubai | Facts corrected | — | — | Greenfield: KHDA Very Good, Dubai Investments Park, opened 2007, AED 34,470–82,865. Winchester: Dubailand since 2020. Emirates: both campuses KHDA Very Good. Cards and mentions on other pages updated too |
+| 2026-12-25 | /tr/blog/ and /en/blog/ school reviews | Dubai | Picture facts corrected | — | — | Locations, fees and logos in review pictures now match the articles; own pictures for Emirates International, Greenfield and GEMS Winchester; DESS & DESC card fees corrected to AED 43k–91k. Do not put fees on pictures |
 | 2026-12-25 | /tr/blog/ (Sunmarke, GEMS Founders, Jumeirah College) | Dubai | Picture facts corrected | — | — | Pictures now match the articles: Sunmarke and GEMS Founders KHDA Very Good, Founders is a British school, Jumeirah College teaches GCSE and A-Level |
 | 2026-12-25 | /en/ (all pages) | UAE | English pictures | — | — | Pictures with Turkish text replaced by English versions in /assets/blog/en/ (same file names); new fees chart school-fees-chart-en; Turkish infographic removed from the Anxious Generation article. New English articles must use /assets/blog/en/ pictures |
 | 2026-12-25 | /en/blog/ | UAE | Listing fixes | — | — | Same as /tr/blog/: one set of topic buttons with real counts, incl. Abu Dhabi and school reviews; 4 unlisted articles added, 2 old duplicate cards removed; 13 articles shown first; enquiry box after the first 7. No title, description or H1 change |
