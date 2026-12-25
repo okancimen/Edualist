@@ -42,6 +42,7 @@ URLS = [
     "https://www.edualist.com/en/free-webinar/",
     "https://www.edualist.com/en/",
     "https://www.edualist.com/tr/blog/",
+    "https://www.edualist.com/en/blog/",
 
     # 24 Aralık 2026 kotasında reddedilen güncel sayfalar — bir sonraki çalıştırmada önce gönderilsin
     "https://www.edualist.com/en/academic-coaching/",

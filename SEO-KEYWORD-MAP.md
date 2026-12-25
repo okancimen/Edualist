@@ -276,6 +276,8 @@
 
 | Date | URL | Geography | Change Type | Previous Title | New Title | Notes |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | /en/ (all pages) | UAE | English pictures | — | — | Pictures with Turkish text replaced by English versions in /assets/blog/en/ (same file names); new fees chart school-fees-chart-en; Turkish infographic removed from the Anxious Generation article. New English articles must use /assets/blog/en/ pictures |
+| 2026-12-25 | /en/blog/ | UAE | Listing fixes | — | — | Same as /tr/blog/: one set of topic buttons with real counts, incl. Abu Dhabi and school reviews; 4 unlisted articles added, 2 old duplicate cards removed; 13 articles shown first; enquiry box after the first 7. No title, description or H1 change |
 | 2026-12-25 | /tr/blog/ | UAE | Listing fixes | — | — | Search handles Turkish letters; one set of topic buttons with real counts, incl. Abu Dhabi and school reviews; 4 unlisted articles added, 2 old duplicate cards removed; 12 articles shown first; enquiry box after the first 7. New description, no title or H1 change |
 | 2026-12-25 | /en/, /en/free-webinar/ | UAE | Homepage fixes, new page | — | Free International School Webinar for Parents \| Edualist | Same changes as /tr/: Dubai and Abu Dhabi in the menu, Abu Dhabi in the intro and form, discount badge removed, bottom bar on phones, tap-to-open FAQ, simpler form, shorter intro, webinar moved to its own page. No homepage title or H1 changes |
 | 2026-12-25 | /tr/ucretsiz-seminer/ | UAE | New page | — | Ücretsiz Uluslararası Okul Semineri \| Edualist | Seminar section and sign-up form moved here from /tr/; homepage keeps a banner. Homepage FAQ opens on tap; enquiry form needs a name and a phone or email |
