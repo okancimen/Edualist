@@ -36,6 +36,10 @@ URLS = [
     # Reddedilenler: çalıştırmadan sonra kota nedeniyle reddedilen güncel sayfaları en üste taşı.
     # Quota: 200/gün — liste 200'ü geçerse alt satırlardaki eski girdiler o gün gönderilemez.
 
+    # 25 Aralık 2026 — yeni seminer sayfası ve güncellenen ana sayfa
+    "https://www.edualist.com/tr/ucretsiz-seminer/",
+    "https://www.edualist.com/tr/",
+
     # 24 Aralık 2026 kotasında reddedilen güncel sayfalar — bir sonraki çalıştırmada önce gönderilsin
     "https://www.edualist.com/en/academic-coaching/",
     "https://www.edualist.com/en/blog/international-education-cost/",

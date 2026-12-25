@@ -16,8 +16,8 @@ document.addEventListener("DOMContentLoaded", () => {
   fields.forEach((id, i) => { const el = document.getElementById(id); if (el) el.placeholder = vals[i]; });
 
   const formErrors = {
-    tr: { send: "Mesaj gönderilemedi. Lütfen WhatsApp veya e-posta ile ulaşın.", network: "Bağlantı hatası. Lütfen WhatsApp veya e-posta ile ulaşın." },
-    en: { send: "Your message could not be sent. Please contact us on WhatsApp or by email.", network: "Connection error. Please contact us on WhatsApp or by email." }
+    tr: { send: "Mesaj gönderilemedi. Lütfen WhatsApp veya e-posta ile ulaşın.", contact: "Lütfen telefon numaranızı veya e-posta adresinizi yazın.", network: "Bağlantı hatası. Lütfen WhatsApp veya e-posta ile ulaşın." },
+    en: { send: "Your message could not be sent. Please contact us on WhatsApp or by email.", contact: "Please enter your phone number or email address.", network: "Connection error. Please contact us on WhatsApp or by email." }
   }[currentLang];
 
   const menuToggle = document.getElementById("menu-toggle");
@@ -89,8 +89,18 @@ document.addEventListener("DOMContentLoaded", () => {
     const consultForm = document.getElementById("consultation-form");
     const consultAlert = document.getElementById("form-alert");
     if (consultForm) {
+      // Forms marked data-contact="either" need a phone number or an email, not both
+      const emailEl = document.getElementById("form-email");
+      const phoneEl = document.getElementById("form-phone");
+      const checkContact = () => {
+        if (consultForm.dataset.contact !== "either") return;
+        const reachable = emailEl.value.trim() || phoneEl.value.replace(/\D/g, "").length >= 7;
+        phoneEl.setCustomValidity(reachable ? "" : formErrors.contact);
+      };
+      [emailEl, phoneEl].forEach(el => { if (el) el.addEventListener("input", checkContact); });
       consultForm.addEventListener("submit", e => {
         e.preventDefault();
+        checkContact();
         if (!consultForm.checkValidity()) { consultForm.reportValidity(); return; }
         const submitBtn = consultForm.querySelector('[type="submit"]');
         if (submitBtn) submitBtn.disabled = true;

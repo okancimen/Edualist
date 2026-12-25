@@ -64,7 +64,10 @@ if (in_array($type, $consultations, true)) {
     if (!$dest && strpos($type, 'abudhabi') === 0) { $dest = 'Abu Dhabi'; }
     if (!$dest && $type === 'dubai-consultation')  { $dest = 'Dubai'; }
 
-    if (!$name || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    // A phone number or an email is enough; an email that is filled in must be valid
+    $validEmail = (bool) filter_var($email, FILTER_VALIDATE_EMAIL);
+    $validPhone = strlen(preg_replace('/\D/', '', $phone)) >= 7;
+    if (!$name || ($email && !$validEmail) || (!$validEmail && !$validPhone)) {
         jsonOut(false, 'Invalid input');
     }
 
@@ -147,7 +150,7 @@ function smtpSend($subject, $body, $replyTo) {
 
     $msg  = "From: Edualist <{$from}>\r\n";
     $msg .= "To: <{$to}>\r\n";
-    $msg .= "Reply-To: {$replyTo}\r\n";
+    if ($replyTo) { $msg .= "Reply-To: {$replyTo}\r\n"; }
     $msg .= "Subject: =?UTF-8?B?" . base64_encode($subject) . "?=\r\n";
     $msg .= "MIME-Version: 1.0\r\n";
     $msg .= "Content-Type: text/plain; charset=UTF-8\r\n";
